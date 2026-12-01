@@ -67,3 +67,13 @@ Tout changement passe par une branche `vibe/*` → PR → CI verte → merge. Le
 - 16/11/2026 (v2.4) : réponses structurées (texte → « Réponse Ti Tar QG », date → « Date renseignée QG », pré-remplies), section « Reportées à plus tard » + bouton Remettre dans la file, une fiche close ne reste jamais reportée, résumé enrichi (répartition par statut, charge par pilote), recherche étendue à la suite et à l'action attendue, version Claude archivée dans `reference/claude/`.
 - 16/11/2026 (v2.2) : boutons Ne pas valider / Reporter à plus tard (calendrier), zone de texte pour répondre, bouton Annuler + onglet Terminées, statuts Validé/Rejeté distincts de Terminé, onglet Moi (décisions, feu vert IA, tâches bloquantes avec temps estimé), bouton Terminer.
 - 16/11/2026 : correctif bouton ⟳ (déclenche vraiment `qg-sync`, avant il ne faisait que relire le cache), échappement systématique des dates, liens `source` filtrés par schéma, message d'échec de validation explicite (refus si statut ≠ « À valider Ti Tar »).
+
+## 📡 Radar veille IA (30 min)
+
+`scripts/veille-ia-radar.mjs` + workflow `.github/workflows/veille-ia-radar.yml` : scan toutes les 30 min des sources officielles IA (OpenAI, Mistral, Google AI, DeepMind, Google Research, Hugging Face, page news Anthropic, Hacker News filtré). Repo public = minutes Actions gratuites, aucun impact sur le quota du compte.
+
+- Sortie : `radar/latest.json` (flux machine, 100 derniers éléments) et `radar/latest.md` (lecture humaine).
+- Anti-doublon : `radar/state.json` (empreintes des URL déjà vues, commité à chaque scan).
+- Zéro donnée personnelle. Aucune écriture Notion : les agents Vibe digèrent ce flux aux passages 14h50/17h20 et journalisent (max 2-3/jour) dans « Mémoire commune ».
+- Sources en échec : tolérées et signalées dans le log du run ; échec total (toutes sources) = job en échec.
+- Tests : `node tests/test-veille-ia-radar.mjs` (27 assertions).
