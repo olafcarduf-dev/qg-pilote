@@ -12,4 +12,5 @@ jobs:
         with:
           node-version: 20
       - run: node tests/test-core.mjs
-      - run: node --check app.js && node --check core.js
+      - run: node tests/test-veille-ia-radar.mjs
+      - run: node --check app.js && node --check core.js && node --check scripts/veille-ia-radar.mjs

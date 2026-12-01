@@ -1,0 +1,41 @@
+name: Radar veille IA
+
+# Surveillance continue des sources officielles IA, toutes les 30 min.
+# Repo public = minutes Actions gratuites (aucun impact sur le quota du compte).
+# Sortie : radar/latest.json (flux machine pour les agents) + radar/latest.md (lecture humaine).
+# Aucune donnée personnelle. Aucune écriture Notion : les agents Vibe digèrent aux passages fixes.
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veille-ia-radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Scan des sources IA
+        run: node scripts/veille-ia-radar.mjs
+      - name: Commit du flux radar
+        run: |
+          git config user.name "QG Radar"
+          git config user.email "actions@github.com"
+          git add radar/
+          if git diff --staged --quiet; then
+            echo "radar: rien de nouveau, pas de commit"
+          else
+            git commit -m "radar: scan $(date -u '+%Y-%m-%dT%H:%M:%SZ') [skip ci]"
+            git push
+          fi
