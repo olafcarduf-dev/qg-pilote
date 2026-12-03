@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-02T13:10:23.089Z",
-  "count": 24,
+  "updatedAt": "2026-12-03T15:57:53.367Z",
+  "count": 36,
   "items": [
+    {
+      "id": "cf4c73d79350a6db",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "published": "Thu, 03 Dec 2026 14:00:00 GMT",
+      "seenAt": "2026-12-03T15:57:53.367Z"
+    },
+    {
+      "id": "f2921a4160401be4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "published": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "seenAt": "2026-12-03T15:57:53.367Z"
+    },
+    {
+      "id": "94e1925493f4c6d4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "published": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "seenAt": "2026-12-03T15:57:53.367Z"
+    },
+    {
+      "id": "a7ba952ed867e5a7",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "published": "Wed, 02 Dec 2026 01:05:00 GMT",
+      "seenAt": "2026-12-03T15:57:53.367Z"
+    },
+    {
+      "id": "97eeb16efc6f3bb5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "seenAt": "2026-12-03T15:57:53.367Z"
+    },
+    {
+      "id": "257bab04e1f6a924",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "published": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-03T15:57:53.367Z"
+    },
+    {
+      "id": "472e764eb88a464d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "published": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-03T15:57:53.367Z"
+    },
+    {
+      "id": "f9f78bf750281d1a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "published": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-03T15:57:53.367Z"
+    },
+    {
+      "id": "53f2a14376dda94d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Inside the Codex sandbox",
+      "url": "https://openai.com/index/inside-the-codex-sandbox",
+      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "seenAt": "2026-12-03T15:57:53.367Z"
+    },
+    {
+      "id": "8b6ac2940fdc0d0e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Managing frontier AI risk: From training to deployment",
+      "url": "https://openai.com/index/managing-frontier-ai-risk",
+      "published": "Wed, 18 Nov 2026 06:00:00 GMT",
+      "seenAt": "2026-12-03T15:57:53.367Z"
+    },
+    {
+      "id": "6cab9c8cd38347e3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+      "published": "Wed, 18 Nov 2026 00:00:00 GMT",
+      "seenAt": "2026-12-03T15:57:53.367Z"
+    },
+    {
+      "id": "c7d3ecb006439a13",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Advancing chip design with OpenAI models",
+      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+      "published": "Wed, 18 Nov 2026 00:00:00 GMT",
+      "seenAt": "2026-12-03T15:57:53.367Z"
+    },
     {
       "id": "574d73863e278ecf",
       "source": "OpenAI",
