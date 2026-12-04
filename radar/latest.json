@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-04T08:51:05.865Z",
-  "count": 48,
+  "updatedAt": "2026-12-04T17:31:36.671Z",
+  "count": 60,
   "items": [
+    {
+      "id": "9d20888656615720",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "published": "Fri, 04 Dec 2026 16:00:00 GMT",
+      "seenAt": "2026-12-04T17:31:36.671Z"
+    },
+    {
+      "id": "ebd9eb94963902d2",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Our first phase of embedded assessments",
+      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "seenAt": "2026-12-04T17:31:36.671Z"
+    },
+    {
+      "id": "b0ded74e06b06613",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Advancing computer-use agents for healthcare teams",
+      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "published": "Mon, 16 Nov 2026 06:00:00 GMT",
+      "seenAt": "2026-12-04T17:31:36.671Z"
+    },
+    {
+      "id": "cfcc7acb02e9ca79",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "More ways to move care forward with ChatGPT for Healthcare",
+      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+      "published": "Mon, 16 Nov 2026 06:00:00 GMT",
+      "seenAt": "2026-12-04T17:31:36.671Z"
+    },
+    {
+      "id": "e3915f7e4cf071c4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The King’s Trust and OpenAI launch £1m partnership",
+      "url": "https://openai.com/index/the-kings-trust-and-openai",
+      "published": "Mon, 16 Nov 2026 00:00:00 GMT",
+      "seenAt": "2026-12-04T17:31:36.671Z"
+    },
+    {
+      "id": "3899b6e8ee3cc1f1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "At Holiday Extras, dots get to work before anyone asks",
+      "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
+      "published": "Mon, 16 Nov 2026 00:00:00 GMT",
+      "seenAt": "2026-12-04T17:31:36.671Z"
+    },
+    {
+      "id": "87d7014c15ee68a3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "A step toward defining the Standard Model on a lattice",
+      "url": "https://openai.com/index/step-toward-defining-the-standard-model",
+      "published": "Sun, 15 Nov 2026 22:00:01 GMT",
+      "seenAt": "2026-12-04T17:31:36.671Z"
+    },
+    {
+      "id": "4b0fc5b701ffd77d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Our new blog for science",
+      "url": "https://openai.com/index/our-new-blog-for-science",
+      "published": "Sun, 15 Nov 2026 22:00:00 GMT",
+      "seenAt": "2026-12-04T17:31:36.671Z"
+    },
+    {
+      "id": "5bf4951adbe9698d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing ChatGPT Wallet",
+      "url": "https://openai.com/index/introducing-chatgpt-wallet",
+      "published": "Fri, 13 Nov 2026 15:00:00 GMT",
+      "seenAt": "2026-12-04T17:31:36.671Z"
+    },
+    {
+      "id": "d1318183fe172893",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Shield helps technicians hand off legacy portal work with OpenAI",
+      "url": "https://openai.com/business/customer-stories/shield",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "seenAt": "2026-12-04T17:31:36.671Z"
+    },
+    {
+      "id": "5b0f73df89a6e310",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
+      "url": "https://openai.com/business/customer-stories/amplitude",
+      "published": "Thu, 12 Nov 2026 20:00:00 GMT",
+      "seenAt": "2026-12-04T17:31:36.671Z"
+    },
+    {
+      "id": "90d79223706ea3ab",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Gondola doubles revenue as its team builds more with Codex",
+      "url": "https://openai.com/business/customer-stories/gondola",
+      "published": "Thu, 12 Nov 2026 12:00:00 GMT",
+      "seenAt": "2026-12-04T17:31:36.671Z"
+    },
     {
       "id": "ec02305e0a9f653f",
       "source": "OpenAI",
