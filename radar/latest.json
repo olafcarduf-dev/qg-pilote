@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-03T15:57:53.367Z",
-  "count": 36,
+  "updatedAt": "2026-12-04T08:51:05.865Z",
+  "count": 48,
   "items": [
+    {
+      "id": "ec02305e0a9f653f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "published": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "seenAt": "2026-12-04T08:51:05.865Z"
+    },
+    {
+      "id": "66a22631f3539625",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "seenAt": "2026-12-04T08:51:05.865Z"
+    },
+    {
+      "id": "549a77347d5e1e5f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing GPT-6.2 Astra and Sol",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+      "published": "Tue, 17 Nov 2026 17:45:00 GMT",
+      "seenAt": "2026-12-04T08:51:05.865Z"
+    },
+    {
+      "id": "590cb0b9c5dd23f2",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Strengthening NATO and allied cyber defenses with AI",
+      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+      "published": "Tue, 17 Nov 2026 00:00:00 GMT",
+      "seenAt": "2026-12-04T08:51:05.865Z"
+    },
+    {
+      "id": "c6c361c53bc4ce2d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing ChatGPT for Sales",
+      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "seenAt": "2026-12-04T08:51:05.865Z"
+    },
+    {
+      "id": "0604bc2b50fc0c3b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Astra for Law leads in legal intelligence",
+      "url": "https://openai.com/index/astra-law-6-2",
+      "published": "Tue, 17 Nov 2026 00:00:00 GMT",
+      "seenAt": "2026-12-04T08:51:05.865Z"
+    },
+    {
+      "id": "58da9c66b1456ac9",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing OpenAI for Chile",
+      "url": "https://openai.com/index/introducing-openai-for-chile",
+      "published": "Tue, 17 Nov 2026 00:00:00 GMT",
+      "seenAt": "2026-12-04T08:51:05.865Z"
+    },
+    {
+      "id": "f26f2a4dfd6b9b95",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Broadening access to AI for scientists",
+      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+      "published": "Mon, 16 Nov 2026 17:00:00 GMT",
+      "seenAt": "2026-12-04T08:51:05.865Z"
+    },
+    {
+      "id": "b1c71d07875ac772",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Strengthening the fight against online child sexual abuse with new tools and support",
+      "url": "https://openai.com/index/strengthening-online-child-safety",
+      "published": "Mon, 16 Nov 2026 17:00:00 GMT",
+      "seenAt": "2026-12-04T08:51:05.865Z"
+    },
+    {
+      "id": "f891bd93f3d21469",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Science at the Frontier: How scientists use ChatGPT",
+      "url": "https://openai.com/index/science-at-the-frontier",
+      "published": "Mon, 16 Nov 2026 12:00:00 GMT",
+      "seenAt": "2026-12-04T08:51:05.865Z"
+    },
+    {
+      "id": "f054a54f8228cfac",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Revolut raises ambition without lowering the bar",
+      "url": "https://openai.com/business/customer-stories/revolut",
+      "published": "Mon, 16 Nov 2026 09:30:00 GMT",
+      "seenAt": "2026-12-04T08:51:05.865Z"
+    },
+    {
+      "id": "91e58e2ea930c2fa",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
+      "url": "https://openai.com/index/lvmh-media-division-partnership",
+      "published": "Mon, 16 Nov 2026 09:00:00 GMT",
+      "seenAt": "2026-12-04T08:51:05.865Z"
+    },
     {
       "id": "cf4c73d79350a6db",
       "source": "OpenAI",
