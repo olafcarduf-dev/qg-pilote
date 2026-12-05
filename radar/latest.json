@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-04T17:31:36.671Z",
-  "count": 60,
+  "updatedAt": "2026-12-05T00:19:46.810Z",
+  "count": 72,
   "items": [
+    {
+      "id": "6c7d117aaa8ba0fc",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "published": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-05T00:19:46.810Z"
+    },
+    {
+      "id": "0990939c7d6ea9f7",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Holiday Extras is rethinking what it can build with Codex",
+      "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
+      "published": "Thu, 12 Nov 2026 09:30:00 GMT",
+      "seenAt": "2026-12-05T00:19:46.810Z"
+    },
+    {
+      "id": "b06379671ede1f62",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Supporting research on AI and children’s safety",
+      "url": "https://openai.com/index/children-first-declaration",
+      "published": "Thu, 12 Nov 2026 00:00:00 GMT",
+      "seenAt": "2026-12-05T00:19:46.810Z"
+    },
+    {
+      "id": "a045ec708b22e25e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "ChatGPT Ads increases its market presence in 44 countries",
+      "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
+      "published": "Thu, 12 Nov 2026 00:00:00 GMT",
+      "seenAt": "2026-12-05T00:19:46.810Z"
+    },
+    {
+      "id": "f28f90d2895a812c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Gilbert + Tobin rethinks the business of law with AI",
+      "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
+      "published": "Thu, 12 Nov 2026 00:00:00 GMT",
+      "seenAt": "2026-12-05T00:19:46.810Z"
+    },
+    {
+      "id": "80b38ea7da372c49",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "ChatGPT Plus for veterans and servicemembers",
+      "url": "https://openai.com/index/chatgpt-plus-for-veterans",
+      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
+      "seenAt": "2026-12-05T00:19:46.810Z"
+    },
+    {
+      "id": "8c999d6885d24711",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
+      "url": "https://openai.com/index/jiostar-vijay-seshadri",
+      "published": "Wed, 11 Nov 2026 00:00:00 GMT",
+      "seenAt": "2026-12-05T00:19:46.810Z"
+    },
+    {
+      "id": "46ecb159c1535b09",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Helping caregivers use AI in everyday life",
+      "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
+      "published": "Tue, 10 Nov 2026 12:00:00 GMT",
+      "seenAt": "2026-12-05T00:19:46.810Z"
+    },
+    {
+      "id": "5ca4dc7b6d88cb31",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing Businesses in ChatGPT",
+      "url": "https://openai.com/index/introducing-businesses-chatgpt",
+      "published": "Tue, 10 Nov 2026 10:00:00 GMT",
+      "seenAt": "2026-12-05T00:19:46.810Z"
+    },
+    {
+      "id": "01a8528fa117926a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Closing the AI guidance gap in education",
+      "url": "https://openai.com/index/closing-ai-guidance-gap-education",
+      "published": "Tue, 10 Nov 2026 09:00:00 GMT",
+      "seenAt": "2026-12-05T00:19:46.810Z"
+    },
+    {
+      "id": "4e3e5904c85ae763",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+      "url": "https://openai.com/index/singapore-airlines-travel-work",
+      "published": "Tue, 10 Nov 2026 08:00:00 GMT",
+      "seenAt": "2026-12-05T00:19:46.810Z"
+    },
+    {
+      "id": "3588ceed41552e46",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Work at the Frontier: AI’s effect on freelance work",
+      "url": "https://openai.com/index/ai-effect-on-freelance-work",
+      "published": "Tue, 10 Nov 2026 07:00:00 GMT",
+      "seenAt": "2026-12-05T00:19:46.810Z"
+    },
     {
       "id": "9d20888656615720",
       "source": "OpenAI",
