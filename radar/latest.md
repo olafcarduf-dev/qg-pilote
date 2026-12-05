@@ -1,9 +1,21 @@
 # 📡 Radar veille IA
 
-Dernier scan : 2026-12-05T17:21:22.207Z (toutes les 30 min, sources officielles).
+Dernier scan : 2026-12-05T23:21:18.767Z (toutes les 30 min, sources officielles).
 
 Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner contre le journal avant d'écrire.
 
+- **OpenAI** — [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) (Sat, 05 Dec 2026 09:00:00 GMT) _détecté 2026-12-05 23:21 UTC_
+- **OpenAI** — [Scaling Git at OpenAI](https://openai.com/index/scaling-git-at-openai) (Mon, 02 Nov 2026 15:30:00 GMT) _détecté 2026-12-05 23:21 UTC_
+- **OpenAI** — [Introducing the Grid Protectors Program](https://openai.com/index/grid-protectors-program) (Mon, 02 Nov 2026 15:00:00 GMT) _détecté 2026-12-05 23:21 UTC_
+- **OpenAI** — [Preparing our next security sprint to harden OpenAI](https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai) (Mon, 02 Nov 2026 18:00:00 GMT) _détecté 2026-12-05 23:21 UTC_
+- **OpenAI** — [Rewarding defenders with bigger bug bounties](https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties) (Mon, 02 Nov 2026 18:00:00 GMT) _détecté 2026-12-05 23:21 UTC_
+- **OpenAI** — [LifeVal](https://openai.com/index/lifeval) (Mon, 02 Nov 2026 09:00:00 GMT) _détecté 2026-12-05 23:21 UTC_
+- **OpenAI** — [OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization](https://openai.com/index/dan-driscoll-joins-openai) (Mon, 02 Nov 2026 00:00:00 GMT) _détecté 2026-12-05 23:21 UTC_
+- **OpenAI** — [Qodo builds context into AI code review with Codex](https://openai.com/index/qodo-codex-plugin) (Mon, 02 Nov 2026 00:00:00 GMT) _détecté 2026-12-05 23:21 UTC_
+- **OpenAI** — [Making it easier for websites to express AI training preferences](https://openai.com/index/helping-websites-express-ai-training-preferences) (Fri, 30 Oct 2026 09:30:00 GMT) _détecté 2026-12-05 23:21 UTC_
+- **OpenAI** — [Community safety report and new protections for teens](https://openai.com/index/community-safety-report-and-new-protections-for-teens) (Fri, 30 Oct 2026 09:00:00 GMT) _détecté 2026-12-05 23:21 UTC_
+- **OpenAI** — [Fair use benefits everyone](https://openai.com/index/fair-use-benefits-everyone) (Fri, 30 Oct 2026 00:00:00 GMT) _détecté 2026-12-05 23:21 UTC_
+- **OpenAI** — [An updated Model Spec for more capable and beneficial AI](https://openai.com/index/updated-model-spec) (Thu, 29 Oct 2026 17:00:00 GMT) _détecté 2026-12-05 23:21 UTC_
 - **OpenAI** — [Setting a new standard for responsible AI infrastructure](https://openai.com/index/setting-new-standard-responsible-ai-infrastructure) (Thu, 05 Nov 2026 02:00:00 GMT) _détecté 2026-12-05 17:21 UTC_
 - **OpenAI** — [Flipsnack grows product signups with conversion optimization](https://openai.com/ads/customers/flipsnack) (Thu, 05 Nov 2026 00:45:15 GMT) _détecté 2026-12-05 17:21 UTC_
 - **OpenAI** — [Franklin Templeton uses OpenAI to support investment research](https://openai.com/index/franklin-templeton) (Thu, 05 Nov 2026 00:00:00 GMT) _détecté 2026-12-05 17:21 UTC_
@@ -12,15 +24,3 @@ Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner
 - **OpenAI** — [A thousand fewer paths to root](https://openai.com/index/a-thousand-fewer-paths-to-root) (Wed, 04 Nov 2026 08:00:00 GMT) _détecté 2026-12-05 17:21 UTC_
 - **OpenAI** — [Introducing Images 2.6](https://openai.com/index/introducing-images-2-6) (Wed, 04 Nov 2026 00:00:00 GMT) _détecté 2026-12-05 17:21 UTC_
 - **OpenAI** — [DevRev delivers autonomous self-service with GPT-6.1 Sol](https://openai.com/index/devrev-enterprise-self-service) (Wed, 04 Nov 2026 00:00:00 GMT) _détecté 2026-12-05 17:21 UTC_
-- **OpenAI** — [Accelerating engineering for the physical world](https://openai.com/index/accelerating-engineering-for-the-physical-world) (Tue, 03 Nov 2026 12:00:00 GMT) _détecté 2026-12-05 17:21 UTC_
-- **OpenAI** — [How Cisco defends at machine speed with OpenAI](https://openai.com/index/cisco-cyber) (Tue, 03 Nov 2026 08:00:00 GMT) _détecté 2026-12-05 17:21 UTC_
-- **OpenAI** — [Heimstaden is changing residential real estate management with AI](https://openai.com/index/heimstaden) (Tue, 03 Nov 2026 08:00:00 GMT) _détecté 2026-12-05 17:21 UTC_
-- **OpenAI** — [OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer](https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer) (Tue, 03 Nov 2026 00:00:00 GMT) _détecté 2026-12-05 17:21 UTC_
-- **OpenAI** — [Cogent and OpenAI build cyber defense factories for enterprises](https://openai.com/index/cogent-security) (Tue, 10 Nov 2026 00:00:00 GMT) _détecté 2026-12-05 08:08 UTC_
-- **OpenAI** — [ChatGPT Enterprise now available in AWS Marketplace](https://openai.com/index/chatgpt-enterprise-aws-marketplace) (Mon, 09 Nov 2026 19:00:00 GMT) _détecté 2026-12-05 08:08 UTC_
-- **OpenAI** — [Control Room: A central system to track and stop model workloads across our research infrastructure](https://openai.com/index/control-room) (Mon, 09 Nov 2026 13:00:00 GMT) _détecté 2026-12-05 08:08 UTC_
-- **OpenAI** — [CodeRabbit scales agentic software development and ships 20x more](https://openai.com/index/coderabbit-codex-daybreak) (Mon, 09 Nov 2026 08:00:00 GMT) _détecté 2026-12-05 08:08 UTC_
-- **OpenAI** — [Kuken Industries searches 70 years of drawings in minutes](https://openai.com/index/kuken) (Mon, 09 Nov 2026 08:00:00 GMT) _détecté 2026-12-05 08:08 UTC_
-- **OpenAI** — [How VistaPrint helps small businesses get the word out](https://openai.com/ads/customers/vistaprint) (Mon, 09 Nov 2026 00:00:00 GMT) _détecté 2026-12-05 08:08 UTC_
-- **OpenAI** — [Partnering with Hacktron to find vulnerabilities in OpenAI’s systems](https://openai.com/index/partnering-with-hacktron) (Fri, 06 Nov 2026 08:00:00 GMT) _détecté 2026-12-05 08:08 UTC_
-- **OpenAI** — [Measuring how AI agents handle everyday wet-lab science](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science) (Fri, 06 Nov 2026 00:00:00 GMT) _détecté 2026-12-05 08:08 UTC_

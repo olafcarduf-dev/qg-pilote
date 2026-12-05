@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-05T17:21:22.207Z",
-  "count": 96,
+  "updatedAt": "2026-12-05T23:21:18.767Z",
+  "count": 100,
   "items": [
+    {
+      "id": "819f28e69b8a52d5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "seenAt": "2026-12-05T23:21:18.767Z"
+    },
+    {
+      "id": "de4cf53f9db96311",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Scaling Git at OpenAI",
+      "url": "https://openai.com/index/scaling-git-at-openai",
+      "published": "Mon, 02 Nov 2026 15:30:00 GMT",
+      "seenAt": "2026-12-05T23:21:18.767Z"
+    },
+    {
+      "id": "19244c7aa2063fd3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing the Grid Protectors Program",
+      "url": "https://openai.com/index/grid-protectors-program",
+      "published": "Mon, 02 Nov 2026 15:00:00 GMT",
+      "seenAt": "2026-12-05T23:21:18.767Z"
+    },
+    {
+      "id": "262cfa35f4308cc0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Preparing our next security sprint to harden OpenAI",
+      "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
+      "published": "Mon, 02 Nov 2026 18:00:00 GMT",
+      "seenAt": "2026-12-05T23:21:18.767Z"
+    },
+    {
+      "id": "6fd6ad7938fa5bc5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Rewarding defenders with bigger bug bounties",
+      "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
+      "published": "Mon, 02 Nov 2026 18:00:00 GMT",
+      "seenAt": "2026-12-05T23:21:18.767Z"
+    },
+    {
+      "id": "ed4b58253682640f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "LifeVal",
+      "url": "https://openai.com/index/lifeval",
+      "published": "Mon, 02 Nov 2026 09:00:00 GMT",
+      "seenAt": "2026-12-05T23:21:18.767Z"
+    },
+    {
+      "id": "ff138f709a7e7c37",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
+      "url": "https://openai.com/index/dan-driscoll-joins-openai",
+      "published": "Mon, 02 Nov 2026 00:00:00 GMT",
+      "seenAt": "2026-12-05T23:21:18.767Z"
+    },
+    {
+      "id": "598c6194c0d34c23",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Qodo builds context into AI code review with Codex",
+      "url": "https://openai.com/index/qodo-codex-plugin",
+      "published": "Mon, 02 Nov 2026 00:00:00 GMT",
+      "seenAt": "2026-12-05T23:21:18.767Z"
+    },
+    {
+      "id": "25cc4c9bb2e3e7e5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Making it easier for websites to express AI training preferences",
+      "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
+      "published": "Fri, 30 Oct 2026 09:30:00 GMT",
+      "seenAt": "2026-12-05T23:21:18.767Z"
+    },
+    {
+      "id": "c7606af40dbb903f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Community safety report and new protections for teens",
+      "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
+      "published": "Fri, 30 Oct 2026 09:00:00 GMT",
+      "seenAt": "2026-12-05T23:21:18.767Z"
+    },
+    {
+      "id": "d2282bcce1625c64",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Fair use benefits everyone",
+      "url": "https://openai.com/index/fair-use-benefits-everyone",
+      "published": "Fri, 30 Oct 2026 00:00:00 GMT",
+      "seenAt": "2026-12-05T23:21:18.767Z"
+    },
+    {
+      "id": "7bf0065ceb1646f5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "An updated Model Spec for more capable and beneficial AI",
+      "url": "https://openai.com/index/updated-model-spec",
+      "published": "Thu, 29 Oct 2026 17:00:00 GMT",
+      "seenAt": "2026-12-05T23:21:18.767Z"
+    },
     {
       "id": "f93567576105c713",
       "source": "OpenAI",
@@ -792,78 +900,6 @@
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "published": "Tue, 24 Nov 2026 13:00:00 GMT",
-      "seenAt": "2026-12-01T14:53:11.177Z"
-    },
-    {
-      "id": "f3aa9260f1094b37",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Searching for distant planets with Astra",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "published": "Tue, 24 Nov 2026 11:00:00 GMT",
-      "seenAt": "2026-12-01T14:53:11.177Z"
-    },
-    {
-      "id": "ec442b764e041cd2",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "published": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "seenAt": "2026-12-01T14:53:11.177Z"
-    },
-    {
-      "id": "99b93f3e10984935",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "published": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "seenAt": "2026-12-01T14:53:11.177Z"
-    },
-    {
-      "id": "7a6462e387eb267a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "published": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "seenAt": "2026-12-01T14:53:11.177Z"
-    },
-    {
-      "id": "1d0c151fefed0dea",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "published": "Mon, 23 Nov 2026 21:20:00 GMT",
-      "seenAt": "2026-12-01T14:53:11.177Z"
-    },
-    {
-      "id": "f8a4e02f42124693",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Connected intelligence for in-house legal",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "seenAt": "2026-12-01T14:53:11.177Z"
-    },
-    {
-      "id": "680b35173b971311",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "seenAt": "2026-12-01T14:53:11.177Z"
-    },
-    {
-      "id": "de5cd1a6d51dc917",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Perplexity and Intelligence",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "published": "Sun, 22 Nov 2026 00:00:00 GMT",
       "seenAt": "2026-12-01T14:53:11.177Z"
     }
   ]
