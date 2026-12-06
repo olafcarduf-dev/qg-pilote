@@ -8,7 +8,8 @@
      source de prix auto-détectée (connecteur Crypto.com de Claude, ou API publique Phemex incluant ticker v3, ou mode démo),
      journal des trades avec clôture manuelle et auto-journal des positions Phemex fermées, export CSV,
      vue Accueil par défaut : ta position, son graphique et les suggestions SL/TP.
-     Lecture seule : aucun ordre n'est jamais passé. -->
+     Lecture seule : aucun ordre n'est jamais passé.
+     Positions Phemex en lecture seule : WebSocket AOP direct depuis le navigateur (clé en localStorage), ou appli Mac (Trousseau). -->
 <script type="application/json" id="claude-artifacts-manifest">{"permissions":["notifications","menu-bar","shortcuts","full-access"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -628,7 +629,7 @@ function sheetAlert(e,sym0){e=e||{};const sym=e.sym||sym0||ui.detail||(S.watch[0
 function openSheet(kind,id,sym){ui.sheet={kind,id:id||null};const f=$('#sheet');f.innerHTML=kind==='px'?sheetPx():kind==='pos'?sheetPos(S.positions.find(p=>p.id===id),sym):sheetAlert(S.alerts.find(a=>a.id===id),sym);$('#scrim').hidden=false;const i=f.querySelector(kind==='px'?'#px-key':kind==='pos'?'#f-qty:not([readonly]),#f-sl':'#f-px');if(i)i.focus()}
 function closeSheet(){ui.sheet=null;$('#scrim').hidden=true}
 function saveSheet(){const g=id=>{const el=$('#'+id);return el?el.value:''};const fe=m=>{$('#ferr').textContent=m};const sh=ui.sheet;if(!sh)return;
- if(sh.kind==='px'){pxSave();return}
+ if(sh.kind==='px'){if(!(desk&&desk.window))pxWsSave();else pxSave();return}
  const syn=sh.kind==='pos'&&S.positions.find(x=>x.id===sh.id&&x.src==='phemex');if(syn){const sl=num(g('f-sl')),tp=num(g('f-tp'));syn.sl=sl>0?sl:null;syn.tp=tp>0?tp:null;syn.note=g('f-note').trim().slice(0,140);save();closeSheet();renderLive();toast(`Stop et TP de ${syn.sym} enregistrés ici. Pense à les régler sur Phemex.`);return}
  const sym=g('f-sym').trim().toUpperCase().replace(/[^A-Z0-9]/g,'');if(!sym)return fe('Indique un symbole, par exemple BTC.');
  if(sh.kind==='pos'){const qty=num(g('f-qty')),entry=num(g('f-entry')),lev=num(g('f-lev'))||1,sl=num(g('f-sl')),tp=num(g('f-tp')),liq=num(g('f-liq'));const side=(document.querySelector('input[name=side]:checked')||{}).value||'long';
@@ -705,6 +706,8 @@ document.addEventListener('click',e=>{const el=e.target.closest('[data-act]');if
   case 'px-sync':pxSync(true).then(()=>{if(ui.sheet&&ui.sheet.kind==='px')openSheet('px')});if(ui.sheet&&ui.sheet.kind==='px')openSheet('px');break;
   case 'px-replace':ui.pxForm=true;openSheet('px');break;
   case 'px-del':pxDel();break;
+  case 'pxw-sync':pxWsConnect(true).then(()=>{if(ui.sheet&&ui.sheet.kind==='px')openSheet('px')});if(ui.sheet&&ui.sheet.kind==='px')openSheet('px');break;
+  case 'pxw-del':pxWsDel();break;
   case 'refresh':refresh();toast('Prix actualisés');break;
   case 'retry':feed.code=feed.code==='approval_required'?'loading':feed.code;renderStatus();poll();break;
   case 'enable':enable();break;
@@ -731,8 +734,9 @@ SIG=$(/usr/bin/printf '%s' "$P$Q$E" | /usr/bin/openssl dgst -sha256 -hmac "$S" |
 /usr/bin/curl -sS --max-time 15 -w '\\n%{http_code}' "https://api.phemex.com$P?$Q" -H "x-phemex-access-token: $K" -H "x-phemex-request-expiry: $E" -H "x-phemex-request-signature: $SIG"`;
 let px={hasKey:null,busy:false,err:null},pxT=null,lastPxWrite=0;
 function canPx(){return !!(desk&&desk.childProcess&&perms['full-access']==='granted')}
-function pxDot(){return canPx()&&px.hasKey?(px.err?'bad':px.busy?'wait':'on'):S.px&&S.px.at?'':'wait'}
-function pxLine(){if(canPx()&&px.hasKey)return px.err?`<div><span class="dot bad"></span>Phemex : ${esc(px.err)}</div>`:`<div><span class="dot ${px.busy?'wait':'on'}"></span>Phemex · ${S.px?`${S.px.n} position${S.px.n>1?'s':''} · <span class="mono">${ago(S.px.at)}</span>`:'synchro…'}</div>`;
+function pxDot(){if(pxCreds())return pxw.on?(pxw.err?'bad':'on'):(pxw.err?'bad':'wait');return canPx()&&px.hasKey?(px.err?'bad':px.busy?'wait':'on'):S.px&&S.px.at?'':'wait'}
+function pxLine(){if(pxCreds())return pxw.err?`<div><span class="dot bad"></span>Phemex : ${esc(pxw.err)}</div>`:`<div><span class="dot ${pxw.on?'on':'wait'}"></span>Phemex \u00b7 direct navigateur${S.px?` \u00b7 ${S.px.n} position${S.px.n>1?'s':''} \u00b7 <span class="mono">${ago(S.px.at)}</span>`:' \u00b7 connexion\u2026'}</div>`;
+ if(canPx()&&px.hasKey)return px.err?`<div><span class="dot bad"></span>Phemex : ${esc(px.err)}</div>`:`<div><span class="dot ${px.busy?'wait':'on'}"></span>Phemex · ${S.px?`${S.px.n} position${S.px.n>1?'s':''} · <span class="mono">${ago(S.px.at)}</span>`:'synchro…'}</div>`;
  if(S.px&&S.px.at)return `<div><span class="dot"></span>Phemex · synchro depuis ton Mac <span class="mono">${ago(S.px.at)}</span></div>`;return ''}
 function fromPx(x){const sz=Math.abs(+x.size||+x.sizeRq||0);if(!sz)return null;const m=String(x.symbol||'').match(/^u?(10+)?(.+?)USDT$/);if(!m)return null;
  const mult=m[1]?+m[1]:1,sym=m[2].toUpperCase();const long=x.posSide==='Long'||(x.posSide!=='Short'&&x.side==='Buy');const lr=+x.leverageRr||0;const liq=+x.liquidationPriceRp;
@@ -771,7 +775,12 @@ async function pxDel(){if(ui.confirm!=='pxdel'){ui.confirm='pxdel';openSheet('px
  ui.confirm=null;clearTimeout(pxT);try{await desk.childProcess.exec(CMD_DEL,{timeout:10000})}catch(e){}
  px={hasKey:false,busy:false,err:null};S.positions=S.positions.filter(p=>p.src!=='phemex');S.px=null;save();renderLive();openSheet('px');toast('Clé supprimée du Trousseau')}
 function sheetPx(){let h='<h2>Connexion Phemex</h2>';const close='<button type="button" class="btn ghost" data-act="close-sheet">Fermer</button>';
- if(!(desk&&desk.window))return h+`<p class="hint">La synchro tourne dans l’appli Mac : un navigateur n’a pas le droit d’appeler Phemex. Ajoute ta clé dans l’appli Mac, et les positions synchronisées s’afficheront aussi ici et sur ton téléphone.</p>${S.px&&S.px.at?`<div class="pxs"><span>Dernière synchro depuis ton Mac : <b>${ago(S.px.at)}</b></span><span>${S.px.n} position${S.px.n>1?'s':''}${S.px.bal!=null?` · solde ${usd(S.px.bal)}`:''}</span></div>`:''}<div class="factions">${close}</div>`;
+ if(!(desk&&desk.window)){const c=pxCreds();
+  const stat=pxw.busy?'<span>Connexion…</span>':pxw.err?`<span class="dn">${esc(pxw.err)}</span>`:S.px&&S.px.at?`<span>Connecté · dernière synchro <b>${ago(S.px.at)}</b> · ${S.px.n} position${S.px.n>1?'s':''}${S.px.bal!=null?` · solde <b>${usd(S.px.bal)}</b>`:''}</span>`:'';
+  if(c&&!ui.pxForm)return h+`<div class="pxs"><span>Clé enregistrée dans ce navigateur (localStorage). Connexion WebSocket directe à Phemex en <b>lecture seule</b> : seuls l’authentification et l’abonnement aux positions sont envoyés, jamais d’ordre.</span>${stat}</div><div class="factions" style="flex-wrap:wrap">${close}<button type="button" class="btn ${ui.confirm==='pxwdel'?'danger':'ghost'}" data-act="pxw-del">${ui.confirm==='pxwdel'?'Confirmer la suppression':'Supprimer la clé'}</button><button type="button" class="btn" data-act="px-replace">Remplacer la clé</button><button type="button" class="btn pri" data-act="pxw-sync">Reconnecter</button></div>`;
+  return h+`<ol class="steps"><li>Sur Phemex, crée une clé API <b>lecture seule</b> (ni trading ni retrait), restreinte à ton IP si possible.</li><li>Colle l’ID et le secret ici : ils restent dans ce navigateur (localStorage), jamais envoyés ailleurs qu’à Phemex.</li><li>La synchro passe par le WebSocket Phemex (hors CORS) : positions en direct, aucun ordre jamais passé.</li></ol>
+ <div class="fgrid"><label class="wide" for="px-key">ID de la clé API<input id="px-key" autocomplete="off" spellcheck="false" autocapitalize="off"></label><label class="wide" for="px-sec">Secret API<input id="px-sec" type="password" autocomplete="off" spellcheck="false"></label></div>
+ ${stat?`<div class="pxs">${stat}</div>`:''}<p class="ferr" id="ferr" role="alert"></p><div class="factions">${close}<button type="submit" class="btn pri">Enregistrer et connecter</button></div>`}
  const fa=perms['full-access'];
  if(fa!=='granted')return h+`<p class="hint">Pour garder ta clé dans le Trousseau macOS et appeler api.phemex.com depuis ton Mac, l’appli a besoin de l’accès complet. L’avertissement de Claude parle de fichiers et de commandes : l’appli ne s’en sert que pour le Trousseau et cet appel.</p>${fa==='denied'?'<p class="ferr">Accès refusé : tu peux le rouvrir dans les autorisations de l’appli.</p>':fa==='unavailable'?'<p class="ferr">Accès complet indisponible pour le moment (l’appli finit peut-être de se connecter). Réessaie dans un instant.</p>':''}<div class="factions">${close}${fa==='denied'?'<button type="button" class="btn" data-act="manage">Gérer les autorisations</button>':'<button type="button" class="btn pri" data-act="px-perm">Autoriser</button>'}</div>`;
  const stat=px.busy?'<span>Synchronisation…</span>':px.err?`<span class="dn">${esc(px.err)}</span>`:S.px&&S.px.at?`<span>Dernière synchro <b>${ago(S.px.at)}</b> · ${S.px.n} position${S.px.n>1?'s':''}${S.px.bal!=null?` · solde <b>${usd(S.px.bal)}</b>`:''}</span>`:'';
@@ -780,6 +789,38 @@ function sheetPx(){let h='<h2>Connexion Phemex</h2>';const close='<button type="
  <div class="fgrid"><label class="wide" for="px-key">ID de la clé API<input id="px-key" autocomplete="off" spellcheck="false" autocapitalize="off"></label><label class="wide" for="px-sec">Secret API<input id="px-sec" type="password" autocomplete="off" spellcheck="false"></label></div>
  <p class="hint" style="margin-top:12px">La clé reste dans le Trousseau de ton Mac : ni dans Claude, ni en ligne, ni dans tes données synchronisées. Ne la colle jamais dans une conversation.</p>${stat?`<div class="pxs">${stat}</div>`:''}
  <p class="ferr" id="ferr" role="alert"></p><div class="factions">${close}<button type="submit" class="btn pri">Enregistrer et tester</button></div>`}
+
+/* ---------- Phemex direct navigateur (WebSocket AOP wss://ws.phemex.com, LECTURE SEULE) ----------
+   Le REST signé est bloqué par CORS côté navigateur ; le WebSocket ne l'est pas.
+   Messages émis : user.auth, aop_p.subscribe, server.ping/pong. Aucun ordre, jamais. */
+let pxw={on:false,busy:false,err:null,ws:null,pingT:null,reT:null,id:0,dead:false};
+function pxCreds(){try{const j=JSON.parse(localStorage.getItem('tm-px-web')||'null');return j&&j.k&&j.s?j:null}catch(e){return null}}
+async function hmacHex(k,m){const b=await crypto.subtle.importKey('raw',new TextEncoder().encode(k),{name:'HMAC',hash:'SHA-256'},false,['sign']);const g=await crypto.subtle.sign('HMAC',b,new TextEncoder().encode(m));return [...new Uint8Array(g)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+function fromPxWs(p){if(!p||!p.symbol)return null;return {size:+p.size||0,symbol:p.symbol,posSide:p.side,side:p.side==='Long'?'Buy':'Sell',avgEntryPriceRp:(+p.avgEntryPriceEp||0)/1e8,leverageRr:(+p.leverageEr||0)/1e10,liquidationPriceRp:(+p.liquidationPriceEp||0)/1e8,positionMarginRv:(+p.positionMarginEv||0)/1e8,crossMargin:false}}
+function pxWsStop(){pxw.dead=true;clearTimeout(pxw.pingT);clearTimeout(pxw.reT);if(pxw.ws){try{pxw.ws.onclose=null;pxw.ws.close()}catch(e){}}pxw.ws=null;pxw.on=false;pxw.busy=false}
+async function pxWsConnect(manual){pxw.dead=false;clearTimeout(pxw.reT);const c=pxCreds();if(!c){pxw.err='Aucune clé enregistrée';renderStatus();return}
+ if(pxw.ws&&(pxw.ws.readyState===WebSocket.OPEN||pxw.ws.readyState===WebSocket.CONNECTING))return;
+ pxWsStop();pxw.dead=false;pxw.busy=true;pxw.err=null;renderStatus();
+ try{const ws=new WebSocket('wss://ws.phemex.com');pxw.ws=ws;
+  const send=o=>{try{pxw.ws.send(JSON.stringify(o))}catch(e){}};
+  ws.onopen=async()=>{try{const exp=Math.floor(Date.now()/1000)+120;const sig=await hmacHex(c.s,c.k+exp);send({id:++pxw.id,method:'user.auth',params:['API',c.k,sig,exp]})}catch(e){pxw.err='Signature impossible';try{ws.close()}catch(_){}}};
+  ws.onmessage=ev=>{let m=null;try{m=JSON.parse(ev.data)}catch(e){return}
+   if(m&&m.method==='server.ping'){send({id:m.id,method:'server.pong'});return}
+   if(m&&m.id&&m.result&&m.result.status==='success'){pxw.on=true;pxw.busy=false;pxw.err=null;send({id:++pxw.id,method:'aop_p.subscribe',params:[]});clearInterval(pxw.pingT);pxw.pingT=setInterval(()=>send({id:++pxw.id,method:'server.ping'}),20000);renderLive();return}
+   if(m&&(m.error||(m.id&&m.result&&m.result.status&&m.result.status!=='success'))){pxw.err=String((m.error&&(m.error.message||m.error))||'auth refusée').slice(0,140);pxw.busy=false;renderLive();return}
+   if(m&&(Array.isArray(m.positions)||Array.isArray(m.accounts))){const a=(m.accounts||[]).find(x=>x.currency==='USDT');mergePx((m.positions||[]).map(fromPxWs).filter(Boolean),a?+(a.accountBalanceEv||0)/1e8:NaN);pxw.err=null;pxw.busy=false;renderLive()}};
+  ws.onerror=()=>{pxw.err='WebSocket injoignable';pxw.busy=false};
+  ws.onclose=()=>{const was=pxw.on;pxw.on=false;pxw.busy=false;clearInterval(pxw.pingT);renderStatus();if(!pxw.dead&&pxCreds())pxw.reT=setTimeout(()=>pxWsConnect(false),8000)}
+ }catch(e){pxw.err=String(e&&e.message||e).slice(0,160);pxw.busy=false;renderStatus()}}
+async function pxWsSave(){const fe=m=>{const el=$('#ferr');if(el)el.textContent=m};const ki=$('#px-key'),si=$('#px-sec');if(!ki||!si)return;const k=ki.value.trim(),s=si.value.trim();
+ if(!/^[A-Za-z0-9-]{8,}$/.test(k))return fe('L’ID de la clé semble incomplet.');if(s.length<16||/\s/.test(s))return fe('Le secret semble incomplet.');fe('');
+ const b=$('#sheet button[type=submit]');if(b){b.disabled=true;b.textContent='Connexion…'}
+ try{localStorage.setItem('tm-px-web',JSON.stringify({k,s}))}catch(e){if(b){b.disabled=false;b.textContent='Enregistrer et connecter'}return fe('localStorage indisponible')}
+ ki.value='';si.value='';ui.pxForm=false;pxWsConnect(true);openSheet('px');toast('Clé enregistrée · connexion Phemex en cours…')}
+function pxWsDel(){if(ui.confirm!=='pxwdel'){ui.confirm='pxwdel';openSheet('px');clearTimeout(cT);cT=setTimeout(()=>{ui.confirm=null;if(ui.sheet&&ui.sheet.kind==='px')openSheet('px')},4000);return}
+ ui.confirm=null;pxWsStop();try{localStorage.removeItem('tm-px-web')}catch(e){}
+ S.positions=S.positions.filter(p=>p.src!=='phemex');S.px=null;save();renderLive();openSheet('px');toast('Clé supprimée de ce navigateur')}
+function pxWsInit(){if(pxCreds())pxWsConnect(false)}
 
 /* ---------- desktop app ---------- */
 const WOPTS={titleBarStyle:'hiddenInset',dragHeight:44,width:1200,height:780,minWidth:720,minHeight:520,backgroundColor:'#0b0c0e'};
@@ -842,7 +883,7 @@ async function enable(){if(!desk)return;try{perms=await desk.permissions.request
    document.body.appendChild(b)}}
  poll();sparks(true)})();
 
-renderAll();
+renderAll();pxWsInit();
 }
 </script>
 </body>

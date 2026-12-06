@@ -43,6 +43,7 @@ Chaque action refuse sans écriture si le statut Notion a changé entre-temps : 
 ## Développement
 
 - `node tests/test-core.mjs` : tests de la logique pure (`core.js`).
+- `node tests/test-phemex-bot.mjs` : tests du bot Phemex (signatures HMAC selon les vecteurs officiels de la doc).
 - `node --check app.js` / `node --check core.js` : syntaxe.
 - CI GitHub Actions à chaque push/PR (`ci.yml`), déploiement Pages sur `main` (`pages.yml`).
 - Aucune dépendance, aucun build : HTML + CSS + ES modules natifs.
@@ -61,6 +62,7 @@ Tout changement passe par une branche `vibe/*` → PR → CI verte → merge. Le
 
 ## Changelog
 
+- 06/12/2026 (v2.7) : **Trading Monitor** (`/reference/trading-monitor/`) — synchro des positions Phemex **100 % navigateur, en lecture seule**, via le WebSocket AOP (`wss://ws.phemex.com`, `user.auth` + `aop_p.subscribe` ; le REST signé reste bloqué par CORS côté navigateur) : clé API en localStorage, reconnexion auto, heartbeat 20 s, aucun ordre jamais envoyé. En complément de la synchro existante via l'appli Mac (Trousseau). + **bot local** `scripts/phemex-bot.mjs` : `status` (lecture seule), `order` / `cancel-all` en **dry-run par défaut** (`--execute` explicite pour passer un ordre, `--testnet` recommandé), identifiants uniquement via `PHEMEX_API_KEY` / `PHEMEX_API_SECRET`. Tests : `node tests/test-phemex-bot.mjs`.
 - 16/11/2026 (v2.6.1) : suivi et validation facilités sur les 3 pages servies par Pages — badges de compteurs sur les onglets File / Moi / Terminées, raccourcis clavier (V = valider la prochaine, Entrée = l'ouvrir, P = reporter, Échap = fermer la modale), échéances relatives (« aujourd’hui », « demain », « dans 3 j », « il y a 2 j »), dernière réponse Ti Tar affichée sur la carte, « Supprimer » demande une confirmation en deux clics, modale accessible (role dialog, focus rendu à la fermeture, toast en aria-live) et rafraîchissement discret toutes les 60 s ; mêmes échéances relatives dans la démo `/reference/chatgpt/` (plus compteur « en retard » sur l'onglet Registre) et la version `/reference/claude/`.
 - 16/11/2026 (v2.6) : CRUD complet — bouton **＋** (ajout via workflow `qg-add`), **Modifier** et **Supprimer** (= archivage réversible, case « Archivée QG ») sur chaque carte, **Restaurer** et section **Supprimées (récupérables)** dans l'onglet Terminées ; les archivées sortent de toutes les vues et du résumé ; version ChatGPT de la démo servie sur `/reference/chatgpt/` ; version Claude avec mode lecture de secours (snapshot) hors session Claude.
 - 16/11/2026 (v2.5) : bouton **CSV** dans l'onglet Tâches (export de la liste filtrée, BOM UTF-8 + `;` pour Excel FR, échappement RFC 4180), version Claude servie par Pages sur `/reference/claude/`.
@@ -77,3 +79,17 @@ Tout changement passe par une branche `vibe/*` → PR → CI verte → merge. Le
 - Zéro donnée personnelle. Aucune écriture Notion : les agents Vibe digèrent ce flux aux passages 14h50/17h20 et journalisent (max 2-3/jour) dans « Mémoire commune ».
 - Sources en échec : tolérées et signalées dans le log du run ; échec total (toutes sources) = job en échec.
 - Tests : `node tests/test-veille-ia-radar.mjs` (27 assertions).
+
+## 📈 Trading Monitor (`/reference/trading-monitor/`) + bot Phemex local
+
+Appli web statique servie par Pages, **lecture seule : aucun ordre n'est jamais passé depuis le navigateur**.
+
+- **Dashboard** : prix en direct (API publique Phemex `md/v3/ticker/24hr`, klines, ou mode démo), watchlist, positions suivies, alertes de prix, journal des trades avec export CSV.
+- **Positions Phemex en lecture seule, directement dans le navigateur** : onglet Positions → bouton **Phemex** → clé API (lecture seule, IP restreinte si possible). La synchro passe par le **WebSocket AOP** (`user.auth` signé HMAC-SHA256 + `aop_p.subscribe`), non soumis à CORS : la clé reste en localStorage de ton navigateur et n'est envoyée qu'à Phemex. Reconnexion auto + heartbeat. Variante appli Mac (Trousseau) conservée.
+- **Bot avec passage d'ordres** (phase 3, côté machine uniquement) : `scripts/phemex-bot.mjs`, jamais de clé dans le dépôt :
+  ```
+  PHEMEX_API_KEY=… PHEMEX_API_SECRET=… node scripts/phemex-bot.mjs status --testnet
+  PHEMEX_API_KEY=… PHEMEX_API_SECRET=… node scripts/phemex-bot.mjs order --symbol BTCUSDT --side Buy --qty 10 --price 30000 --testnet   # dry-run
+  … idem + --execute                                                                                                                       # ordre réel
+  ```
+  Sans `--execute`, rien n'est envoyé. `qty` = contrats (unité exchange), `price` en USD mis à l'échelle `priceEp` ×1e8. Tests : `node tests/test-phemex-bot.mjs`.
