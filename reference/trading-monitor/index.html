@@ -322,7 +322,9 @@ function save(){dirty=true;try{localStorage.setItem('tm-state',JSON.stringify(S)
 async function flush(){if(!dbRef)return;if(saving){saveT=setTimeout(flush,700);return}saving=true;try{await dbRef.set(clone(S));dirty=false;store='ok'}catch(e){store='err'}saving=false;renderStatus()}
 
 /* ---------- maths ---------- */
-function pm(p){const t=T[p.inst];const mk=t&&!t.err&&isFinite(t.last)?t.last:null;const dir=p.side==='short'?-1:1;const f=(S.fee||0)/100;
+/* Cotation fraîche = reçue il y a moins de 90 s. Une clôture ancienne reste un repère daté, jamais un prix actuel. */
+const freshQ=t=>!!(t&&!t.err&&isFinite(t.last)&&isFinite(t.at)&&Date.now()-t.at<=90000);
+function pm(p){const t=T[p.inst];const mk=freshQ(t)?t.last:null;const dir=p.side==='short'?-1:1;const f=(S.fee||0)/100;
  const notional=p.qty*p.entry,margin=p.margin>0?p.margin:notional/(p.lev||1);
  const liqEst=!p.liq&&p.lev>1&&!p.cross;const liq=p.liq||(liqEst?p.entry*(1-dir*(1/p.lev-0.005)):null);
  const be=dir>0?p.entry*(1+f)/(1-f):p.entry*(1-f)/(1+f);
@@ -398,10 +400,13 @@ async function phTicker(inst){
  if(![at,last,open].every(isFinite)||at>Date.now()+5000||Date.now()-at>90000)throw new Error('cours périmé');
  const hi=Number(q.highRp),lo=Number(q.lowRp),vol=Number(q.volumeRp);
  return {last,chg:(last/open-1)*100,high:isFinite(hi)?hi:last,low:isFinite(lo)?lo:last,vol:isFinite(vol)?vol:0,oi:null,bid:last,ask:last,at}}
-function tickerFromKlines(ks){const last=ks[ks.length-1].c;const n24=ks.slice(-24);
+function tickerFromKlines(ks){const k=ks[ks.length-1];if(!k||!isFinite(k.t)||k.t>Date.now()+5000)throw new Error('bougie invalide');
+ const last=k.c;const n24=ks.slice(-24);
  const hi=Math.max(...n24.map(x=>x.h)),lo=Math.min(...n24.map(x=>x.l)),vol=n24.reduce((s,x)=>s+(x.v||0),0);
  const c0=(ks[ks.length-24]||ks[0]).c;
- return {last,chg:(last/c0-1)*100,high:hi,low:lo,vol,oi:null,bid:last,ask:last,at:Date.now()}}
+ /* Repère historique horodaté : la clôture garde son vrai âge, jamais « maintenant ». */
+ const at=Math.min(k.t+3600000,Date.now());
+ return {last,chg:(last/c0-1)*100,high:hi,low:lo,vol,oi:null,bid:last,ask:last,at}}
 /* Mode démo : générateur déterministe, zéro donnée réelle, zéro appel réseau. */
 const DEMO={base:{BTC:43125,ETH:3320,SOL:59.4,XRP:2.312,LINK:21.45,SUI:3.87,DOGE:0.1581,PEPE:0.00001125,ADA:0.874,AVAX:36.4},cache:{},tick:{},seed:{}};
 function hsh(k){let h=2166136261;for(let i=0;i<k.length;i++){h^=k.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
@@ -449,7 +454,7 @@ async function loadDetail(){clearTimeout(detT);if(!ui.detail||(FEED==='claude'&&
 function refresh(){poll();sparks(true);loadDetail()}
 
 /* ---------- alerts ---------- */
-function checkAlerts(){let ch=false;for(const a of S.alerts){if(!a.on||a.firedAt)continue;const t=T[a.inst];if(!t||t.err||t.stale||!isFinite(t.last))continue;const hit=a.dir==='above'?t.last>=a.px:t.last<=a.px;if(hit){a.firedAt=Date.now();a.firedPx=t.last;ch=true;const m=`${a.sym} ${a.dir==='above'?'≥':'≤'} ${fp(a.px)} · prix ${fp(t.last)}`;toast('Alerte : '+m);notify('Alerte '+m+(a.note?' · '+a.note:''))}}if(ch)save();badge()}
+function checkAlerts(){let ch=false;for(const a of S.alerts){if(!a.on||a.firedAt)continue;const t=T[a.inst];if(!t||t.err||t.stale||!isFinite(t.at)||Date.now()-t.at>90000||!isFinite(t.last))continue;const hit=a.dir==='above'?t.last>=a.px:t.last<=a.px;if(hit){a.firedAt=Date.now();a.firedPx=t.last;ch=true;const m=`${a.sym} ${a.dir==='above'?'≥':'≤'} ${fp(a.px)} · prix ${fp(t.last)}`;toast('Alerte : '+m);notify('Alerte '+m+(a.note?' · '+a.note:''))}}if(ch)save();badge()}
 function notify(body){if(desk&&desk.notification&&perms.notifications==='granted')desk.notification.show({body:body.slice(0,300)}).catch(()=>{})}
 function badge(){if(!desk||!desk.app)return;const n=S.alerts.filter(a=>a.on&&a.firedAt).length;desk.app.dock.setBadge(n?String(n):'').catch(()=>{})}
 
@@ -489,15 +494,15 @@ function renderBody(){const vb=$('#vb');const f=document.activeElement&&vb.conta
  vb.innerHTML=ui.view==='home'?vHome():ui.view==='watch'?vWatch():ui.view==='pos'?vPos():vAlerts();
  if(ui.view==='home'&&!ui.homeChart&&S.positions.length&&!ui.detail&&!ui.sheet){ui.homeChart=S.positions[0].sym;openDetail(S.positions[0].sym)}
  if(f){const el=vb.querySelector(`[data-act="${CSS.escape(f)}"]`);if(el)el.focus()}}
-function spark(inst){const d=C[inst+'|1h'];if(!d||!d.c||d.c.length<2)return '<svg class="sp" viewBox="0 0 96 32" aria-hidden="true"></svg>';const c=d.c.slice(-48);const t=T[inst];if(t&&!t.err&&isFinite(t.last))c[c.length-1]=t.last;const mn=Math.min(...c),mx=Math.max(...c),r=mx-mn||1;const up=c[c.length-1]>=c[0];
+function spark(inst){const d=C[inst+'|1h'];if(!d||!d.c||d.c.length<2)return '<svg class="sp" viewBox="0 0 96 32" aria-hidden="true"></svg>';const c=d.c.slice(-48);const t=T[inst];if(freshQ(t))c[c.length-1]=t.last;const mn=Math.min(...c),mx=Math.max(...c),r=mx-mn||1;const up=c[c.length-1]>=c[0];
  const pts=c.map((v,i)=>(i/(c.length-1)*96).toFixed(1)+','+(3+(1-(v-mn)/r)*26).toFixed(1)).join(' ');
  return `<svg class="sp" viewBox="0 0 96 32" preserveAspectRatio="none" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="var(--${up?'up':'dn'})" stroke-width="1.5" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>`}
 function vWatch(){
- const ws=S.watch.map(w=>({w,t:T[w.inst]}));const live=ws.filter(x=>x.t&&!x.t.err&&isFinite(x.t.chg));
+ const ws=S.watch.map(w=>({w,t:T[w.inst]}));const live=ws.filter(x=>freshQ(x.t)&&isFinite(x.t.chg));
  const best=live.slice().sort((a,b)=>b.t.chg-a.t.chg)[0],worst=live.slice().sort((a,b)=>a.t.chg-b.t.chg)[0],lead=ws[0];const tot=totals();
  const tile=(lbl,val,sub,cls,act)=>`<button class="tile" data-act="${act}"><span>${lbl}</span><b>${val}</b><small class="${cls}">${sub}</small></button>`;
  let h='<div class="tiles">';
- if(lead)h+=tile(esc(lead.w.sym),lead.t&&!lead.t.err?fp(lead.t.last):'—',lead.t&&!lead.t.err?pct(lead.t.chg)+' sur 24 h':'en attente',lead.t&&lead.t.chg<0?'dn':'up','open:'+esc(lead.w.sym));
+ if(lead)h+=tile(esc(lead.w.sym),lead.t&&!lead.t.err?fp(lead.t.last):'—',lead.t&&!lead.t.err?(freshQ(lead.t)?pct(lead.t.chg)+' sur 24 h':'clôture '+ago(lead.t.at)):'en attente',lead.t&&lead.t.chg<0?'dn':'up','open:'+esc(lead.w.sym));
  if(best)h+=tile('Plus forte hausse 24 h',esc(best.w.sym),pct(best.t.chg),best.t.chg>=0?'up':'dn','open:'+esc(best.w.sym));
  if(worst)h+=tile('Plus forte baisse 24 h',esc(worst.w.sym),pct(worst.t.chg),worst.t.chg>=0?'up':'dn','open:'+esc(worst.w.sym));
  h+=tile('PnL net des positions',tot.live?usd(tot.net,1):'—',`${tot.n} position${tot.n>1?'s':''}`,tot.net>=0?'up':'dn','view:pos');
@@ -507,9 +512,9 @@ function vWatch(){
  const rows=ws.filter(({w})=>ui.filter==='all'||(ui.filter==='pos'?S.positions.some(p=>p.sym===w.sym):S.alerts.some(a=>a.on&&a.sym===w.sym)));
  h+=`<div class="rh" aria-hidden="true"><span>Symbole</span><span class="c-sp">48 h</span><span>Prix</span><span>24 h</span><span class="c-hl">Haut / bas 24 h</span><span class="c-vo">Volume 24 h</span></div>`;
  if(!rows.length)h+=`<p class="empty">${S.watch.length?'Rien dans ce filtre.':'Ta watchlist est vide : ajoute un symbole en haut à droite.'}</p>`;
- h+=rows.map(({w,t})=>{const ok=t&&!t.err&&isFinite(t.last);const ps=S.positions.filter(p=>p.sym===w.sym),al=S.alerts.filter(a=>a.on&&a.sym===w.sym).length;
+ h+=rows.map(({w,t})=>{const ok=freshQ(t),ref=t&&!t.err&&isFinite(t.last);const ps=S.positions.filter(p=>p.sym===w.sym),al=S.alerts.filter(a=>a.on&&a.sym===w.sym).length;
   const tags=ps.map(p=>`<span class="tag">${p.side==='short'?'S':'L'} ${esc(levL(p))}</span>`).join('')+(al?`<span class="tag">${al} alerte${al>1?'s':''}</span>`:'');
-  return `<button class="row" data-act="open:${esc(w.sym)}" ${ui.detail===w.sym?'aria-current="true"':''}><span class="c-sym"><b>${esc(w.sym)}</b>${tags}<small>${esc(NAMES[w.sym]||w.inst)}</small></span><span class="c-sp">${spark(w.inst)}</span><span class="c-px">${ok?fp(t.last):t&&t.err==='absent'?'<span class="err">introuvable</span>':'—'}</span><span class="c-ch">${ok?`<span class="pill ${t.chg>=0?'up':'dn'}">${pct(t.chg)}</span>`:''}</span><span class="c-hl">${ok?fp(t.high)+' / '+fp(t.low):''}</span><span class="c-vo">${ok?big(t.vol):''}</span></button>`}).join('');
+  return `<button class="row" data-act="open:${esc(w.sym)}" ${ui.detail===w.sym?'aria-current="true"':''}><span class="c-sym"><b>${esc(w.sym)}</b>${tags}<small>${esc(NAMES[w.sym]||w.inst)}</small></span><span class="c-sp">${spark(w.inst)}</span><span class="c-px">${ref?fp(t.last)+(ok?'':' <small class="mute">clôture '+ago(t.at)+'</small>'):t&&t.err==='absent'?'<span class="err">introuvable</span>':'—'}</span><span class="c-ch">${ok?`<span class="pill ${t.chg>=0?'up':'dn'}">${pct(t.chg)}</span>`:''}</span><span class="c-hl">${ok?fp(t.high)+' / '+fp(t.low):''}</span><span class="c-vo">${ok?big(t.vol):''}</span></button>`}).join('');
  h+=`<p class="foot">Prix : ${FEED==='phemex'?'contrats perpétuels Phemex (API publique), mis à jour toutes les 20 s.':FEED==='demo'?'mode démo, données 100 % fictives, aucun appel réseau.':'contrats perpétuels Crypto.com, mis à jour toutes les 20 s. Ils peuvent différer de Phemex de quelques points.'}</p>`;
  return h}
 function ruler(p,m){const pts=[['lq',m.liq],['sl',p.sl],['en',p.entry],['tp',p.tp]].filter(x=>x[1]>0);const mk=m.mark;const vals=pts.map(x=>x[1]).concat(mk!=null?[mk]:[]);let mn=Math.min(...vals),mx=Math.max(...vals);const pad=(mx-mn)*0.05||mx*0.01;mn-=pad;mx+=pad;const X=v=>(v-mn)/(mx-mn)*100;
@@ -547,8 +552,8 @@ function vAlerts(){const on=S.alerts.filter(a=>a.on).length,fired=S.alerts.filte
  let h=`<p class="lead">${on} active${on>1?'s':''} · ${fired} déclenchée${fired>1?'s':''}. Vérifiées à chaque mise à jour des prix, avec une notification macOS si tu l’as activée.</p>`;
  if(!S.alerts.length)return h+`<p class="empty">Aucune alerte. Crée-en une avec « Nouvelle alerte » ou depuis le graphique d’un symbole.</p>`;
  const list=S.alerts.slice().sort((a,b)=>(b.on&&b.firedAt?1:0)-(a.on&&a.firedAt?1:0));
- h+='<div class="al-list">'+list.map(a=>{const t=T[a.inst];const ok=t&&!t.err&&isFinite(t.last);const ck='alert'+a.id;const cond=`${a.dir==='above'?'≥':'≤'} ${fp(a.px)}`;
-  const st=!a.on?['off','En pause']:a.firedAt?['fired',`Déclenchée à ${hm(a.firedAt)} · prix ${fp(a.firedPx)}`]:['',ok?`À ${pct((a.px/t.last-1)*100)} · prix ${fp(t.last)}`:'En attente du prix'];
+ h+='<div class="al-list">'+list.map(a=>{const t=T[a.inst];const ok=freshQ(t),ref=t&&!t.err&&isFinite(t.last);const ck='alert'+a.id;const cond=`${a.dir==='above'?'≥':'≤'} ${fp(a.px)}`;
+  const st=!a.on?['off','En pause']:a.firedAt?['fired',`Déclenchée à ${hm(a.firedAt)} · prix ${fp(a.firedPx)}`]:['',ok?`À ${pct((a.px/t.last-1)*100)} · prix ${fp(t.last)}`:ref?`prix ${fp(t.last)} (clôture ${ago(t.at)})`:'En attente du prix'];
   return `<div class="al-row"><div class="al-main"><b>${esc(a.sym)}</b> <span class="mono mute">${cond}</span>${a.ex?'<span class="ex">Exemple</span>':''}<div class="al-st ${st[0]}">${esc(st[1])}${a.note?' · '+esc(a.note):''}</div></div>
   ${a.on&&a.firedAt?`<button class="btn sm" data-act="rearm:${esc(a.id)}">Réarmer</button>`:''}<button class="btn sm ghost" data-act="edit-alert:${esc(a.id)}">Modifier</button><button class="btn sm ${ui.confirm===ck?'danger':'ghost'}" data-act="del-alert:${esc(a.id)}">${ui.confirm===ck?'Confirmer':'Supprimer'}</button>
   <button class="sw" aria-pressed="${!!a.on}" data-act="toggle-alert:${esc(a.id)}" aria-label="Alerte ${esc(a.sym)} ${esc(cond)} ${a.on?'active':'en pause'}"><span></span></button></div>`}).join('')+'</div>';
@@ -562,7 +567,7 @@ function renderDetail(){const el=$('#detail');const app=$('#app');
  const f=document.activeElement&&el.contains(document.activeElement)?document.activeElement.dataset.act:null;
  const ps=S.positions.filter(p=>p.sym===sym),als=S.alerts.filter(a=>a.sym===sym);
  el.innerHTML=`<div class="dh"><div><b>${esc(sym)}</b><small>${esc(NAMES[sym]||'')} ${esc(inst)}</small></div><button class="btn icon ghost" data-act="close-detail" aria-label="Fermer le détail">${IC.close}</button></div>
- <div class="db"><div class="dpx">${ok?fp(t.last):'—'}</div><div class="dch ${ok&&t.chg<0?'dn':'up'}">${ok?pct(t.chg)+' sur 24 h':'En attente du prix'}</div>
+ <div class="db"><div class="dpx">${ok?fp(t.last):'—'}</div><div class="dch ${ok&&t.chg<0?'dn':'up'}">${freshQ(t)?pct(t.chg)+' sur 24 h':ok?'clôture '+ago(t.at)+' · prix non coté actuellement':'En attente du prix'}</div>
  <div class="fig"><svg id="chart" role="img" aria-label="Graphique ${esc(sym)} ${esc(ui.tf)}"></svg></div>
  <div class="tfs" role="group" aria-label="Unité de temps">${TFS.map(([k,l])=>`<button data-act="tf:${k}" aria-pressed="${ui.tf===k}">${l}</button>`).join('')}</div>
  <div class="stats"><div><span>Haut 24 h</span><b>${ok?fp(t.high):'—'}</b></div><div><span>Bas 24 h</span><b>${ok?fp(t.low):'—'}</b></div><div><span>Volume 24 h</span><b>${ok?big(t.vol):'—'}</b></div><div><span>Open interest</span><b>${ok&&isFinite(t.oi)?big(t.oi*t.last):'—'}</b></div><div><span>Achat / vente</span><b>${ok?fp(t.bid)+' / '+fp(t.ask):'—'}</b></div><div><span>Écart</span><b>${ok&&t.ask>0?pct((t.ask-t.bid)/t.ask*100).slice(1):'—'}</b></div></div>
@@ -577,7 +582,7 @@ function drawChart(){const s=$('#chart');if(!s||!ui.detail)return;const W=s.clie
  const sym=ui.detail,inst=instOf(sym),d=C[inst+'|'+ui.tf];
  if(!d||!d.c||d.c.length<2||!d.h){s.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle">${d&&d.err?'Graphique indisponible':'Chargement…'}</text>`;return}
  const n=d.c.length,o=d.o.slice(),h=d.h.slice(),l=d.l.slice(),c=d.c.slice();const t=T[inst];
- if(t&&!t.err&&!t.stale&&isFinite(t.last)){c[n-1]=t.last;h[n-1]=Math.max(h[n-1],t.last);l[n-1]=Math.min(l[n-1],t.last)}
+ if(freshQ(t)){c[n-1]=t.last;h[n-1]=Math.max(h[n-1],t.last);l[n-1]=Math.min(l[n-1],t.last)}
  const hiV=Math.max(...h),loV=Math.min(...l);let mn=loV,mx=hiV;const span=mx-mn||mx*0.01;
  const lv=levels(sym).filter(x=>x.v>=mn-span*0.6&&x.v<=mx+span*0.6);for(const x of lv){mn=Math.min(mn,x.v);mx=Math.max(mx,x.v)}
  const pad=(mx-mn)*0.08||mx*0.005;mn-=pad;mx+=pad;
@@ -611,14 +616,14 @@ function sheetPos(e,sym0){e=e||{};const sym=e.sym||sym0||ui.detail||(S.watch[0]&
  <div class="fgrid"><label for="f-sym">Symbole<input id="f-sym" list="symlist" value="${v(sym)}" autocomplete="off" spellcheck="false"${ro}></label>
  <fieldset class="seg"${dis}><legend>Sens</legend><div><label><input type="radio" name="side" value="long" ${e.side!=='short'?'checked':''}><span>Long</span></label><label><input type="radio" name="side" value="short" ${e.side==='short'?'checked':''}><span>Short</span></label></div></fieldset>
  <label for="f-qty">Quantité (en ${v(sym)})<input id="f-qty" inputmode="decimal" value="${v(e.qty)}"${ro}></label>
- <label for="f-entry">Prix d’entrée<input id="f-entry" inputmode="decimal" value="${v(e.entry??(t&&!t.err?t.last:null))}"${ro}></label>
+ <label for="f-entry">Prix d’entrée<input id="f-entry" inputmode="decimal" value="${v(e.entry??(freshQ(t)?t.last:null))}"${ro}></label>
  <label for="f-lev">Levier<input id="f-lev" inputmode="decimal" value="${v(e.lev??10)}"${ro}></label>
  <label for="f-sl">Stop-loss<input id="f-sl" inputmode="decimal" value="${v(e.sl)}"></label>
  <label for="f-tp">Take-profit <small>(facultatif)</small><input id="f-tp" inputmode="decimal" value="${v(e.tp)}"></label>
  <label for="f-liq">Liquidation <small>(vide = estimation)</small><input id="f-liq" inputmode="decimal" value="${v(e.liq)}"${ro}></label>
  <label class="wide" for="f-note">Note <small>(facultatif)</small><input id="f-note" value="${v(e.note)}" maxlength="140"></label></div>
  <p class="ferr" id="ferr" role="alert"></p><div class="factions"><button type="button" class="btn ghost" data-act="close-sheet">Annuler</button><button type="submit" class="btn pri">Enregistrer</button></div>`}
-function sheetAlert(e,sym0){e=e||{};const sym=e.sym||sym0||ui.detail||(S.watch[0]&&S.watch[0].sym)||'BTC';const t=T[instOf(sym)];const ok=t&&!t.err&&isFinite(t.last);const v=x=>x==null?'':esc(x);
+function sheetAlert(e,sym0){e=e||{};const sym=e.sym||sym0||ui.detail||(S.watch[0]&&S.watch[0].sym)||'BTC';const t=T[instOf(sym)];const ok=freshQ(t);const v=x=>x==null?'':esc(x);
  return `<h2>${e.id?'Modifier l’alerte':'Nouvelle alerte'}</h2><p class="hint">${ok?`Prix actuel de ${esc(sym)} : ${fp(t.last)}. `:''}Une alerte déjà franchie se déclenche à la prochaine mise à jour.</p>
  <div class="fgrid"><label for="f-sym">Symbole<input id="f-sym" list="symlist" value="${v(sym)}" autocomplete="off" spellcheck="false"></label>
  <fieldset class="seg"><legend>Condition</legend><div><label><input type="radio" name="dir" value="above" ${e.dir!=='below'?'checked':''}><span>Au-dessus ≥</span></label><label><input type="radio" name="dir" value="below" ${e.dir==='below'?'checked':''}><span>En dessous ≤</span></label></div></fieldset>
@@ -744,7 +749,7 @@ function mergePx(list,bal){const old=new Map(S.positions.filter(p=>p.src==='phem
  const changed=sig(fresh)!==sig([...old.values()])||moved;
  /* position Phemex disparue = clôturée sur l'échange : on la note au journal (exit = dernier prix connu) */
  for(const o of [...old.values()]){if(fresh.some(p=>p.id===o.id))continue;
-  const t=T[o.inst];const mark=t&&!t.err&&!t.stale&&isFinite(t.last)?t.last:null;
+  const t=T[o.inst];const mark=freshQ(t)?t.last:null;
   if(mark!=null){const m=pm(o);const exit=mark;
    S.journal.unshift({id:rid(),sym:o.sym,side:o.side,qty:o.qty,entry:o.entry,exit,lev:o.lev||null,net:m.pnlAt(exit),r:o.sl?m.dir*(exit-o.entry)/Math.abs(o.entry-o.sl):null,closedAt:Date.now(),note:(o.note?o.note+' · ':'')+'clôturée sur Phemex'})}}
  S.positions=[...S.positions.filter(p=>p.src!=='phemex'),...fresh];S.px={at:Date.now(),n:fresh.length,bal:isFinite(bal)?bal:null};
@@ -794,10 +799,10 @@ function dockIcon(){const c=document.createElement('canvas');c.width=c.height=25
 function trayIcon(){const c=document.createElement('canvas');c.width=c.height=36;const g=c.getContext('2d');g.strokeStyle='#000';g.lineWidth=3.4;g.lineJoin='round';g.lineCap='round';g.beginPath();[[4,25],[11,17],[17,21],[25,10],[32,5]].forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]));g.stroke();g.fillStyle='#000';g.fillRect(4,30,28,3);return c.toDataURL('image/png')}
 let TRAY=null,trayKey='';
 const showWin=()=>{if(desk&&desk.window)desk.window.show().catch(()=>{})};
-function updateTray(force){if(!desk||!desk.tray||perms['menu-bar']!=='granted')return;const w=S.watch[0];const t=w&&T[w.inst];const ok=t&&!t.err&&isFinite(t.last);const tot=totals();
+function updateTray(force){if(!desk||!desk.tray||perms['menu-bar']!=='granted')return;const w=S.watch[0];const t=w&&T[w.inst];const ok=freshQ(t);const tot=totals();
  const title=((w?w.sym+' '+(ok?fp(t.last):'—'):'Trading')+(tot.live?' · '+usd(tot.net,1):'')).slice(0,30);
  const fired=S.alerts.filter(a=>a.on&&a.firedAt).length;
- const menu=S.watch.slice(0,12).map(x=>{const q=T[x.inst];const qo=q&&!q.err&&isFinite(q.last);return {label:`${x.sym}   ${qo?fp(q.last):'—'}   ${qo?pct(q.chg):''}`,click:()=>{showWin();openDetail(x.sym)}}});
+ const menu=S.watch.slice(0,12).map(x=>{const q=T[x.inst];const qo=freshQ(q);return {label:`${x.sym}   ${qo?fp(q.last):'—'}   ${qo?pct(q.chg):''}`,click:()=>{showWin();openDetail(x.sym)}}});
  menu.push({type:'separator'},{label:'PnL net : '+(tot.live?usd(tot.net,1):'—'),click:()=>{showWin();go('pos')}},{label:fired?`${fired} alerte${fired>1?'s':''} déclenchée${fired>1?'s':''}`:'Aucune alerte déclenchée',click:()=>{showWin();go('alerts')}},{type:'separator'},{label:'Ouvrir Trading Monitor',click:showWin});
  const key=JSON.stringify([title,menu.map(m=>m.label||'-')]);if(!force&&key===trayKey)return;trayKey=key;
  desk.tray.set({icon:TRAY||(TRAY=trayIcon()),title,toolTip:'Prix Crypto.com, PnL et alertes',menu}).catch(()=>{trayKey=''})}
