@@ -8,6 +8,7 @@
      source de prix auto-détectée (connecteur Crypto.com de Claude, ou API publique Phemex incluant ticker v3, ou mode démo),
      journal des trades avec clôture manuelle et auto-journal des positions Phemex fermées, export CSV,
      vue Accueil par défaut : ta position, son graphique et les suggestions SL/TP.
+     Indicateurs : EMA 20/50 sur le graphique + RSI 14 ; suggestions SL/TP élargies (TP1/2/3, structure 20/50 bougies, stop 2 ATR).
      Lecture seule : aucun ordre n'est jamais passé. -->
 <script type="application/json" id="claude-artifacts-manifest">{"permissions":["notifications","menu-bar","shortcuts","full-access"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -337,6 +338,8 @@ function pm(p){const t=T[p.inst];const mk=t&&!t.err&&isFinite(t.last)?t.last:nul
 function totals(){let net=0,gross=0,margin=0,n=0,live=0;for(const p of S.positions){const m=pm(p);margin+=m.margin;n++;if(m.net!=null){net+=m.net;gross+=m.gross;live++}}return {net,gross,margin,n,live}}
 /* TP / SL suggestions: ATR 14 + plus haut / plus bas des 20 dernières bougies */
 function atr(d,n){if(!d||!d.h||d.c.length<n+1)return null;let s=0;for(let i=d.c.length-n;i<d.c.length;i++){const pc=d.c[i-1];s+=Math.max(d.h[i]-d.l[i],Math.abs(d.h[i]-pc),Math.abs(d.l[i]-pc))}return s/n}
+function emaS(v,n){if(!v||v.length<n||n<1)return null;const o=new Array(v.length).fill(null);let s=0;for(let i=0;i<n;i++)s+=v[i];let p=s/n;o[n-1]=p;const k=2/(n+1);for(let i=n;i<v.length;i++){p=v[i]*k+p*(1-k);o[i]=p}return o}
+function rsiW(c,n){if(!c||c.length<n+1||n<1)return null;let g=0,l=0;for(let i=1;i<=n;i++){const d=c[i]-c[i-1];if(d>0)g+=d;else l-=d}let ag=g/n,al=l/n;for(let i=n+1;i<c.length;i++){const d=c[i]-c[i-1];ag=(ag*(n-1)+Math.max(0,d))/n;al=(al*(n-1)+Math.max(0,-d))/n}if(al===0)return ag===0?50:100;return 100-100/(1+ag/al)}
 function sugg(p,m){const d=C[p.inst+'|'+S.sugTf];const a=atr(d,14);if(!a||m.mark==null)return null;
  const dir=m.dir,e=p.entry,mk=m.mark,N=20,hs=d.h.slice(-N),ls=d.l.slice(-N);
  const lo=Math.min(...ls,mk),hi=Math.max(...hs,mk);const notes=[];
@@ -347,10 +350,12 @@ function sugg(p,m){const d=C[p.inst+'|'+S.sugTf];const a=atr(d,14);if(!a||m.mark
   if(dir*(e-sl)<=0){notes.push('La liquidation est trop proche de l’entrée pour placer un stop utile : réduis le levier ou la taille.');sl=null}}
  const useCur=!!(p.sl&&dir*(e-p.sl)>0);const R=useCur?Math.abs(e-p.sl):sl!=null?Math.abs(e-sl):a;
  const lvl=dir>0?Math.max(...hs):Math.min(...ls);
+ const lvl50=dir>0?Math.max(...d.h.slice(-50),mk):Math.min(...d.l.slice(-50),mk);
+ const slAlt=sl!=null&&!near(sl,e-dir*2*a)&&(!m.liq||dir*(e-dir*2*a-m.liq)>0)?e-dir*2*a:null;
  const moves=[];const prog=dir*(mk-e);
  if(prog>=R&&(!p.sl||dir*(m.be-p.sl)>0))moves.push({l:'Stop au point mort',v:m.be});
  if(prog>=2*R){const tr=mk-dir*1.5*a;if(!p.sl||dir*(tr-p.sl)>0)moves.push({l:'Stop suiveur 1,5 ATR',v:tr})}
- return {a,sl,basis,R,useCur,tp1:e+dir*1.5*R,tp2:e+dir*3*R,lvl:dir*(lvl-mk)>0?lvl:null,moves,notes}}
+ return {a,sl,basis,R,useCur,tp1:e+dir*1.5*R,tp2:e+dir*3*R,tp3:e+dir*5*R,lvl:dir*(lvl-mk)>0?lvl:null,lvl50:dir*(lvl50-mk)>0?lvl50:null,slAlt,moves,notes}}
 const rnd=v=>+(+v).toPrecision(6);
 const near=(a,b)=>a&&b&&Math.abs(a-b)/Math.abs(b)<0.0006;
 function vSug(p,m){const tfl=(TFS.find(t=>t[0]===S.sugTf)||[0,'1 h'])[1];const s=sugg(p,m);
@@ -360,10 +365,12 @@ function vSug(p,m){const tfl=(TFS.find(t=>t[0]===S.sugTf)||[0,'1 h'])[1];const s
  let h=`<div class="sug"><h4>Suggestions SL / TP <small>bougies ${tfl}</small></h4>`;
  for(const mv of s.moves)h+=row(mv.l,mv.v,'sl','');
  const ahead=v=>m.dir*(v-m.mark)>0;const protecting=p.sl&&m.dir*(p.sl-p.entry)>=0;
- if(s.sl!=null&&!s.moves.length&&!protecting)h+=row('Stop',s.sl,'sl','dn');
+ if(s.sl!=null&&!s.moves.length&&!protecting){h+=row('Stop',s.sl,'sl','dn');if(s.slAlt!=null)h+=row('Stop large 2 ATR',s.slAlt,'sl','')}
  if(ahead(s.tp1))h+=row('TP1 · 1,5 R',s.tp1,'tp','up');
  if(ahead(s.tp2))h+=row('TP2 · 3 R',s.tp2,'tp','up');
+ if(ahead(s.tp3))h+=row('TP3 · 5 R',s.tp3,'tp','up');
  if(s.lvl)h+=row(m.dir>0?'Résistance 20 bougies':'Support 20 bougies',s.lvl,'tp','');
+ if(s.lvl50)h+=row(m.dir>0?'Résistance 50 bougies':'Support 50 bougies',s.lvl50,'tp','');
  h+=s.notes.map(n=>`<p class="warn">${IC.warn}<span>${esc(n)}</span></p>`).join('');
  const why={structure:`sous le plus ${m.dir>0?'bas':'haut'} des 20 dernières bougies, moins 0,3 ATR`,atr1:'à 1 ATR de l’entrée (structure trop proche)',atr15:'à 1,5 ATR de l’entrée (structure trop loin)',liq:'limité par ta liquidation'}[s.basis].replace('sous le plus haut','au-dessus du plus haut').replace('haut des 20 dernières bougies, moins','haut des 20 dernières bougies, plus');
  h+=`<p class="cap">ATR 14 = ${fp(s.a)}. Stop ${why}. 1 R = ${fp(s.R)} (${s.useCur?'ton stop actuel':'stop suggéré'}). Repères calculés, pas un conseil : « Appliquer » change le suivi ici, pense à modifier l’ordre sur Phemex.</p></div>`;
@@ -559,13 +566,14 @@ const ro=new ResizeObserver(()=>drawChart());
 function renderDetail(){const el=$('#detail');const app=$('#app');
  if(!ui.detail){el.hidden=true;app.classList.remove('has-detail');ro.disconnect();return}
  const sym=ui.detail,inst=instOf(sym),t=T[inst],ok=t&&!t.err&&isFinite(t.last);const inW=S.watch.some(w=>w.sym===sym);
+ const dc=C[inst+'|'+ui.tf],r14=dc&&dc.c?rsiW(dc.c,14):null;
  const f=document.activeElement&&el.contains(document.activeElement)?document.activeElement.dataset.act:null;
  const ps=S.positions.filter(p=>p.sym===sym),als=S.alerts.filter(a=>a.sym===sym);
  el.innerHTML=`<div class="dh"><div><b>${esc(sym)}</b><small>${esc(NAMES[sym]||'')} ${esc(inst)}</small></div><button class="btn icon ghost" data-act="close-detail" aria-label="Fermer le détail">${IC.close}</button></div>
  <div class="db"><div class="dpx">${ok?fp(t.last):'—'}</div><div class="dch ${ok&&t.chg<0?'dn':'up'}">${ok?pct(t.chg)+' sur 24 h':'En attente du prix'}</div>
  <div class="fig"><svg id="chart" role="img" aria-label="Graphique ${esc(sym)} ${esc(ui.tf)}"></svg></div>
  <div class="tfs" role="group" aria-label="Unité de temps">${TFS.map(([k,l])=>`<button data-act="tf:${k}" aria-pressed="${ui.tf===k}">${l}</button>`).join('')}</div>
- <div class="stats"><div><span>Haut 24 h</span><b>${ok?fp(t.high):'—'}</b></div><div><span>Bas 24 h</span><b>${ok?fp(t.low):'—'}</b></div><div><span>Volume 24 h</span><b>${ok?big(t.vol):'—'}</b></div><div><span>Open interest</span><b>${ok&&isFinite(t.oi)?big(t.oi*t.last):'—'}</b></div><div><span>Achat / vente</span><b>${ok?fp(t.bid)+' / '+fp(t.ask):'—'}</b></div><div><span>Écart</span><b>${ok&&t.ask>0?pct((t.ask-t.bid)/t.ask*100).slice(1):'—'}</b></div></div>
+ <div class="stats"><div><span>Haut 24 h</span><b>${ok?fp(t.high):'—'}</b></div><div><span>Bas 24 h</span><b>${ok?fp(t.low):'—'}</b></div><div><span>Volume 24 h</span><b>${ok?big(t.vol):'—'}</b></div><div><span>Open interest</span><b>${ok&&isFinite(t.oi)?big(t.oi*t.last):'—'}</b></div><div><span>Achat / vente</span><b>${ok?fp(t.bid)+' / '+fp(t.ask):'—'}</b></div><div><span>Écart</span><b>${ok&&t.ask>0?pct((t.ask-t.bid)/t.ask*100).slice(1):'—'}</b></div><div><span>RSI 14 · ${esc((TFS.find(x=>x[0]===ui.tf)||[0,ui.tf])[1])}</span><b>${r14==null?'—':r14.toFixed(1)}</b></div></div>
  ${ps.length||als.length?`<div class="mine"><h3>Sur ce symbole</h3>${ps.map(p=>{const m=pm(p);return `<button data-act="view:pos"><span>${p.side==='short'?'Short':'Long'} ${esc(levL(p))} · ${esc(qf(p.qty))} @ ${fp(p.entry)}</span><b class="${(m.net??0)>=0?'up':'dn'}">${m.net==null?'—':usd(m.net,1)}</b></button>`}).join('')}${als.map(a=>`<button data-act="view:alerts"><span>Alerte ${a.dir==='above'?'≥':'≤'} ${fp(a.px)}</span><b class="mute">${!a.on?'en pause':a.firedAt?'déclenchée':'active'}</b></button>`).join('')}</div>`:''}
  <div class="dact"><button class="btn" data-act="add-alert:${esc(sym)}">Nouvelle alerte</button><button class="btn pri" data-act="add-pos:${esc(sym)}">Nouvelle position</button><button class="btn ghost full" data-act="${inW?'unwatch':'watch-add'}:${esc(sym)}">${inW?'Retirer de la watchlist':'Ajouter à la watchlist'}</button></div></div>`;
  el.hidden=false;app.classList.add('has-detail');
@@ -578,7 +586,10 @@ function drawChart(){const s=$('#chart');if(!s||!ui.detail)return;const W=s.clie
  if(!d||!d.c||d.c.length<2||!d.h){s.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle">${d&&d.err?'Graphique indisponible':'Chargement…'}</text>`;return}
  const n=d.c.length,o=d.o.slice(),h=d.h.slice(),l=d.l.slice(),c=d.c.slice();const t=T[inst];
  if(t&&!t.err&&!t.stale&&isFinite(t.last)){c[n-1]=t.last;h[n-1]=Math.max(h[n-1],t.last);l[n-1]=Math.min(l[n-1],t.last)}
- const hiV=Math.max(...h),loV=Math.min(...l);let mn=loV,mx=hiV;const span=mx-mn||mx*0.01;
+ const hiV=Math.max(...h),loV=Math.min(...l);let mn=loV,mx=hiV;
+ const e20=emaS(c,20),e50=emaS(c,50);
+ for(const e of [e20,e50])if(e)for(const v of e)if(v!=null){if(v<mn)mn=v;if(v>mx)mx=v}
+ const span=mx-mn||mx*0.01;
  const lv=levels(sym).filter(x=>x.v>=mn-span*0.6&&x.v<=mx+span*0.6);for(const x of lv){mn=Math.min(mn,x.v);mx=Math.max(mx,x.v)}
  const pad=(mx-mn)*0.08||mx*0.005;mn-=pad;mx+=pad;
  const R=W<360?84:100,L=4,T0=10,B=24,pw=W-L-R,ph=H-T0-B,step=pw/n,bw=Math.max(1.5,Math.min(13,step*0.64));
@@ -588,9 +599,12 @@ function drawChart(){const s=$('#chart');if(!s||!ui.detail)return;const W=s.clie
  for(const x of lv){const y=Y(x.v).toFixed(1);g+=`<line x1="${L}" x2="${L+pw}" y1="${y}" y2="${y}" stroke="${LC[x.c]}" stroke-width="1.2" ${x.c==='sl'||x.c==='tp'?'':'stroke-dasharray="4 4"'}/>`}
  for(let i=0;i<n;i++){const up=c[i]>=o[i],col=up?'var(--up)':'var(--dn)',x=X(i),yt=Y(Math.max(o[i],c[i])),yb=Y(Math.min(o[i],c[i]));
   g+=`<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${Y(h[i]).toFixed(1)}" y2="${Y(l[i]).toFixed(1)}" stroke="${col}" stroke-width="1"/><rect x="${(x-bw/2).toFixed(1)}" y="${yt.toFixed(1)}" width="${bw.toFixed(1)}" height="${Math.max(1,yb-yt).toFixed(1)}" fill="${col}" rx="${bw>6?1:0}"/>`}
+ const emaPath=e=>{let p='';for(let i=0;i<e.length;i++){if(e[i]==null)continue;p+=(p?'L':'M')+X(i).toFixed(1)+' '+Y(e[i]).toFixed(1)}return p};
+ if(e20)g+=`<path d="${emaPath(e20)}" fill="none" stroke="#4da3ff" stroke-width="1.6" opacity=".85"/>`;
+ if(e50)g+=`<path d="${emaPath(e50)}" fill="none" stroke="#b388ff" stroke-width="1.6" opacity=".85"/>`;
  const last=c[n-1],lastUp=c[n-1]>=o[n-1],lcol=lastUp?'var(--up)':'var(--dn)';
  g+=`<line x1="${L}" x2="${L+pw}" y1="${Y(last).toFixed(1)}" y2="${Y(last).toFixed(1)}" stroke="${lcol}" stroke-width="1" stroke-dasharray="1 3" opacity=".8"/>`;
- const tags=lv.map(x=>({y:Y(x.v),txt:(W<360?'':x.l+' ')+fp(x.v),col:LC[x.c]})).concat([{y:Y(last),txt:fp(last),main:1}]).sort((a,b)=>a.y-b.y);
+ const tags=lv.map(x=>({y:Y(x.v),txt:(W<360?'':x.l+' ')+fp(x.v),col:LC[x.c]})).concat([{y:Y(last),txt:fp(last),main:1}]).concat(e20&&e20[n-1]!=null?[{y:Y(e20[n-1]),txt:fp(e20[n-1]),col:'#4da3ff'}]:[]).concat(e50&&e50[n-1]!=null?[{y:Y(e50[n-1]),txt:fp(e50[n-1]),col:'#b388ff'}]:[]).sort((a,b)=>a.y-b.y);
  for(let i=1;i<tags.length;i++)if(tags[i].y<tags[i-1].y+16)tags[i].y=tags[i-1].y+16;
  const over=tags.length?tags[tags.length-1].y-(T0+ph):0;if(over>0)for(const tg of tags)tg.y-=over;
  for(const tg of tags)g+=tg.main?`<rect x="${L+pw+6}" y="${(tg.y-9).toFixed(1)}" width="${R-8}" height="18" rx="4" fill="${lcol}"/><text x="${L+pw+10}" y="${(tg.y+4).toFixed(1)}" style="fill:#0b0c0e;stroke:none;font-weight:500">${esc(tg.txt)}</text>`:`<text x="${L+pw+8}" y="${(tg.y+4).toFixed(1)}" style="fill:${tg.col}">${esc(tg.txt)}</text>`;
@@ -598,6 +612,8 @@ function drawChart(){const s=$('#chart');if(!s||!ui.detail)return;const W=s.clie
  g+=`<text x="${X(iH).toFixed(1)}" y="${(Y(hiV)-5).toFixed(1)}" text-anchor="${anc(iH)}">${esc(fp(hiV))}</text><text x="${X(iL).toFixed(1)}" y="${(Y(loV)+14).toFixed(1)}" text-anchor="${anc(iL)}">${esc(fp(loV))}</text>`;
  const tf=ui.tf,fmt=x=>new Date(x).toLocaleString('fr-FR',tf==='1D'?{day:'numeric',month:'short'}:tf==='4h'?{day:'numeric',month:'short',hour:'2-digit'}:{weekday:'short',hour:'2-digit',minute:'2-digit'});
  g+=`<text x="${L}" y="${H-6}">${esc(fmt(d.t[0]))}</text><text x="${L+pw}" y="${H-6}" text-anchor="end">maintenant</text>`;
+ const legE=[];if(e20)legE.push(['#4da3ff','EMA 20']);if(e50)legE.push(['#b388ff','EMA 50']);
+ if(legE.length){let lx=L;for(const [col,txt] of legE){g+=`<line x1="${lx}" x2="${lx+16}" y1="${T0+9}" y2="${T0+9}" stroke="${col}" stroke-width="2"/><text x="${lx+20}" y="${T0+13}" style="fill:var(--dim)">${txt}</text>`;lx+=20+txt.length*7+18}}
  s.innerHTML=g}
 
 function renderLive(){renderBody();renderDetail();renderSide();updateTray()}
