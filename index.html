@@ -371,6 +371,10 @@ function vSug(p,m){const tfl=(TFS.find(t=>t[0]===S.sugTf)||[0,'1 h'])[1];const s
  if(zp&&zp.tops&&zp.tops.length&&m.mark!=null){let ze=null;
   for(const z of zp.tops)for(const e of [z.from,z.to])if(m.dir*(e-m.mark)>0&&Math.abs(e-m.mark)/m.mark<0.05&&(ze==null||Math.abs(e-m.mark)<Math.abs(ze-m.mark)))ze=e;
   if(ze!=null)h+=row('Zone de volume proche',ze,'tp','')}
+ const adrS=ADRD[p.inst+'|adr'];
+ if(adrS&&adrS.piv&&m.mark!=null){const pv=adrS.piv;
+  if(m.dir>0){if(ahead(pv.r1))h+=row('Pivot R1 (repère)',pv.r1,'tp','');if(ahead(pv.r2))h+=row('Pivot R2 (repère)',pv.r2,'tp','');if(ahead(adrS.hiA))h+=row('Haut ADR du jour',adrS.hiA,'tp','')}
+  else{if(ahead(pv.s1))h+=row('Pivot S1 (repère)',pv.s1,'tp','');if(ahead(pv.s2))h+=row('Pivot S2 (repère)',pv.s2,'tp','');if(ahead(adrS.loA))h+=row('Bas ADR du jour',adrS.loA,'tp','')}}
  h+=s.notes.map(n=>`<p class="warn">${IC.warn}<span>${esc(n)}</span></p>`).join('');
  const why={structure:`sous le plus ${m.dir>0?'bas':'haut'} des 20 dernières bougies, moins 0,3 ATR`,atr1:'à 1 ATR de l’entrée (structure trop proche)',atr15:'à 1,5 ATR de l’entrée (structure trop loin)',liq:'limité par ta liquidation'}[s.basis].replace('sous le plus haut','au-dessus du plus haut').replace('haut des 20 dernières bougies, moins','haut des 20 dernières bougies, plus');
  h+=`<p class="cap">ATR 14 = ${fp(s.a)}. Stop ${why}. 1 R = ${fp(s.R)} (${s.useCur?'ton stop actuel':'stop suggéré'}). Repères calculés, pas un conseil : « Appliquer » change le suivi ici, pense à modifier l’ordre sur Phemex.</p>`;
@@ -661,19 +665,24 @@ function volProfileF(h,l,v,bins=12){const n=v?v.length:0;if(!n)return null;
  const tops=prof.map((x,i)=>({x,i})).sort((a,b)=>b.x-a.x).slice(0,2).filter(o=>o.x>0)
   .map(o=>({from:lo+o.i*w,to:lo+(o.i+1)*w,vol:o.x}));
  return {hi,lo,w,tops}}
+/* Pivots classiques quotidiens : P, R1, R2, S1, S2 depuis le H/L/C de la veille. */
+function pivF(h,l,c){if(![h,l,c].every(x=>isFinite(x)&&x>0))return null;
+ const p=(h+l+c)/3;
+ return {p,r1:2*p-l,s1:2*p-h,r2:p+(h-l),s2:p-(h-l)}}
 /* ADR 14 : composant central du style Traders Reality. Portée journalière moyenne + projections haut/bas du jour (prevBas + ADR, prevHaut − ADR). */
 const ADRD={};
 async function adrFor(inst){
  const k=inst+'|adr';const cur=ADRD[k];
  if(cur&&Date.now()-cur.at<600000)return cur;
  try{let bars;
-  if(FEED==='claude'){const p=await call('get_candlestick',{instrument_name:inst,timeframe:'1D'});bars=(Array.isArray(p&&p.data)?p.data:[]).map(r=>({t:Date.parse(r.timestamp),h:+r.high,l:+r.low})).filter(r=>isFinite(r.t)&&isFinite(r.h)&&isFinite(r.l)).sort((a,b)=>a.t-b.t)}
-  else if(FEED==='phemex'){bars=(await phKlines(inst,86400,15)).map(x=>({t:x.t,h:x.h,l:x.l}))}
-  else{const s=demoSeries(inst,86400,15);bars=s.t.map((tt,i)=>({t:tt,h:s.h[i],l:s.l[i]}))}
+  if(FEED==='claude'){const p=await call('get_candlestick',{instrument_name:inst,timeframe:'1D'});bars=(Array.isArray(p&&p.data)?p.data:[]).map(r=>({t:Date.parse(r.timestamp),h:+r.high,l:+r.low,c:+r.close})).filter(r=>isFinite(r.t)&&isFinite(r.h)&&isFinite(r.l)).sort((a,b)=>a.t-b.t)}
+  else if(FEED==='phemex'){bars=(await phKlines(inst,86400,15)).map(x=>({t:x.t,h:x.h,l:x.l,c:x.c}))}
+  else{const s=demoSeries(inst,86400,15);bars=s.t.map((tt,i)=>({t:tt,h:s.h[i],l:s.l[i],c:s.c[i]}))}
   const closed=bars.filter(b=>b.t+86400000<=Date.now());if(closed.length<2)return cur||null;
   const nn=Math.min(14,closed.length);const last=closed.slice(-nn);
   const adr=last.reduce((ss,b)=>ss+(b.h-b.l),0)/nn;const prev=closed[closed.length-1];
-  return ADRD[k]={at:Date.now(),adr,hiA:prev.l+adr,loA:prev.h-adr,prevH:prev.h,prevL:prev.l}}catch(e){return cur||null}}
+  const piv=pivF(prev.h,prev.l,prev.c);
+  return ADRD[k]={at:Date.now(),adr,hiA:prev.l+adr,loA:prev.h-adr,prevH:prev.h,prevL:prev.l,piv}}catch(e){return cur||null}}
 function drawChart(){const s=$('#chart');if(!s||!ui.detail)return;const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
  const sym=ui.detail,inst=instOf(sym),d=C[inst+'|'+ui.tf];
  if(!d||!d.c||d.c.length<2||!d.h){s.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle">${d&&d.err?'Graphique indisponible':'Chargement…'}</text>`;return}
@@ -689,7 +698,7 @@ function drawChart(){const s=$('#chart');if(!s||!ui.detail)return;const W=s.clie
  const e21=emaF(c,21),e50=emaF(c,50);const adx=adxF(h,l,c);
  const wt=showWT?waverTrend(h,l,c):null;
  const adr=ADRD[inst+'|adr']||null;
- let g=`<text x="${L}" y="9" style="font-size:9px;fill:#8a8f9a">EMA 21/50 · VWAP · BB 20/2 · WaveTrend 10/21 ±53 + RSI/MFI 14 (style VuManChu) · ADR 14 + zones de volume + climax volume (style Traders Reality)</text>`;
+ let g=`<text x="${L}" y="9" style="font-size:9px;fill:#8a8f9a">EMA 21/50 · VWAP · BB 20/2 · WaveTrend 10/21 ±53 + RSI/MFI 14 (style VuManChu) · ADR 14 + pivots + zones de volume + climax volume (style Traders Reality)</text>`;
  for(let k=0;k<=3;k++){const y=T0+k/3*phP;g+=`<line x1="${L}" x2="${L+pw}" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}" stroke="var(--line)"/>`}
  for(const x of lv){const y=Y(x.v).toFixed(1);g+=`<line x1="${L}" x2="${L+pw}" y1="${y}" y2="${y}" stroke="${LC[x.c]}" stroke-width="1.2" ${x.c==='sl'||x.c==='tp'?'':'stroke-dasharray="4 4"'}/>`}
  for(let i=0;i<n;i++){const up=c[i]>=o[i],col=up?'var(--up)':'var(--dn)',x=X(i),yt=Y(Math.max(o[i],c[i])),yb=Y(Math.min(o[i],c[i]));
@@ -708,6 +717,9 @@ function drawChart(){const s=$('#chart');if(!s||!ui.detail)return;const W=s.clie
  g+=bline(bb.up)+bline(bb.dn);
  for(const [av,al] of [[adr&&adr.hiA,'Haut ADR'],[adr&&adr.loA,'Bas ADR']]){if(av==null||av<mn||av>mx)continue;
   g+=`<line x1="${L}" x2="${L+pw}" y1="${Y(av).toFixed(1)}" y2="${Y(av).toFixed(1)}" stroke="#e98c49" stroke-width="1" stroke-dasharray="2 4" opacity=".8"/><text x="${L+2}" y="${(Y(av)-3).toFixed(1)}" style="font-size:9px;fill:#e98c49">${al} ${fp(av)}</text>`}
+ const pv=adr&&adr.piv?adr.piv:null;
+ if(pv&&isFinite(pv.p)&&pv.p>=mn&&pv.p<=mx)
+  g+=`<line x1="${L}" x2="${L+pw}" y1="${Y(pv.p).toFixed(1)}" y2="${Y(pv.p).toFixed(1)}" stroke="#c9a86f" stroke-width="1" stroke-dasharray="2 4" opacity=".8"/><text x="${(L+pw-2).toFixed(1)}" y="${(Y(pv.p)-3).toFixed(1)}" text-anchor="end" style="font-size:9px;fill:#c9a86f">Pivot P ${fp(pv.p)}</text>`;
  const vz=volProfileF(h,l,vv);
  if(vz&&vz.tops)for(const z of vz.tops){if(z.to<mn||z.from>mx)continue;
   const y1=Y(Math.min(z.to,mx)),y2=Y(Math.max(z.from,mn));
