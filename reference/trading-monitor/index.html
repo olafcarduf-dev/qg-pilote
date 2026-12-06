@@ -494,7 +494,7 @@ function renderHead(){const v=ui.view;let a='';
  $('#symlist').innerHTML=[...new Set(S.watch.map(w=>w.sym))].map(s=>`<option value="${esc(s)}">`).join('')}
 function renderBody(){const vb=$('#vb');const f=document.activeElement&&vb.contains(document.activeElement)?document.activeElement.dataset.act:null;
  vb.innerHTML=ui.view==='home'?vHome():ui.view==='watch'?vWatch():ui.view==='pos'?vPos():vAlerts();
- if(ui.view==='home'&&!ui.homeChart&&S.positions.length&&!ui.detail&&!ui.sheet){ui.homeChart=S.positions[0].sym;openDetail(S.positions[0].sym)}
+ if(ui.view==='home'&&!ui.homeChart&&S.positions.length&&!ui.detail&&!ui.sheet){const hp=S.positions.find(p=>p.src==='phemex')||S.positions.find(p=>!p.ex)||S.positions[0];ui.homeChart=hp.sym;openDetail(hp.sym)}
  if(f){const el=vb.querySelector(`[data-act="${CSS.escape(f)}"]`);if(el)el.focus()}}
 function spark(inst){const d=C[inst+'|1h'];if(!d||!d.c||d.c.length<2)return '<svg class="sp" viewBox="0 0 96 32" aria-hidden="true"></svg>';const c=d.c.slice(-48);const t=T[inst];if(t&&!t.err&&isFinite(t.last))c[c.length-1]=t.last;const mn=Math.min(...c),mx=Math.max(...c),r=mx-mn||1;const up=c[c.length-1]>=c[0];
  const pts=c.map((v,i)=>(i/(c.length-1)*96).toFixed(1)+','+(3+(1-(v-mn)/r)*26).toFixed(1)).join(' ');
