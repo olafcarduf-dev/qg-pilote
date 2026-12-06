@@ -352,7 +352,7 @@ function sugg(p,m){const d=C[p.inst+'|'+S.sugTf];const a=atr(d,14);if(!a||m.mark
  const moves=[];const prog=dir*(mk-e);
  if(prog>=R&&(!p.sl||dir*(m.be-p.sl)>0))moves.push({l:'Stop au point mort',v:m.be});
  if(prog>=2*R){const tr=mk-dir*1.5*a;if(!p.sl||dir*(tr-p.sl)>0)moves.push({l:'Stop suiveur 1,5 ATR',v:tr})}
- return {a,sl,basis,R,useCur,tp1:e+dir*1.5*R,tp2:e+dir*3*R,lvl:dir*(lvl-mk)>0?lvl:null,moves,notes}}
+ return {a,sl,basis,R,useCur,tp1:e+dir*1.5*R,tp2:e+dir*3*R,tp3:e+dir*5*R,lvl:dir*(lvl-mk)>0?lvl:null,moves,notes}}
 const rnd=v=>+(+v).toPrecision(6);
 const near=(a,b)=>a&&b&&Math.abs(a-b)/Math.abs(b)<0.0006;
 function vSug(p,m){const tfl=(TFS.find(t=>t[0]===S.sugTf)||[0,'1 h'])[1];const s=sugg(p,m);
@@ -365,10 +365,14 @@ function vSug(p,m){const tfl=(TFS.find(t=>t[0]===S.sugTf)||[0,'1 h'])[1];const s
  if(s.sl!=null&&!s.moves.length&&!protecting)h+=row('Stop',s.sl,'sl','dn');
  if(ahead(s.tp1))h+=row('TP1 · 1,5 R',s.tp1,'tp','up');
  if(ahead(s.tp2))h+=row('TP2 · 3 R',s.tp2,'tp','up');
+ if(ahead(s.tp3))h+=row('TP3 · 5 R',s.tp3,'tp','up');
  if(s.lvl)h+=row(m.dir>0?'Résistance 20 bougies':'Support 20 bougies',s.lvl,'tp','');
  h+=s.notes.map(n=>`<p class="warn">${IC.warn}<span>${esc(n)}</span></p>`).join('');
  const why={structure:`sous le plus ${m.dir>0?'bas':'haut'} des 20 dernières bougies, moins 0,3 ATR`,atr1:'à 1 ATR de l’entrée (structure trop proche)',atr15:'à 1,5 ATR de l’entrée (structure trop loin)',liq:'limité par ta liquidation'}[s.basis].replace('sous le plus haut','au-dessus du plus haut').replace('haut des 20 dernières bougies, moins','haut des 20 dernières bougies, plus');
  h+=`<p class="cap">ATR 14 = ${fp(s.a)}. Stop ${why}. 1 R = ${fp(s.R)} (${s.useCur?'ton stop actuel':'stop suggéré'}). Repères calculés, pas un conseil : « Appliquer » change le suivi ici, pense à modifier l’ordre sur Phemex.</p>`;
+ const slRef=s.useCur&&p.sl?p.sl:(s.sl!=null?s.sl:null);
+ if(slRef!=null){const risk=m.pnlAt(slRef);
+  if(risk!=null)h+=`<p class="cap">Risque au stop ${fp(slRef)} : ${usd(risk,1)}${m.margin>0?' ('+pct(risk/m.margin*100)+' de la marge engagée)':''}. Invalidation : le scénario est invalidé si une bougie ${tfl} clôture au-delà de ce niveau.</p>`}
  const ad=ADRD[p.inst+'|adr'];
  if(ad&&isFinite(ad.adr)&&isFinite(ad.hiA)&&isFinite(ad.loA)&&ad.hiA>ad.loA&&m.mark!=null){const pos=Math.max(0,Math.min(100,(m.mark-ad.loA)/(ad.hiA-ad.loA)*100));
   h+=`<p class="cap">ADR 14 (style Traders Reality) = ${fp(ad.adr)} · fourchette du jour ${fp(ad.loA)} → ${fp(ad.hiA)} · prix à ${pos.toFixed(0)} % de la fourchette.</p>`}
@@ -598,6 +602,33 @@ function rsiF(c,n=14){const out=[];let ag=null,al=null;
   ag=ag==null?gu:(ag*(n-1)+gu)/n;al=al==null?gd:(al*(n-1)+gd)/n;
   out.push(al===0?(ag===0?50:100):100-100/(1+ag/al))}
  return [null,...out]}
+/* MFI 14 (money flow index) : RSI pondéré par le volume, composant du Cipher B. */
+function mfiF(h,l,c,v,n=14){const tp=c.map((x,i)=>(h[i]+l[i]+x)/3);const out=[];
+ for(let i=n;i<c.length;i++){let pos=0,neg=0;
+  for(let j=i-n+1;j<=i;j++){const f=tp[j]*(v[j]||0);if(tp[j]>tp[j-1])pos+=f;else if(tp[j]<tp[j-1])neg+=f}
+  out.push(neg===0?(pos===0?50:100):100-100/(1+pos/neg))}
+ return [...Array(n).fill(null),...out]}
+/* Divergences sur WaveTrend : pivot bas avec prix plus bas mais wt1 plus haut = haussière ; inverse pour baissière. */
+function pivots(a,lo,k=3){const out=[];for(let i=k;i<a.length-k;i++){let ok=true;
+ for(let j=1;j<=k;j++){if(lo?a[i]>=a[i-j]||a[i]>=a[i+j]:a[i]<=a[i-j]||a[i]<=a[i+j]){ok=false;break}}
+ if(ok)out.push(i)}return out}
+function wtDivF(h,l,wt1){const out=[];const lows=pivots(wt1,true),highs=pivots(wt1,false);
+ if(lows.length>=2){const i1=lows[lows.length-2],i2=lows[lows.length-1];
+  if(wt1[i2]>wt1[i1]&&l[i2]<l[i1])out.push({i:i2,side:'bull'})}
+ if(highs.length>=2){const i1=highs[highs.length-2],i2=highs[highs.length-1];
+  if(wt1[i2]<wt1[i1]&&h[i2]>h[i1])out.push({i:i2,side:'bear'})}
+ return out}
+/* VWAP ancré au jour UTC en cours (t en ms) : null avant l'ancrage, null global si aucune bougie du jour. */
+function vwapF(t,o,h,l,c,v){const day=Math.floor(t[t.length-1]/86400000)*86400000;
+ let cp=0,cvv=0,started=false;const out=[];
+ for(let i=0;i<t.length;i++){if(t[i]<day){out.push(null);continue}
+  const tp=(h[i]+l[i]+c[i])/3;cp+=tp*(v[i]||0);cvv+=(v[i]||0);out.push(cvv>0?cp/cvv:null);started=true}
+ return started?out:null}
+/* Bollinger 20/2 : {mid,up,dn} alignés sur c (null avant n valeurs). */
+function bollF(c,n=20,k=2){const mid=smaF(c,n);const up=[],dn=[];
+ for(let i=0;i<c.length;i++){if(mid[i]==null){up.push(null);dn.push(null);continue}
+  let s=0;for(let j=i-n+1;j<=i;j++)s+=(c[j]-mid[i])**2;const sd=Math.sqrt(s/n);up.push(mid[i]+k*sd);dn.push(mid[i]-k*sd)}
+ return {mid,up,dn}}
 /* ADR 14 : composant central du style Traders Reality. Portée journalière moyenne + projections haut/bas du jour (prevBas + ADR, prevHaut − ADR). */
 const ADRD={};
 async function adrFor(inst){
@@ -626,7 +657,7 @@ function drawChart(){const s=$('#chart');if(!s||!ui.detail)return;const W=s.clie
  const e21=emaF(c,21),e50=emaF(c,50);
  const wt=showWT?waverTrend(h,l,c):null;
  const adr=ADRD[inst+'|adr']||null;
- let g=`<text x="${L}" y="9" style="font-size:9px;fill:#8a8f9a">EMA 21/50 · WaveTrend 10/21 ±53 + RSI 14 (style VuManChu) · ADR 14 (style Traders Reality)</text>`;
+ let g=`<text x="${L}" y="9" style="font-size:9px;fill:#8a8f9a">EMA 21/50 · VWAP · BB 20/2 · WaveTrend 10/21 ±53 + RSI/MFI 14 (style VuManChu) · ADR 14 (style Traders Reality)</text>`;
  for(let k=0;k<=3;k++){const y=T0+k/3*phP;g+=`<line x1="${L}" x2="${L+pw}" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}" stroke="var(--line)"/>`}
  for(const x of lv){const y=Y(x.v).toFixed(1);g+=`<line x1="${L}" x2="${L+pw}" y1="${y}" y2="${y}" stroke="${LC[x.c]}" stroke-width="1.2" ${x.c==='sl'||x.c==='tp'?'':'stroke-dasharray="4 4"'}/>`}
  for(let i=0;i<n;i++){const up=c[i]>=o[i],col=up?'var(--up)':'var(--dn)',x=X(i),yt=Y(Math.max(o[i],c[i])),yb=Y(Math.min(o[i],c[i]));
@@ -635,6 +666,11 @@ function drawChart(){const s=$('#chart');if(!s||!ui.detail)return;const W=s.clie
  const vv=(d.v||[]).slice(0,n);const mv=vv.length?Math.max(...vv):0;
  if(mv>0)for(let i=0;i<n;i++){const vh=vv[i]/mv*0.16*phP;g+=`<rect x="${(X(i)-bw*0.4).toFixed(1)}" y="${(T0+phP-vh).toFixed(1)}" width="${(bw*0.8).toFixed(1)}" height="${Math.max(0.5,vh).toFixed(1)}" fill="${c[i]>=o[i]?'var(--up)':'var(--dn)'}" opacity=".22"/>`}
  g+=pline(e21,'#86bef9')+pline(e50,'#c9a86f');
+ if(ui.tf!=='1D'){const vw=vwapF(d.t,o,h,l,c,vv);
+  if(vw){const vp=vw.map((x,i)=>x==null?null:X(i).toFixed(1)+','+Y(x).toFixed(1)).filter(Boolean).join(' ');
+   if(vp)g+=`<polyline points="${vp}" fill="none" stroke="#e9eaee" stroke-width="1" stroke-dasharray="5 4" opacity=".5"/>`}}
+ const bb=bollF(c);const bline=arr=>{const pts=arr.map((x,i)=>x==null?null:X(i).toFixed(1)+','+Y(x).toFixed(1)).filter(Boolean).join(' ');return pts?`<polyline points="${pts}" fill="none" stroke="#8a8f9a" stroke-width="0.9" opacity=".4"/>`:''};
+ g+=bline(bb.up)+bline(bb.dn);
  for(const [av,al] of [[adr&&adr.hiA,'Haut ADR'],[adr&&adr.loA,'Bas ADR']]){if(av==null||av<mn||av>mx)continue;
   g+=`<line x1="${L}" x2="${L+pw}" y1="${Y(av).toFixed(1)}" y2="${Y(av).toFixed(1)}" stroke="#e98c49" stroke-width="1" stroke-dasharray="2 4" opacity=".8"/><text x="${L+2}" y="${(Y(av)-3).toFixed(1)}" style="font-size:9px;fill:#e98c49">${al} ${fp(av)}</text>`}
  const last=c[n-1],lastUp=c[n-1]>=o[n-1],lcol=lastUp?'var(--up)':'var(--dn)';
@@ -652,11 +688,17 @@ function drawChart(){const s=$('#chart');if(!s||!ui.detail)return;const W=s.clie
   for(const wl of [53,-53])g+=`<line x1="${L}" x2="${L+pw}" y1="${WY(wl).toFixed(1)}" y2="${WY(wl).toFixed(1)}" stroke="#8a8f9a" stroke-width="0.7" stroke-dasharray="3 4" opacity=".6"/>`;
   const wpl=(arr,col)=>`<polyline points="${arr.map((v,i)=>X(i).toFixed(1)+','+WY(v).toFixed(1)).join(' ')}" fill="none" stroke="${col}" stroke-width="1.1"/>`;
   g+=wpl(wt.wt1,'#86bef9')+wpl(wt.wt2,'#e98c49');
-  const rs=rsiF(c);const rsPts=rs.map((x,i)=>x==null?null:X(i).toFixed(1)+','+WY((x-50)*2).toFixed(1)).filter(Boolean).join(' ');
-  g+=`<polyline points="${rsPts}" fill="none" stroke="#65ce89" stroke-width="1" opacity=".5"/>`;
-  for(const rl of [40,-40])g+=`<line x1="${L}" x2="${L+pw}" y1="${WY(rl).toFixed(1)}" y2="${WY(rl).toFixed(1)}" stroke="#8a8f9a" stroke-width="0.6" stroke-dasharray="1 5" opacity=".5"/><text x="${(L+pw-2).toFixed(1)}" y="${(WY(rl)-2).toFixed(1)}" text-anchor="end" style="font-size:8px;fill:#8a8f9a">RSI ${rl>0?'70':'30'}</text>`;
+  const rs=rsiF(c);const mfs=mfiF(h,l,c,vv);
+  const rsPts=rs.map((x,i)=>x==null?null:X(i).toFixed(1)+','+WY((x-50)*2).toFixed(1)).filter(Boolean).join(' ');
+  g+=`<polyline points="${rsPts}" fill="none" stroke="#65ce89" stroke-width="0.9" opacity=".35"/>`;
+  const mfPts=rs.map((x,i)=>x==null||mfs[i]==null?null:X(i).toFixed(1)+','+WY(((x+mfs[i])/2-50)*2).toFixed(1)).filter(Boolean).join(' ');
+  g+=`<polyline points="${mfPts}" fill="none" stroke="#65ce89" stroke-width="1.2" opacity=".85"/>`;
+  for(const rl of [40,-40])g+=`<line x1="${L}" x2="${L+pw}" y1="${WY(rl).toFixed(1)}" y2="${WY(rl).toFixed(1)}" stroke="#8a8f9a" stroke-width="0.6" stroke-dasharray="1 5" opacity=".5"/><text x="${(L+pw-2).toFixed(1)}" y="${(WY(rl)-2).toFixed(1)}" text-anchor="end" style="font-size:8px;fill:#8a8f9a">${rl>0?'70':'30'}</text>`;
+  const dv=wtDivF(h,l,wt.wt1);
+  for(const d0 of dv){const cy=WY(wt.wt1[d0.i]).toFixed(1),cx=X(d0.i).toFixed(1);
+   g+=`<path d="M ${cx} ${(WY(wt.wt1[d0.i])-8).toFixed(1)} l 4.5 6.5 l -9 0 z" fill="${d0.side==='bull'?'#65ce89':'#f57f85'}" opacity=".9"/>`}
   for(const dt of wt.dots)g+=`<circle cx="${X(dt.i).toFixed(1)}" cy="${WY(wt.wt1[dt.i]).toFixed(1)}" r="2.6" fill="${dt.side==='buy'?'#f5c518':'#f57f85'}"/>`;
-  g+=`<text x="${L}" y="${(WT0+9).toFixed(1)}" style="font-size:9px;fill:#8a8f9a">WaveTrend 10/21 + RSI 14 (guides 70/30) · points = croisement wt1/wt2 en zone ±53 · repères calculés, pas des signaux</text>`}
+  g+=`<text x="${L}" y="${(WT0+9).toFixed(1)}" style="font-size:9px;fill:#8a8f9a">WaveTrend 10/21 · money flow = (RSI 14 + MFI 14)/2, guides 70/30 · points = croisement en zone ±53 · triangles = divergence prix/WT · repères calculés, pas des signaux</text>`}
  const tf=ui.tf,fmt=x=>new Date(x).toLocaleString('fr-FR',tf==='1D'?{day:'numeric',month:'short'}:tf==='4h'?{day:'numeric',month:'short',hour:'2-digit'}:{weekday:'short',hour:'2-digit',minute:'2-digit'});
  g+=`<text x="${L}" y="${H-6}">${esc(fmt(d.t[0]))}</text><text x="${L+pw}" y="${H-6}" text-anchor="end">maintenant</text>`;
  s.innerHTML=g}
