@@ -14,15 +14,13 @@ jobs:
         run: |
           set -x
           mkdir -p _tm-transfer
-          cp reference/trading-monitor/index.html /tmp/
-          (cd /tmp && zip -q _tm_transfer.zip index.html)
-          cp /tmp/_tm_transfer.zip _tm-transfer/tm.zip
-          base64 -w 0 reference/trading-monitor/index.html > _tm-transfer/full.b64
-          printf 'bytes=%s zipbytes=%s\n' "$(wc -c < reference/trading-monitor/index.html)" "$(wc -c < _tm-transfer/tm.zip)" > _tm-transfer/MANIFEST.txt
+          gzip -9 -n -c reference/trading-monitor/index.html | base64 -w 0 > _tm-transfer/index.html.gz.b64
+          wc -c reference/trading-monitor/index.html _tm-transfer/index.html.gz.b64
+          md5sum reference/trading-monitor/index.html | tee _tm-transfer/SRC.md5
       - name: Commit result
         run: |
           git config user.name "vibe-export-bot"
           git config user.email "actions@users.noreply.github.com"
           git add _tm-transfer
-          git commit -m "tm: export zip (auto)" || true
+          git commit -m "tm: export gz b64 (auto)" || true
           git push
