@@ -281,7 +281,7 @@ const IC={
 const SUGTF=['15m','1h','4h'];
 const DEF={v:1,fee:0.06,sugTf:'1h',
  watch:['BTC','ETH','SOL','XRP','LINK','SUI','DOGE','PEPE'].map(s=>({sym:s,inst:s+'USD-PERP'})),
- positions:[{id:'ex1',ex:true,sym:'SOL',inst:'SOLUSD-PERP',side:'long',qty:10,entry:178.5,lev:10,sl:null,tp:null,liq:null,note:''}],
+ positions:[{id:'ex1',ex:true,sym:'SOL',inst:'SOLUSD-PERP',side:'long',qty:5,entry:58.5,lev:5,sl:null,tp:null,liq:null,note:'Exemple fictif, remplace-le par ta position'}],
  alerts:[{id:'a1',ex:true,sym:'BTC',inst:'BTCUSD-PERP',dir:'above',px:45000,on:true,firedAt:null},{id:'a2',ex:true,sym:'ETH',inst:'ETHUSD-PERP',dir:'below',px:1300,on:true,firedAt:null}],
  journal:[{id:'j1',ex:true,sym:'ETH',side:'short',qty:1.2,entry:3391,exit:3322.5,lev:20,net:79.34,r:2.62,closedAt:0,note:''},{id:'j2',ex:true,sym:'BTC',side:'long',qty:0.01,entry:68450,exit:67140,lev:10,net:-68.06,r:-1.28,closedAt:0,note:''}]};
 
@@ -403,7 +403,7 @@ function tickerFromKlines(ks){const last=ks[ks.length-1].c;const n24=ks.slice(-2
  const c0=(ks[ks.length-24]||ks[0]).c;
  return {last,chg:(last/c0-1)*100,high:hi,low:lo,vol,oi:null,bid:last,ask:last,at:Date.now()}}
 /* Mode démo : générateur déterministe, zéro donnée réelle, zéro appel réseau. */
-const DEMO={base:{BTC:43125,ETH:3320,SOL:181.2,XRP:2.312,LINK:21.45,SUI:3.87,DOGE:0.1581,PEPE:0.00001125,ADA:0.874,AVAX:36.4},cache:{},tick:{},seed:{}};
+const DEMO={base:{BTC:43125,ETH:3320,SOL:59.4,XRP:2.312,LINK:21.45,SUI:3.87,DOGE:0.1581,PEPE:0.00001125,ADA:0.874,AVAX:36.4},cache:{},tick:{},seed:{}};
 function hsh(k){let h=2166136261;for(let i=0;i<k.length;i++){h^=k.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
 function drnd(k){const key=k;let s=DEMO.seed[key]??hsh(key);s=(Math.imul(s,1103515245)+12345)>>>0;DEMO.seed[key]=s;return s/4294967296}
 function demoSeries(inst,res,count){const k=inst+'|'+res;if(DEMO.cache[k])return DEMO.cache[k];
