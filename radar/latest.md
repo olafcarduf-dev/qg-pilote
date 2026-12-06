@@ -1,9 +1,21 @@
 # 📡 Radar veille IA
 
-Dernier scan : 2026-12-06T13:47:30.013Z (toutes les 30 min, sources officielles).
+Dernier scan : 2026-12-06T21:33:35.231Z (toutes les 30 min, sources officielles).
 
 Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner contre le journal avant d'écrire.
 
+- **OpenAI** — [How AT&T is rethinking in-house legal work with OpenAI](https://openai.com/index/att-legal) (Wed, 21 Oct 2026 17:00:00 GMT) _détecté 2026-12-06 21:33 UTC_
+- **OpenAI** — [Broad access through consistent standards](https://openai.com/index/broad-access-through-consistent-standards) (Wed, 21 Oct 2026 21:00:00 GMT) _détecté 2026-12-06 21:33 UTC_
+- **OpenAI** — [OpenAI models are coming to Google Cloud](https://openai.com/index/openai-models-google-cloud) (Wed, 21 Oct 2026 12:00:00 GMT) _détecté 2026-12-06 21:33 UTC_
+- **OpenAI** — [Patch the Planet: global response coordination as agents uncover critical vulnerabilities](https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities) (Wed, 21 Oct 2026 07:00:00 GMT) _détecté 2026-12-06 21:33 UTC_
+- **OpenAI** — [ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform](https://openai.com/index/chatgpt-ads-expands-26-new-countries) (Wed, 21 Oct 2026 13:00:00 GMT) _détecté 2026-12-06 21:33 UTC_
+- **OpenAI** — [Using thousands of AI agents to uncover new leads in biological data](https://openai.com/index/scaling-ai-research-for-complex-biological-data) (Wed, 21 Oct 2026 04:50:00 GMT) _détecté 2026-12-06 21:33 UTC_
+- **OpenAI** — [Cloudflare links vulnerability discovery to defense with OpenAI](https://openai.com/index/cloudflare-cyber) (Wed, 21 Oct 2026 00:00:00 GMT) _détecté 2026-12-06 21:33 UTC_
+- **OpenAI** — [How we built ChatGPT’s novel ad stack for user trust and relevance](https://openai.com/index/building-chatgpt-ad-stack) (Wed, 21 Oct 2026 07:00:00 GMT) _détecté 2026-12-06 21:33 UTC_
+- **OpenAI** — [Democratic governance of frontier AI, part II: Empowering cyber defenders](https://openai.com/index/empowering-cyber-defenders) (Wed, 21 Oct 2026 00:00:00 GMT) _détecté 2026-12-06 21:33 UTC_
+- **OpenAI** — [Franchisee reconciles cash in 94% less time with ChatGPT Work](https://openai.com/index/ted-taylor-restaurant) (Tue, 20 Oct 2026 10:00:00 GMT) _détecté 2026-12-06 21:33 UTC_
+- **OpenAI** — [Terminal X matches senior investor judgment 88.6% with GPT-6.1](https://openai.com/index/terminal-x) (Tue, 20 Oct 2026 07:00:00 GMT) _détecté 2026-12-06 21:33 UTC_
+- **OpenAI** — [OpenAI acquires Orchestra Bio](https://openai.com/index/openai-to-acquire-orchestra-bio) (Tue, 20 Oct 2026 00:00:00 GMT) _détecté 2026-12-06 21:33 UTC_
 - **OpenAI** — [Working with academic communities to build scientific understanding](https://openai.com/index/building-scientific-understanding-with-academic-communities) (Mon, 26 Oct 2026 14:30:00 GMT) _détecté 2026-12-06 13:47 UTC_
 - **OpenAI** — [GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases](https://openai.com/index/gpt-6-1-sol-coderabbit-code-security) (Mon, 26 Oct 2026 13:45:00 GMT) _détecté 2026-12-06 13:47 UTC_
 - **OpenAI** — [ChatGPT’s expanding world of work](https://openai.com/index/chatgpt-expanding-world-of-work) (Mon, 26 Oct 2026 10:00:00 GMT) _détecté 2026-12-06 13:47 UTC_
@@ -12,15 +24,3 @@ Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner
 - **OpenAI** — [Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)](https://openai.com/index/scaling-storage-one-billion-users-part-two) (Fri, 23 Oct 2026 17:00:00 GMT) _détecté 2026-12-06 13:47 UTC_
 - **OpenAI** — [Securing our frontier model training environment](https://openai.com/index/securing-our-frontier-model-training-environment) (Fri, 23 Oct 2026 10:00:00 GMT) _détecté 2026-12-06 13:47 UTC_
 - **OpenAI** — [Anima helps clinics cut call waits by 75% with GPT-6 and GPT-Live](https://openai.com/index/anima) (Fri, 23 Oct 2026 00:00:00 GMT) _détecté 2026-12-06 13:47 UTC_
-- **OpenAI** — [OpenAI and Poland’s NASK partner to advance AI safety and security](https://openai.com/index/openai-nask-ai-safety-security-partnership) (Fri, 23 Oct 2026 00:00:00 GMT) _détecté 2026-12-06 13:47 UTC_
-- **OpenAI** — [Build more responsive apps with the Decisions API](https://openai.com/index/decisions-api) (Thu, 22 Oct 2026 19:00:00 GMT) _détecté 2026-12-06 13:47 UTC_
-- **OpenAI** — [What FDE means at OpenAI](https://openai.com/index/forward-deployed-engineering-means) (Thu, 22 Oct 2026 06:00:00 GMT) _détecté 2026-12-06 13:47 UTC_
-- **OpenAI** — [Uber brings ChatGPT Work to all employees with OpenAI](https://openai.com/index/uber-chatgpt-work-rollout) (Thu, 22 Oct 2026 00:00:00 GMT) _détecté 2026-12-06 13:47 UTC_
-- **OpenAI** — [How we detect frontier model misalignment](https://openai.com/index/how-we-detect-frontier-model-misalignment) (Thu, 29 Oct 2026 09:00:00 GMT) _détecté 2026-12-06 04:07 UTC_
-- **OpenAI** — [How Ropes & Gray is developing AI for transactional diligence](https://openai.com/index/ropes-gray-ai-diligence) (Thu, 29 Oct 2026 07:00:00 GMT) _détecté 2026-12-06 04:07 UTC_
-- **OpenAI** — [Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot](https://openai.com/index/credit-saison) (Thu, 29 Oct 2026 00:00:00 GMT) _détecté 2026-12-06 04:07 UTC_
-- **OpenAI** — [Evernote turns AI-driven discovery into paid subscriptions](https://openai.com/ads/customers/evernote) (Wed, 28 Oct 2026 19:40:49 GMT) _détecté 2026-12-06 04:07 UTC_
-- **OpenAI** — [OpenAI and ServiceNow expand partnership across enterprise workflows](https://openai.com/index/openai-servicenow-partnership-expansion) (Wed, 28 Oct 2026 13:15:00 GMT) _détecté 2026-12-06 04:07 UTC_
-- **OpenAI** — [The future of the firm](https://openai.com/index/the-future-of-the-firm) (Wed, 28 Oct 2026 10:00:00 GMT) _détecté 2026-12-06 04:07 UTC_
-- **OpenAI** — [Legora is building the agentic operating system for legal work](https://openai.com/index/legora) (Wed, 28 Oct 2026 09:30:00 GMT) _détecté 2026-12-06 04:07 UTC_
-- **OpenAI** — [Retell uses OpenAI models to help power 100M monthly calls](https://openai.com/index/retell-ai) (Tue, 27 Oct 2026 15:00:00 GMT) _détecté 2026-12-06 04:07 UTC_

@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-06T13:47:30.013Z",
+  "updatedAt": "2026-12-06T21:33:35.231Z",
   "count": 100,
   "items": [
+    {
+      "id": "4ab93569e260b2b0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How AT&T is rethinking in-house legal work with OpenAI",
+      "url": "https://openai.com/index/att-legal",
+      "published": "Wed, 21 Oct 2026 17:00:00 GMT",
+      "seenAt": "2026-12-06T21:33:35.231Z"
+    },
+    {
+      "id": "2ed22a61b2f19a0c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Broad access through consistent standards",
+      "url": "https://openai.com/index/broad-access-through-consistent-standards",
+      "published": "Wed, 21 Oct 2026 21:00:00 GMT",
+      "seenAt": "2026-12-06T21:33:35.231Z"
+    },
+    {
+      "id": "61f4d0141ff303c0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI models are coming to Google Cloud",
+      "url": "https://openai.com/index/openai-models-google-cloud",
+      "published": "Wed, 21 Oct 2026 12:00:00 GMT",
+      "seenAt": "2026-12-06T21:33:35.231Z"
+    },
+    {
+      "id": "d3f519557f32dd3d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
+      "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
+      "published": "Wed, 21 Oct 2026 07:00:00 GMT",
+      "seenAt": "2026-12-06T21:33:35.231Z"
+    },
+    {
+      "id": "74fcf21eca7add4a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform",
+      "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
+      "published": "Wed, 21 Oct 2026 13:00:00 GMT",
+      "seenAt": "2026-12-06T21:33:35.231Z"
+    },
+    {
+      "id": "1de8e62ff715d1f1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Using thousands of AI agents to uncover new leads in biological data",
+      "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
+      "published": "Wed, 21 Oct 2026 04:50:00 GMT",
+      "seenAt": "2026-12-06T21:33:35.231Z"
+    },
+    {
+      "id": "9201054eeb4c743a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Cloudflare links vulnerability discovery to defense with OpenAI",
+      "url": "https://openai.com/index/cloudflare-cyber",
+      "published": "Wed, 21 Oct 2026 00:00:00 GMT",
+      "seenAt": "2026-12-06T21:33:35.231Z"
+    },
+    {
+      "id": "edef63b51aedc012",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How we built ChatGPT’s novel ad stack for user trust and relevance",
+      "url": "https://openai.com/index/building-chatgpt-ad-stack",
+      "published": "Wed, 21 Oct 2026 07:00:00 GMT",
+      "seenAt": "2026-12-06T21:33:35.231Z"
+    },
+    {
+      "id": "b2deaf97c98cf0ff",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Democratic governance of frontier AI, part II: Empowering cyber defenders",
+      "url": "https://openai.com/index/empowering-cyber-defenders",
+      "published": "Wed, 21 Oct 2026 00:00:00 GMT",
+      "seenAt": "2026-12-06T21:33:35.231Z"
+    },
+    {
+      "id": "b3fcb2e42d321123",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Franchisee reconciles cash in 94% less time with ChatGPT Work",
+      "url": "https://openai.com/index/ted-taylor-restaurant",
+      "published": "Tue, 20 Oct 2026 10:00:00 GMT",
+      "seenAt": "2026-12-06T21:33:35.231Z"
+    },
+    {
+      "id": "a84b6a7bee5c68a6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Terminal X matches senior investor judgment 88.6% with GPT-6.1",
+      "url": "https://openai.com/index/terminal-x",
+      "published": "Tue, 20 Oct 2026 07:00:00 GMT",
+      "seenAt": "2026-12-06T21:33:35.231Z"
+    },
+    {
+      "id": "dbaa902542534b3a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI acquires Orchestra Bio",
+      "url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
+      "published": "Tue, 20 Oct 2026 00:00:00 GMT",
+      "seenAt": "2026-12-06T21:33:35.231Z"
+    },
     {
       "id": "f16aefe89a6e3f3b",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
       "published": "Tue, 17 Nov 2026 00:00:00 GMT",
       "seenAt": "2026-12-04T08:51:05.865Z"
-    },
-    {
-      "id": "c6c361c53bc4ce2d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing ChatGPT for Sales",
-      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "seenAt": "2026-12-04T08:51:05.865Z"
-    },
-    {
-      "id": "0604bc2b50fc0c3b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Astra for Law leads in legal intelligence",
-      "url": "https://openai.com/index/astra-law-6-2",
-      "published": "Tue, 17 Nov 2026 00:00:00 GMT",
-      "seenAt": "2026-12-04T08:51:05.865Z"
-    },
-    {
-      "id": "58da9c66b1456ac9",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing OpenAI for Chile",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "published": "Tue, 17 Nov 2026 00:00:00 GMT",
-      "seenAt": "2026-12-04T08:51:05.865Z"
-    },
-    {
-      "id": "f26f2a4dfd6b9b95",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Broadening access to AI for scientists",
-      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "published": "Mon, 16 Nov 2026 17:00:00 GMT",
-      "seenAt": "2026-12-04T08:51:05.865Z"
-    },
-    {
-      "id": "b1c71d07875ac772",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-      "url": "https://openai.com/index/strengthening-online-child-safety",
-      "published": "Mon, 16 Nov 2026 17:00:00 GMT",
-      "seenAt": "2026-12-04T08:51:05.865Z"
-    },
-    {
-      "id": "f891bd93f3d21469",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Science at the Frontier: How scientists use ChatGPT",
-      "url": "https://openai.com/index/science-at-the-frontier",
-      "published": "Mon, 16 Nov 2026 12:00:00 GMT",
-      "seenAt": "2026-12-04T08:51:05.865Z"
-    },
-    {
-      "id": "f054a54f8228cfac",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Revolut raises ambition without lowering the bar",
-      "url": "https://openai.com/business/customer-stories/revolut",
-      "published": "Mon, 16 Nov 2026 09:30:00 GMT",
-      "seenAt": "2026-12-04T08:51:05.865Z"
-    },
-    {
-      "id": "91e58e2ea930c2fa",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
-      "url": "https://openai.com/index/lvmh-media-division-partnership",
-      "published": "Mon, 16 Nov 2026 09:00:00 GMT",
-      "seenAt": "2026-12-04T08:51:05.865Z"
-    },
-    {
-      "id": "cf4c73d79350a6db",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "published": "Thu, 03 Dec 2026 14:00:00 GMT",
-      "seenAt": "2026-12-03T15:57:53.367Z"
-    },
-    {
-      "id": "f2921a4160401be4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "published": "Wed, 02 Dec 2026 20:00:00 GMT",
-      "seenAt": "2026-12-03T15:57:53.367Z"
-    },
-    {
-      "id": "94e1925493f4c6d4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "published": "Wed, 02 Dec 2026 20:00:00 GMT",
-      "seenAt": "2026-12-03T15:57:53.367Z"
-    },
-    {
-      "id": "a7ba952ed867e5a7",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "published": "Wed, 02 Dec 2026 01:05:00 GMT",
-      "seenAt": "2026-12-03T15:57:53.367Z"
     }
   ]
 }
