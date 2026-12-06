@@ -22,3 +22,15 @@ drwxr-xr-x 9 runner runner  4096 Dec  6 13:27 ..
 -rw-r--r-- 1 runner runner 24000 Dec  6 13:27 chunk-04.b64
 -rw-r--r-- 1 runner runner  5588 Dec  6 13:27 chunk-05.b64
 bytes=94190 chunks=6
+[vibe/tm-improve de57e12] tm: export chunks (auto)
+ 8 files changed, 31 insertions(+)
+ create mode 100644 _tm-transfer/LOG.txt
+ create mode 100644 _tm-transfer/MANIFEST.txt
+ create mode 100644 _tm-transfer/chunk-00.b64
+ create mode 100644 _tm-transfer/chunk-01.b64
+ create mode 100644 _tm-transfer/chunk-02.b64
+ create mode 100644 _tm-transfer/chunk-03.b64
+ create mode 100644 _tm-transfer/chunk-04.b64
+ create mode 100644 _tm-transfer/chunk-05.b64
+To https://github.com/olafcarduf-dev/qg-pilote
+   3bc47e4..de57e12  vibe/tm-improve -> vibe/tm-improve
