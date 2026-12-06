@@ -368,7 +368,11 @@ function vSug(p,m){const tfl=(TFS.find(t=>t[0]===S.sugTf)||[0,'1 h'])[1];const s
  if(s.lvl)h+=row(m.dir>0?'Résistance 20 bougies':'Support 20 bougies',s.lvl,'tp','');
  h+=s.notes.map(n=>`<p class="warn">${IC.warn}<span>${esc(n)}</span></p>`).join('');
  const why={structure:`sous le plus ${m.dir>0?'bas':'haut'} des 20 dernières bougies, moins 0,3 ATR`,atr1:'à 1 ATR de l’entrée (structure trop proche)',atr15:'à 1,5 ATR de l’entrée (structure trop loin)',liq:'limité par ta liquidation'}[s.basis].replace('sous le plus haut','au-dessus du plus haut').replace('haut des 20 dernières bougies, moins','haut des 20 dernières bougies, plus');
- h+=`<p class="cap">ATR 14 = ${fp(s.a)}. Stop ${why}. 1 R = ${fp(s.R)} (${s.useCur?'ton stop actuel':'stop suggéré'}). Repères calculés, pas un conseil : « Appliquer » change le suivi ici, pense à modifier l’ordre sur Phemex.</p></div>`;
+ h+=`<p class="cap">ATR 14 = ${fp(s.a)}. Stop ${why}. 1 R = ${fp(s.R)} (${s.useCur?'ton stop actuel':'stop suggéré'}). Repères calculés, pas un conseil : « Appliquer » change le suivi ici, pense à modifier l’ordre sur Phemex.</p>`;
+ const ad=ADRD[p.inst+'|adr'];
+ if(ad&&isFinite(ad.adr)&&isFinite(ad.hiA)&&isFinite(ad.loA)&&ad.hiA>ad.loA&&m.mark!=null){const pos=Math.max(0,Math.min(100,(m.mark-ad.loA)/(ad.hiA-ad.loA)*100));
+  h+=`<p class="cap">ADR 14 (style Traders Reality) = ${fp(ad.adr)} · fourchette du jour ${fp(ad.loA)} → ${fp(ad.hiA)} · prix à ${pos.toFixed(0)} % de la fourchette.</p>`}
+ h+=`</div>`;
  return h}
 
 /* ---------- sources de prix : connecteur Claude (Crypto.com), API publique Phemex, ou mode démo ---------- */
@@ -451,7 +455,7 @@ async function sugCandles(force){if(FEED==='claude'&&!mcp)return;const tf=S.sugT
 async function sparks(force){if(FEED==='claude'&&!mcp)return;const todo=S.watch.filter(w=>{const d=C[w.inst+'|1h'];return force||!d||Date.now()-d.at>600000});if(!todo.length)return;await Promise.allSettled(todo.map(w=>candles(w.inst,'1h')));renderBody()}
 let detT=null;
 async function loadDetail(){clearTimeout(detT);if(!ui.detail||(FEED==='claude'&&!mcp))return;const sym=ui.detail,tf=ui.tf;await candles(instOf(sym),tf);if(ui.detail===sym){drawChart();detT=setTimeout(loadDetail,60000)}adrFor(instOf(sym)).then(()=>{if(ui.detail===sym)drawChart()}).catch(()=>{})}
-function refresh(){poll();sparks(true);loadDetail()}
+function refresh(){poll();sparks(true);loadDetail();[...new Set(S.positions.map(p=>p.inst).filter(Boolean))].forEach(i=>adrFor(i).then(()=>{if(S.positions.some(p=>p.inst===i))renderBody()}).catch(()=>{}))}
 
 /* ---------- alerts ---------- */
 function checkAlerts(){let ch=false;for(const a of S.alerts){if(!a.on||a.firedAt)continue;const t=T[a.inst];if(!t||t.err||t.stale||!isFinite(t.at)||Date.now()-t.at>90000||!isFinite(t.last))continue;const hit=a.dir==='above'?t.last>=a.px:t.last<=a.px;if(hit){a.firedAt=Date.now();a.firedPx=t.last;ch=true;const m=`${a.sym} ${a.dir==='above'?'≥':'≤'} ${fp(a.px)} · prix ${fp(t.last)}`;toast('Alerte : '+m);notify('Alerte '+m+(a.note?' · '+a.note:''))}}if(ch)save();badge()}
