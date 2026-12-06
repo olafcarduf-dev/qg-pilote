@@ -772,9 +772,10 @@ async function pxSync(manual){clearTimeout(pxT);if(!canPx()||(px.busy&&!manual))
   else{px.hasKey=true;const nl=out.lastIndexOf('\n'),code=+out.slice(nl+1),body=nl<0?'':out.slice(0,nl);let j=null;try{j=JSON.parse(body)}catch(e){}
    if(!j)throw new Error(!code?'Phemex injoignable (réseau)':`réponse HTTP ${code}`);
    if(j.code!==0)throw new Error(`${j.msg||'refus'} (code ${j.code})${code===401||/sign|key|auth/i.test(j.msg||'')?' : vérifie la clé et le secret':''}${/ip/i.test(j.msg||'')?' : vérifie la restriction IP de la clé':''}`);
-   const d=j.data||{};mergePx((Array.isArray(d.positions)?d.positions:[]).map(fromPx).filter(Boolean),+(d.account||{}).accountBalanceRv);px.err=null}}
+   const d=j.data||{};const hadPx=!!(S.px&&S.px.at);mergePx((Array.isArray(d.positions)?d.positions:[]).map(fromPx).filter(Boolean),+(d.account||{}).accountBalanceRv);px.err=null;
+   if(!ui.detail&&(manual||!hadPx)){const p=S.positions.find(x=>x.src==='phemex'&&x.sym==='SOL')||S.positions.find(x=>x.src==='phemex');if(p)ui.detail=p.sym}}}
  catch(e){px.err=String((e&&e.message)||e).replace(/^E[A-Z]+: /,'').slice(0,160)}
- px.busy=false;renderLive();if(px.hasKey)pxT=setTimeout(()=>pxSync(false),30000)}
+ px.busy=false;renderLive();if(ui.detail)loadDetail();if(px.hasKey)pxT=setTimeout(()=>pxSync(false),30000)}
 async function pxInit(){if(!canPx())return;try{const r=await desk.childProcess.exec(CMD_HAS,{timeout:10000});px.hasKey=/YES/.test(r.stdout||'')}catch(e){px.err=String((e&&e.message)||e).slice(0,160)}renderStatus();if(px.hasKey)pxSync(false)}
 async function pxPerm(){if(!desk||!desk.permissions)return;try{const st=await desk.permissions.request(['full-access']);perms={...perms,...(st||{})}}catch(e){toast('La fenêtre doit être visible pour demander l’autorisation')}renderCtl();await pxInit();if(ui.sheet&&ui.sheet.kind==='px')openSheet('px')}
 async function pxSave(){const fe=m=>{const el=$('#ferr');if(el)el.textContent=m};const ki=$('#px-key'),si=$('#px-sec');if(!ki||!si)return;const k=ki.value.trim(),s=si.value.trim();
