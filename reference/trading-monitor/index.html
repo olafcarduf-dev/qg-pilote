@@ -340,6 +340,9 @@ function totals(){let net=0,gross=0,margin=0,n=0,live=0;for(const p of S.positio
 function atr(d,n){if(!d||!d.h||d.c.length<n+1)return null;let s=0;for(let i=d.c.length-n;i<d.c.length;i++){const pc=d.c[i-1];s+=Math.max(d.h[i]-d.l[i],Math.abs(d.h[i]-pc),Math.abs(d.l[i]-pc))}return s/n}
 function emaS(v,n){if(!v||v.length<n||n<1)return null;const o=new Array(v.length).fill(null);let s=0;for(let i=0;i<n;i++)s+=v[i];let p=s/n;o[n-1]=p;const k=2/(n+1);for(let i=n;i<v.length;i++){p=v[i]*k+p*(1-k);o[i]=p}return o}
 function rsiW(c,n){if(!c||c.length<n+1||n<1)return null;let g=0,l=0;for(let i=1;i<=n;i++){const d=c[i]-c[i-1];if(d>0)g+=d;else l-=d}let ag=g/n,al=l/n;for(let i=n+1;i<c.length;i++){const d=c[i]-c[i-1];ag=(ag*(n-1)+Math.max(0,d))/n;al=(al*(n-1)+Math.max(0,-d))/n}if(al===0)return ag===0?50:100;return 100-100/(1+ag/al)}
+function adxW(h,l,c,n){if(!h||!l||!c||c.length<n+1||n<1)return null;const tr=[],pD=[],mD=[];for(let i=1;i<c.length;i++){tr.push(Math.max(h[i]-l[i],Math.abs(h[i]-c[i-1]),Math.abs(l[i]-c[i-1])));pD.push(Math.max(0,h[i]-h[i-1]));mD.push(Math.max(0,l[i-1]-l[i]))}let aT=0,pP=0,mM=0;for(let i=0;i<n;i++){aT+=tr[i];pP+=pD[i];mM+=mD[i]}let atr=aT/n,sp=pP/n,sm=mM/n;const dx=(a,s,m)=>{const dp=a?100*s/a:0,dm=a?100*m/a:0;const t=dp+dm;return t?100*Math.abs(dp-dm)/t:null};const dxs=[dx(atr,sp,sm)];for(let i=n;i<tr.length;i++){atr=(atr*(n-1)+tr[i])/n;sp=(sp*(n-1)+pD[i])/n;sm=(sm*(n-1)+mD[i])/n;dxs.push(dx(atr,sp,sm))}if(dxs.length<n)return null;let adx=dxs.slice(0,n).reduce((s,v)=>s+(v||0),0)/n;for(let i=n;i<dxs.length;i++)adx=(adx*(n-1)+(dxs[i]||0))/n;return adx}
+function adrW(d,now){if(!d||!d.h||!d.t||!d.c)return null;const DAY=86400000,cl=[];for(let i=0;i<d.t.length;i++)if(d.t[i]+DAY<=now)cl.push({h:d.h[i],l:d.l[i]});const c=cl.slice(-14);if(c.length<2)return null;const adr=c.reduce((s,b)=>s+b.h-b.l,0)/c.length;if(!(adr>0))return null;const prev=c[c.length-1],high=prev.l+adr,low=prev.h-adr,span=high-low,last=d.c[d.c.length-1];const stretch=(span>0&&last>0)?Math.max(0,Math.min(100,(last-low)/span*100)):null;return {adr,high,low,stretch,last}}
+function volPct(h,l,c,n){if(!h||!l||!c||c.length<n+50||n<1)return null;const tr=[];for(let i=1;i<c.length;i++)tr.push(Math.max(h[i]-l[i],Math.abs(h[i]-c[i-1]),Math.abs(l[i]-c[i-1])));let s=0;for(let i=0;i<n;i++)s+=tr[i];let a=s/n;const atrs=[a];for(let i=n;i<tr.length;i++){a=(a*(n-1)+tr[i])/n;atrs.push(a)}const w=atrs.slice(-50),cur=w[w.length-1];return w.filter(v=>v<=cur).length/w.length*100}
 function sugg(p,m){const d=C[p.inst+'|'+S.sugTf];const a=atr(d,14);if(!a||m.mark==null)return null;
  const dir=m.dir,e=p.entry,mk=m.mark,N=20,hs=d.h.slice(-N),ls=d.l.slice(-N);
  const lo=Math.min(...ls,mk),hi=Math.max(...hs,mk);const notes=[];
@@ -452,7 +455,7 @@ async function candles(inst,tf){const k=inst+'|'+tf;try{const rows=await feedCan
 async function sugCandles(force){if(FEED==='claude'&&!mcp)return;const tf=S.sugTf;const todo=[...new Set(S.positions.map(p=>p.inst))].filter(i=>{const d=C[i+'|'+tf];return force||!d||Date.now()-d.at>300000});if(!todo.length)return;await Promise.allSettled(todo.map(i=>candles(i,tf)));renderBody()}
 async function sparks(force){if(FEED==='claude'&&!mcp)return;const todo=S.watch.filter(w=>{const d=C[w.inst+'|1h'];return force||!d||Date.now()-d.at>600000});if(!todo.length)return;await Promise.allSettled(todo.map(w=>candles(w.inst,'1h')));renderBody()}
 let detT=null;
-async function loadDetail(){clearTimeout(detT);if(!ui.detail||(FEED==='claude'&&!mcp))return;const sym=ui.detail,tf=ui.tf;await candles(instOf(sym),tf);if(ui.detail===sym){drawChart();detT=setTimeout(loadDetail,60000)}}
+async function loadDetail(){clearTimeout(detT);if(!ui.detail||(FEED==='claude'&&!mcp))return;const sym=ui.detail,tf=ui.tf;await candles(instOf(sym),tf);const d1=C[instOf(sym)+'|1D'];if(!d1||Date.now()-(d1.at||0)>300000)await candles(instOf(sym),'1D');if(ui.detail===sym){drawChart();detT=setTimeout(loadDetail,60000)}}
 function refresh(){poll();sparks(true);loadDetail()}
 
 /* ---------- alerts ---------- */
@@ -566,14 +569,14 @@ const ro=new ResizeObserver(()=>drawChart());
 function renderDetail(){const el=$('#detail');const app=$('#app');
  if(!ui.detail){el.hidden=true;app.classList.remove('has-detail');ro.disconnect();return}
  const sym=ui.detail,inst=instOf(sym),t=T[inst],ok=t&&!t.err&&isFinite(t.last);const inW=S.watch.some(w=>w.sym===sym);
- const dc=C[inst+'|'+ui.tf],r14=dc&&dc.c?rsiW(dc.c,14):null;
+ const dc=C[inst+'|'+ui.tf],tfl2=(TFS.find(x=>x[0]===ui.tf)||[0,ui.tf])[1],r14=dc&&dc.c?rsiW(dc.c,14):null,adx=dc&&dc.h?adxW(dc.h,dc.l,dc.c,14):null,vol=dc&&dc.h?volPct(dc.h,dc.l,dc.c,14):null,adr=adrW(C[inst+'|1D'],Date.now());
  const f=document.activeElement&&el.contains(document.activeElement)?document.activeElement.dataset.act:null;
  const ps=S.positions.filter(p=>p.sym===sym),als=S.alerts.filter(a=>a.sym===sym);
  el.innerHTML=`<div class="dh"><div><b>${esc(sym)}</b><small>${esc(NAMES[sym]||'')} ${esc(inst)}</small></div><button class="btn icon ghost" data-act="close-detail" aria-label="Fermer le détail">${IC.close}</button></div>
  <div class="db"><div class="dpx">${ok?fp(t.last):'—'}</div><div class="dch ${ok&&t.chg<0?'dn':'up'}">${ok?pct(t.chg)+' sur 24 h':'En attente du prix'}</div>
  <div class="fig"><svg id="chart" role="img" aria-label="Graphique ${esc(sym)} ${esc(ui.tf)}"></svg></div>
  <div class="tfs" role="group" aria-label="Unité de temps">${TFS.map(([k,l])=>`<button data-act="tf:${k}" aria-pressed="${ui.tf===k}">${l}</button>`).join('')}</div>
- <div class="stats"><div><span>Haut 24 h</span><b>${ok?fp(t.high):'—'}</b></div><div><span>Bas 24 h</span><b>${ok?fp(t.low):'—'}</b></div><div><span>Volume 24 h</span><b>${ok?big(t.vol):'—'}</b></div><div><span>Open interest</span><b>${ok&&isFinite(t.oi)?big(t.oi*t.last):'—'}</b></div><div><span>Achat / vente</span><b>${ok?fp(t.bid)+' / '+fp(t.ask):'—'}</b></div><div><span>Écart</span><b>${ok&&t.ask>0?pct((t.ask-t.bid)/t.ask*100).slice(1):'—'}</b></div><div><span>RSI 14 · ${esc((TFS.find(x=>x[0]===ui.tf)||[0,ui.tf])[1])}</span><b>${r14==null?'—':r14.toFixed(1)}</b></div></div>
+ <div class="stats"><div><span>Haut 24 h</span><b>${ok?fp(t.high):'—'}</b></div><div><span>Bas 24 h</span><b>${ok?fp(t.low):'—'}</b></div><div><span>Volume 24 h</span><b>${ok?big(t.vol):'—'}</b></div><div><span>Open interest</span><b>${ok&&isFinite(t.oi)?big(t.oi*t.last):'—'}</b></div><div><span>Achat / vente</span><b>${ok?fp(t.bid)+' / '+fp(t.ask):'—'}</b></div><div><span>Écart</span><b>${ok&&t.ask>0?pct((t.ask-t.bid)/t.ask*100).slice(1):'—'}</b></div><div><span>RSI 14 · ${esc(tfl2)}</span><b>${r14==null?'—':r14.toFixed(1)}</b></div><div><span>ADX 14 · ${esc(tfl2)}</span><b>${adx==null?'—':adx.toFixed(1)}</b></div><div><span>Volatilité ATR 14 · rang % (inspiré VuManChu)</span><b>${vol==null?'—':vol.toFixed(0)+' %'}</b></div><div><span>ADR 14 · stretch du jour</span><b>${adr&&adr.stretch!=null?adr.stretch.toFixed(0)+' %':'—'}</b></div></div>
  ${ps.length||als.length?`<div class="mine"><h3>Sur ce symbole</h3>${ps.map(p=>{const m=pm(p);return `<button data-act="view:pos"><span>${p.side==='short'?'Short':'Long'} ${esc(levL(p))} · ${esc(qf(p.qty))} @ ${fp(p.entry)}</span><b class="${(m.net??0)>=0?'up':'dn'}">${m.net==null?'—':usd(m.net,1)}</b></button>`}).join('')}${als.map(a=>`<button data-act="view:alerts"><span>Alerte ${a.dir==='above'?'≥':'≤'} ${fp(a.px)}</span><b class="mute">${!a.on?'en pause':a.firedAt?'déclenchée':'active'}</b></button>`).join('')}</div>`:''}
  <div class="dact"><button class="btn" data-act="add-alert:${esc(sym)}">Nouvelle alerte</button><button class="btn pri" data-act="add-pos:${esc(sym)}">Nouvelle position</button><button class="btn ghost full" data-act="${inW?'unwatch':'watch-add'}:${esc(sym)}">${inW?'Retirer de la watchlist':'Ajouter à la watchlist'}</button></div></div>`;
  el.hidden=false;app.classList.add('has-detail');
@@ -589,8 +592,11 @@ function drawChart(){const s=$('#chart');if(!s||!ui.detail)return;const W=s.clie
  const hiV=Math.max(...h),loV=Math.min(...l);let mn=loV,mx=hiV;
  const e20=emaS(c,20),e50=emaS(c,50);
  for(const e of [e20,e50])if(e)for(const v of e)if(v!=null){if(v<mn)mn=v;if(v>mx)mx=v}
+ const adr=adrW(C[inst+'|1D'],Date.now());
+ if(adr){mn=Math.min(mn,adr.low);mx=Math.max(mx,adr.high)}
  const span=mx-mn||mx*0.01;
  const lv=levels(sym).filter(x=>x.v>=mn-span*0.6&&x.v<=mx+span*0.6);for(const x of lv){mn=Math.min(mn,x.v);mx=Math.max(mx,x.v)}
+ if(adr)lv.push({v:adr.high,l:'ADR+',c:'al'},{v:adr.low,l:'ADR−',c:'al'});
  const pad=(mx-mn)*0.08||mx*0.005;mn-=pad;mx+=pad;
  const R=W<360?84:100,L=4,T0=10,B=24,pw=W-L-R,ph=H-T0-B,step=pw/n,bw=Math.max(1.5,Math.min(13,step*0.64));
  const X=i=>L+step*(i+0.5),Y=v=>T0+(1-(v-mn)/(mx-mn))*ph;
