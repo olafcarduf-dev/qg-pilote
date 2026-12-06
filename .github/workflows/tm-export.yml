@@ -10,18 +10,32 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: |
+      - name: Export chunks
+        run: |
+          set -x
+          LOG=_tm-transfer/LOG.txt
           mkdir -p _tm-transfer
+          {
+            echo "run at $(date -u +%FT%TZ)"
+            echo "ref: $GITHUB_SHA"
+          } > "$LOG"
+          base64 -w 0 reference/trading-monitor/index.html > /tmp/full.b64 2>>"$LOG" || echo "base64 FAILED" >> "$LOG"
+          wc -c /tmp/full.b64 >> "$LOG" 2>&1
           rm -f _tm-transfer/chunk-*.b64
-          base64 -w 0 reference/trading-monitor/index.html > /tmp/full.b64
-          split -b 24000 -d -a 2 /tmp/full.b64 _tm-transfer/chunk-
-          for f in _tm-transfer/chunk-*; do mv "$f" "$f.b64"; done
-          printf 'bytes=%s chunks=%s
-' "$(wc -c < reference/trading-monitor/index.html)" "$(ls _tm-transfer/chunk-*.b64 | wc -l)" > _tm-transfer/MANIFEST.txt
-          cat _tm-transfer/MANIFEST.txt
-      - run: |
+          split -b 24000 -d -a 2 /tmp/full.b64 _tm-transfer/chunk- 2>>"$LOG" || echo "split FAILED rc=$?" >> "$LOG"
+          ls -la _tm-transfer >> "$LOG" 2>&1
+          for f in _tm-transfer/chunk-*; do case "$f" in *.b64) ;; *) mv "$f" "$f.b64" 2>>"$LOG" || echo "mv FAILED $f" >> "$LOG";; esac; done
+          ls -la _tm-transfer >> "$LOG" 2>&1
+          printf 'bytes=%s chunks=%s\n' "$(wc -c < reference/trading-monitor/index.html)" "$(ls _tm-transfer/chunk-*.b64 2>/dev/null | wc -l)" > _tm-transfer/MANIFEST.txt
+          cat _tm-transfer/MANIFEST.txt >> "$LOG"
+      - name: Commit result
+        run: |
+          set -x
           git config user.name "vibe-export-bot"
           git config user.email "actions@users.noreply.github.com"
           git add _tm-transfer
-          git commit -m "tm: export chunks (auto)" || echo "nothing to commit"
-          git push
+          git commit -m "tm: export chunks (auto)" >> _tm-transfer/LOG.txt 2>&1 || echo "commit rc=$?" >> _tm-transfer/LOG.txt
+          git push >> _tm-transfer/LOG.txt 2>&1 || echo "push rc=$?" >> _tm-transfer/LOG.txt
+          git add _tm-transfer
+          git commit -m "tm: export log (auto)" || true
+          git push || echo "final push failed"
