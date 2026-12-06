@@ -323,7 +323,8 @@ async function flush(){if(!dbRef)return;if(saving){saveT=setTimeout(flush,700);r
 
 /* ---------- maths ---------- */
 /* Cotation fraîche = reçue il y a moins de 90 s. Une clôture ancienne reste un repère daté, jamais un prix actuel. */
-const freshQ=t=>!!(t&&!t.err&&isFinite(t.last)&&isFinite(t.at)&&Date.now()-t.at<=90000);
+/* Cotation fraîche = reçue il y a moins de 90 s, positive, pas marquée périmée, pas dans le futur. (Durcissement repris du port ChatGPT, PR #49.) */
+const freshQ=t=>!!(t&&!t.err&&!t.stale&&Number.isFinite(t.last)&&t.last>0&&Number.isFinite(t.at)&&t.at<=Date.now()+5000&&Date.now()-t.at<=90000);
 function pm(p){const t=T[p.inst];const mk=freshQ(t)?t.last:null;const dir=p.side==='short'?-1:1;const f=(S.fee||0)/100;
  const notional=p.qty*p.entry,margin=p.margin>0?p.margin:notional/(p.lev||1);
  const liqEst=!p.liq&&p.lev>1&&!p.cross;const liq=p.liq||(liqEst?p.entry*(1-dir*(1/p.lev-0.005)):null);
@@ -339,7 +340,10 @@ function pm(p){const t=T[p.inst];const mk=freshQ(t)?t.last:null;const dir=p.side
 function totals(){let net=0,gross=0,margin=0,n=0,live=0;for(const p of S.positions){const m=pm(p);margin+=m.margin;n++;if(m.net!=null){net+=m.net;gross+=m.gross;live++}}return {net,gross,margin,n,live}}
 /* TP / SL suggestions: ATR 14 + plus haut / plus bas des 20 dernières bougies */
 function atr(d,n){if(!d||!d.h||d.c.length<n+1)return null;let s=0;for(let i=d.c.length-n;i<d.c.length;i++){const pc=d.c[i-1];s+=Math.max(d.h[i]-d.l[i],Math.abs(d.h[i]-pc),Math.abs(d.l[i]-pc))}return s/n}
-function sugg(p,m){const d=C[p.inst+'|'+S.sugTf];const a=atr(d,14);if(!a||m.mark==null)return null;
+function sugg(p,m){const d=C[p.inst+'|'+S.sugTf];const a=atr(d,14);
+ /* Gardes durcies (esprit scenarioSafe, PR #50 du port ChatGPT) : mark et ATR valides, liquidation non déjà franchie. */
+ if(!a||!(a>0)||m.mark==null||!(m.mark>0))return null;
+ if(m.liq&&m.dir*(m.mark-m.liq)<=0)return null;
  const dir=m.dir,e=p.entry,mk=m.mark,N=20,hs=d.h.slice(-N),ls=d.l.slice(-N);
  const lo=Math.min(...ls,mk),hi=Math.max(...hs,mk);const notes=[];
  let sl=dir>0?lo-0.3*a:hi+0.3*a,basis='structure';const dist=dir*(e-sl);
@@ -347,6 +351,7 @@ function sugg(p,m){const d=C[p.inst+'|'+S.sugTf];const a=atr(d,14);if(!a||m.mark
  if(m.liq){const guard=m.liq+dir*0.5*a;
   if(dir*(sl-guard)<0){notes.push(`Le stop logique (${fp(sl)}) tombe au-delà de ta liquidation : ramené à ${fp(guard)}. Moins de levier ou de taille te donnerait de la marge.`);sl=guard;basis='liq'}
   if(dir*(e-sl)<=0){notes.push('La liquidation est trop proche de l’entrée pour placer un stop utile : réduis le levier ou la taille.');sl=null}}
+ if(sl!=null&&!(sl>0)){notes.push('Le stop calculé tombe à un niveau non positif : scénario indisponible.');sl=null}
  const useCur=!!(p.sl&&dir*(e-p.sl)>0);const R=useCur?Math.abs(e-p.sl):sl!=null?Math.abs(e-sl):a;
  const lvl=dir>0?Math.max(...hs):Math.min(...ls);
  const moves=[];const prog=dir*(mk-e);
@@ -387,7 +392,7 @@ function vSug(p,m){const tfl=(TFS.find(t=>t[0]===S.sugTf)||[0,'1 h'])[1];const s
    h+=`<p class="cap">${rl}</p>`}}
  const ad=ADRD[p.inst+'|adr'];
  if(ad&&isFinite(ad.adr)&&isFinite(ad.hiA)&&isFinite(ad.loA)&&ad.hiA>ad.loA&&m.mark!=null){const pos=Math.max(0,Math.min(100,(m.mark-ad.loA)/(ad.hiA-ad.loA)*100));
-  h+=`<p class="cap">ADR 14 (style Traders Reality) = ${fp(ad.adr)} · fourchette du jour ${fp(ad.loA)} → ${fp(ad.hiA)} · prix à ${pos.toFixed(0)} % de la fourchette.</p>`}
+  h+=`<p class="cap">ADR 14${ad.days&&ad.days<14?` partiel (${ad.days} j)`:''} (style Traders Reality) = ${fp(ad.adr)} · fourchette du jour ${fp(ad.loA)} → ${fp(ad.hiA)} · prix à ${pos.toFixed(0)} % de la fourchette.</p>`}
  h+=`</div>`;
  return h}
 
@@ -549,6 +554,7 @@ const posArt=p=>{const m=pm(p);const d=x=>m.mark!=null&&x?`à ${pct((x/m.mark-1)
   return `<article class="pos"><div class="ph"><div><b>${esc(p.sym)}</b><span class="${p.side==='short'?'side-s':'side-l'}">${p.side==='short'?'Short':'Long'} ${esc(levL(p))}</span>${p.ex?'<span class="ex">Exemple</span>':''}${p.src==='phemex'?'<span class="pxb">Phemex</span>':''}<div class="pm">${esc(qf(p.qty))} ${esc(p.sym)} @ ${fp(p.entry)} · marge ${usd(m.margin)}</div></div><div class="pnl ${m.net==null?'':up?'up':'dn'}">${m.net==null?'—':usd(m.net,1)}<small>${m.roe==null?'en attente du prix':'ROE '+pct(m.roe)}</small></div></div>
   ${ruler(p,m)}<div class="leg">${leg}</div>
   <div class="facts"><span>Si stop touché <b class="${(m.atSL??0)>=0?'up':'dn'}">${m.atSL==null?'—':usd(m.atSL,1)}</b></span><span>Si TP touché <b class="up">${m.atTP==null?'—':usd(m.atTP,1)}</b></span><span>Point mort frais inclus <b>${fp(m.be)}</b></span></div>
+  <div class="facts"><label class="fee" for="exit-${esc(p.id)}">Comparer une sortie <input id="exit-${esc(p.id)}" data-exit="${esc(p.id)}" inputmode="decimal" placeholder="prix"></label></div><p class="cap" id="exitr-${esc(p.id)}"></p>
   ${m.warns.map(w=>`<p class="warn">${IC.warn}<span>${esc(w)}</span></p>`).join('')}${p.note?`<p class="pm">${esc(p.note)}</p>`:''}
   ${vSug(p,m)}
   <div class="pact"><button class="btn sm" data-act="open:${esc(p.sym)}">Graphique</button><button class="btn sm" data-act="edit-pos:${esc(p.id)}">${p.src==='phemex'?'Stop, TP, note':'Modifier'}</button>${p.src==='phemex'?'':`<button class="btn sm ${ui.confirm==='close'+p.id?'danger':'ghost'}" data-act="close-pos:${esc(p.id)}">${ui.confirm==='close'+p.id?'Confirmer la clôture':'Clôturer'}</button><button class="btn sm ${ui.confirm===ck?'danger':'ghost'}" data-act="del-pos:${esc(p.id)}">${ui.confirm===ck?'Confirmer la suppression':'Supprimer'}</button>`}</div></article>`};
@@ -678,11 +684,15 @@ async function adrFor(inst){
   if(FEED==='claude'){const p=await call('get_candlestick',{instrument_name:inst,timeframe:'1D'});bars=(Array.isArray(p&&p.data)?p.data:[]).map(r=>({t:Date.parse(r.timestamp),h:+r.high,l:+r.low,c:+r.close})).filter(r=>isFinite(r.t)&&isFinite(r.h)&&isFinite(r.l)).sort((a,b)=>a.t-b.t)}
   else if(FEED==='phemex'){bars=(await phKlines(inst,86400,15)).map(x=>({t:x.t,h:x.h,l:x.l,c:x.c}))}
   else{const s=demoSeries(inst,86400,15);bars=s.t.map((tt,i)=>({t:tt,h:s.h[i],l:s.l[i],c:s.c[i]}))}
-  const closed=bars.filter(b=>b.t+86400000<=Date.now());if(closed.length<2)return cur||null;
+  /* Intégrité des bougies journalières (port de la PR #51) : alignement UTC, doublons et jours futurs exclus.
+     Défensif : si le filtrage strict laisse moins de 2 jours, on retente sans le contrôle d'alignement. */
+  const cleanSrc=(src,strict)=>{const seen=new Set();return src.filter(b=>(!strict||b.t%86400000===0)&&b.t<=Date.now()&&!seen.has(b.t)&&(seen.add(b.t),true))};
+  let clean=cleanSrc(bars,true);if(clean.length<2)clean=cleanSrc(bars,false);
+  const closed=clean.filter(b=>b.t+86400000<=Date.now());if(closed.length<2)return cur||null;
   const nn=Math.min(14,closed.length);const last=closed.slice(-nn);
   const adr=last.reduce((ss,b)=>ss+(b.h-b.l),0)/nn;const prev=closed[closed.length-1];
   const piv=pivF(prev.h,prev.l,prev.c);
-  return ADRD[k]={at:Date.now(),adr,hiA:prev.l+adr,loA:prev.h-adr,prevH:prev.h,prevL:prev.l,piv}}catch(e){return cur||null}}
+  return ADRD[k]={at:Date.now(),adr,hiA:prev.l+adr,loA:prev.h-adr,prevH:prev.h,prevL:prev.l,piv,days:nn}}catch(e){return cur||null}}
 function drawChart(){const s=$('#chart');if(!s||!ui.detail)return;const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
  const sym=ui.detail,inst=instOf(sym),d=C[inst+'|'+ui.tf];
  if(!d||!d.c||d.c.length<2||!d.h){s.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle">${d&&d.err?'Graphique indisponible':'Chargement…'}</text>`;return}
@@ -869,6 +879,15 @@ document.addEventListener('click',e=>{const el=e.target.closest('[data-act]');if
 $('#scrim').addEventListener('click',e=>{if(e.target.id==='scrim')closeSheet()});
 document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='sheet')saveSheet();else if(e.target.id==='addsym')addSym()});
 document.addEventListener('change',e=>{if(e.target.id==='sugtf'&&SUGTF.includes(e.target.value)){S.sugTf=e.target.value;save();renderBody();sugCandles(true);return}if(e.target.id==='fee'){const v=num(e.target.value);if(v!=null&&v>=0&&v<=1){S.fee=v;save();renderBody()}else e.target.value=String(S.fee).replace('.',',')}});
+/* Simulateur de sorties : prix saisi par l'utilisateur, PnL net frais inclus, côté favorable/défavorable, position par rapport à la liquidation. Repère calculé, pas un conseil. */
+document.addEventListener('input',e=>{const el=e.target;if(!el.dataset||!el.dataset.exit)return;
+ const p=S.positions.find(x=>x.id===el.dataset.exit);const out=document.getElementById('exitr-'+el.dataset.exit);if(!p||!out){return}
+ const v=num(el.value);if(v==null||!(v>0)){out.textContent='';return}
+ const m=pm(p);const net=m.pnlAt(v);const dir=m.dir;
+ let t=`Sortie à ${fp(v)} : net ${usd(net,1)}`+(m.margin>0?` (${pct(net/m.margin*100)} de la marge engagée)`:'');
+ t+=` · ${dir*(v-m.mark)>0?'côté favorable':'côté défavorable'}`;
+ if(m.liq)t+=` · ${dir*(v-m.liq)>0?'avant la liquidation':'au-delà de la liquidation (niveau indicatif)'}`;
+ out.textContent=t+'. Repère calculé, pas un conseil.'});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(ui.sheet)closeSheet();else if(ui.detail){ui.detail=null;renderDetail();renderBody()}}});
 setInterval(renderStatus,5000);
 setInterval(()=>sparks(false),120000);
