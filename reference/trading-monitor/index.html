@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trading Monitor · QG</title>
 <!-- Trading Monitor : appli d'origine créée par Claude (claude.ai). Version standalone adaptée par Vibe (QG) :
-     source de prix auto-détectée (connecteur Crypto.com de Claude, ou API publique Phemex, ou mode démo),
-     journal des trades avec clôture manuelle et auto-journal des positions Phemex fermées, export CSV.
+     source de prix auto-détectée (connecteur Crypto.com de Claude, ou API publique Phemex incluant ticker v3, ou mode démo),
+     journal des trades avec clôture manuelle et auto-journal des positions Phemex fermées, export CSV,
+     vue Accueil par défaut : ta position, son graphique et les suggestions SL/TP.
      Lecture seule : aucun ordre n'est jamais passé. -->
 <script type="application/json" id="claude-artifacts-manifest">{"permissions":["notifications","menu-bar","shortcuts","full-access"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -265,10 +266,11 @@ const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const NAMES={BTC:'Bitcoin',ETH:'Ethereum',SOL:'Solana',XRP:'XRP',LINK:'Chainlink',SUI:'Sui',DOGE:'Dogecoin',PEPE:'Pepe',NEAR:'Near',AVAX:'Avalanche',ADA:'Cardano',BNB:'BNB',LTC:'Litecoin',DOT:'Polkadot',TON:'Toncoin',TRX:'Tron',ARB:'Arbitrum',OP:'Optimism',APT:'Aptos',ENA:'Ethena',HYPE:'Hyperliquid',SAND:'The Sandbox',ALGO:'Algorand',STRK:'Starknet',WIF:'dogwifhat',INJ:'Injective',TIA:'Celestia',SEI:'Sei',UNI:'Uniswap',AAVE:'Aave',ZEC:'Zcash'};
 const TFS=[['5m','5 min'],['15m','15 min'],['1h','1 h'],['4h','4 h'],['1D','1 j']];
-const VIEWS={watch:'Watchlist',pos:'Positions',alerts:'Alertes'};
+const VIEWS={home:'Accueil',watch:'Watchlist',pos:'Positions',alerts:'Alertes'};
 const DENY=new Set(['needs_reauth','server_not_connected','not_in_manifest','blocked_by_policy','approval_required','selection_required','not_granted','capability_disabled']);
 const MSG={approval_required:'Crypto.com attend ton accord pour cette appli.',server_not_connected:'Ajoute le connecteur Crypto.com dans claude.ai › Réglages › Connecteurs.',needs_reauth:'Reconnecte Crypto.com dans claude.ai › Réglages › Connecteurs.',not_in_manifest:'Crypto.com est refusé pour cette appli : réautorise-le depuis ses réglages dans Claude.',blocked_by_policy:'Ton organisation bloque Crypto.com pour cette appli.',selection_required:'Choisis quel connecteur Crypto.com utiliser dans Claude.',nomcp:'Prix en direct indisponibles dans cette vue : ouvre l’appli depuis Claude.'};
 const IC={
+ home:'<svg width="17" height="17" viewBox="0 0 17 17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M2.5 8.4L8.5 3l6 5.4"/><path d="M4.2 7.6V13.6h8.6V7.6"/></svg>',
  list:'<svg width="17" height="17" viewBox="0 0 17 17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 4.5h11M3 8.5h11M3 12.5h7"/></svg>',
  pos:'<svg width="17" height="17" viewBox="0 0 17 17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2.5" y="4" width="12" height="9.5" rx="2"/><path d="M5.5 4V2.8h6V4M2.5 8h12"/></svg>',
  bell:'<svg width="17" height="17" viewBox="0 0 17 17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M4.5 12V7.5a4 4 0 0 1 8 0V12l1.3 1.3H3.2zM7 14.8h3"/></svg>',
@@ -279,7 +281,7 @@ const IC={
 const SUGTF=['15m','1h','4h'];
 const DEF={v:1,fee:0.06,sugTf:'1h',
  watch:['BTC','ETH','SOL','XRP','LINK','SUI','DOGE','PEPE'].map(s=>({sym:s,inst:s+'USD-PERP'})),
- positions:[{id:'ex1',ex:true,sym:'BTC',inst:'BTCUSD-PERP',side:'long',qty:0.05,entry:42800,lev:20,sl:41900,tp:45500,liq:null,note:''}],
+ positions:[{id:'ex1',ex:true,sym:'SOL',inst:'SOLUSD-PERP',side:'long',qty:10,entry:178.5,lev:10,sl:null,tp:null,liq:null,note:''}],
  alerts:[{id:'a1',ex:true,sym:'BTC',inst:'BTCUSD-PERP',dir:'above',px:45000,on:true,firedAt:null},{id:'a2',ex:true,sym:'ETH',inst:'ETHUSD-PERP',dir:'below',px:1300,on:true,firedAt:null}],
  journal:[{id:'j1',ex:true,sym:'ETH',side:'short',qty:1.2,entry:3391,exit:3322.5,lev:20,net:79.34,r:2.62,closedAt:0,note:''},{id:'j2',ex:true,sym:'BTC',side:'long',qty:0.01,entry:68450,exit:67140,lev:10,net:-68.06,r:-1.28,closedAt:0,note:''}]};
 
@@ -307,7 +309,7 @@ function sane(j){return {v:1,fee:isFinite(+j.fee)&&+j.fee>=0?+j.fee:0.06,sugTf:S
 let S=clone(DEF),hadLocal=false;
 try{const j=JSON.parse(localStorage.getItem('tm-state')||'null');if(j&&j.v===1){S=sane(j);hadLocal=true}}catch(e){}
 const T={},C={};
-let ui={view:'watch',filter:'all',detail:null,tf:'1h',confirm:null,sheet:null};
+let ui={view:'home',filter:'all',detail:null,tf:'1h',confirm:null,sheet:null,homeChart:null};
 try{const u=JSON.parse(localStorage.getItem('tm-ui')||'{}');if(VIEWS[u.view])ui.view=u.view;if(TFS.some(t=>t[0]===u.tf))ui.tf=u.tf}catch(e){}
 const saveUi=()=>{try{localStorage.setItem('tm-ui',JSON.stringify({view:ui.view,tf:ui.tf}))}catch(e){}};
 let mcp=null,desk=null,perms={},installState=null,store='local',dbRef=null,dirty=false,saving=false,saveT=null,scReg=false;
@@ -385,6 +387,17 @@ async function phKlines(inst,res,limit){
   const t=Number(row[0]),o=Number(row[3]),h=Number(row[4]),l=Number(row[5]),c=Number(row[6]),v=Number(row[7]);
   if(![t,o,h,l,c,v].every(isFinite))continue;out.push({t:t*1000,o,h,l,c,v})}
  out.sort((a,b)=>a.t-b.t);if(out.length<2)throw new Error('klines vides');return out}
+/* Ticker v3 public Phemex : prix de clôture réel + 24 h, avec contrôle de fraîcheur (idée reprise du port Codex). */
+async function phTicker(inst){
+ const u='https://api.phemex.com/md/v3/ticker/24hr?symbol='+encodeURIComponent(inst);
+ const r=await fetch(u,{cache:'no-store',signal:AbortSignal.timeout(8000)});
+ if(!r.ok)throw new Error('HTTP '+r.status);
+ const b=await r.json();const q=b&&b.result;
+ if(!q||q.symbol!==inst)throw new Error('ticker');
+ const at=Number(q.timestamp)/1e6;const last=Number(q.closeRp),open=Number(q.openRp);
+ if(![at,last,open].every(isFinite)||at>Date.now()+5000||Date.now()-at>90000)throw new Error('cours périmé');
+ const hi=Number(q.highRp),lo=Number(q.lowRp),vol=Number(q.volumeRp);
+ return {last,chg:(last/open-1)*100,high:isFinite(hi)?hi:last,low:isFinite(lo)?lo:last,vol:isFinite(vol)?vol:0,oi:null,bid:last,ask:last,at}}
 function tickerFromKlines(ks){const last=ks[ks.length-1].c;const n24=ks.slice(-24);
  const hi=Math.max(...n24.map(x=>x.h)),lo=Math.min(...n24.map(x=>x.l)),vol=n24.reduce((s,x)=>s+(x.v||0),0);
  const c0=(ks[ks.length-24]||ks[0]).c;
@@ -411,7 +424,7 @@ function demoTicker(inst){const s=demoSeries(inst,3600,96);const n=24;
  return {last,chg:(last/c0-1)*100,high:hi,low:lo,vol,oi:null,bid:last*0.99995,ask:last*1.00005,at:Date.now()}}
 async function feedTicker(inst){
  if(FEED==='claude'){const p=await call('get_tickers',{instrument_name:inst});const d=p&&Array.isArray(p.data)?p.data[0]:null;if(!d||!isFinite(+d.last))throw Object.assign(new Error('absent'),{code:'absent'});return nt(d)}
- if(FEED==='phemex')return tickerFromKlines(await phKlines(inst,3600,30));
+ if(FEED==='phemex'){try{return await phTicker(inst)}catch(e){return tickerFromKlines(await phKlines(inst,3600,30))}}
  return demoTicker(inst)}
 async function feedCandles(inst,tf){
  if(FEED==='claude'){const p=await call('get_candlestick',{instrument_name:inst,timeframe:tf});return (Array.isArray(p&&p.data)?p.data:[]).map(r=>({t:Date.parse(r.timestamp),o:+r.open,h:+r.high,l:+r.low,c:+r.close})).filter(r=>[r.t,r.o,r.h,r.l,r.c].every(isFinite)).sort((a,b)=>a.t-b.t)}
@@ -442,7 +455,7 @@ function badge(){if(!desk||!desk.app)return;const n=S.alerts.filter(a=>a.on&&a.f
 
 /* ---------- render: side ---------- */
 function renderSide(){const fired=S.alerts.filter(a=>a.on&&a.firedAt).length,active=S.alerts.filter(a=>a.on).length;
- const nav=[['watch','Watchlist',IC.list,S.watch.length,''],['pos','Positions',IC.pos,S.positions.length,''],['alerts','Alertes',IC.bell,fired?fired+' déclenchée'+(fired>1?'s':''):active,fired?'hot':'']];
+ const nav=[['home','Accueil',IC.home,'',''],['watch','Watchlist',IC.list,S.watch.length,''],['pos','Positions',IC.pos,S.positions.length,''],['alerts','Alertes',IC.bell,fired?fired+' déclenchée'+(fired>1?'s':''):active,fired?'hot':'']];
  $('#nav').innerHTML=nav.map(([k,l,ic,b,c])=>`<button class="nv" data-act="view:${k}" ${ui.view===k?'aria-current="page"':''}>${ic}<span>${l}</span><em class="${c}">${esc(b)}</em></button>`).join('');
  const tot=totals();
  $('#sum').innerHTML=S.positions.length?`<button class="sum tile" data-act="view:pos"><span>PnL net des positions</span><b class="${tot.net>=0?'up':'dn'}">${tot.live?usd(tot.net,1):'—'}</b><small>${tot.n} position${tot.n>1?'s':''} · marge ${usd(tot.margin)}</small></button>`:'';
@@ -473,7 +486,8 @@ function renderHead(){const v=ui.view;let a='';
  $('#mh').innerHTML=`<h1>${VIEWS[v]}</h1><div class="acts">${a}<button class="btn icon" data-act="refresh" aria-label="Actualiser les prix" title="Actualiser">${IC.refresh}</button></div>`;
  $('#symlist').innerHTML=[...new Set(S.watch.map(w=>w.sym))].map(s=>`<option value="${esc(s)}">`).join('')}
 function renderBody(){const vb=$('#vb');const f=document.activeElement&&vb.contains(document.activeElement)?document.activeElement.dataset.act:null;
- vb.innerHTML=ui.view==='watch'?vWatch():ui.view==='pos'?vPos():vAlerts();
+ vb.innerHTML=ui.view==='home'?vHome():ui.view==='watch'?vWatch():ui.view==='pos'?vPos():vAlerts();
+ if(ui.view==='home'&&!ui.homeChart&&S.positions.length&&!ui.detail&&!ui.sheet){ui.homeChart=S.positions[0].sym;openDetail(S.positions[0].sym)}
  if(f){const el=vb.querySelector(`[data-act="${CSS.escape(f)}"]`);if(el)el.focus()}}
 function spark(inst){const d=C[inst+'|1h'];if(!d||!d.c||d.c.length<2)return '<svg class="sp" viewBox="0 0 96 32" aria-hidden="true"></svg>';const c=d.c.slice(-48);const t=T[inst];if(t&&!t.err&&isFinite(t.last))c[c.length-1]=t.last;const mn=Math.min(...c),mx=Math.max(...c),r=mx-mn||1;const up=c[c.length-1]>=c[0];
  const pts=c.map((v,i)=>(i/(c.length-1)*96).toFixed(1)+','+(3+(1-(v-mn)/r)*26).toFixed(1)).join(' ');
@@ -505,19 +519,27 @@ function ruler(p,m){const pts=[['lq',m.liq],['sl',p.sl],['en',p.entry],['tp',p.t
  h+=pts.map(([c,v])=>`<i class="${c}" style="left:${X(v).toFixed(2)}%"></i>`).join('');
  if(mk!=null)h+=`<b style="left:${X(mk).toFixed(2)}%"></b>`;
  return `<div class="ruler" aria-hidden="true"><span class="trk"></span>${h}</div>`}
-function vPos(){const tot=totals();
- let h=`<div class="ptop"><div><span>PnL net (frais estimés)</span><b class="${tot.net>=0?'up':'dn'}">${tot.live?usd(tot.net,1):'—'}</b></div><div><span>PnL brut</span><b>${tot.live?usd(tot.gross,1):'—'}</b></div><div><span>Marge engagée</span><b>${usd(tot.margin)}</b></div><div><span>Positions suivies</span><b>${tot.n}</b></div>${S.px&&S.px.bal!=null?`<div><span>Solde Phemex (USDT)</span><b>${usd(S.px.bal)}</b></div>`:''}</div>`;
- if(S.px&&S.px.at)h+=`<p class="lead">Positions Phemex synchronisées ${ago(S.px.at)}${canPx()?'':' depuis ton Mac'} : elles se mettent à jour et disparaissent toutes seules à la clôture. Le stop et le TP restent à régler ici (l’API ne les renvoie pas).</p>`;
- if(!S.positions.length)return h+`<p class="empty">Aucune position suivie. Connecte ta clé Phemex (bouton Phemex en haut) ou recopie une position avec « Nouvelle position ».</p>`+jr();
- if(S.positions.some(p=>p.ex))h+=`<p class="lead">La position marquée Exemple est fictive : supprime-la et ajoute les tiennes. L’appli ne passe aucun ordre, elle suit ce que tu saisis.</p>`;
- h+='<div class="pgrid">'+S.positions.map(p=>{const m=pm(p);const d=x=>m.mark!=null&&x?`à ${pct((x/m.mark-1)*100)}`:'';const up=(m.net??0)>=0;const ck='pos'+p.id;
+const posArt=p=>{const m=pm(p);const d=x=>m.mark!=null&&x?`à ${pct((x/m.mark-1)*100)}`:'';const up=(m.net??0)>=0;const ck='pos'+p.id;
   const leg=[['lq',m.liqEst?'Liq. estimée':'Liquidation',m.liq],['sl','Stop',p.sl],['en','Entrée',p.entry],['mk','Prix',m.mark],['tp','Take-profit',p.tp]].map(([c,l,v])=>`<div><span><i class="sw-${c}"></i>${l}</span><b>${v?fp(v):'—'}</b><small>${c==='mk'||c==='en'?(c==='en'&&m.mark!=null?d(p.entry):'&nbsp;'):d(v)||'&nbsp;'}</small></div>`).join('');
   return `<article class="pos"><div class="ph"><div><b>${esc(p.sym)}</b><span class="${p.side==='short'?'side-s':'side-l'}">${p.side==='short'?'Short':'Long'} ${esc(levL(p))}</span>${p.ex?'<span class="ex">Exemple</span>':''}${p.src==='phemex'?'<span class="pxb">Phemex</span>':''}<div class="pm">${esc(qf(p.qty))} ${esc(p.sym)} @ ${fp(p.entry)} · marge ${usd(m.margin)}</div></div><div class="pnl ${m.net==null?'':up?'up':'dn'}">${m.net==null?'—':usd(m.net,1)}<small>${m.roe==null?'en attente du prix':'ROE '+pct(m.roe)}</small></div></div>
   ${ruler(p,m)}<div class="leg">${leg}</div>
   <div class="facts"><span>Si stop touché <b class="${(m.atSL??0)>=0?'up':'dn'}">${m.atSL==null?'—':usd(m.atSL,1)}</b></span><span>Si TP touché <b class="up">${m.atTP==null?'—':usd(m.atTP,1)}</b></span><span>Point mort frais inclus <b>${fp(m.be)}</b></span></div>
   ${m.warns.map(w=>`<p class="warn">${IC.warn}<span>${esc(w)}</span></p>`).join('')}${p.note?`<p class="pm">${esc(p.note)}</p>`:''}
   ${vSug(p,m)}
-  <div class="pact"><button class="btn sm" data-act="open:${esc(p.sym)}">Graphique</button><button class="btn sm" data-act="edit-pos:${esc(p.id)}">${p.src==='phemex'?'Stop, TP, note':'Modifier'}</button>${p.src==='phemex'?'':`<button class="btn sm ${ui.confirm==='close'+p.id?'danger':'ghost'}" data-act="close-pos:${esc(p.id)}">${ui.confirm==='close'+p.id?'Confirmer la clôture':'Clôturer'}</button><button class="btn sm ${ui.confirm===ck?'danger':'ghost'}" data-act="del-pos:${esc(p.id)}">${ui.confirm===ck?'Confirmer la suppression':'Supprimer'}</button>`}</div></article>`}).join('')+'</div>';
+  <div class="pact"><button class="btn sm" data-act="open:${esc(p.sym)}">Graphique</button><button class="btn sm" data-act="edit-pos:${esc(p.id)}">${p.src==='phemex'?'Stop, TP, note':'Modifier'}</button>${p.src==='phemex'?'':`<button class="btn sm ${ui.confirm==='close'+p.id?'danger':'ghost'}" data-act="close-pos:${esc(p.id)}">${ui.confirm==='close'+p.id?'Confirmer la clôture':'Clôturer'}</button><button class="btn sm ${ui.confirm===ck?'danger':'ghost'}" data-act="del-pos:${esc(p.id)}">${ui.confirm===ck?'Confirmer la suppression':'Supprimer'}</button>`}</div></article>`};
+function vHome(){const tot=totals();
+ let h=`<div class="ptop"><div><span>PnL net (frais estimés)</span><b class="${tot.net>=0?'up':'dn'}">${tot.live?usd(tot.net,1):'—'}</b></div><div><span>PnL brut</span><b>${tot.live?usd(tot.gross,1):'—'}</b></div><div><span>Marge engagée</span><b>${usd(tot.margin)}</b></div><div><span>Positions suivies</span><b>${tot.n}</b></div>${S.px&&S.px.bal!=null?`<div><span>Solde Phemex (USDT)</span><b>${usd(S.px.bal)}</b></div>`:''}</div>`;
+ if(!S.positions.length)return h+`<p class="empty">Aucune position suivie. « Nouvelle position » pour recopier ta position Phemex (SOL ou autre) : l'accueil affichera ensuite la carte, le graphique et les suggestions SL/TP.</p>`;
+ if(S.positions.some(p=>p.ex))h+=`<p class="lead">La position marquée Exemple est fictive : clique « Modifier » et recopie tes vrais chiffres (sens, taille, entrée, levier). L'appli ne passe aucun ordre.</p>`;
+ h+='<div class="pgrid">'+S.positions.map(posArt).join('')+'</div>';
+ h+=`<p class="foot">Suggestions SL / TP dans la carte : repères ATR calculés, pas des conseils. « Appliquer » change le suivi ici, l'ordre reste à poser sur Phemex.</p>`;
+ return h}
+function vPos(){const tot=totals();
+ let h=`<div class="ptop"><div><span>PnL net (frais estimés)</span><b class="${tot.net>=0?'up':'dn'}">${tot.live?usd(tot.net,1):'—'}</b></div><div><span>PnL brut</span><b>${tot.live?usd(tot.gross,1):'—'}</b></div><div><span>Marge engagée</span><b>${usd(tot.margin)}</b></div><div><span>Positions suivies</span><b>${tot.n}</b></div>${S.px&&S.px.bal!=null?`<div><span>Solde Phemex (USDT)</span><b>${usd(S.px.bal)}</b></div>`:''}</div>`;
+ if(S.px&&S.px.at)h+=`<p class="lead">Positions Phemex synchronisées ${ago(S.px.at)}${canPx()?'':' depuis ton Mac'} : elles se mettent à jour et disparaissent toutes seules à la clôture. Le stop et le TP restent à régler ici (l’API ne les renvoie pas).</p>`;
+ if(!S.positions.length)return h+`<p class="empty">Aucune position suivie. Connecte ta clé Phemex (bouton Phemex en haut) ou recopie une position avec « Nouvelle position ».</p>`+jr();
+ if(S.positions.some(p=>p.ex))h+=`<p class="lead">La position marquée Exemple est fictive : supprime-la et ajoute les tiennes. L’appli ne passe aucun ordre, elle suit ce que tu saisis.</p>`;
+ h+='<div class="pgrid">'+S.positions.map(posArt).join('')+'</div>';
  h+=`<p class="foot">PnL net = brut − frais estimés à ${esc(String(S.fee).replace('.',','))} % à l’ouverture et à la fermeture. Liquidation estimée en marge isolée (maintenance 0,5 %) si tu ne la saisis pas : en cross, recopie celle de Phemex.</p>`;
  h+=jr();
  return h}
@@ -580,7 +602,7 @@ function drawChart(){const s=$('#chart');if(!s||!ui.detail)return;const W=s.clie
 
 function renderLive(){renderBody();renderDetail();renderSide();updateTray()}
 function renderAll(){renderHead();renderLive()}
-function go(v){if(!VIEWS[v])return;ui.view=v;saveUi();renderAll();$('#vb').scrollTop=0}
+function go(v){if(!VIEWS[v])return;if(v==='home')ui.homeChart=null;ui.view=v;saveUi();renderAll();$('#vb').scrollTop=0}
 function openDetail(sym){ui.detail=sym;renderDetail();renderBody();loadDetail()}
 
 /* ---------- sheets ---------- */
