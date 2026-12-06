@@ -450,7 +450,7 @@ async function candles(inst,tf){const k=inst+'|'+tf;try{const rows=await feedCan
 async function sugCandles(force){if(FEED==='claude'&&!mcp)return;const tf=S.sugTf;const todo=[...new Set(S.positions.map(p=>p.inst))].filter(i=>{const d=C[i+'|'+tf];return force||!d||Date.now()-d.at>300000});if(!todo.length)return;await Promise.allSettled(todo.map(i=>candles(i,tf)));renderBody()}
 async function sparks(force){if(FEED==='claude'&&!mcp)return;const todo=S.watch.filter(w=>{const d=C[w.inst+'|1h'];return force||!d||Date.now()-d.at>600000});if(!todo.length)return;await Promise.allSettled(todo.map(w=>candles(w.inst,'1h')));renderBody()}
 let detT=null;
-async function loadDetail(){clearTimeout(detT);if(!ui.detail||(FEED==='claude'&&!mcp))return;const sym=ui.detail,tf=ui.tf;await candles(instOf(sym),tf);if(ui.detail===sym){drawChart();detT=setTimeout(loadDetail,60000)}}
+async function loadDetail(){clearTimeout(detT);if(!ui.detail||(FEED==='claude'&&!mcp))return;const sym=ui.detail,tf=ui.tf;await candles(instOf(sym),tf);if(ui.detail===sym){drawChart();detT=setTimeout(loadDetail,60000)}adrFor(instOf(sym)).then(()=>{if(ui.detail===sym)drawChart()}).catch(()=>{})}
 function refresh(){poll();sparks(true);loadDetail()}
 
 /* ---------- alerts ---------- */
@@ -578,6 +578,29 @@ function renderDetail(){const el=$('#detail');const app=$('#app');
  if(f){const b=el.querySelector(`[data-act="${CSS.escape(f)}"]`);if(b)b.focus()}}
 function levels(sym){const out=[];for(const p of S.positions.filter(p=>p.sym===sym)){const m=pm(p);out.push({v:p.entry,l:'Entrée',c:'en'});if(p.sl)out.push({v:p.sl,l:'Stop',c:'sl'});if(p.tp)out.push({v:p.tp,l:'TP',c:'tp'});if(m.liq)out.push({v:m.liq,l:'Liq',c:'lq'})}for(const a of S.alerts.filter(a=>a.sym===sym&&a.on&&!a.firedAt))out.push({v:a.px,l:'Alerte',c:'al'});return out}
 const LC={en:'var(--en)',sl:'var(--dn)',tp:'var(--tp)',lq:'var(--liq)',al:'var(--warn)'};
+/* ---------- indicateurs de traders (composants publics) ---------- */
+/* WaveTrend 10/21 : composant central du style VuManChu Cipher B. wt1/wt2, zones ±53, points sur croisement. Repères calculés, pas des signaux. */
+const emaF=(xs,n)=>{const k=2/(n+1);let e=null;return xs.map(x=>{e=e==null?x:x*k+e*(1-k);return e})};
+const smaF=(xs,n)=>xs.map((_,i)=>i<n-1?null:xs.slice(i-n+1,i+1).reduce((a,b)=>a+b,0)/n);
+function waverTrend(h,l,c){const ap=c.map((x,i)=>(h[i]+l[i]+x)/3);const esa=emaF(ap,10);const dv=emaF(ap.map((x,i)=>Math.abs(x-esa[i])),10);
+ const ci=ap.map((x,i)=>dv[i]?(x-esa[i])/(0.015*dv[i]):0);const wt1=emaF(ci,21);const wt2=smaF(wt1,4);
+ const dots=[];for(let i=1;i<wt1.length;i++){if(wt2[i]==null)continue;
+  if(wt1[i-1]<=wt2[i-1]&&wt1[i]>wt2[i]&&wt1[i]<=-53)dots.push({i,side:'buy'});
+  if(wt1[i-1]>=wt2[i-1]&&wt1[i]<wt2[i]&&wt1[i]>=53)dots.push({i,side:'sell'})}
+ return {wt1,wt2,dots}}
+/* ADR 14 : composant central du style Traders Reality. Portée journalière moyenne + projections haut/bas du jour (prevBas + ADR, prevHaut − ADR). */
+const ADRD={};
+async function adrFor(inst){
+ const k=inst+'|adr';const cur=ADRD[k];
+ if(cur&&Date.now()-cur.at<600000)return cur;
+ try{let bars;
+  if(FEED==='claude'){const p=await call('get_candlestick',{instrument_name:inst,timeframe:'1D'});bars=(Array.isArray(p&&p.data)?p.data:[]).map(r=>({t:Date.parse(r.timestamp),h:+r.high,l:+r.low})).filter(r=>isFinite(r.t)&&isFinite(r.h)&&isFinite(r.l)).sort((a,b)=>a.t-b.t)}
+  else if(FEED==='phemex'){bars=(await phKlines(inst,86400,15)).map(x=>({t:x.t,h:x.h,l:x.l}))}
+  else{const s=demoSeries(inst,86400,15);bars=s.t.map((tt,i)=>({t:tt,h:s.h[i],l:s.l[i]}))}
+  const closed=bars.filter(b=>b.t+86400000<=Date.now());if(closed.length<2)return cur||null;
+  const nn=Math.min(14,closed.length);const last=closed.slice(-nn);
+  const adr=last.reduce((ss,b)=>ss+(b.h-b.l),0)/nn;const prev=closed[closed.length-1];
+  return ADRD[k]={at:Date.now(),adr,hiA:prev.l+adr,loA:prev.h-adr,prevH:prev.h,prevL:prev.l}}catch(e){return cur||null}}
 function drawChart(){const s=$('#chart');if(!s||!ui.detail)return;const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
  const sym=ui.detail,inst=instOf(sym),d=C[inst+'|'+ui.tf];
  if(!d||!d.c||d.c.length<2||!d.h){s.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle">${d&&d.err?'Graphique indisponible':'Chargement…'}</text>`;return}
@@ -586,13 +609,22 @@ function drawChart(){const s=$('#chart');if(!s||!ui.detail)return;const W=s.clie
  const hiV=Math.max(...h),loV=Math.min(...l);let mn=loV,mx=hiV;const span=mx-mn||mx*0.01;
  const lv=levels(sym).filter(x=>x.v>=mn-span*0.6&&x.v<=mx+span*0.6);for(const x of lv){mn=Math.min(mn,x.v);mx=Math.max(mx,x.v)}
  const pad=(mx-mn)*0.08||mx*0.005;mn-=pad;mx+=pad;
- const R=W<360?84:100,L=4,T0=10,B=24,pw=W-L-R,ph=H-T0-B,step=pw/n,bw=Math.max(1.5,Math.min(13,step*0.64));
- const X=i=>L+step*(i+0.5),Y=v=>T0+(1-(v-mn)/(mx-mn))*ph;
- let g='';
- for(let k=0;k<=3;k++){const y=T0+k/3*ph;g+=`<line x1="${L}" x2="${L+pw}" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}" stroke="var(--line)"/>`}
+ const showWT=H>=240;
+ const R=W<360?84:100,L=4,T0=showWT?20:12,B=24,pw=W-L-R,ph=H-T0-B,step=pw/n,bw=Math.max(1.5,Math.min(13,step*0.64));
+ const phP=showWT?Math.round(ph*0.62):ph,WT0=T0+phP+16,wph=showWT?ph-phP-16:0;
+ const X=i=>L+step*(i+0.5),Y=v=>T0+(1-(v-mn)/(mx-mn))*phP;
+ const e21=emaF(c,21),e50=emaF(c,50);
+ const wt=showWT?waverTrend(h,l,c):null;
+ const adr=ADRD[inst+'|adr']||null;
+ let g=`<text x="${L}" y="9" style="font-size:9px;fill:#8a8f9a">EMA 21/50 · WaveTrend 10/21 ±53 (style VuManChu) · ADR 14 (style Traders Reality)</text>`;
+ for(let k=0;k<=3;k++){const y=T0+k/3*phP;g+=`<line x1="${L}" x2="${L+pw}" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}" stroke="var(--line)"/>`}
  for(const x of lv){const y=Y(x.v).toFixed(1);g+=`<line x1="${L}" x2="${L+pw}" y1="${y}" y2="${y}" stroke="${LC[x.c]}" stroke-width="1.2" ${x.c==='sl'||x.c==='tp'?'':'stroke-dasharray="4 4"'}/>`}
  for(let i=0;i<n;i++){const up=c[i]>=o[i],col=up?'var(--up)':'var(--dn)',x=X(i),yt=Y(Math.max(o[i],c[i])),yb=Y(Math.min(o[i],c[i]));
   g+=`<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${Y(h[i]).toFixed(1)}" y2="${Y(l[i]).toFixed(1)}" stroke="${col}" stroke-width="1"/><rect x="${(x-bw/2).toFixed(1)}" y="${yt.toFixed(1)}" width="${bw.toFixed(1)}" height="${Math.max(1,yb-yt).toFixed(1)}" fill="${col}" rx="${bw>6?1:0}"/>`}
+ const pline=(arr,col,w)=>`<polyline points="${arr.map((v,i)=>X(i).toFixed(1)+','+Y(v).toFixed(1)).join(' ')}" fill="none" stroke="${col}" stroke-width="${w||1.2}" opacity=".9"/>`;
+ g+=pline(e21,'#86bef9')+pline(e50,'#c9a86f');
+ for(const [av,al] of [[adr&&adr.hiA,'Haut ADR'],[adr&&adr.loA,'Bas ADR']]){if(av==null||av<mn||av>mx)continue;
+  g+=`<line x1="${L}" x2="${L+pw}" y1="${Y(av).toFixed(1)}" y2="${Y(av).toFixed(1)}" stroke="#e98c49" stroke-width="1" stroke-dasharray="2 4" opacity=".8"/><text x="${L+2}" y="${(Y(av)-3).toFixed(1)}" style="font-size:9px;fill:#e98c49">${al} ${fp(av)}</text>`}
  const last=c[n-1],lastUp=c[n-1]>=o[n-1],lcol=lastUp?'var(--up)':'var(--dn)';
  g+=`<line x1="${L}" x2="${L+pw}" y1="${Y(last).toFixed(1)}" y2="${Y(last).toFixed(1)}" stroke="${lcol}" stroke-width="1" stroke-dasharray="1 3" opacity=".8"/>`;
  const tags=lv.map(x=>({y:Y(x.v),txt:(W<360?'':x.l+' ')+fp(x.v),col:LC[x.c]})).concat([{y:Y(last),txt:fp(last),main:1}]).sort((a,b)=>a.y-b.y);
@@ -601,6 +633,13 @@ function drawChart(){const s=$('#chart');if(!s||!ui.detail)return;const W=s.clie
  for(const tg of tags)g+=tg.main?`<rect x="${L+pw+6}" y="${(tg.y-9).toFixed(1)}" width="${R-8}" height="18" rx="4" fill="${lcol}"/><text x="${L+pw+10}" y="${(tg.y+4).toFixed(1)}" style="fill:#0b0c0e;stroke:none;font-weight:500">${esc(tg.txt)}</text>`:`<text x="${L+pw+8}" y="${(tg.y+4).toFixed(1)}" style="fill:${tg.col}">${esc(tg.txt)}</text>`;
  const iH=h.indexOf(hiV),iL=l.indexOf(loV),anc=i=>i<n*0.18?'start':i>n*0.82?'end':'middle';
  g+=`<text x="${X(iH).toFixed(1)}" y="${(Y(hiV)-5).toFixed(1)}" text-anchor="${anc(iH)}">${esc(fp(hiV))}</text><text x="${X(iL).toFixed(1)}" y="${(Y(loV)+14).toFixed(1)}" text-anchor="${anc(iL)}">${esc(fp(loV))}</text>`;
+ if(showWT&&wt){const WY=v=>WT0+(1-(Math.max(-100,Math.min(100,v))+100)/200)*wph;
+  g+=`<rect x="${L}" y="${WT0}" width="${pw}" height="${(WY(53)-WT0).toFixed(1)}" fill="#f57f85" opacity=".05"/><rect x="${L}" y="${WY(-53).toFixed(1)}" width="${pw}" height="${(WT0+wph-WY(-53)).toFixed(1)}" fill="#65ce89" opacity=".05"/>`;
+  for(const wl of [53,-53])g+=`<line x1="${L}" x2="${L+pw}" y1="${WY(wl).toFixed(1)}" y2="${WY(wl).toFixed(1)}" stroke="#8a8f9a" stroke-width="0.7" stroke-dasharray="3 4" opacity=".6"/>`;
+  const wpl=(arr,col)=>`<polyline points="${arr.map((v,i)=>X(i).toFixed(1)+','+WY(v).toFixed(1)).join(' ')}" fill="none" stroke="${col}" stroke-width="1.1"/>`;
+  g+=wpl(wt.wt1,'#86bef9')+wpl(wt.wt2,'#e98c49');
+  for(const dt of wt.dots)g+=`<circle cx="${X(dt.i).toFixed(1)}" cy="${WY(wt.wt1[dt.i]).toFixed(1)}" r="2.6" fill="${dt.side==='buy'?'#f5c518':'#f57f85'}"/>`;
+  g+=`<text x="${L}" y="${(WT0+9).toFixed(1)}" style="font-size:9px;fill:#8a8f9a">WaveTrend 10/21 · points = croisement wt1/wt2 en zone ±53 · repères calculés, pas des signaux</text>`}
  const tf=ui.tf,fmt=x=>new Date(x).toLocaleString('fr-FR',tf==='1D'?{day:'numeric',month:'short'}:tf==='4h'?{day:'numeric',month:'short',hour:'2-digit'}:{weekday:'short',hour:'2-digit',minute:'2-digit'});
  g+=`<text x="${L}" y="${H-6}">${esc(fmt(d.t[0]))}</text><text x="${L+pw}" y="${H-6}" text-anchor="end">maintenant</text>`;
  s.innerHTML=g}
