@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-06T04:07:09.115Z",
+  "updatedAt": "2026-12-06T13:47:30.013Z",
   "count": 100,
   "items": [
+    {
+      "id": "f16aefe89a6e3f3b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Working with academic communities to build scientific understanding",
+      "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
+      "published": "Mon, 26 Oct 2026 14:30:00 GMT",
+      "seenAt": "2026-12-06T13:47:30.013Z"
+    },
+    {
+      "id": "1a1d4bf2fc111eb8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
+      "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
+      "published": "Mon, 26 Oct 2026 13:45:00 GMT",
+      "seenAt": "2026-12-06T13:47:30.013Z"
+    },
+    {
+      "id": "64d59b55a8fb8666",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "ChatGPT’s expanding world of work",
+      "url": "https://openai.com/index/chatgpt-expanding-world-of-work",
+      "published": "Mon, 26 Oct 2026 10:00:00 GMT",
+      "seenAt": "2026-12-06T13:47:30.013Z"
+    },
+    {
+      "id": "eb7708c5f537ab79",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Fanatics and OpenAI streamline the fan experience",
+      "url": "https://openai.com/index/fanatics-streamline-fan-experience",
+      "published": "Mon, 26 Oct 2026 07:00:00 GMT",
+      "seenAt": "2026-12-06T13:47:30.013Z"
+    },
+    {
+      "id": "8f2f08b6e197805b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Ultrafast cut incident investigation from hours to minutes at OpenAI",
+      "url": "https://openai.com/index/openai-cut-incident-investigation",
+      "published": "Mon, 26 Oct 2026 07:00:00 GMT",
+      "seenAt": "2026-12-06T13:47:30.013Z"
+    },
+    {
+      "id": "298c8de07d18f423",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
+      "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+      "published": "Fri, 23 Oct 2026 17:00:00 GMT",
+      "seenAt": "2026-12-06T13:47:30.013Z"
+    },
+    {
+      "id": "48e2274fdf2ba9fe",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Securing our frontier model training environment",
+      "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
+      "published": "Fri, 23 Oct 2026 10:00:00 GMT",
+      "seenAt": "2026-12-06T13:47:30.013Z"
+    },
+    {
+      "id": "c6099fc8919f3d54",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Anima helps clinics cut call waits by 75% with GPT-6 and GPT-Live",
+      "url": "https://openai.com/index/anima",
+      "published": "Fri, 23 Oct 2026 00:00:00 GMT",
+      "seenAt": "2026-12-06T13:47:30.013Z"
+    },
+    {
+      "id": "15c1f8ef7a582594",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
+      "url": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
+      "published": "Fri, 23 Oct 2026 00:00:00 GMT",
+      "seenAt": "2026-12-06T13:47:30.013Z"
+    },
+    {
+      "id": "27825e3003584012",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Build more responsive apps with the Decisions API",
+      "url": "https://openai.com/index/decisions-api",
+      "published": "Thu, 22 Oct 2026 19:00:00 GMT",
+      "seenAt": "2026-12-06T13:47:30.013Z"
+    },
+    {
+      "id": "63c31ca523f91ccf",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "What FDE means at OpenAI",
+      "url": "https://openai.com/index/forward-deployed-engineering-means",
+      "published": "Thu, 22 Oct 2026 06:00:00 GMT",
+      "seenAt": "2026-12-06T13:47:30.013Z"
+    },
+    {
+      "id": "ba6fa07d677a8221",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Uber brings ChatGPT Work to all employees with OpenAI",
+      "url": "https://openai.com/index/uber-chatgpt-work-rollout",
+      "published": "Thu, 22 Oct 2026 00:00:00 GMT",
+      "seenAt": "2026-12-06T13:47:30.013Z"
+    },
     {
       "id": "d28967fce9c692cd",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/expanding-our-salesforce-partnership",
       "published": "Wed, 02 Dec 2026 01:05:00 GMT",
       "seenAt": "2026-12-03T15:57:53.367Z"
-    },
-    {
-      "id": "97eeb16efc6f3bb5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "published": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "seenAt": "2026-12-03T15:57:53.367Z"
-    },
-    {
-      "id": "257bab04e1f6a924",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "published": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "seenAt": "2026-12-03T15:57:53.367Z"
-    },
-    {
-      "id": "472e764eb88a464d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "published": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "seenAt": "2026-12-03T15:57:53.367Z"
-    },
-    {
-      "id": "f9f78bf750281d1a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "published": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "seenAt": "2026-12-03T15:57:53.367Z"
-    },
-    {
-      "id": "53f2a14376dda94d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Inside the Codex sandbox",
-      "url": "https://openai.com/index/inside-the-codex-sandbox",
-      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "seenAt": "2026-12-03T15:57:53.367Z"
-    },
-    {
-      "id": "8b6ac2940fdc0d0e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Managing frontier AI risk: From training to deployment",
-      "url": "https://openai.com/index/managing-frontier-ai-risk",
-      "published": "Wed, 18 Nov 2026 06:00:00 GMT",
-      "seenAt": "2026-12-03T15:57:53.367Z"
-    },
-    {
-      "id": "6cab9c8cd38347e3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "published": "Wed, 18 Nov 2026 00:00:00 GMT",
-      "seenAt": "2026-12-03T15:57:53.367Z"
-    },
-    {
-      "id": "c7d3ecb006439a13",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Advancing chip design with OpenAI models",
-      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "published": "Wed, 18 Nov 2026 00:00:00 GMT",
-      "seenAt": "2026-12-03T15:57:53.367Z"
-    },
-    {
-      "id": "574d73863e278ecf",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "published": "Tue, 01 Dec 2026 16:30:00 GMT",
-      "seenAt": "2026-12-02T13:10:23.089Z"
-    },
-    {
-      "id": "3ea993db7e3c60d1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Combatting adversarial distillation",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "published": "Fri, 20 Nov 2026 10:00:00 GMT",
-      "seenAt": "2026-12-02T13:10:23.089Z"
-    },
-    {
-      "id": "d15c45643214b444",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "url": "https://openai.com/business/customer-stories/hebbia",
-      "published": "Fri, 20 Nov 2026 00:00:00 GMT",
-      "seenAt": "2026-12-02T13:10:23.089Z"
-    },
-    {
-      "id": "f4784c30400364a2",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "url": "https://openai.com/index/introducing-medchembench",
-      "published": "Fri, 20 Nov 2026 00:00:00 GMT",
-      "seenAt": "2026-12-02T13:10:23.089Z"
     }
   ]
 }
