@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-06T21:33:35.231Z",
+  "updatedAt": "2026-12-07T02:56:07.075Z",
   "count": 100,
   "items": [
+    {
+      "id": "7a364f356aab4946",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Advancing coding in low‑resource programming languages",
+      "url": "https://openai.com/index/low-resource-programming-languages",
+      "published": "Mon, 19 Oct 2026 12:00:00 GMT",
+      "seenAt": "2026-12-07T02:56:07.075Z"
+    },
+    {
+      "id": "65442e708214c10b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Itaú is building generative AI for its entire customer base",
+      "url": "https://openai.com/index/itau-generative-ai",
+      "published": "Fri, 16 Oct 2026 19:00:00 GMT",
+      "seenAt": "2026-12-07T02:56:07.075Z"
+    },
+    {
+      "id": "1d7d75b47c31f4d0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Grupo Boticário uses AI to strengthen human connections",
+      "url": "https://openai.com/index/grupo-boticario",
+      "published": "Fri, 16 Oct 2026 00:00:00 GMT",
+      "seenAt": "2026-12-07T02:56:07.075Z"
+    },
+    {
+      "id": "827221925d8dc2bc",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Localiza reorganized work around generative AI",
+      "url": "https://openai.com/index/localiza-generative-ai",
+      "published": "Fri, 16 Oct 2026 00:00:00 GMT",
+      "seenAt": "2026-12-07T02:56:07.075Z"
+    },
+    {
+      "id": "9db4940a53f86840",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Stack Overflow for Agents triples signups with ChatGPT plugin",
+      "url": "https://openai.com/index/stack-overflow-chatgpt-plugin",
+      "published": "Fri, 16 Oct 2026 00:00:00 GMT",
+      "seenAt": "2026-12-07T02:56:07.075Z"
+    },
+    {
+      "id": "4a2f3ca18eb9cee6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Benefit Street Partners answers questions faster with Codex",
+      "url": "https://openai.com/index/benefit-street-partners",
+      "published": "Fri, 16 Oct 2026 00:00:00 GMT",
+      "seenAt": "2026-12-07T02:56:07.075Z"
+    },
+    {
+      "id": "a72d1e4da6b0e106",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Bringing GPT-Rosalind to academic research labs",
+      "url": "https://openai.com/index/introducing-the-rosalind-academic-plan",
+      "published": "Thu, 15 Oct 2026 19:00:00 GMT",
+      "seenAt": "2026-12-07T02:56:07.075Z"
+    },
+    {
+      "id": "fa14b8f7db4605df",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Teaching students to think and learn through questions",
+      "url": "https://openai.com/index/teaching-students-to-think-and-learn-through-questions",
+      "published": "Thu, 15 Oct 2026 13:00:00 GMT",
+      "seenAt": "2026-12-07T02:56:07.075Z"
+    },
+    {
+      "id": "dd00c04c9b95848e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Sullivan & Cromwell brings legal expertise into agreement review",
+      "url": "https://openai.com/index/sullivan-cromwell",
+      "published": "Thu, 15 Oct 2026 00:00:00 GMT",
+      "seenAt": "2026-12-07T02:56:07.075Z"
+    },
+    {
+      "id": "a0e0fec2c2b5f568",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Amp puts AI agents to work beyond code with OpenAI models",
+      "url": "https://openai.com/index/amp-beyond-coding",
+      "published": "Wed, 14 Oct 2026 12:00:00 GMT",
+      "seenAt": "2026-12-07T02:56:07.075Z"
+    },
+    {
+      "id": "24cc989c02dbc2a2",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "SentinelOne cuts malware analysis from weeks to hours",
+      "url": "https://openai.com/index/sentinelone",
+      "published": "Wed, 14 Oct 2026 12:00:00 GMT",
+      "seenAt": "2026-12-07T02:56:07.075Z"
+    },
+    {
+      "id": "e181547094b0a112",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Third Moment Research runs 10,000 agents for 36+ hours",
+      "url": "https://openai.com/index/third-moment-research",
+      "published": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "seenAt": "2026-12-07T02:56:07.075Z"
+    },
     {
       "id": "4ab93569e260b2b0",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
       "published": "Mon, 16 Nov 2026 06:00:00 GMT",
       "seenAt": "2026-12-04T17:31:36.671Z"
-    },
-    {
-      "id": "e3915f7e4cf071c4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The King’s Trust and OpenAI launch £1m partnership",
-      "url": "https://openai.com/index/the-kings-trust-and-openai",
-      "published": "Mon, 16 Nov 2026 00:00:00 GMT",
-      "seenAt": "2026-12-04T17:31:36.671Z"
-    },
-    {
-      "id": "3899b6e8ee3cc1f1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "At Holiday Extras, dots get to work before anyone asks",
-      "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-      "published": "Mon, 16 Nov 2026 00:00:00 GMT",
-      "seenAt": "2026-12-04T17:31:36.671Z"
-    },
-    {
-      "id": "87d7014c15ee68a3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "A step toward defining the Standard Model on a lattice",
-      "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "published": "Sun, 15 Nov 2026 22:00:01 GMT",
-      "seenAt": "2026-12-04T17:31:36.671Z"
-    },
-    {
-      "id": "4b0fc5b701ffd77d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Our new blog for science",
-      "url": "https://openai.com/index/our-new-blog-for-science",
-      "published": "Sun, 15 Nov 2026 22:00:00 GMT",
-      "seenAt": "2026-12-04T17:31:36.671Z"
-    },
-    {
-      "id": "5bf4951adbe9698d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing ChatGPT Wallet",
-      "url": "https://openai.com/index/introducing-chatgpt-wallet",
-      "published": "Fri, 13 Nov 2026 15:00:00 GMT",
-      "seenAt": "2026-12-04T17:31:36.671Z"
-    },
-    {
-      "id": "d1318183fe172893",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-      "url": "https://openai.com/business/customer-stories/shield",
-      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-      "seenAt": "2026-12-04T17:31:36.671Z"
-    },
-    {
-      "id": "5b0f73df89a6e310",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-      "url": "https://openai.com/business/customer-stories/amplitude",
-      "published": "Thu, 12 Nov 2026 20:00:00 GMT",
-      "seenAt": "2026-12-04T17:31:36.671Z"
-    },
-    {
-      "id": "90d79223706ea3ab",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Gondola doubles revenue as its team builds more with Codex",
-      "url": "https://openai.com/business/customer-stories/gondola",
-      "published": "Thu, 12 Nov 2026 12:00:00 GMT",
-      "seenAt": "2026-12-04T17:31:36.671Z"
-    },
-    {
-      "id": "ec02305e0a9f653f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "published": "Thu, 03 Dec 2026 12:00:00 GMT",
-      "seenAt": "2026-12-04T08:51:05.865Z"
-    },
-    {
-      "id": "66a22631f3539625",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "seenAt": "2026-12-04T08:51:05.865Z"
-    },
-    {
-      "id": "549a77347d5e1e5f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing GPT-6.2 Astra and Sol",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "published": "Tue, 17 Nov 2026 17:45:00 GMT",
-      "seenAt": "2026-12-04T08:51:05.865Z"
-    },
-    {
-      "id": "590cb0b9c5dd23f2",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Strengthening NATO and allied cyber defenses with AI",
-      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-      "published": "Tue, 17 Nov 2026 00:00:00 GMT",
-      "seenAt": "2026-12-04T08:51:05.865Z"
     }
   ]
 }
