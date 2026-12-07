@@ -23,6 +23,7 @@
     <button data-tab="me">Moi<span class="nav-count" id="nav-count-me" hidden></span></button>
     <button data-tab="tasks">Tâches</button>
     <button data-tab="closed">Terminées<span class="nav-count" id="nav-count-closed" hidden></span></button>
+    <button data-tab="trading">Trading</button>
     <button data-tab="summary">Résumé</button>
     <button data-tab="settings">Réglages</button>
   </nav>
@@ -55,6 +56,14 @@
       <div id="tasks-list"></div>
     </section>
     <section id="tab-closed" class="tab"></section>
+    <section id="tab-trading" class="tab">
+          <div class="trading-head">
+            <span class="trading-note">Faits et niveaux · aucune IA ne place d'ordre · décisions et exécution manuelles</span>
+            <a class="trading-full" href="./reference/trading-monitor/" target="_blank" rel="noopener">Plein écran ↗</a>
+          </div>
+          <iframe class="trading-frame" src="./reference/trading-monitor/" title="Trading Monitor" loading="lazy"></iframe>
+        </section>
+    
     <section id="tab-summary" class="tab"></section>
     <section id="tab-settings" class="tab">
       <article class="card">
