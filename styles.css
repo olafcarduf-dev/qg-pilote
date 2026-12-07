@@ -255,3 +255,9 @@ nav button { flex-basis: 80px; }
 .due-rel { color: var(--muted); font-weight: 400; }
 .meta.answer { color: var(--accent); }
 .mgmt-actions .btn-archive.armed { background: var(--danger); border-color: var(--danger); color: #fff; }
+
+/* ---- Trading : moniteur intégré (iframe) ---- */
+.trading-head { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap; margin: 0.2rem 0 0.4rem; }
+.trading-note { color: var(--muted); font-size: 0.72rem; }
+.trading-full { color: var(--accent); font-size: 0.78rem; text-decoration: none; border-bottom: 1px dotted var(--line); }
+.trading-frame { width: 100%; height: 78vh; border: 1px solid var(--line); border-radius: 10px; background: #000; }
