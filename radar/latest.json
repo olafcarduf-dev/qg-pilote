@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-08T02:23:47.018Z",
+  "updatedAt": "2026-12-08T13:29:31.839Z",
   "count": 100,
   "items": [
+    {
+      "id": "b5e5e43443d214df",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Helping small businesses put AI to work",
+      "url": "https://openai.com/index/helping-small-businesses-put-ai-to-work",
+      "published": "Wed, 30 Sep 2026 10:00:00 GMT",
+      "seenAt": "2026-12-08T13:29:31.839Z"
+    },
+    {
+      "id": "dd66acaed2a04b44",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing GPT-6.1 Sol",
+      "url": "https://openai.com/index/introducing-gpt-6-1-sol",
+      "published": "Tue, 29 Sep 2026 17:00:00 GMT",
+      "seenAt": "2026-12-08T13:29:31.839Z"
+    },
+    {
+      "id": "19db7cc5ca5cc5ea",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "DevDay 2026 Recap",
+      "url": "https://openai.com/index/devday-2026-recap",
+      "published": "Tue, 29 Sep 2026 10:00:00 GMT",
+      "seenAt": "2026-12-08T13:29:31.839Z"
+    },
+    {
+      "id": "884977ecb8004cb3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing dots",
+      "url": "https://openai.com/index/introducing-dots",
+      "published": "Tue, 29 Sep 2026 00:00:00 GMT",
+      "seenAt": "2026-12-08T13:29:31.839Z"
+    },
+    {
+      "id": "cf468ec39dd67f09",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Towards safety cases for frontier AI training",
+      "url": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training",
+      "published": "Mon, 28 Sep 2026 19:00:00 GMT",
+      "seenAt": "2026-12-08T13:29:31.839Z"
+    },
+    {
+      "id": "cfe8e900401f31bb",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How we will do better for Australia",
+      "url": "https://openai.com/index/how-we-will-do-better-for-australia",
+      "published": "Mon, 28 Sep 2026 19:00:00 GMT",
+      "seenAt": "2026-12-08T13:29:31.839Z"
+    },
+    {
+      "id": "216d56bba26ca458",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The Lenfest Institute grows landmark program with expanded OpenAI support",
+      "url": "https://openai.com/index/lenfest-ai-collaborative-expansion",
+      "published": "Mon, 28 Sep 2026 07:00:00 GMT",
+      "seenAt": "2026-12-08T13:29:31.839Z"
+    },
+    {
+      "id": "914f14710638400c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Are you a Codex Original?",
+      "url": "https://openai.com/form/codex-originals",
+      "published": "Mon, 28 Sep 2026 00:00:00 GMT",
+      "seenAt": "2026-12-08T13:29:31.839Z"
+    },
+    {
+      "id": "bf0fe8cc388a3447",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Basis completes a tax workbook 2x faster with GPT-6 Astra",
+      "url": "https://openai.com/index/basis-tax-workbook-with-astra",
+      "published": "Mon, 28 Sep 2026 00:00:00 GMT",
+      "seenAt": "2026-12-08T13:29:31.839Z"
+    },
+    {
+      "id": "d2d497e5eee41848",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Proaction boosts sales 60% and saves 75+ hours with Codex",
+      "url": "https://openai.com/index/proaction",
+      "published": "Fri, 25 Sep 2026 19:00:00 GMT",
+      "seenAt": "2026-12-08T13:29:31.839Z"
+    },
+    {
+      "id": "e340960976580f86",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Lowe’s answers millions of home improvement questions with OpenAI",
+      "url": "https://openai.com/index/lowes",
+      "published": "Fri, 25 Sep 2026 07:00:00 GMT",
+      "seenAt": "2026-12-08T13:29:31.839Z"
+    },
+    {
+      "id": "69f2b5ec7d181072",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Wayfair boosts catalog accuracy and support speed with OpenAI",
+      "url": "https://openai.com/index/wayfair",
+      "published": "Fri, 25 Sep 2026 00:00:00 GMT",
+      "seenAt": "2026-12-08T13:29:31.839Z"
+    },
     {
       "id": "342677ae7eadb2eb",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/openai-to-acquire-pierre",
       "published": "Wed, 04 Nov 2026 14:30:00 GMT",
       "seenAt": "2026-12-05T17:21:22.207Z"
-    },
-    {
-      "id": "75679f5aa60bfcf8",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-      "url": "https://openai.com/index/daybreak-red-aws-govcloud",
-      "published": "Wed, 04 Nov 2026 07:00:00 GMT",
-      "seenAt": "2026-12-05T17:21:22.207Z"
-    },
-    {
-      "id": "a4f4c423c5426033",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "A thousand fewer paths to root",
-      "url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
-      "published": "Wed, 04 Nov 2026 08:00:00 GMT",
-      "seenAt": "2026-12-05T17:21:22.207Z"
-    },
-    {
-      "id": "0a437d67f2effbc5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing Images 2.6",
-      "url": "https://openai.com/index/introducing-images-2-6",
-      "published": "Wed, 04 Nov 2026 00:00:00 GMT",
-      "seenAt": "2026-12-05T17:21:22.207Z"
-    },
-    {
-      "id": "bf25be8f87794d7d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-      "url": "https://openai.com/index/devrev-enterprise-self-service",
-      "published": "Wed, 04 Nov 2026 00:00:00 GMT",
-      "seenAt": "2026-12-05T17:21:22.207Z"
-    },
-    {
-      "id": "26c6032e1d267765",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Accelerating engineering for the physical world",
-      "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-      "published": "Tue, 03 Nov 2026 12:00:00 GMT",
-      "seenAt": "2026-12-05T17:21:22.207Z"
-    },
-    {
-      "id": "a2357e701f020223",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Cisco defends at machine speed with OpenAI",
-      "url": "https://openai.com/index/cisco-cyber",
-      "published": "Tue, 03 Nov 2026 08:00:00 GMT",
-      "seenAt": "2026-12-05T17:21:22.207Z"
-    },
-    {
-      "id": "08b710f1e7801fa8",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Heimstaden is changing residential real estate management with AI",
-      "url": "https://openai.com/index/heimstaden",
-      "published": "Tue, 03 Nov 2026 08:00:00 GMT",
-      "seenAt": "2026-12-05T17:21:22.207Z"
-    },
-    {
-      "id": "3d509e27bae229a3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
-      "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
-      "published": "Tue, 03 Nov 2026 00:00:00 GMT",
-      "seenAt": "2026-12-05T17:21:22.207Z"
-    },
-    {
-      "id": "1ff74ee2cb106637",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-      "url": "https://openai.com/index/cogent-security",
-      "published": "Tue, 10 Nov 2026 00:00:00 GMT",
-      "seenAt": "2026-12-05T08:08:54.303Z"
-    },
-    {
-      "id": "9c331579e229757a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "ChatGPT Enterprise now available in AWS Marketplace",
-      "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-      "published": "Mon, 09 Nov 2026 19:00:00 GMT",
-      "seenAt": "2026-12-05T08:08:54.303Z"
-    },
-    {
-      "id": "f37b680abcf7adcb",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-      "url": "https://openai.com/index/control-room",
-      "published": "Mon, 09 Nov 2026 13:00:00 GMT",
-      "seenAt": "2026-12-05T08:08:54.303Z"
-    },
-    {
-      "id": "23b94c697622500f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "CodeRabbit scales agentic software development and ships 20x more",
-      "url": "https://openai.com/index/coderabbit-codex-daybreak",
-      "published": "Mon, 09 Nov 2026 08:00:00 GMT",
-      "seenAt": "2026-12-05T08:08:54.303Z"
     }
   ]
 }
