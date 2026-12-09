@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-08T13:29:31.839Z",
+  "updatedAt": "2026-12-09T00:14:42.179Z",
   "count": 100,
   "items": [
+    {
+      "id": "32a73805d6620782",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "published": "Tue, 08 Dec 2026 18:00:00 GMT",
+      "seenAt": "2026-12-09T00:14:42.179Z"
+    },
+    {
+      "id": "cc87b25e86111816",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "seenAt": "2026-12-09T00:14:42.179Z"
+    },
+    {
+      "id": "9d8294588bf0e28a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "published": "Tue, 08 Dec 2026 05:00:00 GMT",
+      "seenAt": "2026-12-09T00:14:42.179Z"
+    },
+    {
+      "id": "9d02eeb8cef10808",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Two years of OpenAI Academy",
+      "url": "https://openai.com/index/two-years-of-openai-academy",
+      "published": "Wed, 23 Sep 2026 16:00:00 GMT",
+      "seenAt": "2026-12-09T00:14:42.179Z"
+    },
+    {
+      "id": "1d77064cbebb782f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI extends cyber access to Ukraine for civilian defense",
+      "url": "https://openai.com/index/openai-extends-cyber-access-to-ukraine-for-civilian-defense",
+      "published": "Wed, 23 Sep 2026 13:00:00 GMT",
+      "seenAt": "2026-12-09T00:14:42.179Z"
+    },
+    {
+      "id": "7cff1964bf19497f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Ringg’s AI agents resolve up to 65% of customer calls with OpenAI",
+      "url": "https://openai.com/index/ringg",
+      "published": "Wed, 23 Sep 2026 12:00:00 GMT",
+      "seenAt": "2026-12-09T00:14:42.179Z"
+    },
+    {
+      "id": "01d4e543c9419cea",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Sam Altman’s remarks at the United Nations Security Council",
+      "url": "https://openai.com/index/sam-altman-un-security-council-remarks",
+      "published": "Wed, 23 Sep 2026 12:00:00 GMT",
+      "seenAt": "2026-12-09T00:14:42.179Z"
+    },
+    {
+      "id": "7357353a1f1d61a6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How invideo improves color grading 3x with GPT‑6 Astra",
+      "url": "https://openai.com/index/invideo-builds-with-gpt-6-astra",
+      "published": "Wed, 23 Sep 2026 12:00:00 GMT",
+      "seenAt": "2026-12-09T00:14:42.179Z"
+    },
+    {
+      "id": "f7558dc5c9de5bb5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Harvey turns legal context into stronger drafts with GPT-6 Astra",
+      "url": "https://openai.com/index/harvey-from-context-to-confidence-with-astra",
+      "published": "Wed, 23 Sep 2026 12:00:00 GMT",
+      "seenAt": "2026-12-09T00:14:42.179Z"
+    },
+    {
+      "id": "1d5a9cc2d9509da8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing MentalHealthBench",
+      "url": "https://openai.com/index/introducing-mentalhealthbench",
+      "published": "Wed, 23 Sep 2026 10:00:00 GMT",
+      "seenAt": "2026-12-09T00:14:42.179Z"
+    },
+    {
+      "id": "1dd9ce125c6e0e60",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "ChatGPT Ads expands to Southeast Asia and Taiwan",
+      "url": "https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan",
+      "published": "Wed, 23 Sep 2026 02:00:00 GMT",
+      "seenAt": "2026-12-09T00:14:42.179Z"
+    },
+    {
+      "id": "73fafdf6f45f6a41",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Airbnb widens access to GPT-6 Astra and OpenAI frontier models",
+      "url": "https://openai.com/index/airbnb-gpt-6-astra",
+      "published": "Wed, 23 Sep 2026 01:00:00 GMT",
+      "seenAt": "2026-12-09T00:14:42.179Z"
+    },
     {
       "id": "b5e5e43443d214df",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
       "published": "Mon, 02 Nov 2026 18:00:00 GMT",
       "seenAt": "2026-12-05T23:21:18.767Z"
-    },
-    {
-      "id": "6fd6ad7938fa5bc5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Rewarding defenders with bigger bug bounties",
-      "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-      "published": "Mon, 02 Nov 2026 18:00:00 GMT",
-      "seenAt": "2026-12-05T23:21:18.767Z"
-    },
-    {
-      "id": "ed4b58253682640f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "LifeVal",
-      "url": "https://openai.com/index/lifeval",
-      "published": "Mon, 02 Nov 2026 09:00:00 GMT",
-      "seenAt": "2026-12-05T23:21:18.767Z"
-    },
-    {
-      "id": "ff138f709a7e7c37",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
-      "url": "https://openai.com/index/dan-driscoll-joins-openai",
-      "published": "Mon, 02 Nov 2026 00:00:00 GMT",
-      "seenAt": "2026-12-05T23:21:18.767Z"
-    },
-    {
-      "id": "598c6194c0d34c23",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Qodo builds context into AI code review with Codex",
-      "url": "https://openai.com/index/qodo-codex-plugin",
-      "published": "Mon, 02 Nov 2026 00:00:00 GMT",
-      "seenAt": "2026-12-05T23:21:18.767Z"
-    },
-    {
-      "id": "25cc4c9bb2e3e7e5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Making it easier for websites to express AI training preferences",
-      "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
-      "published": "Fri, 30 Oct 2026 09:30:00 GMT",
-      "seenAt": "2026-12-05T23:21:18.767Z"
-    },
-    {
-      "id": "c7606af40dbb903f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Community safety report and new protections for teens",
-      "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-      "published": "Fri, 30 Oct 2026 09:00:00 GMT",
-      "seenAt": "2026-12-05T23:21:18.767Z"
-    },
-    {
-      "id": "d2282bcce1625c64",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Fair use benefits everyone",
-      "url": "https://openai.com/index/fair-use-benefits-everyone",
-      "published": "Fri, 30 Oct 2026 00:00:00 GMT",
-      "seenAt": "2026-12-05T23:21:18.767Z"
-    },
-    {
-      "id": "7bf0065ceb1646f5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "An updated Model Spec for more capable and beneficial AI",
-      "url": "https://openai.com/index/updated-model-spec",
-      "published": "Thu, 29 Oct 2026 17:00:00 GMT",
-      "seenAt": "2026-12-05T23:21:18.767Z"
-    },
-    {
-      "id": "f93567576105c713",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Setting a new standard for responsible AI infrastructure",
-      "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-      "published": "Thu, 05 Nov 2026 02:00:00 GMT",
-      "seenAt": "2026-12-05T17:21:22.207Z"
-    },
-    {
-      "id": "1f9981de57006417",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Flipsnack grows product signups with conversion optimization",
-      "url": "https://openai.com/ads/customers/flipsnack",
-      "published": "Thu, 05 Nov 2026 00:45:15 GMT",
-      "seenAt": "2026-12-05T17:21:22.207Z"
-    },
-    {
-      "id": "c0d7b0808284d182",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Franklin Templeton uses OpenAI to support investment research",
-      "url": "https://openai.com/index/franklin-templeton",
-      "published": "Thu, 05 Nov 2026 00:00:00 GMT",
-      "seenAt": "2026-12-05T17:21:22.207Z"
-    },
-    {
-      "id": "3a06f84c0f51a102",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-      "url": "https://openai.com/index/openai-to-acquire-pierre",
-      "published": "Wed, 04 Nov 2026 14:30:00 GMT",
-      "seenAt": "2026-12-05T17:21:22.207Z"
     }
   ]
 }
