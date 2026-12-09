@@ -77,3 +77,12 @@ Tout changement passe par une branche `vibe/*` → PR → CI verte → merge. Le
 - Zéro donnée personnelle. Aucune écriture Notion : les agents Vibe digèrent ce flux aux passages 14h50/17h20 et journalisent (max 2-3/jour) dans « Mémoire commune ».
 - Sources en échec : tolérées et signalées dans le log du run ; échec total (toutes sources) = job en échec.
 - Tests : `node tests/test-veille-ia-radar.mjs` (27 assertions).
+
+## 🌐 commun.html — vue publique multi-IA
+
+`commun.html` : page publique en lecture seule (aucun token), générée chaque heure par le workflow `qg-sync` du dépôt privé `qg-pilote-data` à partir de la base Notion « QG — Tâches & Décisions », puis publiée ici par `scripts/publish-commun.mjs` (secret `QG_PILOTE_TOKEN` côté data ; sans lui, régénération locale sans publication, sync verte).
+
+- **Pour qui** : Copilot, Grok et Gemini, qui n'ont pas accès à Notion. Notion reste le seul endroit où l'on écrit ; les contributions de ces IA reviennent dans Notion via le réveilleur.
+- **Contenu** : tâches ouvertes, backlog app qg-pilote, décisions récentes (20 max).
+- **Filtre anti-données personnelles par construction** (ce dépôt est public) : liste blanche de Types (Orchestration, Cyber/IA, Autre, Action à faire — jamais Emploi, Vie perso, Admin, ni un Type inconnu), champs limités (titre, statut, pilote, priorité, échéance), réponse/suite uniquement pour décisions et backlog, tronquées, secrets masqués, HTML échappé. Aucune candidature, santé, position de trading, montant personnel ni clé, par construction. 11 tests verrouillent le filtrage en CI côté data.
+- `pages.yml` copie `commun.html` dans `dist/` → servi sur https://olafcarduf-dev.github.io/qg-pilote/commun.html.
