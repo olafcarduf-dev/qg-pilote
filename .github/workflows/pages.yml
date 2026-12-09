@@ -24,6 +24,7 @@ jobs:
       - run: |
           mkdir -p dist
           cp index.html styles.css app.js core.js dist/
+          [ -f commun.html ] && cp commun.html dist/ || true
           cp -r reference dist/reference
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
