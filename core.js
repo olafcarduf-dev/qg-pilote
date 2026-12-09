@@ -23,7 +23,7 @@ export function sortTasks(tasks) {
     (statusRank(a) - statusRank(b)) ||
     ((PRIO_RANK[a.priority] ?? 1) - (PRIO_RANK[b.priority] ?? 1)) ||
     String(a.due ?? '9999').localeCompare(String(b.due ?? '9999')) ||
-    a.title.localeCompare(b.title)
+    String(a.title ?? '').localeCompare(String(b.title ?? ''))
   );
 }
 
@@ -55,19 +55,23 @@ export function groupByPriority(tasks) {
 
 export function summary(tasks) {
   const counts = {};
+  let active = 0;
   for (const t of tasks) {
     if (isArchived(t)) continue;
+    active++;
     counts[t.status] = (counts[t.status] || 0) + 1;
   }
+  // total = brut (archivées comprises, informatif) ; active = hors archivées, base du % et de la barre.
   return {
     total: tasks.length,
+    active,
     queued: counts[QUEUED] || 0,
     inProgress: counts['En cours'] || 0,
     done: counts['Terminé'] || 0,
     approved: counts['Validé'] || 0,
     rejected: counts['Rejeté'] || 0,
     blocked: counts['Bloqué'] || 0,
-    pct: tasks.length ? Math.round(((counts['Terminé'] || 0) / tasks.length) * 100) : 0
+    pct: active ? Math.round(((counts['Terminé'] || 0) / active) * 100) : 0
   };
 }
 
@@ -85,12 +89,19 @@ export function formatDue(due) {
   return `${d}/${m}/${y}`;
 }
 
-export function isLate(t, today = new Date().toISOString().slice(0, 10)) {
+// Date du jour en heure LOCALE (AAAA-MM-JJ). toISOString() donne la date UTC :
+// en France entre minuit et 1 h (2 h l'été), « aujourd'hui » devenait la veille.
+export function localToday(now = new Date()) {
+  const p = (n) => String(n).padStart(2, '0');
+  return `${now.getFullYear()}-${p(now.getMonth() + 1)}-${p(now.getDate())}`;
+}
+
+export function isLate(t, today = localToday()) {
   return !!t.due && t.due.slice(0, 10) < today && !isClosed(t);
 }
 
 // Échéance relative pour le suivi : « aujourd’hui », « demain », « dans 3 j », « il y a 2 j ».
-export function relativeDue(due, today = new Date().toISOString().slice(0, 10)) {
+export function relativeDue(due, today = localToday()) {
   if (!due) return '';
   const d = due.slice(0, 10);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(d) || !/^\d{4}-\d{2}-\d{2}$/.test(today)) return '';
@@ -178,7 +189,7 @@ export function closedTasks(tasks) {
     (CLOSED_RANK[a.status] - CLOSED_RANK[b.status]) ||
     ((PRIO_RANK[a.priority] ?? 1) - (PRIO_RANK[b.priority] ?? 1)) ||
     String(b.due ?? '').localeCompare(String(a.due ?? '')) ||
-    a.title.localeCompare(b.title)
+    String(a.title ?? '').localeCompare(String(b.title ?? ''))
   );
 }
 

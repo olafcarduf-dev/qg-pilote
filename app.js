@@ -20,6 +20,8 @@ function readCache() {
 const token = () => localStorage.getItem(TOKEN_KEY) || '';
 const tasks = () => state.snapshot?.tasks || [];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+// Priorité absente côté Notion : on affiche « Normale » au lieu de faire planter tout le rendu.
+const prioClass = (t) => String(t.priority || 'Normale').toLowerCase();
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const fmtSync = (iso) => (iso ? new Date(iso).toLocaleString('fr-FR') : 'snapshot vide');
 const cleanText = () => ($('#modal-text')?.value || '').trim().slice(0, TEXT_MAX);
@@ -71,6 +73,13 @@ async function dispatch(eventType, payload = {}) {
   });
 }
 
+// Snapshot plus récent que la référence. Sans référence (aucun cache au départ), tout snapshot daté
+// compte : avant, « x > NaN » restait faux et l'action finissait en faux échec au bout de 3 min.
+function isFresher(snap, before) {
+  const g = Date.parse(snap?.generated_at);
+  return Number.isFinite(g) && (!Number.isFinite(before) || g > before);
+}
+
 // ---- Rendu ----
 function badges(t) {
   const parts = [];
@@ -85,8 +94,8 @@ function card(t, opts = {}) {
   el.className = 'card' + (isClosed(t) ? ' done' : '') + (isLate(t) ? ' late' : '') + (opts.next ? ' next' : '');
   const acts = actionsFor(t);
   el.innerHTML = `
-    <div class="card-top"><span class="prio ${esc(t.priority.toLowerCase())}">${esc(t.priority)}</span><span class="kind">${esc(t.kind)}</span></div>
-    <h3 id="modal-title">${esc(t.title)}</h3>
+    <div class="card-top"><span class="prio ${esc(prioClass(t))}">${esc(t.priority)}</span><span class="kind">${esc(t.kind)}</span></div>
+    <h3>${esc(t.title)}</h3>
     <div class="meta"><span class="status">${esc(t.status)}</span> · ${esc(t.owner)}${t.due ? ` · <span class="due${isLate(t) ? ' late' : ''}">${esc(formatDue(t.due))}${relativeDue(t.due) ? ` <span class="due-rel">(${esc(relativeDue(t.due))})</span>` : ''}</span>` : ''}</div>
     ${t.expected ? `<div class="expected">→ ${esc(t.expected)}</div>` : ''}
     ${(t.answerText || t.answerDate) ? `<div class="meta answer">Réponse Ti Tar : ${esc([t.answerText, t.answerDate ? formatDue(t.answerDate) : ''].filter(Boolean).join(' · '))}</div>` : ''}
@@ -269,18 +278,18 @@ function renderSummary() {
   const head = document.createElement('article');
   head.className = 'card';
   head.innerHTML = `
-    <div class="meta"><span class="status">${s.total}</span> tâches · <span class="status">${s.queued}</span> à valider · <span class="status">${s.inProgress}</span> en cours · <span class="status">${s.done}</span> terminées · <span class="status">${s.approved}</span> validées · <span class="status">${s.rejected}</span> rejetées${s.blocked ? ` · <span class="status">${s.blocked}</span> bloquées` : ''}</div>
+    <div class="meta"><span class="status">${s.active}</span> tâches · <span class="status">${s.queued}</span> à valider · <span class="status">${s.inProgress}</span> en cours · <span class="status">${s.done}</span> terminées · <span class="status">${s.approved}</span> validées · <span class="status">${s.rejected}</span> rejetées${s.blocked ? ` · <span class="status">${s.blocked}</span> bloquées` : ''}</div>
     <div class="progress"><div style="width:${s.pct}%"></div></div>
     <div class="meta">${s.pct}% terminé · sync ${esc(fmtSync(state.snapshot.generated_at))}</div>`;
   el.append(head);
   // Répartition par statut : une seule barre segmentée, chaque segment proportionnel.
-  const todoCount = Math.max(0, s.total - s.done - s.approved - s.rejected - s.inProgress - s.queued - s.blocked);
+  const todoCount = Math.max(0, s.active - s.done - s.approved - s.rejected - s.inProgress - s.queued - s.blocked);
   const slug = (name) => name.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z]+/g, '-');
   const dist = [['Terminé', s.done], ['Validé', s.approved], ['Rejeté', s.rejected], ['En cours', s.inProgress], ['En attente de validation', s.queued], ['Bloqué', s.blocked], ['À traiter', todoCount]].filter(([, n]) => n > 0);
   if (dist.length) {
     const seg = document.createElement('article');
     seg.className = 'card';
-    const bar = dist.map(([name, n]) => `<div class="seg seg-${slug(name)}" style="width:${(100 * n / s.total).toFixed(2)}%" title="${esc(name)} : ${n}"></div>`).join('');
+    const bar = dist.map(([name, n]) => `<div class="seg seg-${slug(name)}" style="width:${(100 * n / s.active).toFixed(2)}%" title="${esc(name)} : ${n}"></div>`).join('');
     const legend = dist.map(([name, n]) => `<span class="pill">${esc(name)} ${n}</span>`).join('');
     seg.innerHTML = `<h3>Répartition par statut</h3><div class="dist">${bar}</div><div class="badges">${legend}</div>`;
     el.append(seg);
@@ -341,7 +350,7 @@ function openModal(id, focus) {
   const needAnswerDate = needAnswer && /date/i.test(t.answerKind || '');
   box.innerHTML = `
     <button class="close" aria-label="Fermer">✕</button>
-    <div class="card-top"><span class="prio ${esc(t.priority.toLowerCase())}">${esc(t.priority)}</span><span class="kind">${esc(t.kind)}</span></div>
+    <div class="card-top"><span class="prio ${esc(prioClass(t))}">${esc(t.priority)}</span><span class="kind">${esc(t.kind)}</span></div>
     <h3 id="modal-title">${esc(t.title)}</h3>
     <div class="meta"><span class="status">${esc(t.status)}</span> · ${esc(t.owner)}${t.due ? ` · ${esc(formatDue(t.due))}` : ''}</div>
     ${t.expected ? `<div class="note expected">→ ${esc(t.expected)}</div>` : ''}
@@ -414,7 +423,7 @@ async function writeAndWait(t, eventType, btn, label, isDone, failMsg, payload =
       await sleep(POLL_MS);
       const snap = await fetchSnapshot();
       const task = snap.tasks.find((x) => x.id === t.id);
-      if (Date.parse(snap.generated_at) > before && task && isDone(task)) {
+      if (isFresher(snap, before) && task && isDone(task)) {
         render();
         showToast(`« ${t.title} » → ${task.status}${task.due ? ` · ${formatDue(task.due)}` : ''}`);
         return;
@@ -448,7 +457,7 @@ async function sendAndWait(eventType, payload, okMsg, failMsg, isDoneSnap, btn) 
     while (Date.now() < deadline) {
       await sleep(POLL_MS);
       const snap = await fetchSnapshot();
-      if (Date.parse(snap.generated_at) > before && isDoneSnap(snap)) {
+      if (isFresher(snap, before) && isDoneSnap(snap)) {
         showToast(okMsg);
         return;
       }
@@ -615,7 +624,8 @@ document.addEventListener('keydown', (e) => {
 });
 
 // Rafraîchissement discret toutes les 60 s : la file reste à jour sans déclencher de synchro Actions.
-setInterval(() => { if (!busy && !document.hidden && $('#modal').hidden) refresh(false); }, 60_000);
+// Sans token, on ne fait rien : avant, l'appli renvoyait de force vers Réglages toutes les 60 s.
+setInterval(() => { if (token() && !busy && !document.hidden && $('#modal').hidden) refresh(false); }, 60_000);
 
 // Export CSV des tâches filtrées : BOM UTF-8 pour Excel FR, une tâche = une ligne.
 $('#btn-add').addEventListener('click', () => openFormModal('add'));
@@ -630,7 +640,8 @@ $('#btn-export').addEventListener('click', () => {
   document.body.append(a);
   a.click();
   a.remove();
-  URL.revokeObjectURL(a.href);
+  // Révocation différée : immédiate, elle annule parfois le téléchargement (Safari, Firefox).
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   showToast(`${rows.length} tâche(s) exportée(s) en CSV.`);
 });
 
