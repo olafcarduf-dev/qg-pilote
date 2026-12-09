@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { QUEUED, localToday, sortTasks, filterTasks, groupByPriority, summary, nextAction, formatDue, relativeDue, isLate, isSafeUrl, isClosed, isArchived, archivedTasks, requestFreshSnapshot, AI_PILOTS, myDecisions, awaitingGreenLight, onYou, totalMinutes, actionsFor, closedTasks, postponedDecisions, ownerStats, csvEscape, toCsv, queueCount, myCount, closedCount } from '../core.js';
+import { teamDashboard, QUEUED, localToday, sortTasks, filterTasks, groupByPriority, summary, nextAction, formatDue, relativeDue, isLate, isSafeUrl, isClosed, isArchived, archivedTasks, requestFreshSnapshot, AI_PILOTS, myDecisions, awaitingGreenLight, onYou, totalMinutes, actionsFor, closedTasks, postponedDecisions, ownerStats, csvEscape, toCsv, queueCount, myCount, closedCount } from '../core.js';
 
 let ok = 0;
 const fails = [];
@@ -415,5 +415,16 @@ await atest('tri robuste : un titre absent ne fait pas planter le rendu', () => 
   assert.doesNotThrow(() => closedTasks([{ ...t({ status: 'Terminé' }), title: null }, t({ status: 'Terminé' })]));
 });
 
+await atest('équipe IA : attribution explicite, archives exclues, PR inconnues non inventées', () => {
+  const p = {number: 20, draft: false, updated_at: '2026-12-09T05:30:00Z', head: {ref: 'vibe/b1', repo: {full_name: 'olafcarduf-dev/qg-pilote'}}};
+  const d = teamDashboard([t({owner:'Vibe',status:'En cours'}),t({owner:'Vibe',archived:true}),t({owner:'Claude',status:'Terminé'})], [p,{...p,number:21,head:{ref:'vibe/fork',repo:{full_name:'other/fork'}}}]);
+  const v = d.rows.find(r => r.name === 'Vibe');
+  assert.equal(v.open,1);
+  assert.equal(v.inProgress,1);
+  assert.deepEqual(v.prs.map(p=>p.number),[20]);
+  assert.equal(d.rows.find(r=>r.name==='Claude').closed,1);
+  assert.equal(d.rows.find(r=>r.name==='ChatGPT').lastPrUpdate,null);
+  assert.deepEqual(d.unassigned.map(p=>p.number),[21]);
+});
 console.log(fails.length ? `\n${fails.length} ÉCHEC(S)` : `\n${ok} test(s) ok, 0 échec(s)`);
 process.exitCode = fails.length ? 1 : 0;

@@ -241,3 +241,29 @@ export function toCsv(tasks) {
   for (const t of tasks) lines.push(CSV_COLUMNS.map(([, get]) => csvEscape(get(t))).join(';'));
   return lines.join('\r\n');
 }
+
+
+/** B10: charge issue du snapshot privé, activité PR publique explicitement attribuée par branche. */
+export const TEAM_AGENTS = ['Vibe', 'Claude', 'ChatGPT', 'Grok', 'Gemini', 'Copilot', 'Perplexity', 'Notion AI', 'Codex', 'Troudfes'];
+export function teamDashboard(tasks, pulls = []) {
+  const relevant = tasks.filter(t => TEAM_AGENTS.includes(t?.owner));
+  const stats = new Map(ownerStats(relevant).map(o => [o.owner, o]));
+  const rows = TEAM_AGENTS.map(name => ({
+    name, open: stats.get(name)?.open || 0, high: stats.get(name)?.high || 0,
+    inProgress: relevant.filter(t => t.owner === name && !isArchived(t) && t.status === 'En cours').length,
+    closed: relevant.filter(t => t.owner === name && !isArchived(t) && isClosed(t)).length,
+    prs: [], lastPrUpdate: null
+  }));
+  const unassigned = [];
+  for (const p of pulls) {
+    if (!p || !Number.isSafeInteger(p.number) || p.number < 1) continue;
+    const prefix = String(p.head?.ref || '').split('/')[0].toLowerCase();
+    const row = p.head?.repo?.full_name === 'olafcarduf-dev/qg-pilote' && rows.find(r => r.name.toLowerCase() === prefix);
+    const date = Date.parse(p.updated_at);
+    const pr = { number: p.number, draft: p.draft === true, updatedAt: Number.isFinite(date) ? new Date(date).toISOString() : null };
+    if (!row) { unassigned.push(pr); continue; }
+    row.prs.push(pr);
+    if (pr.updatedAt && (!row.lastPrUpdate || pr.updatedAt > row.lastPrUpdate)) row.lastPrUpdate = pr.updatedAt;
+  }
+  return { rows, unassigned };
+}
