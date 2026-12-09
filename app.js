@@ -399,13 +399,26 @@ function openModal(id, focus) {
   }
   if (focus === 'postpone' && dateInput) dateInput.focus();
   else {
-    const f = box.querySelector('#modal-text') || box.querySelector('.card-actions button');
-    if (f) f.focus();
+    const f = box.querySelector('#modal-text') || box.querySelector('.card-actions button:not(:disabled)') || box.querySelector('.close');
+    f.focus();
   }
 }
 
 $('#modal').addEventListener('click', (e) => {
   if (e.target.id === 'modal') closeModal();
+});
+
+// Une fenêtre modale doit garder le focus sur ses propres commandes.
+$('#modal').addEventListener('keydown', (e) => {
+  if (e.key !== 'Tab' || e.defaultPrevented) return;
+  const stops = [...e.currentTarget.querySelectorAll('a[href], button, input, select, textarea, [tabindex]')]
+    .filter((el) => el.tabIndex >= 0 && !el.matches(':disabled') && el.getClientRects().length > 0);
+  if (!stops.length) { e.preventDefault(); return; }
+  const index = stops.indexOf(document.activeElement);
+  if (index === -1 || (e.shiftKey ? index === 0 : index === stops.length - 1)) {
+    e.preventDefault();
+    (e.shiftKey ? stops[stops.length - 1] : stops[0]).focus();
+  }
 });
 
 // ---- Écriture générique : dispatch → Action GitHub → Notion → snapshot frais ----
