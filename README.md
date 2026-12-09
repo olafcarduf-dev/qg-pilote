@@ -30,6 +30,7 @@ Vue mobile sur un registre de tâches Notion, avec actions en un clic qui écriv
 - **Résumé** : barre de répartition par statut + charge ouverte par pilote. La recherche de l'onglet Tâches atteint aussi la suite et l'action attendue.
 - **Export CSV** : dans l'onglet Tâches, le bouton **CSV** télécharge la liste filtrée (recherche + statut + priorité) en CSV UTF-8, séparateur `;`, dates en JJ/MM/AAAA, prêt pour Excel FR.
 - **CRUD complet (v2.6)** : bouton **＋** dans la barre de l'onglet Tâches pour créer une fiche (titre, échéance, priorité, statut, pilote) ; **Modifier** sur chaque carte (titre, échéance, priorité, statut, vidage d'échéance inclus) ; **Supprimer** ne détruit rien : la case « Archivée QG » est cochée, la fiche disparaît des vues actives et rejoint la section **Supprimées (récupérables)** en tête de l'onglet Terminées, où **Restaurer** la remet en circulation. Workflows correspondants : `qg-add` et `qg-update` (dépôt data), log committé comme pour les autres écritures.
+- **Mémoire (v2.7, lecture seule)** : onglet qui montre l'état courant du QG sans ouvrir Notion — le résumé de tête du journal « Mémoire commune » (index maintenu par les agents), les **décisions en vigueur** du registre « QG — Décisions » (règles et délégations, avec leur choix retenu) et les **proposées** qui attendent Ti Tar (badge sur l'onglet). Chaque bloc a son lien Notion. Source : section `memory` du snapshot, construite par `qg-sync` dans le dépôt data. Un snapshot sans section ou une synchro mémoire en échec affiche un message de repli, jamais un écran vide.
 - **Version Claude** : la variante « QG Pilote Direct » de Claude est conservée dans `reference/claude/` et servie en lecture seule sur `/reference/claude/` (elle ne fonctionne pleinement que dans les artifacts Claude : ses appels Notion passent par la session de l'utilisateur). Les idées utiles ont été reprises ici ; voir `reference/claude/INTEGRATION.md`.
 
 Chaque action refuse sans écriture si le statut Notion a changé entre-temps : rien n'est écrasé en aveugle.
@@ -61,6 +62,7 @@ Tout changement passe par une branche `vibe/*` → PR → CI verte → merge. Le
 
 ## Changelog
 
+- 09/12/2026 (v2.7) : onglet **Mémoire** (B9) — vue en lecture de l'état courant du QG : résumé de tête du journal (index des agents), décisions en vigueur et proposées du registre « QG — Décisions », chacune avec son lien Notion ; badge sur l'onglet pour les décisions proposées ; parsing dans `memoryView` (core.js, testé) ; repli propre si le snapshot n'a pas encore de section `memory` ou si sa construction a échoué côté sync.
 - 16/11/2026 (v2.6.1) : suivi et validation facilités sur les 3 pages servies par Pages — badges de compteurs sur les onglets File / Moi / Terminées, raccourcis clavier (V = valider la prochaine, Entrée = l'ouvrir, P = reporter, Échap = fermer la modale), échéances relatives (« aujourd’hui », « demain », « dans 3 j », « il y a 2 j »), dernière réponse Ti Tar affichée sur la carte, « Supprimer » demande une confirmation en deux clics, modale accessible (role dialog, focus rendu à la fermeture, toast en aria-live) et rafraîchissement discret toutes les 60 s ; mêmes échéances relatives dans la démo `/reference/chatgpt/` (plus compteur « en retard » sur l'onglet Registre) et la version `/reference/claude/`.
 - 16/11/2026 (v2.6) : CRUD complet — bouton **＋** (ajout via workflow `qg-add`), **Modifier** et **Supprimer** (= archivage réversible, case « Archivée QG ») sur chaque carte, **Restaurer** et section **Supprimées (récupérables)** dans l'onglet Terminées ; les archivées sortent de toutes les vues et du résumé ; version ChatGPT de la démo servie sur `/reference/chatgpt/` ; version Claude avec mode lecture de secours (snapshot) hors session Claude.
 - 16/11/2026 (v2.5) : bouton **CSV** dans l'onglet Tâches (export de la liste filtrée, BOM UTF-8 + `;` pour Excel FR, échappement RFC 4180), version Claude servie par Pages sur `/reference/claude/`.
@@ -77,12 +79,3 @@ Tout changement passe par une branche `vibe/*` → PR → CI verte → merge. Le
 - Zéro donnée personnelle. Aucune écriture Notion : les agents Vibe digèrent ce flux aux passages 14h50/17h20 et journalisent (max 2-3/jour) dans « Mémoire commune ».
 - Sources en échec : tolérées et signalées dans le log du run ; échec total (toutes sources) = job en échec.
 - Tests : `node tests/test-veille-ia-radar.mjs` (27 assertions).
-
-## 🌐 commun.html — vue publique multi-IA
-
-`commun.html` : page publique en lecture seule (aucun token), générée chaque heure par le workflow `qg-sync` du dépôt privé `qg-pilote-data` à partir de la base Notion « QG — Tâches & Décisions », puis publiée ici par `scripts/publish-commun.mjs` (secret `QG_PILOTE_TOKEN` côté data ; sans lui, régénération locale sans publication, sync verte).
-
-- **Pour qui** : Copilot, Grok et Gemini, qui n'ont pas accès à Notion. Notion reste le seul endroit où l'on écrit ; les contributions de ces IA reviennent dans Notion via le réveilleur.
-- **Contenu** : tâches ouvertes, backlog app qg-pilote, décisions récentes (20 max).
-- **Filtre anti-données personnelles par construction** (ce dépôt est public) : liste blanche de Types (Orchestration, Cyber/IA, Autre, Action à faire — jamais Emploi, Vie perso, Admin, ni un Type inconnu), champs limités (titre, statut, pilote, priorité, échéance), réponse/suite uniquement pour décisions et backlog, tronquées, secrets masqués, HTML échappé. Aucune candidature, santé, position de trading, montant personnel ni clé, par construction. 11 tests verrouillent le filtrage en CI côté data.
-- `pages.yml` copie `commun.html` dans `dist/` → servi sur https://olafcarduf-dev.github.io/qg-pilote/commun.html.

@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { QUEUED, localToday, sortTasks, filterTasks, groupByPriority, summary, nextAction, formatDue, relativeDue, isLate, isSafeUrl, isClosed, isArchived, archivedTasks, requestFreshSnapshot, AI_PILOTS, myDecisions, awaitingGreenLight, onYou, totalMinutes, actionsFor, closedTasks, postponedDecisions, ownerStats, csvEscape, toCsv, queueCount, myCount, closedCount } from '../core.js';
+import { QUEUED, localToday, sortTasks, filterTasks, groupByPriority, summary, nextAction, formatDue, relativeDue, isLate, isSafeUrl, isClosed, isArchived, archivedTasks, requestFreshSnapshot, AI_PILOTS, myDecisions, awaitingGreenLight, onYou, totalMinutes, actionsFor, closedTasks, postponedDecisions, ownerStats, csvEscape, toCsv, queueCount, myCount, closedCount, memoryView, memoryCount } from '../core.js';
 
 let ok = 0;
 const fails = [];
@@ -147,8 +147,7 @@ await atest('isSafeUrl : accepte http/https, refuse tout le reste', async () => 
   assert.ok(isSafeUrl('http://example.com/x?y=1'));
   assert.ok(!isSafeUrl('javascript:alert(1)'), 'javascript: refusé');
   assert.ok(!isSafeUrl('data:text/html,<b>'), 'data: refusé');
-  assert.ok(!isSafeUrl('notion://page/abc'), 'schéma natif refusé');
-  assert.ok(!isSafeUrl(''), 'chaîne vide refusée');
+  assert.ok(!isSafeUrl('notion://page/abc'), 'schéma natif refusé');  assert.ok(!isSafeUrl(''), 'chaîne vide refusée');
   assert.ok(!isSafeUrl(null), 'null refusé');
   assert.ok(!isSafeUrl('pas une url'), 'texte libre refusé');
 });
@@ -297,8 +296,7 @@ await atest('closedTasks : uniquement les closes, Terminé puis Validé puis Rej
     t({ title: 'À traiter', status: 'À traiter' }),
     t({ title: 'Validée', status: 'Validé' }),
     t({ title: 'Terminée B', status: 'Terminé', priority: 'Basse' }),
-    t({ title: 'Terminée A', status: 'Terminé', priority: 'Haute' })
-  ];
+    t({ title: 'Terminée A', status: 'Terminé', priority: 'Haute' })  ];
   assert.deepEqual(closedTasks(tasks).map(x => x.title), ['Terminée A', 'Terminée B', 'Validée', 'Rejetée']);
   assert.deepEqual(closedTasks([tasks[1]]), []);
 });
@@ -413,6 +411,63 @@ await atest('tri robuste : un titre absent ne fait pas planter le rendu', () => 
   const list = sortTasks([t({ title: 'B' }), { ...t({}), title: undefined }, t({ title: 'A' })]);
   assert.strictEqual(list.length, 3);
   assert.doesNotThrow(() => closedTasks([{ ...t({ status: 'Terminé' }), title: null }, t({ status: 'Terminé' })]));
+});
+
+// ---- Onglet « Mémoire » (B9) ----
+const d = (o) => ({
+  id: o.id ?? Math.random().toString(36).slice(2),
+  title: o.title ?? 'Décision',
+  status: o.status ?? 'Proposée',
+  date: o.date ?? null,
+  choice: o.choice ?? null,
+  context: o.context ?? null,
+  author: o.author ?? null,
+  url: o.url ?? 'https://www.notion.so/d'
+});
+
+await atest('memoryView : section absente ou erronée → repli sans crash', () => {
+  const none = memoryView(null);
+  assert.strictEqual(none.available, false);
+  assert.ok(none.message.includes('qg-sync'), 'message qui pointe vers le rafraîchissement');
+  assert.strictEqual(memoryView(undefined).available, false);
+  assert.strictEqual(memoryView('pas un objet').available, false);
+  const err = memoryView({ error: 'Notion 500 sur /blocks' });
+  assert.strictEqual(err.available, false);
+  assert.ok(err.message.includes('Notion 500'));
+});
+
+await atest('memoryView : en vigueur / proposées séparées, statuts inconnus ignorés', () => {
+  const v = memoryView({
+    journal: { url: 'https://www.notion.so/j', head: [' 🧭 Index ', '', 'Entrée ouverte', 42] },
+    decisions: [
+      d({ title: 'D-1 cage v2', status: 'Validée Ti Tar', date: '2026-12-01', choice: 'Limites de solde.' }),
+      d({ title: 'D-2 score', status: 'Proposée', date: '2026-12-08' }),
+      d({ title: 'D-3 bizarre', status: 'Statut inconnu' }),
+      null
+    ]
+  });  assert.strictEqual(v.available, true);
+  assert.strictEqual(v.journalUrl, 'https://www.notion.so/j');
+  assert.deepEqual(v.head, ['🧭 Index', 'Entrée ouverte'], 'lignes vides et non textuelles écartées, tout est trimé');
+  assert.deepEqual(v.inForce.map((x) => x.title), ['D-1 cage v2']);
+  assert.deepEqual(v.proposed.map((x) => x.title), ['D-2 score']);
+  assert.strictEqual(v.total, 2, 'le statut inconnu ne compte nulle part');
+});
+
+await atest('memoryView : journal illisible mais registre présent → dégradé utilisable', () => {
+  const v = memoryView({
+    journal: { url: 'https://www.notion.so/j', head: [], error: 'Notion 404 sur /blocks' },
+    decisions: [d({ title: 'D-1', status: 'Validée Ti Tar' })]
+  });
+  assert.strictEqual(v.available, true);
+  assert.strictEqual(v.journalError, 'Notion 404 sur /blocks');
+  assert.deepEqual(v.head, []);
+  assert.strictEqual(v.inForce.length, 1);
+});
+
+await atest('memoryCount : badge = décisions proposées, 0 si mémoire indisponible', () => {
+  assert.strictEqual(memoryCount({ decisions: [d({ status: 'Proposée' }), d({ status: 'Proposée' }), d({ status: 'Validée Ti Tar' })] }), 2);
+  assert.strictEqual(memoryCount(null), 0);
+  assert.strictEqual(memoryCount({ error: 'échec' }), 0);
 });
 
 console.log(fails.length ? `\n${fails.length} ÉCHEC(S)` : `\n${ok} test(s) ok, 0 échec(s)`);

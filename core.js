@@ -147,8 +147,7 @@ export function myDecisions(tasks) {
 }
 
 // Tâches qu'une IA peut faire mais qui attendent le feu vert de Ti Tar.
-export function awaitingGreenLight(tasks) {
-  return tasks.filter((t) => t.status === QUEUED && AI_PILOTS.includes(t.owner) && !t.postponed && !isArchived(t));
+export function awaitingGreenLight(tasks) {  return tasks.filter((t) => t.status === QUEUED && AI_PILOTS.includes(t.owner) && !t.postponed && !isArchived(t));
 }
 
 // Décisions mises de côté par « Reporter » : toujours en file, case « Reportée QG » cochée.
@@ -168,7 +167,7 @@ export const totalMinutes = (tasks) => tasks.reduce((sum, t) => sum + (typeof t.
 // Compteur de l'onglet « Moi » : décisions à prendre + tâches qui ne peuvent avancer que par Ti Tar.
 export const myCount = (tasks) => myDecisions(tasks).length + onYou(tasks).length;
 
-// ---- Quels boutons afficher selon le statut ----
+// ---- Boutons selon le statut ----
 // La file décide (Valider / Ne pas valider / Reporter), les reportées se remettent en file,
 // les closes s'annulent, le reste se termine.
 export function actionsFor(t) {
@@ -241,3 +240,40 @@ export function toCsv(tasks) {
   for (const t of tasks) lines.push(CSV_COLUMNS.map(([, get]) => csvEscape(get(t))).join(';'));
   return lines.join('\r\n');
 }
+
+// ---- Onglet « Mémoire » (B9) : lecture seule de l'état courant du QG ----
+// Le snapshot étendu par qg-sync porte une section `memory` :
+// { journal: { url, head: [lignes de tête] }, decisions: [{ title, date, status, choice, context, author, url }] }.
+// Un snapshot ancien (sans section) ou une synchro mémoire en échec ne doit jamais casser l'onglet.
+export const MEMORY_IN_FORCE = 'Validée Ti Tar';
+export const MEMORY_PROPOSED = 'Proposée';
+
+export function memoryView(memory) {
+  if (!memory || typeof memory !== 'object') {
+    return { available: false, message: 'Section mémoire absente de ce snapshot : rafraîchis (⟳) après le prochain qg-sync.' };
+  }
+  if (memory.error) {
+    return { available: false, message: `Mémoire indisponible côté synchro : ${memory.error}` };
+  }
+  const head = Array.isArray(memory.journal?.head)
+    ? memory.journal.head.filter((l) => typeof l === 'string' && l.trim()).map((l) => l.trim()).slice(0, 30)
+    : [];
+  const decisions = Array.isArray(memory.decisions) ? memory.decisions.filter(Boolean) : [];
+  const valid = decisions.filter((d) => d.status === MEMORY_IN_FORCE);
+  const proposed = decisions.filter((d) => d.status === MEMORY_PROPOSED);
+  return {
+    available: true,
+    journalUrl: typeof memory.journal?.url === 'string' ? memory.journal.url : '',
+    journalError: memory.journal?.error || null,
+    head,
+    inForce: valid,
+    proposed,
+    total: valid.length + proposed.length
+  };
+}
+
+// Badge de l'onglet Mémoire : les décisions proposées qui attendent Ti Tar.
+export const memoryCount = (memory) => {
+  const v = memoryView(memory);
+  return v.available ? v.proposed.length : 0;
+};
