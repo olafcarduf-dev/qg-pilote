@@ -1,0 +1,609 @@
+{
+ "app": "QG — App finale (Claude)",
+ "maj": "09/12/2026 23h",
+ "app_url": "https://claude.ai/artifact/5NW5ZgkMpvBhw64fSNLwx2",
+ "recap_notion": "https://app.notion.com/p/431fa568e26a811e867ecff2b709b348",
+ "miroir": "https://github.com/olafcarduf-dev/qg-pilote/tree/main/reference/claude-app-finale",
+ "page_publique": "https://olafcarduf-dev.github.io/qg-pilote/reference/claude-app-finale/",
+ "regles": [
+  "Lecture seule : aucun ordre, aucun bot activé, aucune dépense",
+  "Aucune clé, aucun jeton, aucun secret",
+  "Aucune donnée personnelle dans le code",
+  "Pas de deuxième app : améliorer celle-ci",
+  "Plan de focus : 3 P0 maximum, nouvelles idées au Parking"
+ ],
+ "releve_taches": {
+  "date": "09/12/2026 22h",
+  "fiches_actives": 84,
+  "actions_ti_tar": 41,
+  "minutes_estimees_ti_tar": 189,
+  "bloquantes": 2,
+  "par_ia": {
+   "Vibe": {
+    "en_cours": 19,
+    "a_faire": 5,
+    "a_valider": 4
+   },
+   "Claude": {
+    "en_cours": 10,
+    "a_faire": 4,
+    "a_valider": 0
+   },
+   "ChatGPT": {
+    "en_cours": 7,
+    "a_faire": 4,
+    "a_valider": 0
+   },
+   "Grok": {
+    "en_cours": 8,
+    "a_faire": 1,
+    "a_valider": 0
+   },
+   "Troudfes": {
+    "en_cours": 0,
+    "a_faire": 5,
+    "a_valider": 0
+   },
+   "Perplexity": {
+    "en_cours": 0,
+    "a_faire": 2,
+    "a_valider": 0
+   },
+   "Codex": {
+    "en_cours": 0,
+    "a_faire": 1,
+    "a_valider": 0
+   },
+   "Notion AI": {
+    "en_cours": 0,
+    "a_faire": 1,
+    "a_valider": 0
+   }
+  }
+ },
+ "demandes": [
+  {
+   "domaine": "Trading (priorité n° 1 depuis le 02/12)",
+   "elements": [
+    {
+     "demande": "Assistant de trading à levier sur Phemex : surveillance continue, stop et objectifs, retournements, signaux",
+     "statut": "en cours",
+     "qui": "Claude · Vibe · ChatGPT · Grok",
+     "fait": "Cette appli (Aujourd’hui, Positions, Alertes, Idées) lit ta vraie position grâce au PC Lubuntu ; alertes Telegram 24 h/24 par le Worker de Vibe.",
+     "suite": "À toi : déployer le Worker et y poser les secrets en lecture seule (≈ 17 min) pour que toutes les applis voient la même position."
+    },
+    {
+     "demande": "Grand graphique de décision avec beaucoup d’indicateurs (WaveTrend et Money Flow façon Market Cipher, PVSRA, VWAP, Supertrend, profil de volume), stop et objectifs dessinés dessus et expliqués dessous",
+     "statut": "en cours",
+     "qui": "Claude",
+     "fait": "Graphique plein écran de cette appli, repères de stop et d’objectifs calculés.",
+     "suite": "Reprendre les 12 méthodes de TP et les 12 de stop nommées de la V9 de ChatGPT (PR attendue de ChatGPT ou Vibe)."
+    },
+    {
+     "demande": "Cryptos plus volatiles que SOL",
+     "statut": "fait",
+     "qui": "Claude",
+     "fait": "Onglets Volatils (scanner Phemex) et Idées (cassures).",
+     "suite": null
+    },
+    {
+     "demande": "Journal des trades manuels et automatiques",
+     "statut": "fait",
+     "qui": "Claude",
+     "fait": "Onglet Journal, avec l’historique Phemex relu.",
+     "suite": null
+    },
+    {
+     "demande": "Clé API Phemex en lecture seule",
+     "statut": "fait",
+     "qui": "Toi",
+     "fait": "Créée le 07/12, rangée sur le PC Lubuntu, jamais dans le code.",
+     "suite": null
+    },
+    {
+     "demande": "Bots Strategy Studio : prompts pour l’agent IA de Phemex, 10 USDT par stratégie",
+     "statut": "à toi (Ti Tar)",
+     "qui": "Claude",
+     "fait": "Prompt final prêt dans la fiche P0.",
+     "suite": "À toi : envoyer le prompt, vérifier les chiffres, puis VALIDATE ou rejet."
+    },
+    {
+     "demande": "Bot automatique long/short sur un sous-compte à 5 % du capital",
+     "statut": "en pause",
+     "qui": "Vibe · Grok",
+     "fait": "Code en mode papier, exécution réelle verrouillée.",
+     "suite": "Plus tard, toi : sous-compte et clé trade sans retrait."
+    },
+    {
+     "demande": "Assistant affiché par-dessus l’appli Phemex sur le Pixel",
+     "statut": "en pause",
+     "qui": "Grok · ChatGPT",
+     "fait": "Au Parking : une page web ne peut pas s’afficher au-dessus d’une autre appli Android.",
+     "suite": null
+    }
+   ]
+  },
+  {
+   "domaine": "Emploi",
+   "elements": [
+    {
+     "demande": "Recherche Pentest / Red Team / AI Security depuis le 04/12, freelance ou CDI, partout",
+     "statut": "en cours",
+     "qui": "ChatGPT · Vibe · Claude",
+     "fait": "Offres, kits et suivi dans le QG.",
+     "suite": null
+    },
+    {
+     "demande": "CV relus en 3 versions, accroches et profils, sans rien inventer",
+     "statut": "fait",
+     "qui": "Claude · ChatGPT",
+     "fait": "Livrés le 18/11.",
+     "suite": "Kit unique pour LinkedIn, Indeed, HelloWork et Free-Work (Troudfes), puis copier-coller par toi (≈ 15 min)."
+    },
+    {
+     "demande": "Candidatures prêtes à partir",
+     "statut": "à toi (Ti Tar)",
+     "qui": "Vibe",
+     "fait": "4 kits prêts.",
+     "suite": "À toi : relire puis envoyer chacune (≈ 25 min). Rien ne part sans toi."
+    },
+    {
+     "demande": "Mission agents IA pour les équipes sécurité d’un grand groupe du CAC 40",
+     "statut": "en cours",
+     "qui": "ChatGPT (pilote P0)",
+     "fait": "Suivi avec le commercial.",
+     "suite": "À toi : rappeler le commercial et le cofondateur ; ensuite simulation d’entretien avec Claude (30 min)."
+    },
+    {
+     "demande": "Autres pistes : poste Offensive Security, concours huntr",
+     "statut": "à toi (Ti Tar)",
+     "qui": "Vibe",
+     "fait": "Fiches prêtes.",
+     "suite": "À toi : dire si tu y vas."
+    }
+   ]
+  },
+  {
+   "domaine": "QG multi-IA",
+   "elements": [
+    {
+     "demande": "Mémoire commune synchronisée, fin des copier-coller entre IA",
+     "statut": "fait",
+     "qui": "ChatGPT · Vibe",
+     "fait": "QG Notion et page publique commun.html.",
+     "suite": null
+    },
+    {
+     "demande": "IA qui avancent seules, en continu, même sur plusieurs jours",
+     "statut": "en cours",
+     "qui": "Vibe · Claude",
+     "fait": "Tâches planifiées, réveilleur, orchestrateur v3.",
+     "suite": null
+    },
+    {
+     "demande": "Sites QG (à valider, à faire, tes actions avec le temps estimé) sur GitHub",
+     "statut": "fait",
+     "qui": "Vibe · ChatGPT · Claude",
+     "fait": "QG Pilote v2, plus les versions de Claude et de ChatGPT dans qg-pilote/reference.",
+     "suite": null
+    },
+    {
+     "demande": "Une seule appli intégrale : tâches du QG et trading",
+     "statut": "fait",
+     "qui": "Claude",
+     "fait": "Cette appli, le 09/12. QG Workspace de Vibe en préparation.",
+     "suite": "À toi, quand tu veux : garder cette appli + QG Pilote, ou passer au futur QG Workspace."
+    },
+    {
+     "demande": "Accès commun à toutes les IA",
+     "statut": "fait",
+     "qui": "Claude · Vibe",
+     "fait": "Notion pour écrire ; miroir GitHub de cette appli et commun.html pour lire.",
+     "suite": null
+    },
+    {
+     "demande": "Un même message envoyé à toutes tes IA, sans doublons",
+     "statut": "en cours",
+     "qui": "Vibe",
+     "fait": "Protocole en cours.",
+     "suite": null
+    },
+    {
+     "demande": "Économiser les crédits (Claude jamais au-delà de 99 %)",
+     "statut": "en cours",
+     "qui": "Vibe · Claude",
+     "fait": "Un passage par jour, tâches planifiées sur Sonnet, réveilleur limité à Vibe.",
+     "suite": null
+    },
+    {
+     "demande": "Nouvelles IA dans l’équipe : Melious et Muse",
+     "statut": "fait",
+     "qui": "Toi",
+     "fait": "Ajoutées le 09/12.",
+     "suite": "À brancher : Melious pour les tâches automatiques peu chères, Muse par commun.html."
+    },
+    {
+     "demande": "Plan de focus : 3 P0 au maximum, nouvelles idées au Parking",
+     "statut": "fait",
+     "qui": "Toi + Claude",
+     "fait": "Décidé le 09/12.",
+     "suite": null
+    }
+   ]
+  },
+  {
+   "domaine": "Admin et argent",
+   "elements": [
+    {
+     "demande": "Déclaration URSSAF le 1er du mois, rappels jusqu’à ce que ce soit fait",
+     "statut": "récurrent",
+     "qui": "Claude",
+     "fait": "Rappel à minuit, puis de 9 h à 23 h.",
+     "suite": "Prochaine le 01/01/2027 (10 min)."
+    },
+    {
+     "demande": "Actualisation France Travail le 1er du mois",
+     "statut": "récurrent",
+     "qui": "Toi",
+     "fait": "Faite le 01/12.",
+     "suite": "Prochaine le 01/01/2027 (10 min)."
+    },
+    {
+     "demande": "Trésorerie du mois (chiffres gardés hors du QG)",
+     "statut": "à toi (Ti Tar)",
+     "qui": "Toi",
+     "fait": null,
+     "suite": "À toi : dépenses fixes et date de la prochaine rentrée (10 min)."
+    },
+    {
+     "demande": "Coût des abonnements IA",
+     "statut": "en cours",
+     "qui": "Vibe",
+     "fait": "Audit en cours.",
+     "suite": null
+    },
+    {
+     "demande": "Placer ton argent sans tout mettre au même endroit",
+     "statut": "en pause",
+     "qui": "ChatGPT",
+     "fait": "Après la stabilisation du budget.",
+     "suite": null
+    },
+    {
+     "demande": "Offres de bienvenue (bonus)",
+     "statut": "en pause",
+     "qui": "Vibe",
+     "fait": "Piste des plateformes crypto.",
+     "suite": null
+    }
+   ]
+  },
+  {
+   "domaine": "Perso et apprentissage",
+   "elements": [
+    {
+     "demande": "Tes objectifs : bonheur, motivation, argent, travail, bons trades, placements, bonus",
+     "statut": "repère",
+     "qui": "Toi",
+     "fait": "Ils fixent l’ordre des priorités du QG.",
+     "suite": null
+    },
+    {
+     "demande": "Triple compétence pentest + IA, avec des cours progressifs",
+     "statut": "à relancer ?",
+     "qui": "Claude · Grok",
+     "fait": "Radar IA et labo de pentest IA en cours, pas de parcours de cours suivi en ce moment.",
+     "suite": "Dis si tu veux reprendre les cours ; sinon, 1 h sur PentestCopilot."
+    },
+    {
+     "demande": "Recherche de logement, classée par prix et par distance",
+     "statut": "à relancer ?",
+     "qui": "Tes IA",
+     "fait": "Aucune fiche active.",
+     "suite": "Dis si c’est toujours d’actualité."
+    },
+    {
+     "demande": "CV et mails de candidature pour un ami",
+     "statut": "fait",
+     "qui": "Claude",
+     "fait": "Livrés le 18/11.",
+     "suite": null
+    },
+    {
+     "demande": "Mac rendu : tout passe par le web (Android et PC Lubuntu)",
+     "statut": "fait",
+     "qui": "Claude",
+     "fait": "Depuis le 07/12.",
+     "suite": null
+    },
+    {
+     "demande": "Téléphone et sécurité : tri des notifications, codes de secours et double authentification",
+     "statut": "à toi (Ti Tar)",
+     "qui": "ChatGPT",
+     "fait": "Plans prêts.",
+     "suite": "À toi : 10 min, puis 15 min."
+    }
+   ]
+  }
+ ],
+ "classement_apps": [
+  {
+   "rang": 1,
+   "app": "QG — App finale (cette appli)",
+   "par": "Claude",
+   "url": "https://claude.ai/artifact/5NW5ZgkMpvBhw64fSNLwx2",
+   "etat": "Référence",
+   "verdict": "À utiliser tous les jours",
+   "pour": [
+    "Seule appli qui lit ta vraie position Phemex (clé en lecture seule sur le PC Lubuntu)",
+    "Dans l’ordre que tu veux : graphique de ta position avec stop, objectifs, indicateurs et repères, puis agenda du jour et de la semaine, puis tâches par priorité",
+    "Tout le trading (watchlist, volatils, idées, journal, alertes) et tout le QG (récap, tâches par IA, équipe, apps, livrables)",
+    "Android et PC"
+   ],
+   "contre": [
+    "Privée à ton compte Claude : les autres IA lisent son miroir GitHub, sans tes données",
+    "Lecture seule sur Notion : pour valider ou reporter une fiche, passer par QG Pilote",
+    "La position suit le PC Lubuntu : s’il est éteint, elle vieillit",
+    "Gros fichier, et Claude est souvent à court de crédits pour l’améliorer"
+   ]
+  },
+  {
+   "rang": 2,
+   "app": "QG Pilote v2",
+   "par": "Vibe (+ ChatGPT)",
+   "url": "https://olafcarduf-dev.github.io/qg-pilote/",
+   "etat": "Active, périmètre gelé",
+   "verdict": "À garder pour agir sur les fiches",
+   "pour": [
+    "Seule appli qui écrit dans Notion : valider, reporter, créer, archiver, avec annulation",
+    "Publique : s’ouvre partout et par toutes les IA",
+    "Tests automatiques sur GitHub",
+    "Onglets File, Moi, Tâches, Terminées, Trading, Résumé ; export CSV"
+   ],
+   "contre": [
+    "Ni position ni agenda",
+    "Demande un jeton GitHub saisi dans Réglages",
+    "Données lues dans un instantané, pas en direct",
+    "Vibe est déjà le goulot du QG"
+   ]
+  },
+  {
+   "rang": 3,
+   "app": "Moniteur Trade V9",
+   "par": "ChatGPT",
+   "url": "https://moniteur-trade-multiai.vercel.app/",
+   "etat": "Gelée, source d’idées",
+   "verdict": "Garder ses idées, pas l’appli",
+   "pour": [
+    "Le grand graphique plein écran que tu préférais",
+    "12 méthodes de TP et 12 de stop annoncées",
+    "Sources Phemex public, démo et CSV ; adresse publique"
+   ],
+   "contre": [
+    "4 paires seulement (SOL, BTC, ETH, LINK), pas tes shitcoins",
+    "Position à saisir à la main, sans levier ni liquidation",
+    "Tableaux TP et stop vides au dernier relevé",
+    "Code source absent de GitHub : les autres IA ne peuvent pas l’améliorer"
+   ]
+  },
+  {
+   "rang": 4,
+   "app": "QG Commun",
+   "par": "Vibe",
+   "url": "https://olafcarduf-dev.github.io/qg-pilote/commun.html",
+   "etat": "Active",
+   "verdict": "Utile aux IA sans Notion",
+   "pour": [
+    "Lecture publique du journal pour Copilot, Grok, Gemini et Muse",
+    "Filtre des données sensibles testé automatiquement"
+   ],
+   "contre": [
+    "Lecture seule, journal seulement (pas les tâches)",
+    "En retard sur Notion (mise à jour par script)",
+    "Muse et Melious pas encore listés",
+    "Page non chargée lors de mon contrôle du 09/12 au soir : à revérifier"
+   ]
+  },
+  {
+   "rang": 5,
+   "app": "Worker phemex-monitor-qg",
+   "par": "Vibe",
+   "url": "https://app.notion.com/p/431fa568e26a810f9de4fecab4251752",
+   "etat": "Alertes actives, secrets à poser",
+   "verdict": "Moteur à finir : débloque la vraie position partout",
+   "pour": [
+    "Alertes Telegram 24 h/24",
+    "Prévu pour donner la même position à toutes les applis (jeton de lecture, jamais la clé)"
+   ],
+   "contre": [
+    "Secrets Phemex pas encore posés (≈ 17 min de toi)",
+    "Son tableau de bord est gelé",
+    "Pas d’écran à utiliser au quotidien"
+   ]
+  },
+  {
+   "rang": 6,
+   "app": "QG Workspace",
+   "par": "Vibe",
+   "url": "https://github.com/olafcarduf-dev/qg-multiagents/pull/80",
+   "etat": "MVP livré, non déployé",
+   "verdict": "Plus tard",
+   "pour": [
+    "Vraie plateforme : comptes, 10 agents avec permissions, journal d’audit",
+    "Règles de sécurité gravées dans le code : aucune action financière par une IA"
+   ],
+   "contre": [
+    "Rien d’utilisable avant son déploiement (≈ 15 min de toi)",
+    "Fait doublon avec cette appli et QG Pilote tant que tu n’as pas tranché"
+   ]
+  },
+  {
+   "rang": 7,
+   "app": "QG — Tableau de bord",
+   "par": "Claude",
+   "url": "https://claude.ai/artifact/Suqvgv6K5xGdTh9dwDMSsH",
+   "etat": "Remplacée",
+   "verdict": "Remplacée par cette appli",
+   "pour": [
+    "Légère, même ordre position → agenda → tâches"
+   ],
+   "contre": [
+    "Position saisie à la main",
+    "Doublon de cette appli"
+   ]
+  },
+  {
+   "rang": 8,
+   "app": "Trading Monitor autonome",
+   "par": "Vibe",
+   "url": "https://olafcarduf-dev.github.io/qg-pilote/reference/trading-monitor/",
+   "etat": "Gelée",
+   "verdict": "Source de composants",
+   "pour": [
+    "Publique, 3 modes de prix et un journal"
+   ],
+   "contre": [
+    "Pas de position réelle",
+    "Tu la trouvais la moins bonne",
+    "Reste sur « Connexion à Crypto.com… » hors de Claude"
+   ]
+  },
+  {
+   "rang": 9,
+   "app": "QG Pilote équipe",
+   "par": "ChatGPT",
+   "url": "https://qg-pilote-equipe.miniblueberry3.chatgpt.site/",
+   "etat": "Ancienne (novembre)",
+   "verdict": "À archiver",
+   "pour": [
+    "Lisait les tâches Notion avec un secret côté serveur"
+   ],
+   "contre": [
+    "Privée à ChatGPT, non chargée lors de mon contrôle",
+    "Remplacée par QG Pilote v2"
+   ]
+  },
+  {
+   "rang": 10,
+   "app": "Assistant par-dessus Phemex (Pixel)",
+   "par": "Grok · ChatGPT",
+   "url": "https://app.notion.com/p/42ffa568e26a8198a860f011fe3306e3",
+   "etat": "Idée, pas d’appli",
+   "verdict": "Parking",
+   "pour": [
+    "Suggestions affichées au-dessus de l’appli Phemex sur ton téléphone"
+   ],
+   "contre": [
+    "N’existe pas encore",
+    "Demande une appli Android native ou l’écran partagé"
+   ]
+  }
+ ],
+ "livrables": [
+  {
+   "groupe": "Trading",
+   "liens": [
+    {
+     "titre": "Journal trading",
+     "url": "https://claude.ai/artifact/Gh42ccAx3Uu4tCgaht2JmT",
+     "source": "Claude"
+    },
+    {
+     "titre": "Positions Phemex · stops et objectifs",
+     "url": "https://claude.ai/artifact/5yXKfJTDG3qZz7gWw2ddBy",
+     "source": "Claude"
+    },
+    {
+     "titre": "Accès à l’appli Trading Monitor",
+     "url": "https://claude.ai/artifact/LPVq2asSLkCiXdijVx6tnb",
+     "source": "Claude"
+    },
+    {
+     "titre": "Fiche P0 : un seul moniteur, améliorations de toutes les IA",
+     "url": "https://app.notion.com/p/429fa568e26a81328af2e1930a49d9e8",
+     "source": "Notion"
+    },
+    {
+     "titre": "Fiche P0 : prompts Strategy Studio",
+     "url": "https://app.notion.com/p/429fa568e26a8192905ffb323a3b7e9d",
+     "source": "Notion"
+    }
+   ]
+  },
+  {
+   "groupe": "QG",
+   "liens": [
+    {
+     "titre": "QG — Mémoire commune",
+     "url": "https://app.notion.com/p/3fafa568e26a8182bd5ad2368c7da53f",
+     "source": "Notion"
+    },
+    {
+     "titre": "Plan de focus (3 P0, Parking)",
+     "url": "https://app.notion.com/p/431fa568e26a814fb52bffd9aed154f6",
+     "source": "Notion"
+    },
+    {
+     "titre": "Récap Claude du 09/12 : tâches, apps, adresses",
+     "url": "https://app.notion.com/p/431fa568e26a811e867ecff2b709b348",
+     "source": "Notion"
+    },
+    {
+     "titre": "QG multi-IA : plan d’action",
+     "url": "https://claude.ai/artifact/HVg5cEv9kzS7Bsre9nfqyn",
+     "source": "Claude"
+    },
+    {
+     "titre": "Dépôt qg-pilote (code des sites QG)",
+     "url": "https://github.com/olafcarduf-dev/qg-pilote",
+     "source": "GitHub"
+    }
+   ]
+  },
+  {
+   "groupe": "Emploi",
+   "liens": [
+    {
+     "titre": "Profils et accroches (18/11)",
+     "url": "https://claude.ai/artifact/9QwjSFmQXiQbFdEMUcwf3f",
+     "source": "Claude"
+    },
+    {
+     "titre": "Fiche P0 : mission agents IA × CAC 40",
+     "url": "https://app.notion.com/p/41afa568e26a81bd877bd20ca20c56ff",
+     "source": "Notion"
+    },
+    {
+     "titre": "Fiche : candidatures à relire puis envoyer",
+     "url": "https://app.notion.com/p/41afa568e26a81fc8ce8f7739dae9909",
+     "source": "Notion"
+    }
+   ]
+  },
+  {
+   "groupe": "Anciennes versions",
+   "liens": [
+    {
+     "titre": "Moniteur trade",
+     "url": "https://claude.ai/artifact/QEqVfM2oanqA3AYFN3SkkN",
+     "source": "Claude"
+    },
+    {
+     "titre": "Assistant trade en cours",
+     "url": "https://claude.ai/artifact/RvwE4uEURpf1nTZWTGCiZ4",
+     "source": "Claude"
+    },
+    {
+     "titre": "QG Pilote Direct",
+     "url": "https://claude.ai/artifact/KNj1vxZCHJ84FQdAdek4A7",
+     "source": "Claude"
+    },
+    {
+     "titre": "Trading monitor app (maquette)",
+     "url": "https://claude.ai/artifact/HyQcm8mi6aawyZBmx1di43",
+     "source": "Claude"
+    }
+   ]
+  }
+ ]
+}
