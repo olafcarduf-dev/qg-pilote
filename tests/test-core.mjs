@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { QUEUED, localToday, sortTasks, filterTasks, groupByPriority, summary, nextAction, formatDue, relativeDue, isLate, isSafeUrl, isClosed, isArchived, archivedTasks, requestFreshSnapshot, AI_PILOTS, myDecisions, awaitingGreenLight, onYou, totalMinutes, actionsFor, closedTasks, postponedDecisions, ownerStats, csvEscape, toCsv, queueCount, myCount, closedCount } from '../core.js';
+import { QUEUED, localToday, sortTasks, filterTasks, groupByPriority, summary, nextAction, formatDue, relativeDue, isLate, isSafeUrl, isClosed, isArchived, archivedTasks, requestFreshSnapshot, AI_PILOTS, myDecisions, awaitingGreenLight, onYou, totalMinutes, actionsFor, closedTasks, postponedDecisions, ownerStats, csvEscape, toCsv, queueCount, myCount, closedCount, taskToMarkdown } from '../core.js';
 
 let ok = 0;
 const fails = [];
@@ -413,6 +413,20 @@ await atest('tri robuste : un titre absent ne fait pas planter le rendu', () => 
   const list = sortTasks([t({ title: 'B' }), { ...t({}), title: undefined }, t({ title: 'A' })]);
   assert.strictEqual(list.length, 3);
   assert.doesNotThrow(() => closedTasks([{ ...t({ status: 'Terminé' }), title: null }, t({ status: 'Terminé' })]));
+});
+
+await atest('taskToMarkdown : fiche collable pour une IA, champs vides omis', () => {
+  const md = taskToMarkdown(t({ title: 'Vérifier le Worker', status: 'En cours', owner: 'Vibe', due: '2026-12-09', expected: 'Déployer', note: 'Ligne 1\nLigne 2' }));
+  assert.ok(md.startsWith('- **Vérifier le Worker**'));
+  assert.ok(md.includes('ID : '), 'ID présent');
+  assert.ok(md.includes('Statut : En cours'));
+  assert.ok(md.includes('Priorité : Normale'));
+  assert.ok(md.includes('Pilote : Vibe'));
+  assert.ok(md.includes('Échéance : 09/12/2026'), 'date au format JJ/MM/AAAA');
+  assert.ok(md.includes('Action attendue : Déployer'));
+  assert.ok(md.includes('Note : Ligne 1 Ligne 2'), 'sauts de ligne aplatis');
+  const mini = taskToMarkdown({ id: 'x' });
+  assert.strictEqual(mini, '- **Tâche QG**\n  - ID : x\n  - Priorité : Normale', 'champs vides omis, priorité par défaut');
 });
 
 console.log(fails.length ? `\n${fails.length} ÉCHEC(S)` : `\n${ok} test(s) ok, 0 échec(s)`);

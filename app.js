@@ -1,5 +1,5 @@
 // QG Pilote v2 — couche DOM + API GitHub. La logique métier vit dans core.js (testé sous Node).
-import { QUEUED, filterTasks, groupByPriority, summary, nextAction, formatDue, relativeDue, isLate, isSafeUrl, isClosed, isArchived, archivedTasks, sortTasks, requestFreshSnapshot, myDecisions, awaitingGreenLight, onYou, totalMinutes, closedTasks, postponedDecisions, ownerStats, actionsFor, toCsv, queueCount, myCount, closedCount } from './core.js';
+import { QUEUED, filterTasks, groupByPriority, summary, nextAction, formatDue, relativeDue, isLate, isSafeUrl, isClosed, isArchived, archivedTasks, sortTasks, requestFreshSnapshot, myDecisions, awaitingGreenLight, onYou, totalMinutes, closedTasks, postponedDecisions, ownerStats, actionsFor, toCsv, queueCount, myCount, closedCount, taskToMarkdown } from './core.js';
 
 const DATA_REPO = 'olafcarduf-dev/qg-pilote-data';
 const API = 'https://api.github.com';
@@ -114,6 +114,7 @@ function card(t, opts = {}) {
         ${acts.edit ? '<button class="btn-edit" title="Modifier titre, échéance, priorité, statut">Modifier</button>' : ''}
         ${acts.archive ? '<button class="btn-archive" title="Supprimer de la vue (récupérable dans Terminées → Supprimées)">Supprimer</button>' : ''}
         ${acts.restore ? '<button class="btn-restore" title="Remettre cette tâche en circulation">Restaurer</button>' : ''}
+        <button class="btn-copy" title="Copier la fiche en Markdown pour la coller dans le chat d'une IA">⧉ Copier</button>
       </div>` : ''}`;
   el.addEventListener('click', (e) => { if (!e.target.closest('button')) openModal(t.id); });
   const wire = (sel, fn) => {
@@ -138,7 +139,33 @@ function card(t, opts = {}) {
     archiveTask(t2, b);
   });
   wire('.btn-restore', (t2, b) => restoreTask(t2, b));
+  wire('.btn-copy', (t2) => copyForAi(t2));
   return el;
+}
+
+// « Copier pour une IA » : fiche Markdown dans le presse-papiers, toast de confirmation.
+// Repli mobile : textarea hors écran + execCommand si l'API clipboard est absente ou refusée.
+async function copyForAi(t) {
+  const md = taskToMarkdown(t);
+  let ok = false;
+  try {
+    if (navigator.clipboard?.writeText) {
+      await navigator.clipboard.writeText(md);
+      ok = true;
+    }
+  } catch { ok = false; }
+  if (!ok) {
+    const ta = document.createElement('textarea');
+    ta.value = md;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.append(ta);
+    ta.select();
+    try { ok = document.execCommand('copy'); } catch { ok = false; }
+    ta.remove();
+  }
+  showToast(ok ? 'Copié : colle la fiche dans le chat de l\u2019IA.' : 'Copie impossible sur ce navigateur.', !ok);
 }
 
 function renderFile() {

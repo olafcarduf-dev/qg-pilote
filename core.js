@@ -241,3 +241,22 @@ export function toCsv(tasks) {
   for (const t of tasks) lines.push(CSV_COLUMNS.map(([, get]) => csvEscape(get(t))).join(';'));
   return lines.join('\r\n');
 }
+
+// ---- Bouton « Copier pour une IA » : fiche en Markdown prête à coller ----
+// Ordre voulu par la spec : ID, titre, statut, priorité, pilote, échéance, action attendue, note.
+// Les champs absents ou vides sont omis ; les sauts de ligne sont aplatis (une fiche = un bloc collable).
+export function taskToMarkdown(t) {
+  const flat = (v) => String(v ?? '').replace(/\r?\n/g, ' ').trim();
+  const title = flat(t.title) || 'Tâche QG';
+  const rows = [
+    ['ID', flat(t.id)],
+    ['Statut', flat(t.status)],
+    ['Priorité', flat(t.priority) || 'Normale'],
+    ['Pilote', flat(t.owner)],
+    ['Échéance', t.due ? formatDue(t.due) + (relativeDue(t.due) ? ` (${relativeDue(t.due)})` : '') : ''],
+    ['Action attendue', flat(t.expected)],
+    ['Note', flat(t.note)]
+  ];
+  const body = rows.filter(([, v]) => v !== '').map(([k, v]) => `  - ${k} : ${v}`).join('\n');
+  return body ? `- **${title}**\n${body}` : `- **${title}**`;
+}
