@@ -10,7 +10,14 @@ const POLL_MAX_MS = 3 * 60_000;
 const TEXT_MAX = 200;
 
 const $ = (s) => document.querySelector(s);
-const state = { snapshot: readCache(), tab: 'file', q: '', status: '', priority: '' };
+// Filtres de l'onglet Tâches (recherche, statut, priorité, pilote) : mémorisés en localStorage,
+// ils survivent à un rechargement ; « Réinitialiser » les efface.
+const FILTERS_KEY = 'qg2-filters';
+function readFilters() {
+  try { return JSON.parse(localStorage.getItem(FILTERS_KEY)) || {}; } catch { return {}; }
+}
+const savedFilters = readFilters();
+const state = { snapshot: readCache(), tab: 'file', q: savedFilters.q || '', status: savedFilters.status || '', priority: savedFilters.priority || '', owner: savedFilters.owner || '' };
 let busy = false; // une écriture (dispatch + attente du snapshot) est en cours
 let modalOpener = null; // élément qui avait le focus avant l'ouverture de la modale
 
@@ -260,7 +267,7 @@ function renderClosed() {
 function renderTasks() {
   const list = $('#tasks-list');
   list.textContent = '';
-  const filtered = filterTasks(tasks(), { q: state.q, status: state.status, priority: state.priority });
+  const filtered = filterTasks(tasks(), { q: state.q, status: state.status, priority: state.priority, owner: state.owner });
   for (const t of filtered) list.append(card(t));
   if (!filtered.length) {
     const p = document.createElement('p');
@@ -605,9 +612,31 @@ for (const b of document.querySelectorAll('nav button')) {
   b.addEventListener('click', () => switchTab(b.dataset.tab));
 }
 $('#btn-refresh').addEventListener('click', () => refresh(true));
-$('#search').addEventListener('input', (e) => { state.q = e.target.value; renderTasks(); });
-$('#filter-status').addEventListener('change', (e) => { state.status = e.target.value; renderTasks(); });
-$('#filter-priority').addEventListener('change', (e) => { state.priority = e.target.value; renderTasks(); });
+// Filtres mémorisés : chaque changement est persisté ; « Réinitialiser » efface tout.
+function saveFilters() {
+  localStorage.setItem(FILTERS_KEY, JSON.stringify({ q: state.q, status: state.status, priority: state.priority, owner: state.owner }));
+}
+function applyFiltersToControls() {
+  $('#search').value = state.q;
+  $('#filter-status').value = state.status;
+  $('#filter-priority').value = state.priority;
+  $('#filter-owner').value = state.owner;
+}
+applyFiltersToControls();
+$('#search').addEventListener('input', (e) => { state.q = e.target.value; saveFilters(); renderTasks(); });
+$('#filter-status').addEventListener('change', (e) => { state.status = e.target.value; saveFilters(); renderTasks(); });
+$('#filter-priority').addEventListener('change', (e) => { state.priority = e.target.value; saveFilters(); renderTasks(); });
+$('#filter-owner').addEventListener('change', (e) => { state.owner = e.target.value; saveFilters(); renderTasks(); });
+$('#btn-reset-filters').addEventListener('click', () => {
+  state.q = '';
+  state.status = '';
+  state.priority = '';
+  state.owner = '';
+  localStorage.removeItem(FILTERS_KEY);
+  applyFiltersToControls();
+  renderTasks();
+  showToast('Filtres réinitialisés.');
+});
 
 // Raccourcis clavier pour la prochaine décision en file (actifs hors champ/bouton, modale fermée).
 const ghostBtn = { disabled: false, textContent: '' };
@@ -631,7 +660,7 @@ setInterval(() => { if (token() && !busy && !document.hidden && $('#modal').hidd
 $('#btn-add').addEventListener('click', () => openFormModal('add'));
 
 $('#btn-export').addEventListener('click', () => {
-  const rows = filterTasks(tasks(), { q: state.q, status: state.status, priority: state.priority });
+  const rows = filterTasks(tasks(), { q: state.q, status: state.status, priority: state.priority, owner: state.owner });
   if (!rows.length) { showToast('Rien à exporter avec ces filtres.', true); return; }
   const blob = new Blob(['\uFEFF' + toCsv(rows)], { type: 'text/csv;charset=utf-8' });
   const a = document.createElement('a');
