@@ -1,5 +1,5 @@
 // QG Pilote v2 — couche DOM + API GitHub. La logique métier vit dans core.js (testé sous Node).
-import { QUEUED, filterTasks, groupByPriority, summary, nextAction, formatDue, relativeDue, isLate, isSafeUrl, isClosed, isArchived, archivedTasks, sortTasks, requestFreshSnapshot, myDecisions, awaitingGreenLight, onYou, totalMinutes, closedTasks, postponedDecisions, ownerStats, actionsFor, toCsv, queueCount, myCount, closedCount } from './core.js';
+import { teamDashboard, QUEUED, filterTasks, groupByPriority, summary, nextAction, formatDue, relativeDue, isLate, isSafeUrl, isClosed, isArchived, archivedTasks, sortTasks, requestFreshSnapshot, myDecisions, awaitingGreenLight, onYou, totalMinutes, closedTasks, postponedDecisions, ownerStats, actionsFor, toCsv, queueCount, myCount, closedCount } from './core.js';
 
 const DATA_REPO = 'olafcarduf-dev/qg-pilote-data';
 const API = 'https://api.github.com';
@@ -315,6 +315,58 @@ function renderSummary() {
   }
 }
 
+// B10 : API publique uniquement, aucun token privé ni donnée du snapshot transmis.
+let teamPulls = null;
+let teamPullsState = 'non chargé';
+let teamPullsAt = 0;
+let teamLoading = false;
+async function loadTeamPulls(force = false) {
+  if (teamLoading || (!force && Date.now() - teamPullsAt < 120000)) return;
+  teamLoading = true; teamPullsState = 'chargement…'; renderTeam();
+  try {
+    const res = await fetch('https://api.github.com/repos/olafcarduf-dev/qg-pilote/pulls?state=open&per_page=100', {
+      credentials: 'omit', referrerPolicy: 'no-referrer', cache: 'no-store'
+    });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const data = await res.json();
+    if (!Array.isArray(data)) throw new Error('Format inattendu');
+    teamPulls = data; teamPullsAt = Date.now();
+    teamPullsState = data.length === 100 ? '100 PR max, liste possiblement partielle' : 'PR ouvertes (revue non vérifiée)';
+  } catch {
+    teamPullsState = teamPulls ? 'API indisponible · ancien cache' : 'API indisponible · PR inconnues';
+  } finally { teamLoading = false; renderTeam(); }
+}
+function renderTeam() {
+  const el = $('#tab-team');
+  el.textContent = '';
+  const d = teamDashboard(tasks(), teamPulls || []);
+  const head = document.createElement('article');
+  head.className = 'card';
+  head.innerHTML = '<h3>Équipe IA</h3><p class="meta">Charge : ' + esc(state.snapshot ? fmtSync(state.snapshot.generated_at) : 'snapshot privé indisponible') + ' · GitHub : ' + esc(teamPullsState) + (teamPullsAt ? ' · ' + esc(fmtSync(new Date(teamPullsAt).toISOString())) : '') + '</p><p class="meta">Dernière activité = mise à jour de PR publique ouverte, pas un statut de présence. Attribution par préfixe de branche, sinon non attribuée.</p>';
+  const refreshBtn = document.createElement('button');
+  refreshBtn.textContent = 'Rafraîchir les PR'; refreshBtn.disabled = teamLoading;
+  refreshBtn.onclick = () => loadTeamPulls(true);
+  head.append(refreshBtn);
+  el.append(head);
+  const links = prs => prs.map(p => '<a href="https://github.com/olafcarduf-dev/qg-pilote/pull/' + p.number + '" target="_blank" rel="noopener noreferrer">#' + p.number + (p.draft ? ' (brouillon)' : '') + '</a>').join(' · ');
+  for (const row of d.rows) {
+    const card = document.createElement('article'); card.className = 'card';
+    card.innerHTML = '<h3>' + esc(row.name) + '</h3><p class="meta">' + (state.snapshot ? row.open + ' ouvertes · ' + row.inProgress + ' en cours · ' + row.closed + ' closes · ' + row.high + ' hautes' : 'Charge inconnue') + '</p><p>PR : ' + (teamPulls ? links(row.prs) || 'aucune attribuée' : 'inconnues') + '</p><p class="meta">Dernière MAJ PR : ' + esc(row.lastPrUpdate ? fmtSync(row.lastPrUpdate) : 'inconnue') + '</p>';
+    const copy = document.createElement('button'); copy.textContent = 'Copier le brief public';
+    copy.onclick = async () => {
+      const brief = 'QG Pilote — ' + row.name + '\nLire le backlog commun si accessible. Vérifier les PR ouvertes et proposer un correctif testable, sans donnée privée ni secret.\nPR publiques attribuées : ' + (row.prs.map(p => 'https://github.com/olafcarduf-dev/qg-pilote/pull/' + p.number).join(' ') || 'non disponible / aucune attribuée') + '\nDépôt : https://github.com/olafcarduf-dev/qg-pilote';
+      try { await navigator.clipboard.writeText(brief); showToast('Brief public copié'); }
+      catch { showToast('Copie indisponible sur ce navigateur', true); }
+    };
+    card.append(copy); el.append(card);
+  }
+  if (d.unassigned.length) {
+    const card = document.createElement('article'); card.className = 'card';
+    card.innerHTML = '<h3>PR non attribuées</h3><p>' + links(d.unassigned) + '</p>';
+    el.append(card);
+  }
+}
+
 function renderNavBadges() {
   const set = (id, n) => { const el = document.getElementById(id); if (el) { el.hidden = !n; el.textContent = n; } };
   set('nav-count-file', queueCount(tasks()));
@@ -329,6 +381,7 @@ function render() {
   renderClosed();
   renderTasks();
   renderSummary();
+  renderTeam();
 }
 
 // ---- Modale de décision ----
@@ -593,6 +646,7 @@ async function refresh(force = false) {
 // ---- Navigation & réglages ----
 function switchTab(tab) {
   state.tab = tab;
+  if (tab === 'team') loadTeamPulls();
   for (const b of document.querySelectorAll('nav button')) {
     b.classList.toggle('active', b.dataset.tab === tab);
     if (b.dataset.tab === tab) b.setAttribute('aria-current', 'page');
