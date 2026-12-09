@@ -261,3 +261,10 @@ nav button { flex-basis: 80px; }
 .trading-note { color: var(--muted); font-size: 0.72rem; }
 .trading-full { color: var(--accent); font-size: 0.78rem; text-decoration: none; border-bottom: 1px dotted var(--line); }
 .trading-frame { width: 100%; height: 78vh; border: 1px solid var(--line); border-radius: 10px; background: #000; }
+
+/* Bandeau « Aujourd'hui » (onglet File, B4) : compact, lisible sans scroller sur téléphone. */
+.today-banner { padding: 0.55rem 0.75rem; }
+.today-banner h3 { margin: 0 0 0.3rem; font-size: 0.85rem; color: var(--accent); }
+.today-banner .pill { font-size: 0.72rem; }
+.today-banner.alert { border-color: var(--late); }
+.today-banner .late-pill { color: var(--late); border-color: var(--late); }

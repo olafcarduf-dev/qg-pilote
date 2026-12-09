@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { QUEUED, localToday, sortTasks, filterTasks, groupByPriority, summary, nextAction, formatDue, relativeDue, isLate, isSafeUrl, isClosed, isArchived, archivedTasks, requestFreshSnapshot, AI_PILOTS, myDecisions, awaitingGreenLight, onYou, totalMinutes, actionsFor, closedTasks, postponedDecisions, ownerStats, csvEscape, toCsv, queueCount, myCount, closedCount } from '../core.js';
+import { QUEUED, localToday, sortTasks, filterTasks, groupByPriority, summary, nextAction, formatDue, relativeDue, isLate, isSafeUrl, isClosed, isArchived, archivedTasks, requestFreshSnapshot, AI_PILOTS, myDecisions, awaitingGreenLight, onYou, totalMinutes, actionsFor, closedTasks, postponedDecisions, ownerStats, csvEscape, toCsv, queueCount, myCount, closedCount, todayStats } from '../core.js';
 
 let ok = 0;
 const fails = [];
@@ -413,6 +413,28 @@ await atest('tri robuste : un titre absent ne fait pas planter le rendu', () => 
   const list = sortTasks([t({ title: 'B' }), { ...t({}), title: undefined }, t({ title: 'A' })]);
   assert.strictEqual(list.length, 3);
   assert.doesNotThrow(() => closedTasks([{ ...t({ status: 'Terminé' }), title: null }, t({ status: 'Terminé' })]));
+});
+
+await atest('todayStats : bandeau Aujourd\u2019hui (retards, échéance du jour, blocages, file)', () => {
+  const today = '2026-12-09';
+  const list = [
+    t({ title: 'en retard', due: '2026-12-07', status: 'En cours' }),           // en retard, pas close
+    t({ title: 'du jour', due: '2026-12-09', status: 'En cours' }),             // échéance aujourd'hui
+    t({ title: 'retard close', due: '2026-12-07', status: 'Terminé' }),         // close → ni retard ni du jour
+    t({ title: 'retard archivée', due: '2026-12-07', archived: true }),          // archivée → ignorée
+    t({ title: 'décision', status: QUEUED, owner: 'Ti Tar' }),                   // en file (non reportée)
+    t({ title: 'reportée', status: QUEUED, owner: 'Ti Tar', postponed: true }),  // reportée → hors file
+    t({ title: 'sur toi', owner: 'Ti Tar', status: 'En cours', timeMin: 10 }),   // bloque sur Ti Tar
+    t({ title: 'bloquante', owner: 'Vibe', status: 'À traiter', blocking: true, timeMin: 5 }) // bloque la suite
+  ];
+  const s = todayStats(list, today);
+  assert.strictEqual(s.late, 1, 'seule la fiche ouverte du 07/12 est en retard');
+  assert.strictEqual(s.dueToday, 1, 'une seule échéance du jour, hors closes et archivées');
+  assert.strictEqual(s.onYou, 2, 'Ti Tar pilote + bloque la suite');
+  assert.strictEqual(s.onYouMinutes, 15, 'temps total des blocages');
+  assert.strictEqual(s.queued, 1, 'décisions en file, reportées exclues');
+  const vide = todayStats([], today);
+  assert.deepStrictEqual(vide, { late: 0, dueToday: 0, onYou: 0, onYouMinutes: 0, queued: 0 });
 });
 
 console.log(fails.length ? `\n${fails.length} ÉCHEC(S)` : `\n${ok} test(s) ok, 0 échec(s)`);

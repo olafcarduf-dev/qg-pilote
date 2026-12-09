@@ -113,6 +113,20 @@ export function relativeDue(due, today = localToday()) {
   return `il y a ${-diff} j`;
 }
 
+// ---- Bandeau « Aujourd'hui » (onglet File) ----
+// Un écran, quatre faits : en retard, échéance du jour, blocages Ti Tar (avec temps total),
+// décisions en attente en file. Base pure : aucune date système hors localToday().
+export function todayStats(tasks, today = localToday()) {
+  const yours = onYou(tasks);
+  return {
+    late: tasks.filter((t) => !isArchived(t) && isLate(t, today)).length,
+    dueToday: tasks.filter((t) => !isClosed(t) && !isArchived(t) && t.due && t.due.slice(0, 10) === today).length,
+    onYou: yours.length,
+    onYouMinutes: totalMinutes(yours),
+    queued: queueCount(tasks)
+  };
+}
+
 // Lien sûr : uniquement http(s). Bloque javascript:, data: et cie, même sur une valeur échappée.
 export function isSafeUrl(u) {
   if (typeof u !== 'string' || !u) return false;
