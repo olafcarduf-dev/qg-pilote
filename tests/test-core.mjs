@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { QUEUED, sortTasks, filterTasks, groupByPriority, summary, nextAction, formatDue, relativeDue, isLate, isSafeUrl, isClosed, isArchived, archivedTasks, requestFreshSnapshot, AI_PILOTS, myDecisions, awaitingGreenLight, onYou, totalMinutes, actionsFor, closedTasks, postponedDecisions, ownerStats, csvEscape, toCsv, queueCount, myCount, closedCount } from '../core.js';
+import { QUEUED, localToday, sortTasks, filterTasks, groupByPriority, summary, nextAction, formatDue, relativeDue, isLate, isSafeUrl, isClosed, isArchived, archivedTasks, requestFreshSnapshot, AI_PILOTS, myDecisions, awaitingGreenLight, onYou, totalMinutes, actionsFor, closedTasks, postponedDecisions, ownerStats, csvEscape, toCsv, queueCount, myCount, closedCount } from '../core.js';
 
 let ok = 0;
 const fails = [];
@@ -387,6 +387,32 @@ await atest('relativeDue : aujourd’hui, demain, hier, dans N j, il y a N j, da
   assert.strictEqual(relativeDue('2026-11-10', today), 'il y a 6 j');
   assert.strictEqual(relativeDue('pas-une-date', today), '');
   assert.strictEqual(relativeDue('2026-11-16T10:00:00Z', today), 'aujourd’hui');
+});
+
+await atest('summary : archivées hors base du % (active), total brut conservé', () => {
+  const s = summary([
+    t({ status: 'Terminé' }),
+    t({ status: 'En cours' }),
+    t({ status: 'Terminé', archived: true }),
+    t({ status: 'À traiter', archived: true })
+  ]);
+  assert.strictEqual(s.total, 4);
+  assert.strictEqual(s.active, 2);
+  assert.strictEqual(s.done, 1);
+  assert.strictEqual(s.pct, 50, '1 terminée sur 2 actives, pas 1 sur 4');
+});
+
+await atest('localToday : date locale, pas UTC (minuit-1 h à Paris)', () => {
+  // 9 déc. 00:30 heure locale : la date doit rester le 9 quel que soit le fuseau.
+  assert.strictEqual(localToday(new Date(2026, 11, 9, 0, 30)), '2026-12-09');
+  assert.strictEqual(localToday(new Date(2026, 0, 1, 23, 59)), '2026-01-01');
+  assert.match(localToday(), /^\d{4}-\d{2}-\d{2}$/);
+});
+
+await atest('tri robuste : un titre absent ne fait pas planter le rendu', () => {
+  const list = sortTasks([t({ title: 'B' }), { ...t({}), title: undefined }, t({ title: 'A' })]);
+  assert.strictEqual(list.length, 3);
+  assert.doesNotThrow(() => closedTasks([{ ...t({ status: 'Terminé' }), title: null }, t({ status: 'Terminé' })]));
 });
 
 console.log(fails.length ? `\n${fails.length} ÉCHEC(S)` : `\n${ok} test(s) ok, 0 échec(s)`);
