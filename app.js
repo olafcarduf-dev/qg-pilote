@@ -1,5 +1,5 @@
 // QG Pilote v2 — couche DOM + API GitHub. La logique métier vit dans core.js (testé sous Node).
-import { QUEUED, filterTasks, groupByPriority, summary, nextAction, formatDue, relativeDue, isLate, isSafeUrl, isClosed, isArchived, archivedTasks, sortTasks, requestFreshSnapshot, myDecisions, awaitingGreenLight, onYou, totalMinutes, closedTasks, postponedDecisions, ownerStats, actionsFor, toCsv, queueCount, myCount, closedCount } from './core.js';
+import { QUEUED, filterTasks, groupByPriority, summary, nextAction, formatDue, relativeDue, isLate, isSafeUrl, isClosed, isArchived, archivedTasks, sortTasks, requestFreshSnapshot, myDecisions, awaitingGreenLight, onYou, totalMinutes, closedTasks, postponedDecisions, ownerStats, actionsFor, toCsv, queueCount, myCount, closedCount, todayStats } from './core.js';
 
 const DATA_REPO = 'olafcarduf-dev/qg-pilote-data';
 const API = 'https://api.github.com';
@@ -151,6 +151,19 @@ function renderFile() {
     el.append(p);
     return;
   }
+  // Bandeau « Aujourd'hui » (B4) : un écran, quatre faits — retards, échéances du jour,
+  // blocages Ti Tar (temps total), décisions en file. Calcul dans core.js (todayStats).
+  const ts = todayStats(tasks());
+  const banner = document.createElement('article');
+  banner.className = 'card today-banner' + (ts.late ? ' alert' : '');
+  const chips = [];
+  if (ts.late) chips.push(`<span class="pill late-pill">⚠ ${ts.late} en retard</span>`);
+  if (ts.dueToday) chips.push(`<span class="pill">📅 ${ts.dueToday} aujourd\u2019hui</span>`);
+  if (ts.onYou) chips.push(`<span class="pill">👤 ${ts.onYou} sur toi (≈ ${ts.onYouMinutes} min)</span>`);
+  chips.push(`<span class="pill">${ts.queued} décision(s) en file</span>`);
+  if (!ts.late && !ts.dueToday && !ts.onYou) chips.push('<span class="pill">Rien d\u2019urgent</span>');
+  banner.innerHTML = `<h3>Aujourd\u2019hui</h3><div class="badges">${chips.join('')}</div>`;
+  el.append(banner);
   const queued = filterTasks(tasks(), { status: QUEUED }).filter((t) => !t.postponed);
   const next = nextAction(tasks());
   if (queued.length) {
