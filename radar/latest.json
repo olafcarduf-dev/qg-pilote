@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-09T11:46:03.027Z",
+  "updatedAt": "2026-12-10T01:53:44.580Z",
   "count": 100,
   "items": [
+    {
+      "id": "550e879ddd76b94f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "published": "Wed, 09 Dec 2026 18:00:00 GMT",
+      "seenAt": "2026-12-10T01:53:44.580Z"
+    },
+    {
+      "id": "cb517d005a384349",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "published": "Wed, 09 Dec 2026 16:00:00 GMT",
+      "seenAt": "2026-12-10T01:53:44.580Z"
+    },
+    {
+      "id": "e76431827bf285ba",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "published": "Wed, 09 Dec 2026 09:00:00 GMT",
+      "seenAt": "2026-12-10T01:53:44.580Z"
+    },
+    {
+      "id": "363bbead77de9f9f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing Astra for Law",
+      "url": "https://openai.com/index/astra-for-law",
+      "published": "Thu, 17 Sep 2026 00:00:00 GMT",
+      "seenAt": "2026-12-10T01:53:44.580Z"
+    },
+    {
+      "id": "027811ca1632d0f5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Helping older adults use AI in everyday life",
+      "url": "https://openai.com/index/helping-older-adults-use-ai-in-everyday-life",
+      "published": "Wed, 16 Sep 2026 16:00:00 GMT",
+      "seenAt": "2026-12-10T01:53:44.580Z"
+    },
+    {
+      "id": "52752974efc060af",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Reimagining advertising with AI",
+      "url": "https://openai.com/index/reimagining-advertising-with-ai",
+      "published": "Wed, 16 Sep 2026 13:00:00 GMT",
+      "seenAt": "2026-12-10T01:53:44.580Z"
+    },
+    {
+      "id": "973a91148c502943",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Hex turns complex analysis into visual reports with GPT‑6 Astra",
+      "url": "https://openai.com/index/hex-gpt-6-astra",
+      "published": "Wed, 16 Sep 2026 12:00:00 GMT",
+      "seenAt": "2026-12-10T01:53:44.580Z"
+    },
+    {
+      "id": "5f7e182a53f2403b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How to connect AI usage to business value",
+      "url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value",
+      "published": "Wed, 16 Sep 2026 12:00:00 GMT",
+      "seenAt": "2026-12-10T01:53:44.580Z"
+    },
+    {
+      "id": "bbe6c30a33c9c72e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Our framework for reporting model misalignment",
+      "url": "https://openai.com/index/model-misalignment-reporting-framework",
+      "published": "Wed, 16 Sep 2026 17:00:00 GMT",
+      "seenAt": "2026-12-10T01:53:44.580Z"
+    },
+    {
+      "id": "71646fffd914b496",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How workers are unlocking new ways of working",
+      "url": "https://openai.com/index/unlocking-new-ways-of-working",
+      "published": "Wed, 16 Sep 2026 09:00:00 GMT",
+      "seenAt": "2026-12-10T01:53:44.580Z"
+    },
+    {
+      "id": "296d33defd03a1b2",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Fyxer built an AI executive assistant people trust",
+      "url": "https://openai.com/index/fyxer",
+      "published": "Mon, 14 Sep 2026 12:00:00 GMT",
+      "seenAt": "2026-12-10T01:53:44.580Z"
+    },
+    {
+      "id": "12e9dd6851803557",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Perplexity trusts GPT-6 Astra with end-to-end systems",
+      "url": "https://openai.com/index/perplexity-improving-accuracy-with-astra",
+      "published": "Mon, 14 Sep 2026 00:00:00 GMT",
+      "seenAt": "2026-12-10T01:53:44.580Z"
+    },
     {
       "id": "09a0c6dbf1c6c00d",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/fanatics-streamline-fan-experience",
       "published": "Mon, 26 Oct 2026 07:00:00 GMT",
       "seenAt": "2026-12-06T13:47:30.013Z"
-    },
-    {
-      "id": "8f2f08b6e197805b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Ultrafast cut incident investigation from hours to minutes at OpenAI",
-      "url": "https://openai.com/index/openai-cut-incident-investigation",
-      "published": "Mon, 26 Oct 2026 07:00:00 GMT",
-      "seenAt": "2026-12-06T13:47:30.013Z"
-    },
-    {
-      "id": "298c8de07d18f423",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
-      "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
-      "published": "Fri, 23 Oct 2026 17:00:00 GMT",
-      "seenAt": "2026-12-06T13:47:30.013Z"
-    },
-    {
-      "id": "48e2274fdf2ba9fe",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Securing our frontier model training environment",
-      "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
-      "published": "Fri, 23 Oct 2026 10:00:00 GMT",
-      "seenAt": "2026-12-06T13:47:30.013Z"
-    },
-    {
-      "id": "c6099fc8919f3d54",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Anima helps clinics cut call waits by 75% with GPT-6 and GPT-Live",
-      "url": "https://openai.com/index/anima",
-      "published": "Fri, 23 Oct 2026 00:00:00 GMT",
-      "seenAt": "2026-12-06T13:47:30.013Z"
-    },
-    {
-      "id": "15c1f8ef7a582594",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
-      "url": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
-      "published": "Fri, 23 Oct 2026 00:00:00 GMT",
-      "seenAt": "2026-12-06T13:47:30.013Z"
-    },
-    {
-      "id": "27825e3003584012",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Build more responsive apps with the Decisions API",
-      "url": "https://openai.com/index/decisions-api",
-      "published": "Thu, 22 Oct 2026 19:00:00 GMT",
-      "seenAt": "2026-12-06T13:47:30.013Z"
-    },
-    {
-      "id": "63c31ca523f91ccf",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "What FDE means at OpenAI",
-      "url": "https://openai.com/index/forward-deployed-engineering-means",
-      "published": "Thu, 22 Oct 2026 06:00:00 GMT",
-      "seenAt": "2026-12-06T13:47:30.013Z"
-    },
-    {
-      "id": "ba6fa07d677a8221",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Uber brings ChatGPT Work to all employees with OpenAI",
-      "url": "https://openai.com/index/uber-chatgpt-work-rollout",
-      "published": "Thu, 22 Oct 2026 00:00:00 GMT",
-      "seenAt": "2026-12-06T13:47:30.013Z"
-    },
-    {
-      "id": "d28967fce9c692cd",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How we detect frontier model misalignment",
-      "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-      "published": "Thu, 29 Oct 2026 09:00:00 GMT",
-      "seenAt": "2026-12-06T04:07:09.115Z"
-    },
-    {
-      "id": "2d9928289658e986",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Ropes & Gray is developing AI for transactional diligence",
-      "url": "https://openai.com/index/ropes-gray-ai-diligence",
-      "published": "Thu, 29 Oct 2026 07:00:00 GMT",
-      "seenAt": "2026-12-06T04:07:09.115Z"
-    },
-    {
-      "id": "6750c2461412185f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot",
-      "url": "https://openai.com/index/credit-saison",
-      "published": "Thu, 29 Oct 2026 00:00:00 GMT",
-      "seenAt": "2026-12-06T04:07:09.115Z"
-    },
-    {
-      "id": "bbd4d7a8dcb56d48",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Evernote turns AI-driven discovery into paid subscriptions",
-      "url": "https://openai.com/ads/customers/evernote",
-      "published": "Wed, 28 Oct 2026 19:40:49 GMT",
-      "seenAt": "2026-12-06T04:07:09.115Z"
     }
   ]
 }
