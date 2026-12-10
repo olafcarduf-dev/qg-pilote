@@ -260,7 +260,8 @@ i.lq,.sw-lq{background:var(--liq)}i.sl,.sw-sl{background:var(--dn)}i.en,.sw-en{b
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 <datalist id="symlist"></datalist>
 
-<script>
+<script type="module">
+import { positionRisk } from "../../core.js";
 {
 const SRV='Crypto.com';
 const $=s=>document.querySelector(s);
@@ -323,17 +324,16 @@ function save(){dirty=true;try{localStorage.setItem('tm-state',JSON.stringify(S)
 async function flush(){if(!dbRef)return;if(saving){saveT=setTimeout(flush,700);return}saving=true;try{await dbRef.set(clone(S));dirty=false;store='ok'}catch(e){store='err'}saving=false;renderStatus()}
 
 /* ---------- maths ---------- */
-function pm(p){const t=T[p.inst];const mk=t&&!t.err&&isFinite(t.last)?t.last:null;const dir=p.side==='short'?-1:1;const f=(S.fee||0)/100;
+function pm(p){const t=T[p.inst];const risk=positionRisk(p,t,S.px?.at);const mk=p.ex&&FEED==='demo'&&t&&!t.err&&isFinite(t.last)?t.last:(p.src==='phemex'&&risk.status!=='fresh'?null:risk.mark);const dir=p.side==='short'?-1:1;const f=(S.fee||0)/100;
  const notional=p.qty*p.entry,margin=p.margin>0?p.margin:notional/(p.lev||1);
  const liqEst=!p.liq&&p.lev>1&&!p.cross;const liq=p.liq||(liqEst?p.entry*(1-dir*(1/p.lev-0.005)):null);
  const be=dir>0?p.entry*(1+f)/(1-f):p.entry*(1-f)/(1+f);
  const pnlAt=x=>dir*(x-p.entry)*p.qty-(p.entry+x)*p.qty*f;
- const r={pnlAt,mark:mk,margin,liq,liqEst,be,dir,atSL:p.sl?pnlAt(p.sl):null,atTP:p.tp?pnlAt(p.tp):null,gross:null,net:null,roe:null,warns:[]};
+ const r={pnlAt,mark:mk,risk,margin,liq,liqEst,be,dir,atSL:p.sl?pnlAt(p.sl):null,atTP:p.tp?pnlAt(p.tp):null,gross:null,net:null,roe:null,warns:[]};
  if(mk!=null){r.gross=dir*(mk-p.entry)*p.qty;r.net=pnlAt(mk);r.roe=r.net/margin*100}
  if(!p.sl)r.warns.push('Pas de stop-loss sur cette position.');
  else if(liq&&dir*(p.sl-liq)<=0)r.warns.push('Le stop est au-delà de la liquidation : la position sera liquidée avant que le stop ne se déclenche.');
  else if(liq&&Math.abs(p.sl-liq)/p.entry<0.003)r.warns.push(`Stop collé à la liquidation (écart ${pct(Math.abs(p.sl-liq)/p.entry*100).slice(1)}) : une mèche peut liquider avant le stop.`);
- if(mk!=null&&liq&&Math.abs(liq/mk-1)<0.03)r.warns.push(`Liquidation à moins de 3 % du prix (${pct((liq/mk-1)*100)}).`);
  return r}
 function totals(){let net=0,gross=0,margin=0,n=0,live=0;for(const p of S.positions){const m=pm(p);margin+=m.margin;n++;if(m.net!=null){net+=m.net;gross+=m.gross;live++}}return {net,gross,margin,n,live}}
 /* TP / SL suggestions: ATR 14 + plus haut / plus bas des 20 dernières bougies */
@@ -404,14 +404,15 @@ async function phTicker(inst){
  if(!r.ok)throw new Error('HTTP '+r.status);
  const b=await r.json();const q=b&&b.result;
  if(!q||q.symbol!==inst)throw new Error('ticker');
- const at=Number(q.timestamp)/1e6;const last=Number(q.closeRp),open=Number(q.openRp);
- if(![at,last,open].every(isFinite)||at>Date.now()+5000||Date.now()-at>90000)throw new Error('cours périmé');
- const hi=Number(q.highRp),lo=Number(q.lowRp),vol=Number(q.volumeRp);
- return {last,chg:(last/open-1)*100,high:isFinite(hi)?hi:last,low:isFinite(lo)?lo:last,vol:isFinite(vol)?vol:0,oi:null,bid:last,ask:last,at}}
+ const at=Number(q.timestamp)/1e6;const last=Number(q.lastRp??q.closeRp),open=Number(q.openRp),mark=Number(q.markRp);
+ if(![at,last,open].every(isFinite)||last<=0||open<=0||at<=0||at>Date.now()+5000||Date.now()-at>90000)throw new Error('cours périmé');
+ const hi=Number(q.highRp),lo=Number(q.lowRp),vol=Number(q.turnoverRv??q.volumeRp);
+ return {last,chg:(last/open-1)*100,high:isFinite(hi)?hi:last,low:isFinite(lo)?lo:last,vol:isFinite(vol)?vol:null,oi:null,bid:last,ask:last,at,source:'phemex-ticker',symbol:inst,mark:Number.isFinite(mark)&&mark>0?mark:null,markAt:at}}
 function tickerFromKlines(ks){const last=ks[ks.length-1].c;const n24=ks.slice(-24);
  const hi=Math.max(...n24.map(x=>x.h)),lo=Math.min(...n24.map(x=>x.l)),vol=n24.reduce((s,x)=>s+(x.v||0),0);
  const c0=(ks[ks.length-24]||ks[0]).c;
- return {last,chg:(last/c0-1)*100,high:hi,low:lo,vol,oi:null,bid:last,ask:last,at:Date.now()}}
+ const at=ks[ks.length-1].t;
+ return {last,chg:(last/c0-1)*100,high:hi,low:lo,vol,oi:null,bid:last,ask:last,at,source:'candle',stale:true}}
 /* Mode démo : générateur déterministe, zéro donnée réelle, zéro appel réseau. */
 const DEMO={base:{BTC:43125,ETH:3320,SOL:181.2,XRP:2.312,LINK:21.45,SUI:3.87,DOGE:0.1581,PEPE:0.00001125,ADA:0.874,AVAX:36.4},cache:{},tick:{},seed:{}};
 function hsh(k){let h=2166136261;for(let i=0;i<k.length;i++){h^=k.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
@@ -448,7 +449,7 @@ async function poll(){clearTimeout(pollT);if(FEED==='claude'&&!mcp){return}if(po
  res.forEach((r,k)=>{const i=insts[k];
   if(r.status==='fulfilled'&&r.value&&isFinite(r.value.last)){T[i]=r.value;ok++}
   else{if(r.status==='rejected'){const c=(r.reason&&r.reason.code)||'upstream_error';codes.push(c)}if(T[i])T[i].stale=true;else T[i]={err:'absent'}}});
- if(ok||!insts.length)feed={code:FEED==='demo'?'demo':null,at:Date.now()};
+ if(ok||!insts.length){const stamps=insts.map(i=>T[i]).filter(t=>t&&!t.err&&!t.stale&&Number.isFinite(t.at)).map(t=>t.at);feed={code:FEED==='demo'?'demo':stamps.length||!insts.length?null:'upstream_error',at:stamps.length?Math.max(...stamps):feed.at}};
  else if(codes.length){const c=codes[0];feed={...feed,code:c};if(DENY.has(c))for(const k in T)delete T[k]}
  polling=false;checkAlerts();renderLive();pollT=setTimeout(poll,20000);sugCandles(false)}
 async function candles(inst,tf){const k=inst+'|'+tf;try{const rows=await feedCandles(inst,tf);if(!rows.length)throw new Error('vide');C[k]={o:rows.map(r=>r.o),h:rows.map(r=>r.h),l:rows.map(r=>r.l),c:rows.map(r=>r.c),t:rows.map(r=>r.t),at:Date.now()}}catch(e){C[k]={...(C[k]||{o:[],h:[],l:[],c:[],t:[]}),err:(e&&e.code)||'erreur',at:Date.now()}}}
@@ -468,7 +469,7 @@ function renderSide(){const fired=S.alerts.filter(a=>a.on&&a.firedAt).length,act
  const nav=[['home','Accueil',IC.home,'',''],['watch','Watchlist',IC.list,S.watch.length,''],['pos','Positions',IC.pos,S.positions.length,''],['alerts','Alertes',IC.bell,fired?fired+' déclenchée'+(fired>1?'s':''):active,fired?'hot':'']];
  $('#nav').innerHTML=nav.map(([k,l,ic,b,c])=>`<button class="nv" data-act="view:${k}" ${ui.view===k?'aria-current="page"':''}>${ic}<span>${l}</span><em class="${c}">${esc(b)}</em></button>`).join('');
  const tot=totals();
- $('#sum').innerHTML=S.positions.length?`<button class="sum tile" data-act="view:pos"><span>PnL net des positions</span><b class="${tot.net>=0?'up':'dn'}">${tot.live?usd(tot.net,1):'—'}</b><small>${tot.n} position${tot.n>1?'s':''} · marge ${usd(tot.margin)}</small></button>`:'';
+ $('#sum').innerHTML=S.positions.length?`<button class="sum tile" data-act="view:pos"><span>PnL indicatif des positions</span><b class="${tot.net>=0?'up':'dn'}">${tot.live?usd(tot.net,1):'—'}</b><small>${tot.n} position${tot.n>1?'s':''} · marge ${usd(tot.margin)}</small></button>`:'';
  renderStatus();renderCtl()}
 function renderStatus(){const c=feed.code;let h;
  if(c==='loading')h=`<div><span class="dot wait"></span>Connexion à ${SRCL()}…</div>`;
@@ -529,23 +530,35 @@ function ruler(p,m){const pts=[['lq',m.liq],['sl',p.sl],['en',p.entry],['tp',p.t
  h+=pts.map(([c,v])=>`<i class="${c}" style="left:${X(v).toFixed(2)}%"></i>`).join('');
  if(mk!=null)h+=`<b style="left:${X(mk).toFixed(2)}%"></b>`;
  return `<div class="ruler" aria-hidden="true"><span class="trk"></span>${h}</div>`}
+function riskPanel(p,m){
+ const r=m.risk;const status={fresh:'Mark et position synchronisés',stale:'Données périmées (>15 min ou actualisation échouée)',unconfirmed:'Position non confirmée (saisie, exemple ou contrat non aligné)',unavailable:'Mark Phemex ou horodatage indisponible'}[r.status];
+ const age=a=>a==null?'inconnu':Math.floor(a/60000)+' min';
+ const dist=v=>v==null?'—':pct(v);
+ const warn=r.alert||r.status!=='fresh'||r.stopPct==null||r.liqPct==null;
+ const crossed=[r.stopPct,r.liqPct].some(v=>v!=null&&v<=0);
+ return `<div class="${warn?'warn':'pm'}" role="status"><span>${esc(status)} · Mark ${age(r.markAge)} · Position ${age(r.positionAge)}</span></div>`+
+ `<div class="facts"><span>Distance stop local / mark <b>${dist(r.stopPct)}</b></span><span>Distance liquidation Phemex / mark <b>${dist(r.liqPct)}</b></span></div>`+
+ (r.alert&&r.status==='fresh'?'<p class="warn">⚠ Distance inférieure à 5 %.</p>':'')+
+ (crossed?'<p class="warn">Niveau atteint ou dépassé par le mark : ne confirme pas une exécution.</p>':'')+
+ '<p class="pm">Stop renseigné localement, pas un ordre vérifié. Distances indisponibles sans mark et position confirmés ; le déclencheur du stop peut différer du mark.</p>'
+}
 const posArt=p=>{const m=pm(p);const d=x=>m.mark!=null&&x?`à ${pct((x/m.mark-1)*100)}`:'';const up=(m.net??0)>=0;const ck='pos'+p.id;
-  const leg=[['lq',m.liqEst?'Liq. estimée':'Liquidation',m.liq],['sl','Stop',p.sl],['en','Entrée',p.entry],['mk','Prix',m.mark],['tp','Take-profit',p.tp]].map(([c,l,v])=>`<div><span><i class="sw-${c}"></i>${l}</span><b>${v?fp(v):'—'}</b><small>${c==='mk'||c==='en'?(c==='en'&&m.mark!=null?d(p.entry):'&nbsp;'):d(v)||'&nbsp;'}</small></div>`).join('');
+  const leg=[['lq',m.liqEst?'Liq. estimée':'Liquidation',m.liq],['sl','Stop',p.sl],['en','Entrée',p.entry],['mk','Mark / démo',m.mark],['tp','Take-profit',p.tp]].map(([c,l,v])=>`<div><span><i class="sw-${c}"></i>${l}</span><b>${v?fp(v):'—'}</b><small>${c==='mk'||c==='en'?(c==='en'&&m.mark!=null?d(p.entry):'&nbsp;'):d(v)||'&nbsp;'}</small></div>`).join('');
   return `<article class="pos"><div class="ph"><div><b>${esc(p.sym)}</b><span class="${p.side==='short'?'side-s':'side-l'}">${p.side==='short'?'Short':'Long'} ${esc(levL(p))}</span>${p.ex?'<span class="ex">Exemple</span>':''}${p.src==='phemex'?'<span class="pxb">Phemex</span>':''}<div class="pm">${esc(qf(p.qty))} ${esc(p.sym)} @ ${fp(p.entry)} · marge ${usd(m.margin)}</div></div><div class="pnl ${m.net==null?'':up?'up':'dn'}">${m.net==null?'—':usd(m.net,1)}<small>${m.roe==null?'en attente du prix':'ROE '+pct(m.roe)}</small></div></div>
-  ${ruler(p,m)}<div class="leg">${leg}</div>
+  ${riskPanel(p,m)}${ruler(p,m)}<div class="leg">${leg}</div>
   <div class="facts"><span>Si stop touché <b class="${(m.atSL??0)>=0?'up':'dn'}">${m.atSL==null?'—':usd(m.atSL,1)}</b></span><span>Si TP touché <b class="up">${m.atTP==null?'—':usd(m.atTP,1)}</b></span><span>Point mort frais inclus <b>${fp(m.be)}</b></span></div>
   ${m.warns.map(w=>`<p class="warn">${IC.warn}<span>${esc(w)}</span></p>`).join('')}${p.note?`<p class="pm">${esc(p.note)}</p>`:''}
   ${vSug(p,m)}
   <div class="pact"><button class="btn sm" data-act="open:${esc(p.sym)}">Graphique</button><button class="btn sm" data-act="edit-pos:${esc(p.id)}">${p.src==='phemex'?'Stop, TP, note':'Modifier'}</button>${p.src==='phemex'?'':`<button class="btn sm ${ui.confirm==='close'+p.id?'danger':'ghost'}" data-act="close-pos:${esc(p.id)}">${ui.confirm==='close'+p.id?'Confirmer la clôture':'Clôturer'}</button><button class="btn sm ${ui.confirm===ck?'danger':'ghost'}" data-act="del-pos:${esc(p.id)}">${ui.confirm===ck?'Confirmer la suppression':'Supprimer'}</button>`}</div></article>`};
 function vHome(){const tot=totals();
- let h=`<div class="ptop"><div><span>PnL net (frais estimés)</span><b class="${tot.net>=0?'up':'dn'}">${tot.live?usd(tot.net,1):'—'}</b></div><div><span>PnL brut</span><b>${tot.live?usd(tot.gross,1):'—'}</b></div><div><span>Marge engagée</span><b>${usd(tot.margin)}</b></div><div><span>Positions suivies</span><b>${tot.n}</b></div>${S.px&&S.px.bal!=null?`<div><span>Solde Phemex (USDT)</span><b>${usd(S.px.bal)}</b></div>`:''}</div>`;
+ let h=`<div class="ptop"><div><span>PnL indicatif (frais estimés)</span><b class="${tot.net>=0?'up':'dn'}">${tot.live?usd(tot.net,1):'—'}</b></div><div><span>PnL brut</span><b>${tot.live?usd(tot.gross,1):'—'}</b></div><div><span>Marge engagée</span><b>${usd(tot.margin)}</b></div><div><span>Positions suivies</span><b>${tot.n}</b></div>${S.px&&S.px.bal!=null?`<div><span>Solde Phemex (USDT)</span><b>${usd(S.px.bal)}</b></div>`:''}</div>`;
  if(!S.positions.length)return h+`<p class="empty">Aucune position suivie. « Nouvelle position » pour recopier ta position Phemex (SOL ou autre) : l'accueil affichera ensuite la carte, le graphique et les suggestions SL/TP.</p>`;
  if(S.positions.some(p=>p.ex))h+=`<p class="lead">La position marquée Exemple est fictive : clique « Modifier » et recopie tes vrais chiffres (sens, taille, entrée, levier). L'appli ne passe aucun ordre.</p>`;
  h+='<div class="pgrid">'+S.positions.map(posArt).join('')+'</div>';
  h+=`<p class="foot">Suggestions SL / TP dans la carte : repères ATR calculés, pas des conseils. « Appliquer » change le suivi ici, l'ordre reste à poser sur Phemex.</p>`;
  return h}
 function vPos(){const tot=totals();
- let h=`<div class="ptop"><div><span>PnL net (frais estimés)</span><b class="${tot.net>=0?'up':'dn'}">${tot.live?usd(tot.net,1):'—'}</b></div><div><span>PnL brut</span><b>${tot.live?usd(tot.gross,1):'—'}</b></div><div><span>Marge engagée</span><b>${usd(tot.margin)}</b></div><div><span>Positions suivies</span><b>${tot.n}</b></div>${S.px&&S.px.bal!=null?`<div><span>Solde Phemex (USDT)</span><b>${usd(S.px.bal)}</b></div>`:''}</div>`;
+ let h=`<div class="ptop"><div><span>PnL indicatif (frais estimés)</span><b class="${tot.net>=0?'up':'dn'}">${tot.live?usd(tot.net,1):'—'}</b></div><div><span>PnL brut</span><b>${tot.live?usd(tot.gross,1):'—'}</b></div><div><span>Marge engagée</span><b>${usd(tot.margin)}</b></div><div><span>Positions suivies</span><b>${tot.n}</b></div>${S.px&&S.px.bal!=null?`<div><span>Solde Phemex (USDT)</span><b>${usd(S.px.bal)}</b></div>`:''}</div>`;
  if(S.px&&S.px.at)h+=`<p class="lead">Positions Phemex synchronisées ${ago(S.px.at)}${canPx()?'':' depuis ton Mac'} : elles se mettent à jour et disparaissent toutes seules à la clôture. Le stop et le TP restent à régler ici (l’API ne les renvoie pas).</p>`;
  if(!S.positions.length)return h+`<p class="empty">Aucune position suivie. Connecte ta clé Phemex (bouton Phemex en haut) ou recopie une position avec « Nouvelle position ».</p>`+jr();
  if(S.positions.some(p=>p.ex))h+=`<p class="lead">La position marquée Exemple est fictive : supprime-la et ajoute les tiennes. L’appli ne passe aucun ordre, elle suit ce que tu saisis.</p>`;
@@ -758,7 +771,7 @@ function pxLine(){if(canPx()&&px.hasKey)return px.err?`<div><span class="dot bad
  if(S.px&&S.px.at)return `<div><span class="dot"></span>Phemex · synchro depuis ton Mac <span class="mono">${ago(S.px.at)}</span></div>`;return ''}
 function fromPx(x){const sz=Math.abs(+x.size||+x.sizeRq||0);if(!sz)return null;const m=String(x.symbol||'').match(/^u?(10+)?(.+?)USDT$/);if(!m)return null;
  const mult=m[1]?+m[1]:1,sym=m[2].toUpperCase();const long=x.posSide==='Long'||(x.posSide!=='Short'&&x.side==='Buy');const lr=+x.leverageRr||0;const liq=+x.liquidationPriceRp;
- return {id:'px-'+x.symbol+'-'+(x.posSide&&x.posSide!=='Merged'?x.posSide:x.side),src:'phemex',sym,inst:instOf(sym),side:long?'long':'short',qty:sz*mult,entry:+x.avgEntryPriceRp/mult,lev:Math.abs(lr)||null,cross:!!x.crossMargin||lr<=0,liq:liq>0?liq/mult:null,margin:+x.positionMarginRv>0?+x.positionMarginRv:null}}
+ return {id:'px-'+x.symbol+'-'+(x.posSide&&x.posSide!=='Merged'?x.posSide:x.side),src:'phemex',sym,contract:String(x.symbol),mult,inst:instOf(sym),side:long?'long':'short',qty:sz*mult,entry:+x.avgEntryPriceRp/mult,lev:Math.abs(lr)||null,cross:!!x.crossMargin||lr<=0,liq:liq>0?liq/mult:null,margin:+x.positionMarginRv>0?+x.positionMarginRv:null}}
 function mergePx(list,bal){const old=new Map(S.positions.filter(p=>p.src==='phemex').map(p=>[p.id,p]));
  const fresh=list.filter(p=>p.entry>0).map(p=>{const o=old.get(p.id);p.sl=o?o.sl??null:null;p.tp=o?o.tp??null:null;p.note=o?o.note||'':'';return p});
  const sig=a=>JSON.stringify(a.map(p=>[p.id,p.side,p.qty,p.entry,p.lev]).sort());
@@ -766,7 +779,7 @@ function mergePx(list,bal){const old=new Map(S.positions.filter(p=>p.src==='phem
  const changed=sig(fresh)!==sig([...old.values()])||moved;
  /* position Phemex disparue = clôturée sur l'échange : on la note au journal (exit = dernier prix connu) */
  for(const o of [...old.values()]){if(fresh.some(p=>p.id===o.id))continue;
-  const t=T[o.inst];const mark=t&&!t.err&&!t.stale&&isFinite(t.last)?t.last:null;
+  const t=T[o.inst];const mark=positionRisk(o,t,S.px?.at).mark;
   if(mark!=null){const m=pm(o);const exit=mark;
    S.journal.unshift({id:rid(),sym:o.sym,side:o.side,qty:o.qty,entry:o.entry,exit,lev:o.lev||null,net:m.pnlAt(exit),r:o.sl?m.dir*(exit-o.entry)/Math.abs(o.entry-o.sl):null,closedAt:Date.now(),note:(o.note?o.note+' · ':'')+'clôturée sur Phemex'})}}
  S.positions=[...S.positions.filter(p=>p.src!=='phemex'),...fresh];S.px={at:Date.now(),n:fresh.length,bal:isFinite(bal)?bal:null};
@@ -855,7 +868,7 @@ async function enable(){if(!desk)return;try{perms=await desk.permissions.request
  if(mcp){FEED='claude'}
  else{ /* standalone : symboles Phemex USDT, puis API publique, sinon démo */
   for(const w of S.watch)w.inst=w.sym+'USDT';
-  for(const p of S.positions)if(p.src!=='phemex')p.inst=p.sym+'USDT';
+  for(const p of S.positions){if(p.src!=='phemex')p.inst=p.sym+'USDT';else if(p.mult===1&&p.contract)p.inst=p.contract;}
   for(const a of S.alerts)a.inst=a.sym+'USDT';
   try{await phKlines('BTCUSDT',3600,30);FEED='phemex'}
   catch(e){FEED='demo';

@@ -241,3 +241,27 @@ export function toCsv(tasks) {
   for (const t of tasks) lines.push(CSV_COLUMNS.map(([, get]) => csvEscape(get(t))).join(';'));
   return lines.join('\r\n');
 }
+
+// B5 : prix mark Phemex et synchronisation position indépendants. Aucun ordre ni estimation de liquidation.
+export function positionRisk(p, ticker, positionAt, now = Date.now()) {
+  const maxAge = 15 * 60_000;
+  const validPrice = x => typeof x === 'number' && Number.isFinite(x) && x > 0;
+  const age = x => typeof x === 'number' && Number.isFinite(x) && x > 0 && x <= now + 5000 ? Math.max(0, now - x) : null;
+  const markAge = age(ticker?.markAt);
+  const positionAge = age(positionAt);
+  const marketMatches = ticker?.source === 'phemex-ticker' && ticker.symbol === p?.inst && validPrice(ticker.mark);
+  const markFresh = marketMatches && !ticker.stale && !ticker.err && markAge !== null && markAge <= maxAge;
+  const confirmed = p?.src === 'phemex' && !p.ex && p.contract === p.inst && p.mult === 1;
+  const direction = p?.side === 'long' ? 1 : p?.side === 'short' ? -1 : 0;
+  const stale = (marketMatches && (ticker.stale || (markAge !== null && markAge > maxAge))) ||
+    (confirmed && positionAge !== null && positionAge > maxAge);
+  const status = stale ? 'stale' : !confirmed ? 'unconfirmed' :
+    markFresh && positionAge !== null && direction !== 0 ? 'fresh' : 'unavailable';
+  const distance = level => status === 'fresh' && validPrice(level) ?
+    direction * (ticker.mark - level) / ticker.mark * 100 : null;
+  const stopPct = distance(p?.sl);
+  const liqPct = distance(p?.liq);
+  return { status, markFresh: !!markFresh, mark: markFresh ? ticker.mark : null,
+    markAge, positionAge, stopPct, liqPct,
+    alert: status === 'stale' || [stopPct, liqPct].some(x => x !== null && x < 5) };
+}

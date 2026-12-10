@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { QUEUED, localToday, sortTasks, filterTasks, groupByPriority, summary, nextAction, formatDue, relativeDue, isLate, isSafeUrl, isClosed, isArchived, archivedTasks, requestFreshSnapshot, AI_PILOTS, myDecisions, awaitingGreenLight, onYou, totalMinutes, actionsFor, closedTasks, postponedDecisions, ownerStats, csvEscape, toCsv, queueCount, myCount, closedCount } from '../core.js';
+import { positionRisk, QUEUED, localToday, sortTasks, filterTasks, groupByPriority, summary, nextAction, formatDue, relativeDue, isLate, isSafeUrl, isClosed, isArchived, archivedTasks, requestFreshSnapshot, AI_PILOTS, myDecisions, awaitingGreenLight, onYou, totalMinutes, actionsFor, closedTasks, postponedDecisions, ownerStats, csvEscape, toCsv, queueCount, myCount, closedCount } from '../core.js';
 
 let ok = 0;
 const fails = [];
@@ -413,6 +413,29 @@ await atest('tri robuste : un titre absent ne fait pas planter le rendu', () => 
   const list = sortTasks([t({ title: 'B' }), { ...t({}), title: undefined }, t({ title: 'A' })]);
   assert.strictEqual(list.length, 3);
   assert.doesNotThrow(() => closedTasks([{ ...t({ status: 'Terminé' }), title: null }, t({ status: 'Terminé' })]));
+});
+
+
+await atest('positionRisk B5 : distances signées et données réellement fraîches', () => {
+  const now = 1700000000000;
+  const p = {src:'phemex', inst:'TESTUSDT', contract:'TESTUSDT', mult:1, side:'long', sl:96, liq:95};
+  const q = {source:'phemex-ticker', symbol:'TESTUSDT', mark:100, markAt:now};
+  const r = (position=p, ticker=q, at=now) => positionRisk(position,ticker,at,now);
+  assert.equal(r().stopPct,4);
+  assert.equal(r().liqPct,5);
+  assert.equal(r().alert,true);
+  assert.equal(r({...p,side:'short',sl:104,liq:106}).stopPct,4);
+  assert.equal(r({...p,sl:95}).alert,false);
+  assert.equal(r({...p,sl:101}).stopPct,-1);
+  assert.equal(r(p,{...q,markAt:now-900001}).status,'stale');
+  assert.equal(r(p,q,now-900001).liqPct,null);
+  assert.equal(r(p,{...q,markAt:now-900000}).status,'fresh');
+  assert.equal(r(p,{...q,source:'candle'}).liqPct,null);
+  assert.equal(r({...p,src:'manual'}).status,'unconfirmed');
+  assert.equal(r({...p,contract:'OTHER'}).stopPct,null);
+  assert.equal(r(p,{...q,mark:null}).status,'unavailable');
+  assert.equal(r(p,{...q,markAt:now+10000}).status,'unavailable');
+  assert.equal(r({...p,sl:null,liq:0}).liqPct,null);
 });
 
 console.log(fails.length ? `\n${fails.length} ÉCHEC(S)` : `\n${ok} test(s) ok, 0 échec(s)`);
