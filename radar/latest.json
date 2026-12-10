@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-10T01:53:44.580Z",
+  "updatedAt": "2026-12-10T16:05:18.899Z",
   "count": 100,
   "items": [
+    {
+      "id": "6038bf24f14a4bd6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "published": "Thu, 10 Dec 2026 15:00:00 GMT",
+      "seenAt": "2026-12-10T16:05:18.899Z"
+    },
+    {
+      "id": "26704865ba4f1c54",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "published": "Thu, 10 Dec 2026 14:00:00 GMT",
+      "seenAt": "2026-12-10T16:05:18.899Z"
+    },
+    {
+      "id": "c7d3c8aeae425678",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users",
+      "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one",
+      "published": "Fri, 11 Sep 2026 10:00:00 GMT",
+      "seenAt": "2026-12-10T16:05:18.899Z"
+    },
+    {
+      "id": "c3aa33826442d0f0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Cognition helps Devin test its own work with GPT‑6 Astra",
+      "url": "https://openai.com/index/cognition-devin-testing-with-astra",
+      "published": "Fri, 11 Sep 2026 16:00:00 GMT",
+      "seenAt": "2026-12-10T16:05:18.899Z"
+    },
+    {
+      "id": "014159943e4d9643",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How a researcher uses Codex and ChatGPT to search for new antimicrobial molecules",
+      "url": "https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials",
+      "published": "Thu, 10 Sep 2026 16:00:00 GMT",
+      "seenAt": "2026-12-10T16:05:18.899Z"
+    },
+    {
+      "id": "4d4e7920d8a762a2",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Now everyone can put data to work",
+      "url": "https://openai.com/index/put-data-to-work",
+      "published": "Thu, 10 Sep 2026 15:00:00 GMT",
+      "seenAt": "2026-12-10T16:05:18.899Z"
+    },
+    {
+      "id": "016c3ec9b775a98e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing ChatGPT for Financial Services",
+      "url": "https://openai.com/index/introducing-chatgpt-financial-services",
+      "published": "Thu, 10 Sep 2026 07:00:00 GMT",
+      "seenAt": "2026-12-10T16:05:18.899Z"
+    },
+    {
+      "id": "1ef5285e671d0ace",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Expanding AI access and cyber defense for federal, state, local, and tribal governments",
+      "url": "https://openai.com/index/expanding-ai-access-us-government",
+      "published": "Thu, 10 Sep 2026 07:00:00 GMT",
+      "seenAt": "2026-12-10T16:05:18.899Z"
+    },
+    {
+      "id": "2b26a8066576cc98",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing the Agents API",
+      "url": "https://openai.com/index/introducing-the-agents-api",
+      "published": "Thu, 10 Sep 2026 00:00:00 GMT",
+      "seenAt": "2026-12-10T16:05:18.899Z"
+    },
+    {
+      "id": "4e410dad70fb9298",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Build more natural voice experiences with GPT‑Live‑1 in the API",
+      "url": "https://openai.com/index/introducing-gpt-live-1-in-the-api",
+      "published": "Thu, 10 Sep 2026 00:00:00 GMT",
+      "seenAt": "2026-12-10T16:05:18.899Z"
+    },
+    {
+      "id": "9786c92a289dc0ec",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The AI policy window is open. We need to act.",
+      "url": "https://openai.com/index/ai-policy-window",
+      "published": "Wed, 09 Sep 2026 13:00:00 GMT",
+      "seenAt": "2026-12-10T16:05:18.899Z"
+    },
+    {
+      "id": "587a70348a735f61",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-6 Astra: The next generation in intelligence for work",
+      "url": "https://openai.com/index/gpt-6-astra-next-generation-work",
+      "published": "Wed, 09 Sep 2026 11:00:00 GMT",
+      "seenAt": "2026-12-10T16:05:18.899Z"
+    },
     {
       "id": "550e879ddd76b94f",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
       "published": "Wed, 21 Oct 2026 07:00:00 GMT",
       "seenAt": "2026-12-06T21:33:35.231Z"
-    },
-    {
-      "id": "74fcf21eca7add4a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform",
-      "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
-      "published": "Wed, 21 Oct 2026 13:00:00 GMT",
-      "seenAt": "2026-12-06T21:33:35.231Z"
-    },
-    {
-      "id": "1de8e62ff715d1f1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Using thousands of AI agents to uncover new leads in biological data",
-      "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
-      "published": "Wed, 21 Oct 2026 04:50:00 GMT",
-      "seenAt": "2026-12-06T21:33:35.231Z"
-    },
-    {
-      "id": "9201054eeb4c743a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Cloudflare links vulnerability discovery to defense with OpenAI",
-      "url": "https://openai.com/index/cloudflare-cyber",
-      "published": "Wed, 21 Oct 2026 00:00:00 GMT",
-      "seenAt": "2026-12-06T21:33:35.231Z"
-    },
-    {
-      "id": "edef63b51aedc012",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How we built ChatGPT’s novel ad stack for user trust and relevance",
-      "url": "https://openai.com/index/building-chatgpt-ad-stack",
-      "published": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "seenAt": "2026-12-06T21:33:35.231Z"
-    },
-    {
-      "id": "b2deaf97c98cf0ff",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Democratic governance of frontier AI, part II: Empowering cyber defenders",
-      "url": "https://openai.com/index/empowering-cyber-defenders",
-      "published": "Wed, 21 Oct 2026 00:00:00 GMT",
-      "seenAt": "2026-12-06T21:33:35.231Z"
-    },
-    {
-      "id": "b3fcb2e42d321123",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Franchisee reconciles cash in 94% less time with ChatGPT Work",
-      "url": "https://openai.com/index/ted-taylor-restaurant",
-      "published": "Tue, 20 Oct 2026 10:00:00 GMT",
-      "seenAt": "2026-12-06T21:33:35.231Z"
-    },
-    {
-      "id": "a84b6a7bee5c68a6",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Terminal X matches senior investor judgment 88.6% with GPT-6.1",
-      "url": "https://openai.com/index/terminal-x",
-      "published": "Tue, 20 Oct 2026 07:00:00 GMT",
-      "seenAt": "2026-12-06T21:33:35.231Z"
-    },
-    {
-      "id": "dbaa902542534b3a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI acquires Orchestra Bio",
-      "url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
-      "published": "Tue, 20 Oct 2026 00:00:00 GMT",
-      "seenAt": "2026-12-06T21:33:35.231Z"
-    },
-    {
-      "id": "f16aefe89a6e3f3b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Working with academic communities to build scientific understanding",
-      "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-      "published": "Mon, 26 Oct 2026 14:30:00 GMT",
-      "seenAt": "2026-12-06T13:47:30.013Z"
-    },
-    {
-      "id": "1a1d4bf2fc111eb8",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-      "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-      "published": "Mon, 26 Oct 2026 13:45:00 GMT",
-      "seenAt": "2026-12-06T13:47:30.013Z"
-    },
-    {
-      "id": "64d59b55a8fb8666",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "ChatGPT’s expanding world of work",
-      "url": "https://openai.com/index/chatgpt-expanding-world-of-work",
-      "published": "Mon, 26 Oct 2026 10:00:00 GMT",
-      "seenAt": "2026-12-06T13:47:30.013Z"
-    },
-    {
-      "id": "eb7708c5f537ab79",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Fanatics and OpenAI streamline the fan experience",
-      "url": "https://openai.com/index/fanatics-streamline-fan-experience",
-      "published": "Mon, 26 Oct 2026 07:00:00 GMT",
-      "seenAt": "2026-12-06T13:47:30.013Z"
     }
   ]
 }
