@@ -1,5 +1,5 @@
 // QG Pilote v2 — couche DOM + API GitHub. La logique métier vit dans core.js (testé sous Node).
-import { QUEUED, filterTasks, groupByPriority, summary, nextAction, formatDue, relativeDue, isLate, isSafeUrl, isClosed, isArchived, archivedTasks, sortTasks, requestFreshSnapshot, myDecisions, awaitingGreenLight, onYou, totalMinutes, closedTasks, postponedDecisions, ownerStats, actionsFor, toCsv, queueCount, myCount, closedCount } from './core.js';
+import { QUEUED, filterTasks, groupByPriority, summary, nextAction, formatDue, relativeDue, isLate, isSafeUrl, isClosed, isArchived, archivedTasks, sortTasks, requestFreshSnapshot, myDecisions, awaitingGreenLight, onYou, totalMinutes, closedTasks, postponedDecisions, ownerStats, actionsFor, toCsv, queueCount, myCount, closedCount, memoryView, memoryCount } from './core.js';
 
 const DATA_REPO = 'olafcarduf-dev/qg-pilote-data';
 const API = 'https://api.github.com';
@@ -19,6 +19,7 @@ function readCache() {
 }
 const token = () => localStorage.getItem(TOKEN_KEY) || '';
 const tasks = () => state.snapshot?.tasks || [];
+const memory = () => state.snapshot?.memory || null;
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 // Priorité absente côté Notion : on affiche « Normale » au lieu de faire planter tout le rendu.
 const prioClass = (t) => String(t.priority || 'Normale').toLowerCase();
@@ -146,8 +147,7 @@ function renderFile() {
   el.textContent = '';
   if (!state.snapshot) {
     const p = document.createElement('p');
-    p.className = 'empty';
-    p.textContent = 'Aucun snapshot en cache. Ajoute ton token dans Réglages puis rafraîchis.';
+    p.className = 'empty';    p.textContent = 'Aucun snapshot en cache. Ajoute ton token dans Réglages puis rafraîchis.';
     el.append(p);
     return;
   }
@@ -194,7 +194,7 @@ function renderMoi() {
   const yours = onYou(all);
   const sections = [
     { title: 'Tes décisions', list: mine, hint: 'Valide, refuse ou reporte en un clic.' },
-    { title: 'Feu vert à l\u2019IA', list: green, hint: 'L\u2019IA agira dès que tu valides.' },
+    { title: 'Feu vert à l’IA', list: green, hint: 'L’IA agira dès que tu valides.' },
     { title: 'Toi seul peux le faire', list: yours, hint: yours.length ? `Total estimé : ${totalMinutes(yours)} min` : 'Rien de bloquant sur toi.' }
   ];
   let shown = 0;
@@ -210,7 +210,7 @@ function renderMoi() {
   if (!shown) {
     const p = document.createElement('p');
     p.className = 'empty';
-    p.textContent = 'Rien à ton nom pour l\u2019instant.';
+    p.textContent = 'Rien à ton nom pour l’instant.';
     el.append(p);
   }
 }
@@ -230,7 +230,7 @@ function renderClosed() {
   if (!closed.length && !archived.length) {
     const p = document.createElement('p');
     p.className = 'empty';
-    p.textContent = 'Aucune tâche close pour l\u2019instant.';
+    p.textContent = 'Aucune tâche close pour l’instant.';
     el.append(p);
     return;
   }
@@ -267,6 +267,64 @@ function renderTasks() {
     p.className = 'empty';
     p.textContent = 'Aucune tâche ne correspond.';
     list.append(p);
+  }
+}
+
+// ---- Onglet « Mémoire » (B9) : l'état courant du QG, en lecture seule ----
+// Résumé de tête du journal (index maintenu par les agents), décisions en vigueur et
+// décisions proposées, chacune avec son lien Notion. Rien ne s'écrit depuis ici.
+function renderMemory() {
+  const el = $('#tab-memory');
+  el.textContent = '';
+  if (!state.snapshot) {
+    const p = document.createElement('p');
+    p.className = 'empty';
+    p.textContent = 'Aucun snapshot en cache. Ajoute ton token dans Réglages puis rafraîchis.';
+    el.append(p);
+    return;
+  }
+  const v = memoryView(memory());
+  if (!v.available) {
+    const p = document.createElement('p');
+    p.className = 'empty';
+    p.textContent = v.message;
+    el.append(p);
+    return;
+  }
+  if (v.head.length) {
+    const head = document.createElement('article');
+    head.className = 'card mem-head';
+    head.innerHTML = `<h3>📌 Résumé de tête du journal</h3>
+      ${v.journalError ? `<div class="meta">Journal momentanément illisible : ${esc(v.journalError)}</div>` : ''}
+      ${v.head.map((l) => `<div class="mem-line">${esc(l)}</div>`).join('')}      ${isSafeUrl(v.journalUrl) ? `<a class="mem-link" href="${esc(v.journalUrl)}" target="_blank" rel="noopener">Ouvrir le journal Mémoire commune ↗</a>` : ''}`;
+    el.append(head);
+  } else {
+    const p = document.createElement('p');
+    p.className = 'empty';
+    p.textContent = 'Tête du journal vide dans ce snapshot.';
+    el.append(p);
+  }
+  const sections = [
+    { title: '🧭 Décisions en vigueur (règles et délégations)', list: v.inForce, empty: 'Aucune décision validée dans le registre pour l’instant.' },
+    { title: '⏳ Proposées (attendent Ti Tar)', list: v.proposed, empty: 'Rien à trancher côté registre.' }
+  ];
+  for (const s of sections) {
+    if (!s.list.length) continue;
+    const head = document.createElement('div');
+    head.className = 'group-title';
+    head.innerHTML = `<h2>${esc(s.title)}</h2><span>${s.list.length}</span>`;
+    el.append(head);
+    for (const d of s.list) {
+      const c = document.createElement('article');
+      c.className = 'card';
+      c.innerHTML = `
+        <h3>${esc(d.title)}</h3>
+        <div class="meta"><span class="status">${esc(d.status)}</span>${d.date ? ` · ${esc(formatDue(d.date))}` : ''}${d.author ? ` · ${esc(d.author)}` : ''}</div>
+        ${d.choice ? `<div class="expected">→ ${esc(d.choice)}</div>` : ''}
+        ${d.context ? `<div class="note muted">${esc(d.context)}</div>` : ''}
+        ${isSafeUrl(d.url) ? `<a class="mem-link" href="${esc(d.url)}" target="_blank" rel="noopener">Fiche Notion ↗</a>` : ''}`;
+      el.append(c);
+    }
   }
 }
 
@@ -320,6 +378,7 @@ function renderNavBadges() {
   set('nav-count-file', queueCount(tasks()));
   set('nav-count-me', myCount(tasks()));
   set('nav-count-closed', closedCount(tasks()));
+  set('nav-count-memory', memoryCount(memory()));
 }
 
 function render() {
@@ -328,6 +387,7 @@ function render() {
   renderMoi();
   renderClosed();
   renderTasks();
+  renderMemory();
   renderSummary();
 }
 
@@ -386,13 +446,12 @@ function openModal(id, focus) {
   wire('.btn-finish', () => finish(t, box.querySelector('.btn-finish'), cleanText(), cleanAnswerDate()));
   wire('.btn-undo', () => undo(t, box.querySelector('.btn-undo')));
   wire('.btn-unpostpone', () => unpostpone(t, box.querySelector('.btn-unpostpone')));
-
   const btnPostpone = box.querySelector('#btn-modal-postpone');
   const dateInput = box.querySelector('#modal-date');
   if (btnPostpone && dateInput) {
     dateInput.addEventListener('change', () => { btnPostpone.disabled = !dateInput.value; });
     btnPostpone.addEventListener('click', () => {
-      if (!dateInput.value) { showToast('Choisis d\u2019abord une nouvelle échéance.', true); return; }
+      if (!dateInput.value) { showToast('Choisis d’abord une nouvelle échéance.', true); return; }
       closeModal();
       postpone(t, dateInput.value, btnPostpone, cleanText());
     });
@@ -535,8 +594,7 @@ function openFormModal(mode, t) {
     </div>`;
   $('#modal').hidden = false;
   box.querySelector('.close').addEventListener('click', () => { closeModal(); });
-  box.querySelector('#fm-save').addEventListener('click', (e) => {
-    const b = e.currentTarget;
+  box.querySelector('#fm-save').addEventListener('click', (e) => {    const b = e.currentTarget;
     const f = {
       title: $('#fm-title').value.trim(),
       due: $('#fm-due').value,
@@ -555,7 +613,7 @@ const validate = (t, btn, text = '', answerDate = '') => writeAndWait(t, 'qg-val
   'Pas de confirmation après 3 min. Cause la plus fréquente : statut Notion différent de « À valider Ti Tar » (refus sans écriture). Détail dans validate-log.txt du dépôt data.',
   answerPayload(text, answerDate));
 const reject = (t, btn, text = '', answerDate = '') => writeAndWait(t, 'qg-reject', btn, 'Rejet', (x) => x.status === 'Rejeté',
-  'Pas de confirmation après 3 min. Cause la plus fréquente : la décision n\u2019était plus « À valider Ti Tar » (refus sans écriture). Détail dans reject-log.txt du dépôt data.',
+  'Pas de confirmation après 3 min. Cause la plus fréquente : la décision n’était plus « À valider Ti Tar » (refus sans écriture). Détail dans reject-log.txt du dépôt data.',
   answerPayload(text, answerDate));
 const postpone = (t, due, btn, text = '') => writeAndWait(t, 'qg-postpone', btn, 'Report', (x) => x.status === QUEUED && x.due === due,
   `Pas de confirmation après 3 min. Le report exige une date valide et une décision « À valider Ti Tar » (refus sans écriture). Détail dans postpone-log.txt du dépôt data.`,
@@ -680,4 +738,3 @@ $('#btn-test-token').addEventListener('click', async () => {
 setSync(`cache ${fmtSync(state.snapshot?.generated_at)}`);
 render();
 refresh();
-
