@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-10T16:05:18.899Z",
+  "updatedAt": "2026-12-11T08:08:41.964Z",
   "count": 100,
   "items": [
+    {
+      "id": "869e6acd58c424da",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "published": "Thu, 10 Dec 2026 12:00:00 GMT",
+      "seenAt": "2026-12-11T08:08:41.964Z"
+    },
+    {
+      "id": "f21ee4ef23ad2b69",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "seenAt": "2026-12-11T08:08:41.964Z"
+    },
+    {
+      "id": "534907e0d31e4171",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Paul Christiano joins OpenAI Foundation Board",
+      "url": "https://openai.com/index/paul-christiano-joins-openai-foundation-board",
+      "published": "Wed, 09 Sep 2026 17:00:00 GMT",
+      "seenAt": "2026-12-11T08:08:41.964Z"
+    },
+    {
+      "id": "167bce5d47e71e47",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How GPT-5.6 Sol helps run quantum computing experiments",
+      "url": "https://openai.com/index/codex-quantum-computing-experiments",
+      "published": "Tue, 08 Sep 2026 17:00:00 GMT",
+      "seenAt": "2026-12-11T08:08:41.964Z"
+    },
+    {
+      "id": "aaada63e998e3254",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The Work Now Within Reach",
+      "url": "https://openai.com/index/the-work-now-within-reach",
+      "published": "Tue, 08 Sep 2026 13:00:00 GMT",
+      "seenAt": "2026-12-11T08:08:41.964Z"
+    },
+    {
+      "id": "305f03a4aa6aa16d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing ChatGPT Images 2.5",
+      "url": "https://openai.com/index/introducing-chatgpt-images-2-5",
+      "published": "Tue, 08 Sep 2026 11:30:00 GMT",
+      "seenAt": "2026-12-11T08:08:41.964Z"
+    },
+    {
+      "id": "671a9fed35e21548",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI expands initiatives to support journalism from classrooms to newsrooms",
+      "url": "https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms",
+      "published": "Tue, 08 Sep 2026 11:00:00 GMT",
+      "seenAt": "2026-12-11T08:08:41.964Z"
+    },
+    {
+      "id": "fbb79928f7d9c051",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "On the Navier–Stokes Millennium Prize Problem",
+      "url": "https://openai.com/index/navier-stokes-solution",
+      "published": "Tue, 08 Sep 2026 10:00:00 GMT",
+      "seenAt": "2026-12-11T08:08:41.964Z"
+    },
+    {
+      "id": "99c22bc85dd5ff7a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Funding grants for new research into AI and teen development",
+      "url": "https://openai.com/index/teen-development-research-grants",
+      "published": "Tue, 08 Sep 2026 09:00:00 GMT",
+      "seenAt": "2026-12-11T08:08:41.964Z"
+    },
+    {
+      "id": "9816f5beea82e263",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "1Password increases engineering productivity 21% with Codex",
+      "url": "https://openai.com/index/1password",
+      "published": "Tue, 08 Sep 2026 00:00:00 GMT",
+      "seenAt": "2026-12-11T08:08:41.964Z"
+    },
+    {
+      "id": "e02ae19def6b6f7c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Supporting independent journalism in Ukraine",
+      "url": "https://openai.com/index/supporting-independent-journalism-in-ukraine",
+      "published": "Mon, 07 Sep 2026 00:00:00 GMT",
+      "seenAt": "2026-12-11T08:08:41.964Z"
+    },
+    {
+      "id": "a8e8f9dc895a026b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "An Alien Mind",
+      "url": "https://openai.com/index/an-alien-mind",
+      "published": "Sun, 06 Sep 2026 09:00:00 GMT",
+      "seenAt": "2026-12-11T08:08:41.964Z"
+    },
     {
       "id": "6038bf24f14a4bd6",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/localiza-generative-ai",
       "published": "Fri, 16 Oct 2026 00:00:00 GMT",
       "seenAt": "2026-12-07T02:56:07.075Z"
-    },
-    {
-      "id": "9db4940a53f86840",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Stack Overflow for Agents triples signups with ChatGPT plugin",
-      "url": "https://openai.com/index/stack-overflow-chatgpt-plugin",
-      "published": "Fri, 16 Oct 2026 00:00:00 GMT",
-      "seenAt": "2026-12-07T02:56:07.075Z"
-    },
-    {
-      "id": "4a2f3ca18eb9cee6",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Benefit Street Partners answers questions faster with Codex",
-      "url": "https://openai.com/index/benefit-street-partners",
-      "published": "Fri, 16 Oct 2026 00:00:00 GMT",
-      "seenAt": "2026-12-07T02:56:07.075Z"
-    },
-    {
-      "id": "a72d1e4da6b0e106",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Bringing GPT-Rosalind to academic research labs",
-      "url": "https://openai.com/index/introducing-the-rosalind-academic-plan",
-      "published": "Thu, 15 Oct 2026 19:00:00 GMT",
-      "seenAt": "2026-12-07T02:56:07.075Z"
-    },
-    {
-      "id": "fa14b8f7db4605df",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Teaching students to think and learn through questions",
-      "url": "https://openai.com/index/teaching-students-to-think-and-learn-through-questions",
-      "published": "Thu, 15 Oct 2026 13:00:00 GMT",
-      "seenAt": "2026-12-07T02:56:07.075Z"
-    },
-    {
-      "id": "dd00c04c9b95848e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Sullivan & Cromwell brings legal expertise into agreement review",
-      "url": "https://openai.com/index/sullivan-cromwell",
-      "published": "Thu, 15 Oct 2026 00:00:00 GMT",
-      "seenAt": "2026-12-07T02:56:07.075Z"
-    },
-    {
-      "id": "a0e0fec2c2b5f568",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Amp puts AI agents to work beyond code with OpenAI models",
-      "url": "https://openai.com/index/amp-beyond-coding",
-      "published": "Wed, 14 Oct 2026 12:00:00 GMT",
-      "seenAt": "2026-12-07T02:56:07.075Z"
-    },
-    {
-      "id": "24cc989c02dbc2a2",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "SentinelOne cuts malware analysis from weeks to hours",
-      "url": "https://openai.com/index/sentinelone",
-      "published": "Wed, 14 Oct 2026 12:00:00 GMT",
-      "seenAt": "2026-12-07T02:56:07.075Z"
-    },
-    {
-      "id": "e181547094b0a112",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Third Moment Research runs 10,000 agents for 36+ hours",
-      "url": "https://openai.com/index/third-moment-research",
-      "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-      "seenAt": "2026-12-07T02:56:07.075Z"
-    },
-    {
-      "id": "4ab93569e260b2b0",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How AT&T is rethinking in-house legal work with OpenAI",
-      "url": "https://openai.com/index/att-legal",
-      "published": "Wed, 21 Oct 2026 17:00:00 GMT",
-      "seenAt": "2026-12-06T21:33:35.231Z"
-    },
-    {
-      "id": "2ed22a61b2f19a0c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Broad access through consistent standards",
-      "url": "https://openai.com/index/broad-access-through-consistent-standards",
-      "published": "Wed, 21 Oct 2026 21:00:00 GMT",
-      "seenAt": "2026-12-06T21:33:35.231Z"
-    },
-    {
-      "id": "61f4d0141ff303c0",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI models are coming to Google Cloud",
-      "url": "https://openai.com/index/openai-models-google-cloud",
-      "published": "Wed, 21 Oct 2026 12:00:00 GMT",
-      "seenAt": "2026-12-06T21:33:35.231Z"
-    },
-    {
-      "id": "d3f519557f32dd3d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
-      "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
-      "published": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "seenAt": "2026-12-06T21:33:35.231Z"
     }
   ]
 }
