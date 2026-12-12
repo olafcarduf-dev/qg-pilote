@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-12T01:42:47.871Z",
+  "updatedAt": "2026-12-12T16:11:56.391Z",
   "count": 100,
   "items": [
+    {
+      "id": "631a857c7a24a6f9",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How law firm Gilbert + Tobin governs and scales AI with OpenAI",
+      "url": "https://openai.com/index/gilbert-tobin",
+      "published": "Tue, 01 Sep 2026 01:00:00 GMT",
+      "seenAt": "2026-12-12T16:11:56.391Z"
+    },
+    {
+      "id": "0703988e3a331916",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI supports California’s bill to advance youth AI safety",
+      "url": "https://openai.com/index/supporting-california-bill-advance-ai-youth-safety",
+      "published": "Mon, 31 Aug 2026 07:00:00 GMT",
+      "seenAt": "2026-12-12T16:11:56.391Z"
+    },
+    {
+      "id": "7bc3415714321008",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Polimill builds Japan's next-generation public AI infrastructure",
+      "url": "https://openai.com/index/polimill",
+      "published": "Mon, 31 Aug 2026 07:00:00 GMT",
+      "seenAt": "2026-12-12T16:11:56.391Z"
+    },
+    {
+      "id": "44f61163770f758b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "A milestone in expanding access to AI",
+      "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads",
+      "published": "Mon, 31 Aug 2026 04:00:00 GMT",
+      "seenAt": "2026-12-12T16:11:56.391Z"
+    },
+    {
+      "id": "092c8de02e8b135e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Our decision on Cursor following its acquisition by SpaceX",
+      "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex",
+      "published": "Fri, 28 Aug 2026 06:00:00 GMT",
+      "seenAt": "2026-12-12T16:11:56.391Z"
+    },
+    {
+      "id": "0b00c80d502cc3ab",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Supporting Thailand’s next generation of AI startups",
+      "url": "https://openai.com/index/supporting-next-generation-ai-startups-thailand",
+      "published": "Fri, 28 Aug 2026 02:00:00 GMT",
+      "seenAt": "2026-12-12T16:11:56.391Z"
+    },
+    {
+      "id": "3062d8cdad5fdcd9",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Better answers, broader thinking: What students gain from ChatGPT and critical-thinking training",
+      "url": "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training",
+      "published": "Thu, 27 Aug 2026 09:00:00 GMT",
+      "seenAt": "2026-12-12T16:11:56.391Z"
+    },
+    {
+      "id": "57e276283c193e59",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Expanding OpenAI’s presence in Brazil",
+      "url": "https://openai.com/index/expanding-our-presence-in-brazil",
+      "published": "Thu, 27 Aug 2026 03:00:00 GMT",
+      "seenAt": "2026-12-12T16:11:56.391Z"
+    },
+    {
+      "id": "cdfc10030b4b066d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Learning never stops: How AI makes learning continuous",
+      "url": "https://openai.com/index/learning-never-stops",
+      "published": "Wed, 26 Aug 2026 10:00:00 GMT",
+      "seenAt": "2026-12-12T16:11:56.391Z"
+    },
+    {
+      "id": "d6bb1031e66bcecd",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Bringing ChatGPT for Teachers to more U.S. school districts",
+      "url": "https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts",
+      "published": "Wed, 26 Aug 2026 10:00:00 GMT",
+      "seenAt": "2026-12-12T16:11:56.391Z"
+    },
+    {
+      "id": "504dd1ec950803b8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The Hugging Face incident and the road ahead",
+      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead",
+      "published": "Wed, 26 Aug 2026 00:00:00 GMT",
+      "seenAt": "2026-12-12T16:11:56.391Z"
+    },
+    {
+      "id": "d34e82eae2f299fc",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How loveholidays is making everyone a builder with Codex",
+      "url": "https://openai.com/index/loveholidays",
+      "published": "Wed, 26 Aug 2026 00:00:00 GMT",
+      "seenAt": "2026-12-12T16:11:56.391Z"
+    },
     {
       "id": "a0beaac744c1327e",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/atlassian-partnership",
       "published": "Tue, 06 Oct 2026 16:00:00 GMT",
       "seenAt": "2026-12-08T02:23:47.018Z"
-    },
-    {
-      "id": "78ad53815846c15c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Our approach to EU text provenance rules",
-      "url": "https://openai.com/index/eu-text-provenance",
-      "published": "Mon, 05 Oct 2026 15:00:00 GMT",
-      "seenAt": "2026-12-08T02:23:47.018Z"
-    },
-    {
-      "id": "3cbec84de8bf6155",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Building advertising for the way people use AI",
-      "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
-      "published": "Mon, 05 Oct 2026 10:00:00 GMT",
-      "seenAt": "2026-12-08T02:23:47.018Z"
-    },
-    {
-      "id": "8e206c4d9ed6ea5b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "A model guide for the GPT-6 family",
-      "url": "https://openai.com/index/practical-guide-building-gpt-6",
-      "published": "Fri, 02 Oct 2026 16:15:00 GMT",
-      "seenAt": "2026-12-08T02:23:47.018Z"
-    },
-    {
-      "id": "a97398f76ee518bf",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Chatham scales its capital markets expertise with OpenAI",
-      "url": "https://openai.com/index/chatham-financial",
-      "published": "Fri, 02 Oct 2026 00:00:00 GMT",
-      "seenAt": "2026-12-08T02:23:47.018Z"
-    },
-    {
-      "id": "7e67b43cf9d0e609",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The eternal complement",
-      "url": "https://openai.com/index/the-eternal-complement",
-      "published": "Thu, 01 Oct 2026 17:00:00 GMT",
-      "seenAt": "2026-12-08T02:23:47.018Z"
-    },
-    {
-      "id": "a80484c2d5849bdb",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Albertsons Companies is reimagining retail from the inside out",
-      "url": "https://openai.com/index/albertsons-reimagining-retail",
-      "published": "Thu, 01 Oct 2026 16:00:00 GMT",
-      "seenAt": "2026-12-08T02:23:47.018Z"
-    },
-    {
-      "id": "3bba527585738108",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The Den frees up 10-15 hours a week to grow with ChatGPT Work",
-      "url": "https://openai.com/index/the-den-family-social",
-      "published": "Thu, 01 Oct 2026 00:00:00 GMT",
-      "seenAt": "2026-12-08T02:23:47.018Z"
-    },
-    {
-      "id": "6a91381a429232e7",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Disrupting a coordinated model-distillation campaign",
-      "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
-      "published": "Wed, 30 Sep 2026 10:30:00 GMT",
-      "seenAt": "2026-12-08T02:23:47.018Z"
-    },
-    {
-      "id": "7d10f0ddfecf202c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Block is building AI-powered security with OpenAI technology",
-      "url": "https://openai.com/index/block-ai-powered-security",
-      "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-      "seenAt": "2026-12-07T12:24:37.895Z"
-    },
-    {
-      "id": "2f3282e483141f68",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The EU’s next chapter in AI is agentic",
-      "url": "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic",
-      "published": "Wed, 14 Oct 2026 00:00:00 GMT",
-      "seenAt": "2026-12-07T12:24:37.895Z"
-    },
-    {
-      "id": "ffc748cb8d88a919",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Higgsfield takes AI video from 1 minute to over 10",
-      "url": "https://openai.com/index/higgsfield-longer-videos-voice",
-      "published": "Tue, 13 Oct 2026 12:00:00 GMT",
-      "seenAt": "2026-12-07T12:24:37.895Z"
-    },
-    {
-      "id": "90995f7dbc9c2674",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Asana cuts model costs 76x in browser tests with GPT-6.1 Sol",
-      "url": "https://openai.com/index/asana-browser-agent",
-      "published": "Fri, 09 Oct 2026 07:00:00 GMT",
-      "seenAt": "2026-12-07T12:24:37.895Z"
     }
   ]
 }
