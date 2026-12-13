@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-12T16:11:56.391Z",
+  "updatedAt": "2026-12-13T06:32:13.542Z",
   "count": 100,
   "items": [
+    {
+      "id": "829e237a888dfb1d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The full stack behind abundant intelligence",
+      "url": "https://openai.com/index/the-full-stack-behind-abundant-intelligence",
+      "published": "Tue, 25 Aug 2026 07:05:00 GMT",
+      "seenAt": "2026-12-13T06:32:13.542Z"
+    },
+    {
+      "id": "9ad99bb5f40a3110",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Jalapeño’s first results show industry-leading speed and efficiency in AI inference",
+      "url": "https://openai.com/index/jalapeno-first-results",
+      "published": "Tue, 25 Aug 2026 07:00:00 GMT",
+      "seenAt": "2026-12-13T06:32:13.542Z"
+    },
+    {
+      "id": "da55f7d7bd9decaa",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Disrupting a new covert influence campaign from Russia",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia",
+      "published": "Tue, 25 Aug 2026 00:00:00 GMT",
+      "seenAt": "2026-12-13T06:32:13.542Z"
+    },
+    {
+      "id": "cfc376addf8c8224",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing the Admin plugin for ChatGPT Work and Codex",
+      "url": "https://openai.com/index/introducing-admin-plugin",
+      "published": "Tue, 25 Aug 2026 00:00:00 GMT",
+      "seenAt": "2026-12-13T06:32:13.542Z"
+    },
+    {
+      "id": "df015003760c1205",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Advancing price-performance for developers with GPT‑5.6 in Kiro",
+      "url": "https://openai.com/index/gpt-5-6-in-kiro",
+      "published": "Mon, 24 Aug 2026 12:00:00 GMT",
+      "seenAt": "2026-12-13T06:32:13.542Z"
+    },
+    {
+      "id": "afca402187c86ebe",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing Intelligence Age",
+      "url": "https://openai.com/index/introducing-intelligence-age",
+      "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+      "seenAt": "2026-12-13T06:32:13.542Z"
+    },
+    {
+      "id": "cb030de2dd9418a3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Stampli cuts launch hours by 68% using ChatGPT Work",
+      "url": "https://openai.com/index/stampli",
+      "published": "Thu, 20 Aug 2026 00:00:00 GMT",
+      "seenAt": "2026-12-13T06:32:13.542Z"
+    },
+    {
+      "id": "ef913e9fdabc01a8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Offering Zero Data Retention for frontier models",
+      "url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
+      "published": "Wed, 19 Aug 2026 19:00:00 GMT",
+      "seenAt": "2026-12-13T06:32:13.542Z"
+    },
+    {
+      "id": "9ac0643f24279d08",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Replit expands access to software creation with GPT-5.6 Luna",
+      "url": "https://openai.com/index/replit",
+      "published": "Wed, 19 Aug 2026 07:00:00 GMT",
+      "seenAt": "2026-12-13T06:32:13.542Z"
+    },
+    {
+      "id": "e4563871866d3a63",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "ChatGPT Ads expands across Europe",
+      "url": "https://openai.com/index/chatgpt-ads-expands-across-europe",
+      "published": "Tue, 18 Aug 2026 22:00:00 GMT",
+      "seenAt": "2026-12-13T06:32:13.542Z"
+    },
+    {
+      "id": "67f37d861d340b85",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Strengthening democratic oversight in national security",
+      "url": "https://openai.com/index/strengthening-democratic-oversight-in-national-security",
+      "published": "Tue, 18 Aug 2026 19:00:00 GMT",
+      "seenAt": "2026-12-13T06:32:13.542Z"
+    },
+    {
+      "id": "9765648ad527edb6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Partnering with CodeAI to prepare the first AI generation",
+      "url": "https://openai.com/index/partnering-with-codeai",
+      "published": "Tue, 18 Aug 2026 11:00:00 GMT",
+      "seenAt": "2026-12-13T06:32:13.542Z"
+    },
     {
       "id": "631a857c7a24a6f9",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/introducing-dots",
       "published": "Tue, 29 Sep 2026 00:00:00 GMT",
       "seenAt": "2026-12-08T13:29:31.839Z"
-    },
-    {
-      "id": "cf468ec39dd67f09",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Towards safety cases for frontier AI training",
-      "url": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training",
-      "published": "Mon, 28 Sep 2026 19:00:00 GMT",
-      "seenAt": "2026-12-08T13:29:31.839Z"
-    },
-    {
-      "id": "cfe8e900401f31bb",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How we will do better for Australia",
-      "url": "https://openai.com/index/how-we-will-do-better-for-australia",
-      "published": "Mon, 28 Sep 2026 19:00:00 GMT",
-      "seenAt": "2026-12-08T13:29:31.839Z"
-    },
-    {
-      "id": "216d56bba26ca458",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The Lenfest Institute grows landmark program with expanded OpenAI support",
-      "url": "https://openai.com/index/lenfest-ai-collaborative-expansion",
-      "published": "Mon, 28 Sep 2026 07:00:00 GMT",
-      "seenAt": "2026-12-08T13:29:31.839Z"
-    },
-    {
-      "id": "914f14710638400c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Are you a Codex Original?",
-      "url": "https://openai.com/form/codex-originals",
-      "published": "Mon, 28 Sep 2026 00:00:00 GMT",
-      "seenAt": "2026-12-08T13:29:31.839Z"
-    },
-    {
-      "id": "bf0fe8cc388a3447",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Basis completes a tax workbook 2x faster with GPT-6 Astra",
-      "url": "https://openai.com/index/basis-tax-workbook-with-astra",
-      "published": "Mon, 28 Sep 2026 00:00:00 GMT",
-      "seenAt": "2026-12-08T13:29:31.839Z"
-    },
-    {
-      "id": "d2d497e5eee41848",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Proaction boosts sales 60% and saves 75+ hours with Codex",
-      "url": "https://openai.com/index/proaction",
-      "published": "Fri, 25 Sep 2026 19:00:00 GMT",
-      "seenAt": "2026-12-08T13:29:31.839Z"
-    },
-    {
-      "id": "e340960976580f86",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Lowe’s answers millions of home improvement questions with OpenAI",
-      "url": "https://openai.com/index/lowes",
-      "published": "Fri, 25 Sep 2026 07:00:00 GMT",
-      "seenAt": "2026-12-08T13:29:31.839Z"
-    },
-    {
-      "id": "69f2b5ec7d181072",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Wayfair boosts catalog accuracy and support speed with OpenAI",
-      "url": "https://openai.com/index/wayfair",
-      "published": "Fri, 25 Sep 2026 00:00:00 GMT",
-      "seenAt": "2026-12-08T13:29:31.839Z"
-    },
-    {
-      "id": "342677ae7eadb2eb",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Jump Trading is scaling quant research with ChatGPT",
-      "url": "https://openai.com/index/jump-trading",
-      "published": "Tue, 06 Oct 2026 12:00:00 GMT",
-      "seenAt": "2026-12-08T02:23:47.018Z"
-    },
-    {
-      "id": "47b9255d8fa0f8e8",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Sharing AI progress in mathematics",
-      "url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
-      "published": "Tue, 06 Oct 2026 12:00:00 GMT",
-      "seenAt": "2026-12-08T02:23:47.018Z"
-    },
-    {
-      "id": "9964af802e9c5fde",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Advancing computer use with Ironclad",
-      "url": "https://openai.com/index/advancing-computer-use-with-ironclad",
-      "published": "Tue, 06 Oct 2026 10:00:00 GMT",
-      "seenAt": "2026-12-08T02:23:47.018Z"
-    },
-    {
-      "id": "60ef2af305e795fe",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Atlassian and OpenAI expand partnership to turn enterprise knowledge into action",
-      "url": "https://openai.com/index/atlassian-partnership",
-      "published": "Tue, 06 Oct 2026 16:00:00 GMT",
-      "seenAt": "2026-12-08T02:23:47.018Z"
     }
   ]
 }
