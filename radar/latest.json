@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-13T22:24:05.490Z",
+  "updatedAt": "2026-12-14T10:04:01.201Z",
   "count": 100,
   "items": [
+    {
+      "id": "b274e00978a8c030",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Daybreak models are now available on AWS",
+      "url": "https://openai.com/index/daybreak-models-are-now-available-on-aws",
+      "published": "Tue, 11 Aug 2026 10:00:00 GMT",
+      "seenAt": "2026-12-14T10:04:01.201Z"
+    },
+    {
+      "id": "de2ca3d7578dd51c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Testing ads in ChatGPT",
+      "url": "https://openai.com/index/testing-ads-in-chatgpt",
+      "published": "Tue, 11 Aug 2026 10:00:00 GMT",
+      "seenAt": "2026-12-14T10:04:01.201Z"
+    },
+    {
+      "id": "61282b7420ed0675",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI’s letter to Governor Abbott on responsible AI infrastructure in Texas",
+      "url": "https://openai.com/index/responsible-ai-infrastructure-texas",
+      "published": "Mon, 10 Aug 2026 14:00:00 GMT",
+      "seenAt": "2026-12-14T10:04:01.201Z"
+    },
+    {
+      "id": "c7b962b1d9efaa2a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Model ML completes finance work more efficiently with GPT-5.6 Sol",
+      "url": "https://openai.com/index/model-ml",
+      "published": "Mon, 10 Aug 2026 12:00:00 GMT",
+      "seenAt": "2026-12-14T10:04:01.201Z"
+    },
+    {
+      "id": "7a678e9a26d7e264",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "What building an AI-native finance function taught me",
+      "url": "https://openai.com/index/building-an-ai-native-finance-function",
+      "published": "Mon, 10 Aug 2026 17:00:00 GMT",
+      "seenAt": "2026-12-14T10:04:01.201Z"
+    },
+    {
+      "id": "3a8585570cab21df",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Expanding Daybreak as the Cyber Defense Window Narrows",
+      "url": "https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows",
+      "published": "Mon, 10 Aug 2026 10:00:00 GMT",
+      "seenAt": "2026-12-14T10:04:01.201Z"
+    },
+    {
+      "id": "7f776d7829d07ede",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Putting frontier cyber models in more trusted hands",
+      "url": "https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands",
+      "published": "Mon, 10 Aug 2026 10:00:00 GMT",
+      "seenAt": "2026-12-14T10:04:01.201Z"
+    },
+    {
+      "id": "ee449db47d8dff19",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Premium seats are coming to ChatGPT Business",
+      "url": "https://openai.com/index/premium-seats-chatgpt-business",
+      "published": "Mon, 10 Aug 2026 00:00:00 GMT",
+      "seenAt": "2026-12-14T10:04:01.201Z"
+    },
+    {
+      "id": "1ea3eea3d9a52b4c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Zapier transformed core marketing processes with ChatGPT Work",
+      "url": "https://openai.com/index/zapier",
+      "published": "Mon, 10 Aug 2026 00:00:00 GMT",
+      "seenAt": "2026-12-14T10:04:01.201Z"
+    },
+    {
+      "id": "8f3f7b571773b5e8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Virgin Atlantic sharpens customer journeys with ChatGPT Work",
+      "url": "https://openai.com/index/virgin-atlantic/chatgpt-work",
+      "published": "Mon, 10 Aug 2026 00:00:00 GMT",
+      "seenAt": "2026-12-14T10:04:01.201Z"
+    },
+    {
+      "id": "833934ee3b25f4a5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Responding to the next frontier of critical cyber capabilities",
+      "url": "https://openai.com/index/responding-next-frontier-critical-cyber-capabilities",
+      "published": "Fri, 07 Aug 2026 15:20:00 GMT",
+      "seenAt": "2026-12-14T10:04:01.201Z"
+    },
+    {
+      "id": "2ee94000fec4618b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How HSP GRUPPE builds AI capabilities for tax advisory",
+      "url": "https://openai.com/index/hsp-gruppe",
+      "published": "Fri, 07 Aug 2026 09:00:00 GMT",
+      "seenAt": "2026-12-14T10:04:01.201Z"
+    },
     {
       "id": "68c52c81310f1d0e",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/parallel-cuts-time-and-cost-with-astra",
       "published": "Tue, 22 Sep 2026 12:00:00 GMT",
       "seenAt": "2026-12-09T11:46:03.027Z"
-    },
-    {
-      "id": "b4fb82cc1313a309",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Priorities and principles for effective third party assessments",
-      "url": "https://openai.com/index/priorities-principles-third-party-assessments",
-      "published": "Tue, 22 Sep 2026 00:00:00 GMT",
-      "seenAt": "2026-12-09T11:46:03.027Z"
-    },
-    {
-      "id": "d37f5b2c59270d01",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Higgsfield AI ships new video features in a day with GPT-6 Astra",
-      "url": "https://openai.com/index/higgsfield-from-prompt-to-production-with-astra",
-      "published": "Mon, 21 Sep 2026 12:00:00 GMT",
-      "seenAt": "2026-12-09T11:46:03.027Z"
-    },
-    {
-      "id": "a7ca59844a94ccd6",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Advisory Group on Mathematics and Artificial Intelligence",
-      "url": "https://openai.com/index/advisory-group-on-mathematics-and-ai",
-      "published": "Mon, 21 Sep 2026 12:00:00 GMT",
-      "seenAt": "2026-12-09T11:46:03.027Z"
-    },
-    {
-      "id": "2c9792fbb14ae5db",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Building standards for the next phase of AI",
-      "url": "https://openai.com/index/building-standards-next-phase-ai",
-      "published": "Mon, 21 Sep 2026 10:00:00 GMT",
-      "seenAt": "2026-12-09T11:46:03.027Z"
-    },
-    {
-      "id": "530db518a73a5717",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Expanding OpenAI Academy with new learning paths",
-      "url": "https://openai.com/index/expanding-openai-academy-with-new-learning-paths",
-      "published": "Mon, 21 Sep 2026 07:00:00 GMT",
-      "seenAt": "2026-12-09T11:46:03.027Z"
-    },
-    {
-      "id": "d1749ba76a98e7a5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "V7 cuts costs 78% while boosting accuracy with GPT-5.6 Luna",
-      "url": "https://openai.com/index/v7",
-      "published": "Mon, 21 Sep 2026 00:00:00 GMT",
-      "seenAt": "2026-12-09T11:46:03.027Z"
-    },
-    {
-      "id": "559b0cf1119746d2",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing the Australian Youth Safety Blueprint",
-      "url": "https://openai.com/index/australian-youth-safety-blueprint",
-      "published": "Fri, 18 Sep 2026 12:00:00 GMT",
-      "seenAt": "2026-12-09T11:46:03.027Z"
-    },
-    {
-      "id": "964ae1dd0facf551",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Cooley is accelerating IPO work with ChatGPT",
-      "url": "https://openai.com/index/cooley-gopublic",
-      "published": "Thu, 17 Sep 2026 12:00:00 GMT",
-      "seenAt": "2026-12-09T11:46:03.027Z"
-    },
-    {
-      "id": "32a73805d6620782",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "published": "Tue, 08 Dec 2026 18:00:00 GMT",
-      "seenAt": "2026-12-09T00:14:42.179Z"
-    },
-    {
-      "id": "cc87b25e86111816",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "seenAt": "2026-12-09T00:14:42.179Z"
-    },
-    {
-      "id": "9d8294588bf0e28a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "published": "Tue, 08 Dec 2026 05:00:00 GMT",
-      "seenAt": "2026-12-09T00:14:42.179Z"
-    },
-    {
-      "id": "9d02eeb8cef10808",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Two years of OpenAI Academy",
-      "url": "https://openai.com/index/two-years-of-openai-academy",
-      "published": "Wed, 23 Sep 2026 16:00:00 GMT",
-      "seenAt": "2026-12-09T00:14:42.179Z"
     }
   ]
 }

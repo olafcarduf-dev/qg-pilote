@@ -1,9 +1,21 @@
 # 📡 Radar veille IA
 
-Dernier scan : 2026-12-13T22:24:05.490Z (toutes les 30 min, sources officielles).
+Dernier scan : 2026-12-14T10:04:01.201Z (toutes les 30 min, sources officielles).
 
 Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner contre le journal avant d'écrire.
 
+- **OpenAI** — [Daybreak models are now available on AWS](https://openai.com/index/daybreak-models-are-now-available-on-aws) (Tue, 11 Aug 2026 10:00:00 GMT) _détecté 2026-12-14 10:04 UTC_
+- **OpenAI** — [Testing ads in ChatGPT](https://openai.com/index/testing-ads-in-chatgpt) (Tue, 11 Aug 2026 10:00:00 GMT) _détecté 2026-12-14 10:04 UTC_
+- **OpenAI** — [OpenAI’s letter to Governor Abbott on responsible AI infrastructure in Texas](https://openai.com/index/responsible-ai-infrastructure-texas) (Mon, 10 Aug 2026 14:00:00 GMT) _détecté 2026-12-14 10:04 UTC_
+- **OpenAI** — [Model ML completes finance work more efficiently with GPT-5.6 Sol](https://openai.com/index/model-ml) (Mon, 10 Aug 2026 12:00:00 GMT) _détecté 2026-12-14 10:04 UTC_
+- **OpenAI** — [What building an AI-native finance function taught me](https://openai.com/index/building-an-ai-native-finance-function) (Mon, 10 Aug 2026 17:00:00 GMT) _détecté 2026-12-14 10:04 UTC_
+- **OpenAI** — [Expanding Daybreak as the Cyber Defense Window Narrows](https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows) (Mon, 10 Aug 2026 10:00:00 GMT) _détecté 2026-12-14 10:04 UTC_
+- **OpenAI** — [Putting frontier cyber models in more trusted hands](https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands) (Mon, 10 Aug 2026 10:00:00 GMT) _détecté 2026-12-14 10:04 UTC_
+- **OpenAI** — [Premium seats are coming to ChatGPT Business](https://openai.com/index/premium-seats-chatgpt-business) (Mon, 10 Aug 2026 00:00:00 GMT) _détecté 2026-12-14 10:04 UTC_
+- **OpenAI** — [How Zapier transformed core marketing processes with ChatGPT Work](https://openai.com/index/zapier) (Mon, 10 Aug 2026 00:00:00 GMT) _détecté 2026-12-14 10:04 UTC_
+- **OpenAI** — [Virgin Atlantic sharpens customer journeys with ChatGPT Work](https://openai.com/index/virgin-atlantic/chatgpt-work) (Mon, 10 Aug 2026 00:00:00 GMT) _détecté 2026-12-14 10:04 UTC_
+- **OpenAI** — [Responding to the next frontier of critical cyber capabilities](https://openai.com/index/responding-next-frontier-critical-cyber-capabilities) (Fri, 07 Aug 2026 15:20:00 GMT) _détecté 2026-12-14 10:04 UTC_
+- **OpenAI** — [How HSP GRUPPE builds AI capabilities for tax advisory](https://openai.com/index/hsp-gruppe) (Fri, 07 Aug 2026 09:00:00 GMT) _détecté 2026-12-14 10:04 UTC_
 - **OpenAI** — [Pacing model development in an era of cyber-critical capabilities](https://openai.com/index/pacing-model-development-cyber-capabilities) (Tue, 18 Aug 2026 11:00:00 GMT) _détecté 2026-12-13 22:24 UTC_
 - **OpenAI** — [Introducing ChatGPT for Teens: Built for learning, backed by protections](https://openai.com/index/chatgpt-for-teens) (Tue, 18 Aug 2026 11:00:00 GMT) _détecté 2026-12-13 22:24 UTC_
 - **OpenAI** — [How NVIDIA scales expertise with ChatGPT Work](https://openai.com/index/nvidia/chatgpt-work) (Tue, 18 Aug 2026 00:00:00 GMT) _détecté 2026-12-13 22:24 UTC_
@@ -12,15 +24,3 @@ Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner
 - **OpenAI** — [OpenAI joins PORTS-Pike project](https://openai.com/index/openai-joins-ports-pike-project) (Mon, 17 Aug 2026 05:00:00 GMT) _détecté 2026-12-13 22:24 UTC_
 - **OpenAI** — [New policy ideas for the Intelligence Age](https://openai.com/index/new-policy-ideas-for-the-intelligence-age) (Mon, 17 Aug 2026 03:15:00 GMT) _détecté 2026-12-13 22:24 UTC_
 - **OpenAI** — [The builder’s guide to GPT‑5.6](https://openai.com/index/builders-guide-to-gpt-5-6) (Thu, 13 Aug 2026 11:00:00 GMT) _détecté 2026-12-13 22:24 UTC_
-- **OpenAI** — [Previewing Ultrafast mode: GPT-5.6 Sol at up to 14X the speed](https://openai.com/index/previewing-ultrafast) (Thu, 13 Aug 2026 10:00:00 GMT) _détecté 2026-12-13 22:24 UTC_
-- **OpenAI** — [OpenAI appoints Dali Rajic as Chief Revenue Officer](https://openai.com/index/dali-rajic-chief-revenue-officer) (Thu, 13 Aug 2026 09:00:00 GMT) _détecté 2026-12-13 22:24 UTC_
-- **OpenAI** — [From assistance to execution: How enterprises put AI to work](https://openai.com/index/how-enterprises-put-ai-to-work) (Wed, 12 Aug 2026 06:00:00 GMT) _détecté 2026-12-13 22:24 UTC_
-- **OpenAI** — [How RingCentral builds AI-native work from engineering to ops](https://openai.com/index/ringcentral) (Wed, 12 Aug 2026 00:00:00 GMT) _détecté 2026-12-13 22:24 UTC_
-- **OpenAI** — [The full stack behind abundant intelligence](https://openai.com/index/the-full-stack-behind-abundant-intelligence) (Tue, 25 Aug 2026 07:05:00 GMT) _détecté 2026-12-13 06:32 UTC_
-- **OpenAI** — [Jalapeño’s first results show industry-leading speed and efficiency in AI inference](https://openai.com/index/jalapeno-first-results) (Tue, 25 Aug 2026 07:00:00 GMT) _détecté 2026-12-13 06:32 UTC_
-- **OpenAI** — [Disrupting a new covert influence campaign from Russia](https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia) (Tue, 25 Aug 2026 00:00:00 GMT) _détecté 2026-12-13 06:32 UTC_
-- **OpenAI** — [Introducing the Admin plugin for ChatGPT Work and Codex](https://openai.com/index/introducing-admin-plugin) (Tue, 25 Aug 2026 00:00:00 GMT) _détecté 2026-12-13 06:32 UTC_
-- **OpenAI** — [Advancing price-performance for developers with GPT‑5.6 in Kiro](https://openai.com/index/gpt-5-6-in-kiro) (Mon, 24 Aug 2026 12:00:00 GMT) _détecté 2026-12-13 06:32 UTC_
-- **OpenAI** — [Introducing Intelligence Age](https://openai.com/index/introducing-intelligence-age) (Thu, 20 Aug 2026 07:00:00 GMT) _détecté 2026-12-13 06:32 UTC_
-- **OpenAI** — [Stampli cuts launch hours by 68% using ChatGPT Work](https://openai.com/index/stampli) (Thu, 20 Aug 2026 00:00:00 GMT) _détecté 2026-12-13 06:32 UTC_
-- **OpenAI** — [Offering Zero Data Retention for frontier models](https://openai.com/index/offering-zero-data-retention-for-frontier-models) (Wed, 19 Aug 2026 19:00:00 GMT) _détecté 2026-12-13 06:32 UTC_
