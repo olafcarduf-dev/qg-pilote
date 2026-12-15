@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-14T10:04:01.201Z",
+  "updatedAt": "2026-12-15T07:49:26.926Z",
   "count": 100,
   "items": [
+    {
+      "id": "596894ac2d3e333e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "published": "Mon, 14 Dec 2026 20:00:00 GMT",
+      "seenAt": "2026-12-15T07:49:26.926Z"
+    },
+    {
+      "id": "250fe17bbcbb989e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "published": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "seenAt": "2026-12-15T07:49:26.926Z"
+    },
+    {
+      "id": "763f7b94f11864e5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "published": "Mon, 14 Dec 2026 12:00:00 GMT",
+      "seenAt": "2026-12-15T07:49:26.926Z"
+    },
+    {
+      "id": "6b47347d51fbf3ad",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "published": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "seenAt": "2026-12-15T07:49:26.926Z"
+    },
+    {
+      "id": "b14c2b6f4293d599",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "published": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-15T07:49:26.926Z"
+    },
+    {
+      "id": "9c6dcac455d4dd97",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "published": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-15T07:49:26.926Z"
+    },
+    {
+      "id": "e7d1442e165695bf",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "published": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-15T07:49:26.926Z"
+    },
+    {
+      "id": "0f0c1961f93e8e0c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Improving GPT‑5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users",
+      "url": "https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt",
+      "published": "Thu, 06 Aug 2026 10:00:00 GMT",
+      "seenAt": "2026-12-15T07:49:26.926Z"
+    },
+    {
+      "id": "6da5f2d271da214d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Working with the American Psychological Association on youth mental health and AI",
+      "url": "https://openai.com/index/openai-and-apa-partner-to-advance-responsible-ai",
+      "published": "Thu, 06 Aug 2026 06:00:00 GMT",
+      "seenAt": "2026-12-15T07:49:26.926Z"
+    },
+    {
+      "id": "fea9ae47ebf2b0f0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "From asking to doing: How the world is putting ChatGPT to work",
+      "url": "https://openai.com/index/how-the-world-is-putting-chatgpt-to-work",
+      "published": "Thu, 06 Aug 2026 00:00:00 GMT",
+      "seenAt": "2026-12-15T07:49:26.926Z"
+    },
+    {
+      "id": "977f60f7e5e3c697",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Third-party cyber evaluations involving OpenAI models",
+      "url": "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models",
+      "published": "Tue, 04 Aug 2026 19:00:00 GMT",
+      "seenAt": "2026-12-15T07:49:26.926Z"
+    },
+    {
+      "id": "b274d6785ee9abb7",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "New ways to learn and teach with ChatGPT Work and Codex",
+      "url": "https://openai.com/index/learn-teach-chatgpt-work-codex",
+      "published": "Tue, 04 Aug 2026 00:00:00 GMT",
+      "seenAt": "2026-12-15T07:49:26.926Z"
+    },
     {
       "id": "b274e00978a8c030",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/astra-for-law",
       "published": "Thu, 17 Sep 2026 00:00:00 GMT",
       "seenAt": "2026-12-10T01:53:44.580Z"
-    },
-    {
-      "id": "027811ca1632d0f5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Helping older adults use AI in everyday life",
-      "url": "https://openai.com/index/helping-older-adults-use-ai-in-everyday-life",
-      "published": "Wed, 16 Sep 2026 16:00:00 GMT",
-      "seenAt": "2026-12-10T01:53:44.580Z"
-    },
-    {
-      "id": "52752974efc060af",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Reimagining advertising with AI",
-      "url": "https://openai.com/index/reimagining-advertising-with-ai",
-      "published": "Wed, 16 Sep 2026 13:00:00 GMT",
-      "seenAt": "2026-12-10T01:53:44.580Z"
-    },
-    {
-      "id": "973a91148c502943",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Hex turns complex analysis into visual reports with GPT‑6 Astra",
-      "url": "https://openai.com/index/hex-gpt-6-astra",
-      "published": "Wed, 16 Sep 2026 12:00:00 GMT",
-      "seenAt": "2026-12-10T01:53:44.580Z"
-    },
-    {
-      "id": "5f7e182a53f2403b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How to connect AI usage to business value",
-      "url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value",
-      "published": "Wed, 16 Sep 2026 12:00:00 GMT",
-      "seenAt": "2026-12-10T01:53:44.580Z"
-    },
-    {
-      "id": "bbe6c30a33c9c72e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Our framework for reporting model misalignment",
-      "url": "https://openai.com/index/model-misalignment-reporting-framework",
-      "published": "Wed, 16 Sep 2026 17:00:00 GMT",
-      "seenAt": "2026-12-10T01:53:44.580Z"
-    },
-    {
-      "id": "71646fffd914b496",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How workers are unlocking new ways of working",
-      "url": "https://openai.com/index/unlocking-new-ways-of-working",
-      "published": "Wed, 16 Sep 2026 09:00:00 GMT",
-      "seenAt": "2026-12-10T01:53:44.580Z"
-    },
-    {
-      "id": "296d33defd03a1b2",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Fyxer built an AI executive assistant people trust",
-      "url": "https://openai.com/index/fyxer",
-      "published": "Mon, 14 Sep 2026 12:00:00 GMT",
-      "seenAt": "2026-12-10T01:53:44.580Z"
-    },
-    {
-      "id": "12e9dd6851803557",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Perplexity trusts GPT-6 Astra with end-to-end systems",
-      "url": "https://openai.com/index/perplexity-improving-accuracy-with-astra",
-      "published": "Mon, 14 Sep 2026 00:00:00 GMT",
-      "seenAt": "2026-12-10T01:53:44.580Z"
-    },
-    {
-      "id": "09a0c6dbf1c6c00d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Grab and OpenAI bring practical AI skills to Southeast Asia",
-      "url": "https://openai.com/index/grab-openai-ai-skills-southeast-asia",
-      "published": "Wed, 23 Sep 2026 00:00:00 GMT",
-      "seenAt": "2026-12-09T11:46:03.027Z"
-    },
-    {
-      "id": "b6b1e4118cdbb529",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Better prompt caching for GPT-6",
-      "url": "https://openai.com/index/better-prompt-caching-for-gpt-6",
-      "published": "Tue, 22 Sep 2026 21:00:00 GMT",
-      "seenAt": "2026-12-09T11:46:03.027Z"
-    },
-    {
-      "id": "3d48e529ad7a20b1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing GPT-6 Sol and Luna",
-      "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
-      "published": "Tue, 22 Sep 2026 18:00:00 GMT",
-      "seenAt": "2026-12-09T11:46:03.027Z"
-    },
-    {
-      "id": "ce45d8dc0f6c9cea",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Parallel cut research time and cost in half with GPT‑6 Astra",
-      "url": "https://openai.com/index/parallel-cuts-time-and-cost-with-astra",
-      "published": "Tue, 22 Sep 2026 12:00:00 GMT",
-      "seenAt": "2026-12-09T11:46:03.027Z"
     }
   ]
 }
