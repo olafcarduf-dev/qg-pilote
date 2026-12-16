@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-16T03:18:02.939Z",
+  "updatedAt": "2026-12-16T14:40:20.781Z",
   "count": 100,
   "items": [
+    {
+      "id": "bab42aca1526c7eb",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "published": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-16T14:40:20.781Z"
+    },
+    {
+      "id": "fc362ba711f59d44",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Advancing the price-performance frontier with GPT-5.6",
+      "url": "https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6",
+      "published": "Thu, 30 Jul 2026 10:00:00 GMT",
+      "seenAt": "2026-12-16T14:40:20.781Z"
+    },
+    {
+      "id": "9146ff1756af0f60",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How avatarin built a 24/7 retail agent with GPT-Realtime",
+      "url": "https://openai.com/index/avatarin",
+      "published": "Thu, 30 Jul 2026 00:00:00 GMT",
+      "seenAt": "2026-12-16T14:40:20.781Z"
+    },
+    {
+      "id": "cc8e132c619995d1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How enabling two settings tripled our scores on the ARC-AGI-3 benchmark",
+      "url": "https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores",
+      "published": "Wed, 29 Jul 2026 15:00:00 GMT",
+      "seenAt": "2026-12-16T14:40:20.781Z"
+    },
+    {
+      "id": "14fd05ad34f9923e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Accelerating scientific discovery with ChatGPT for Academic Researchers",
+      "url": "https://openai.com/index/chatgpt-for-academic-researchers",
+      "published": "Wed, 29 Jul 2026 10:00:00 GMT",
+      "seenAt": "2026-12-16T14:40:20.781Z"
+    },
+    {
+      "id": "6d964f10c3337bbc",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How GPT-5.6 fuses frontier intelligence with frontier efficiency",
+      "url": "https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency",
+      "published": "Wed, 29 Jul 2026 00:00:00 GMT",
+      "seenAt": "2026-12-16T14:40:20.781Z"
+    },
+    {
+      "id": "df22037e3e0ff3ea",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Scientific computing in the age of agentic AI",
+      "url": "https://openai.com/index/scientific-computing-agentic-ai",
+      "published": "Tue, 28 Jul 2026 17:00:00 GMT",
+      "seenAt": "2026-12-16T14:40:20.781Z"
+    },
+    {
+      "id": "f143efbfe201f040",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How AI is expanding what people do at work",
+      "url": "https://openai.com/index/how-ai-is-expanding-what-people-do-at-work",
+      "published": "Mon, 27 Jul 2026 03:30:00 GMT",
+      "seenAt": "2026-12-16T14:40:20.781Z"
+    },
+    {
+      "id": "7569338ee0d35289",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Launching Health in ChatGPT",
+      "url": "https://openai.com/index/health-in-chatgpt",
+      "published": "Thu, 23 Jul 2026 00:00:00 GMT",
+      "seenAt": "2026-12-16T14:40:20.781Z"
+    },
+    {
+      "id": "bd6ce42035f55001",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Building AI infrastructure with the Effingham County community",
+      "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community",
+      "published": "Wed, 22 Jul 2026 13:00:00 GMT",
+      "seenAt": "2026-12-16T14:40:20.781Z"
+    },
+    {
+      "id": "130e23c4bd2f87cb",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How news organizations are using AI to advance their vital missions",
+      "url": "https://openai.com/index/how-news-organizations-are-using-ai",
+      "published": "Wed, 22 Jul 2026 13:00:00 GMT",
+      "seenAt": "2026-12-16T14:40:20.781Z"
+    },
+    {
+      "id": "fc3528d001b5387a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Advancing the next era of national science",
+      "url": "https://openai.com/index/advancing-the-next-era-of-national-science",
+      "published": "Wed, 22 Jul 2026 12:00:00 GMT",
+      "seenAt": "2026-12-16T14:40:20.781Z"
+    },
     {
       "id": "3234257a61f6ade9",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/codex-quantum-computing-experiments",
       "published": "Tue, 08 Sep 2026 17:00:00 GMT",
       "seenAt": "2026-12-11T08:08:41.964Z"
-    },
-    {
-      "id": "aaada63e998e3254",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The Work Now Within Reach",
-      "url": "https://openai.com/index/the-work-now-within-reach",
-      "published": "Tue, 08 Sep 2026 13:00:00 GMT",
-      "seenAt": "2026-12-11T08:08:41.964Z"
-    },
-    {
-      "id": "305f03a4aa6aa16d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing ChatGPT Images 2.5",
-      "url": "https://openai.com/index/introducing-chatgpt-images-2-5",
-      "published": "Tue, 08 Sep 2026 11:30:00 GMT",
-      "seenAt": "2026-12-11T08:08:41.964Z"
-    },
-    {
-      "id": "671a9fed35e21548",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI expands initiatives to support journalism from classrooms to newsrooms",
-      "url": "https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms",
-      "published": "Tue, 08 Sep 2026 11:00:00 GMT",
-      "seenAt": "2026-12-11T08:08:41.964Z"
-    },
-    {
-      "id": "fbb79928f7d9c051",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "On the Navier–Stokes Millennium Prize Problem",
-      "url": "https://openai.com/index/navier-stokes-solution",
-      "published": "Tue, 08 Sep 2026 10:00:00 GMT",
-      "seenAt": "2026-12-11T08:08:41.964Z"
-    },
-    {
-      "id": "99c22bc85dd5ff7a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Funding grants for new research into AI and teen development",
-      "url": "https://openai.com/index/teen-development-research-grants",
-      "published": "Tue, 08 Sep 2026 09:00:00 GMT",
-      "seenAt": "2026-12-11T08:08:41.964Z"
-    },
-    {
-      "id": "9816f5beea82e263",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "1Password increases engineering productivity 21% with Codex",
-      "url": "https://openai.com/index/1password",
-      "published": "Tue, 08 Sep 2026 00:00:00 GMT",
-      "seenAt": "2026-12-11T08:08:41.964Z"
-    },
-    {
-      "id": "e02ae19def6b6f7c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Supporting independent journalism in Ukraine",
-      "url": "https://openai.com/index/supporting-independent-journalism-in-ukraine",
-      "published": "Mon, 07 Sep 2026 00:00:00 GMT",
-      "seenAt": "2026-12-11T08:08:41.964Z"
-    },
-    {
-      "id": "a8e8f9dc895a026b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "An Alien Mind",
-      "url": "https://openai.com/index/an-alien-mind",
-      "published": "Sun, 06 Sep 2026 09:00:00 GMT",
-      "seenAt": "2026-12-11T08:08:41.964Z"
-    },
-    {
-      "id": "6038bf24f14a4bd6",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "published": "Thu, 10 Dec 2026 15:00:00 GMT",
-      "seenAt": "2026-12-10T16:05:18.899Z"
-    },
-    {
-      "id": "26704865ba4f1c54",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "published": "Thu, 10 Dec 2026 14:00:00 GMT",
-      "seenAt": "2026-12-10T16:05:18.899Z"
-    },
-    {
-      "id": "c7d3c8aeae425678",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users",
-      "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one",
-      "published": "Fri, 11 Sep 2026 10:00:00 GMT",
-      "seenAt": "2026-12-10T16:05:18.899Z"
-    },
-    {
-      "id": "c3aa33826442d0f0",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Cognition helps Devin test its own work with GPT‑6 Astra",
-      "url": "https://openai.com/index/cognition-devin-testing-with-astra",
-      "published": "Fri, 11 Sep 2026 16:00:00 GMT",
-      "seenAt": "2026-12-10T16:05:18.899Z"
     }
   ]
 }
