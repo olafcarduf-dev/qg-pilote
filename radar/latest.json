@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-15T07:49:26.926Z",
+  "updatedAt": "2026-12-16T03:18:02.939Z",
   "count": 100,
   "items": [
+    {
+      "id": "3234257a61f6ade9",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "published": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "seenAt": "2026-12-16T03:18:02.939Z"
+    },
+    {
+      "id": "4474ad40f1555cd4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "published": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "seenAt": "2026-12-16T03:18:02.939Z"
+    },
+    {
+      "id": "6276ecf02783ca15",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "published": "Tue, 15 Dec 2026 06:00:00 GMT",
+      "seenAt": "2026-12-16T03:18:02.939Z"
+    },
+    {
+      "id": "b998739adf02806a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "seenAt": "2026-12-16T03:18:02.939Z"
+    },
+    {
+      "id": "2163b413300de52f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Apple is getting this wrong",
+      "url": "https://openai.com/index/apple-is-getting-this-wrong",
+      "published": "Mon, 03 Aug 2026 22:00:00 GMT",
+      "seenAt": "2026-12-16T03:18:02.939Z"
+    },
+    {
+      "id": "d04cc35bd3ccb8a5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How we built a realtime system for responsive voice AI in six months",
+      "url": "https://openai.com/index/continuous-voice-interaction-with-gpt-live",
+      "published": "Mon, 03 Aug 2026 07:00:00 GMT",
+      "seenAt": "2026-12-16T03:18:02.939Z"
+    },
+    {
+      "id": "54e616a32e5ede38",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Circles powers telco personalization with OpenAI technology",
+      "url": "https://openai.com/index/circles",
+      "published": "Mon, 03 Aug 2026 00:00:00 GMT",
+      "seenAt": "2026-12-16T03:18:02.939Z"
+    },
+    {
+      "id": "6d58997b466ca59f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Ten advances in mathematics and theoretical computer science",
+      "url": "https://openai.com/index/ten-advances-in-mathematics",
+      "published": "Sat, 01 Aug 2026 00:00:00 GMT",
+      "seenAt": "2026-12-16T03:18:02.939Z"
+    },
+    {
+      "id": "b86dc435d64acf26",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Advancing responsible AI across Europe",
+      "url": "https://openai.com/index/advancing-responsible-ai-across-europe",
+      "published": "Fri, 31 Jul 2026 15:00:00 GMT",
+      "seenAt": "2026-12-16T03:18:02.939Z"
+    },
+    {
+      "id": "6e145b017b5af327",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Building abundant intelligence",
+      "url": "https://openai.com/index/building-abundant-intelligence",
+      "published": "Fri, 31 Jul 2026 15:00:00 GMT",
+      "seenAt": "2026-12-16T03:18:02.939Z"
+    },
+    {
+      "id": "4879819590782b03",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Univé builds an AI-ready workforce",
+      "url": "https://openai.com/index/unive",
+      "published": "Fri, 31 Jul 2026 07:00:00 GMT",
+      "seenAt": "2026-12-16T03:18:02.939Z"
+    },
+    {
+      "id": "c5ad624a6ffb30ef",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Disrupting a Cambodia-based criminal scam operation",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation",
+      "published": "Fri, 31 Jul 2026 00:00:00 GMT",
+      "seenAt": "2026-12-16T03:18:02.939Z"
+    },
     {
       "id": "596894ac2d3e333e",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/cognition-devin-testing-with-astra",
       "published": "Fri, 11 Sep 2026 16:00:00 GMT",
       "seenAt": "2026-12-10T16:05:18.899Z"
-    },
-    {
-      "id": "014159943e4d9643",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How a researcher uses Codex and ChatGPT to search for new antimicrobial molecules",
-      "url": "https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials",
-      "published": "Thu, 10 Sep 2026 16:00:00 GMT",
-      "seenAt": "2026-12-10T16:05:18.899Z"
-    },
-    {
-      "id": "4d4e7920d8a762a2",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Now everyone can put data to work",
-      "url": "https://openai.com/index/put-data-to-work",
-      "published": "Thu, 10 Sep 2026 15:00:00 GMT",
-      "seenAt": "2026-12-10T16:05:18.899Z"
-    },
-    {
-      "id": "016c3ec9b775a98e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing ChatGPT for Financial Services",
-      "url": "https://openai.com/index/introducing-chatgpt-financial-services",
-      "published": "Thu, 10 Sep 2026 07:00:00 GMT",
-      "seenAt": "2026-12-10T16:05:18.899Z"
-    },
-    {
-      "id": "1ef5285e671d0ace",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Expanding AI access and cyber defense for federal, state, local, and tribal governments",
-      "url": "https://openai.com/index/expanding-ai-access-us-government",
-      "published": "Thu, 10 Sep 2026 07:00:00 GMT",
-      "seenAt": "2026-12-10T16:05:18.899Z"
-    },
-    {
-      "id": "2b26a8066576cc98",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing the Agents API",
-      "url": "https://openai.com/index/introducing-the-agents-api",
-      "published": "Thu, 10 Sep 2026 00:00:00 GMT",
-      "seenAt": "2026-12-10T16:05:18.899Z"
-    },
-    {
-      "id": "4e410dad70fb9298",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Build more natural voice experiences with GPT‑Live‑1 in the API",
-      "url": "https://openai.com/index/introducing-gpt-live-1-in-the-api",
-      "published": "Thu, 10 Sep 2026 00:00:00 GMT",
-      "seenAt": "2026-12-10T16:05:18.899Z"
-    },
-    {
-      "id": "9786c92a289dc0ec",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The AI policy window is open. We need to act.",
-      "url": "https://openai.com/index/ai-policy-window",
-      "published": "Wed, 09 Sep 2026 13:00:00 GMT",
-      "seenAt": "2026-12-10T16:05:18.899Z"
-    },
-    {
-      "id": "587a70348a735f61",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-6 Astra: The next generation in intelligence for work",
-      "url": "https://openai.com/index/gpt-6-astra-next-generation-work",
-      "published": "Wed, 09 Sep 2026 11:00:00 GMT",
-      "seenAt": "2026-12-10T16:05:18.899Z"
-    },
-    {
-      "id": "550e879ddd76b94f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "published": "Wed, 09 Dec 2026 18:00:00 GMT",
-      "seenAt": "2026-12-10T01:53:44.580Z"
-    },
-    {
-      "id": "cb517d005a384349",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "published": "Wed, 09 Dec 2026 16:00:00 GMT",
-      "seenAt": "2026-12-10T01:53:44.580Z"
-    },
-    {
-      "id": "e76431827bf285ba",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "published": "Wed, 09 Dec 2026 09:00:00 GMT",
-      "seenAt": "2026-12-10T01:53:44.580Z"
-    },
-    {
-      "id": "363bbead77de9f9f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing Astra for Law",
-      "url": "https://openai.com/index/astra-for-law",
-      "published": "Thu, 17 Sep 2026 00:00:00 GMT",
-      "seenAt": "2026-12-10T01:53:44.580Z"
     }
   ]
 }
