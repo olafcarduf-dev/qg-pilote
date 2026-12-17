@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-17T02:37:45.116Z",
+  "updatedAt": "2026-12-17T08:59:56.621Z",
   "count": 100,
   "items": [
+    {
+      "id": "de92863115274012",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Helping K–12 educators build practical AI skills",
+      "url": "https://openai.com/index/k-12-educators-practical-skills",
+      "published": "Wed, 08 Jul 2026 10:00:00 GMT",
+      "seenAt": "2026-12-17T08:59:56.621Z"
+    },
+    {
+      "id": "d7499a6963c6e5c4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing GPT-Live",
+      "url": "https://openai.com/index/introducing-gpt-live",
+      "published": "Wed, 08 Jul 2026 00:00:00 GMT",
+      "seenAt": "2026-12-17T08:59:56.621Z"
+    },
+    {
+      "id": "60d1b56766e3b677",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Australian Payments Plus moves faster with ChatGPT and Codex",
+      "url": "https://openai.com/index/australian-payments-plus",
+      "published": "Tue, 07 Jul 2026 00:00:00 GMT",
+      "seenAt": "2026-12-17T08:59:56.621Z"
+    },
+    {
+      "id": "cb031b5cf3e3be67",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "MUFG aims to become AI-native with OpenAI",
+      "url": "https://openai.com/index/mufg",
+      "published": "Tue, 07 Jul 2026 00:00:00 GMT",
+      "seenAt": "2026-12-17T08:59:56.621Z"
+    },
+    {
+      "id": "fb435a036a32d4b8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How ChatGPT adoption has expanded",
+      "url": "https://openai.com/index/how-chatgpt-adoption-has-expanded",
+      "published": "Tue, 30 Jun 2026 09:00:00 GMT",
+      "seenAt": "2026-12-17T08:59:56.621Z"
+    },
+    {
+      "id": "200e6c5f82a034d1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Inside Genebench-Pro",
+      "url": "https://openai.com/index/genebench-pro/case-studies",
+      "published": "Tue, 30 Jun 2026 00:00:00 GMT",
+      "seenAt": "2026-12-17T08:59:56.621Z"
+    },
+    {
+      "id": "3c923494434c3145",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing GeneBench-Pro",
+      "url": "https://openai.com/index/introducing-genebench-pro",
+      "published": "Tue, 30 Jun 2026 00:00:00 GMT",
+      "seenAt": "2026-12-17T08:59:56.621Z"
+    },
+    {
+      "id": "4c4d91d3ce63907b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Core dump epidemiology: fixing an 18-year-old bug",
+      "url": "https://openai.com/index/core-dump-epidemiology-data-infrastructure-bug",
+      "published": "Tue, 30 Jun 2026 00:00:00 GMT",
+      "seenAt": "2026-12-17T08:59:56.621Z"
+    },
+    {
+      "id": "5b79476b114204df",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Mapping Europe’s AI Workforce Opportunity",
+      "url": "https://openai.com/index/mapping-ai-jobs-transition-eu",
+      "published": "Mon, 29 Jun 2026 07:00:00 GMT",
+      "seenAt": "2026-12-17T08:59:56.621Z"
+    },
+    {
+      "id": "1ae317c00ced77b0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "HP Inc. launches Frontier strategic partnership with OpenAI",
+      "url": "https://openai.com/index/hp-frontier-partnership",
+      "published": "Sun, 28 Jun 2026 17:00:00 GMT",
+      "seenAt": "2026-12-17T08:59:56.621Z"
+    },
+    {
+      "id": "adbd50c1b1db1eb7",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Previewing GPT-5.6 Sol: a next-generation model",
+      "url": "https://openai.com/index/previewing-gpt-5-6-sol",
+      "published": "Fri, 26 Jun 2026 10:00:00 GMT",
+      "seenAt": "2026-12-17T08:59:56.621Z"
+    },
+    {
+      "id": "2b6976f96bb5f02f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How agents are transforming work",
+      "url": "https://openai.com/index/how-agents-are-transforming-work",
+      "published": "Thu, 25 Jun 2026 02:00:00 GMT",
+      "seenAt": "2026-12-17T08:59:56.621Z"
+    },
     {
       "id": "ee230258f27f8a0d",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/introducing-admin-plugin",
       "published": "Tue, 25 Aug 2026 00:00:00 GMT",
       "seenAt": "2026-12-13T06:32:13.542Z"
-    },
-    {
-      "id": "df015003760c1205",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Advancing price-performance for developers with GPT‑5.6 in Kiro",
-      "url": "https://openai.com/index/gpt-5-6-in-kiro",
-      "published": "Mon, 24 Aug 2026 12:00:00 GMT",
-      "seenAt": "2026-12-13T06:32:13.542Z"
-    },
-    {
-      "id": "afca402187c86ebe",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing Intelligence Age",
-      "url": "https://openai.com/index/introducing-intelligence-age",
-      "published": "Thu, 20 Aug 2026 07:00:00 GMT",
-      "seenAt": "2026-12-13T06:32:13.542Z"
-    },
-    {
-      "id": "cb030de2dd9418a3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Stampli cuts launch hours by 68% using ChatGPT Work",
-      "url": "https://openai.com/index/stampli",
-      "published": "Thu, 20 Aug 2026 00:00:00 GMT",
-      "seenAt": "2026-12-13T06:32:13.542Z"
-    },
-    {
-      "id": "ef913e9fdabc01a8",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Offering Zero Data Retention for frontier models",
-      "url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
-      "published": "Wed, 19 Aug 2026 19:00:00 GMT",
-      "seenAt": "2026-12-13T06:32:13.542Z"
-    },
-    {
-      "id": "9ac0643f24279d08",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Replit expands access to software creation with GPT-5.6 Luna",
-      "url": "https://openai.com/index/replit",
-      "published": "Wed, 19 Aug 2026 07:00:00 GMT",
-      "seenAt": "2026-12-13T06:32:13.542Z"
-    },
-    {
-      "id": "e4563871866d3a63",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "ChatGPT Ads expands across Europe",
-      "url": "https://openai.com/index/chatgpt-ads-expands-across-europe",
-      "published": "Tue, 18 Aug 2026 22:00:00 GMT",
-      "seenAt": "2026-12-13T06:32:13.542Z"
-    },
-    {
-      "id": "67f37d861d340b85",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Strengthening democratic oversight in national security",
-      "url": "https://openai.com/index/strengthening-democratic-oversight-in-national-security",
-      "published": "Tue, 18 Aug 2026 19:00:00 GMT",
-      "seenAt": "2026-12-13T06:32:13.542Z"
-    },
-    {
-      "id": "9765648ad527edb6",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Partnering with CodeAI to prepare the first AI generation",
-      "url": "https://openai.com/index/partnering-with-codeai",
-      "published": "Tue, 18 Aug 2026 11:00:00 GMT",
-      "seenAt": "2026-12-13T06:32:13.542Z"
-    },
-    {
-      "id": "631a857c7a24a6f9",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How law firm Gilbert + Tobin governs and scales AI with OpenAI",
-      "url": "https://openai.com/index/gilbert-tobin",
-      "published": "Tue, 01 Sep 2026 01:00:00 GMT",
-      "seenAt": "2026-12-12T16:11:56.391Z"
-    },
-    {
-      "id": "0703988e3a331916",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI supports California’s bill to advance youth AI safety",
-      "url": "https://openai.com/index/supporting-california-bill-advance-ai-youth-safety",
-      "published": "Mon, 31 Aug 2026 07:00:00 GMT",
-      "seenAt": "2026-12-12T16:11:56.391Z"
-    },
-    {
-      "id": "7bc3415714321008",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Polimill builds Japan's next-generation public AI infrastructure",
-      "url": "https://openai.com/index/polimill",
-      "published": "Mon, 31 Aug 2026 07:00:00 GMT",
-      "seenAt": "2026-12-12T16:11:56.391Z"
-    },
-    {
-      "id": "44f61163770f758b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "A milestone in expanding access to AI",
-      "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads",
-      "published": "Mon, 31 Aug 2026 04:00:00 GMT",
-      "seenAt": "2026-12-12T16:11:56.391Z"
     }
   ]
 }
