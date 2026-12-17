@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-16T22:26:06.923Z",
+  "updatedAt": "2026-12-17T02:37:45.116Z",
   "count": 100,
   "items": [
+    {
+      "id": "ee230258f27f8a0d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-Red: Unlocking Self-Improvement for Robustness",
+      "url": "https://openai.com/index/unlocking-self-improvement-gpt-red",
+      "published": "Wed, 15 Jul 2026 10:00:00 GMT",
+      "seenAt": "2026-12-17T02:37:45.116Z"
+    },
+    {
+      "id": "92ab1f77dd8ccf54",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How to manage AI investments in the agentic era",
+      "url": "https://openai.com/index/managing-ai-investments-in-agentic-era",
+      "published": "Tue, 14 Jul 2026 10:00:00 GMT",
+      "seenAt": "2026-12-17T02:37:45.116Z"
+    },
+    {
+      "id": "40d7f59e47186db1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Sales workflows with ChatGPT",
+      "url": "https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex",
+      "published": "Tue, 14 Jul 2026 00:00:00 GMT",
+      "seenAt": "2026-12-17T02:37:45.116Z"
+    },
+    {
+      "id": "b9a7811027c857a9",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Data science workflows with ChatGPT",
+      "url": "https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex",
+      "published": "Tue, 14 Jul 2026 00:00:00 GMT",
+      "seenAt": "2026-12-17T02:37:45.116Z"
+    },
+    {
+      "id": "027b05f9d0faae18",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Deutsche Telekom is rewiring telecommunications with AI",
+      "url": "https://openai.com/index/deutsche-telekom",
+      "published": "Fri, 10 Jul 2026 07:00:00 GMT",
+      "seenAt": "2026-12-17T02:37:45.116Z"
+    },
+    {
+      "id": "2c539797fe263ec5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Getting started with ChatGPT",
+      "url": "https://openai.com/academy/getting-started",
+      "published": "Fri, 10 Jul 2026 00:00:00 GMT",
+      "seenAt": "2026-12-17T02:37:45.116Z"
+    },
+    {
+      "id": "e799563c0958e055",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-5.6 is now the preferred model in Microsoft 365 Copilot",
+      "url": "https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot",
+      "published": "Thu, 09 Jul 2026 13:00:00 GMT",
+      "seenAt": "2026-12-17T02:37:45.116Z"
+    },
+    {
+      "id": "8fd74bd3f51991b5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-5.5 Bio Bug Bounty",
+      "url": "https://openai.com/index/bio-bug-bounty",
+      "published": "Thu, 09 Jul 2026 10:00:00 GMT",
+      "seenAt": "2026-12-17T02:37:45.116Z"
+    },
+    {
+      "id": "5941cef110c0f469",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "ChatGPT is now a partner for your most ambitious work",
+      "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work",
+      "published": "Thu, 09 Jul 2026 10:00:00 GMT",
+      "seenAt": "2026-12-17T02:37:45.116Z"
+    },
+    {
+      "id": "54ee76ae9206d639",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-5.6: Frontier intelligence that scales with your ambition",
+      "url": "https://openai.com/index/gpt-5-6",
+      "published": "Thu, 09 Jul 2026 10:00:00 GMT",
+      "seenAt": "2026-12-17T02:37:45.116Z"
+    },
+    {
+      "id": "41b85c9cdb7a0122",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Our approach to government and national security partnerships",
+      "url": "https://openai.com/index/government-national-security-partnerships",
+      "published": "Wed, 08 Jul 2026 13:30:00 GMT",
+      "seenAt": "2026-12-17T02:37:45.116Z"
+    },
+    {
+      "id": "eaad4cbcfa7f5327",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Separating signal from noise in coding evaluations",
+      "url": "https://openai.com/index/separating-signal-from-noise-coding-evaluations",
+      "published": "Wed, 08 Jul 2026 13:00:00 GMT",
+      "seenAt": "2026-12-17T02:37:45.116Z"
+    },
     {
       "id": "4c652b4198480763",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads",
       "published": "Mon, 31 Aug 2026 04:00:00 GMT",
       "seenAt": "2026-12-12T16:11:56.391Z"
-    },
-    {
-      "id": "092c8de02e8b135e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Our decision on Cursor following its acquisition by SpaceX",
-      "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex",
-      "published": "Fri, 28 Aug 2026 06:00:00 GMT",
-      "seenAt": "2026-12-12T16:11:56.391Z"
-    },
-    {
-      "id": "0b00c80d502cc3ab",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Supporting Thailand’s next generation of AI startups",
-      "url": "https://openai.com/index/supporting-next-generation-ai-startups-thailand",
-      "published": "Fri, 28 Aug 2026 02:00:00 GMT",
-      "seenAt": "2026-12-12T16:11:56.391Z"
-    },
-    {
-      "id": "3062d8cdad5fdcd9",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Better answers, broader thinking: What students gain from ChatGPT and critical-thinking training",
-      "url": "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training",
-      "published": "Thu, 27 Aug 2026 09:00:00 GMT",
-      "seenAt": "2026-12-12T16:11:56.391Z"
-    },
-    {
-      "id": "57e276283c193e59",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Expanding OpenAI’s presence in Brazil",
-      "url": "https://openai.com/index/expanding-our-presence-in-brazil",
-      "published": "Thu, 27 Aug 2026 03:00:00 GMT",
-      "seenAt": "2026-12-12T16:11:56.391Z"
-    },
-    {
-      "id": "cdfc10030b4b066d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Learning never stops: How AI makes learning continuous",
-      "url": "https://openai.com/index/learning-never-stops",
-      "published": "Wed, 26 Aug 2026 10:00:00 GMT",
-      "seenAt": "2026-12-12T16:11:56.391Z"
-    },
-    {
-      "id": "d6bb1031e66bcecd",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Bringing ChatGPT for Teachers to more U.S. school districts",
-      "url": "https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts",
-      "published": "Wed, 26 Aug 2026 10:00:00 GMT",
-      "seenAt": "2026-12-12T16:11:56.391Z"
-    },
-    {
-      "id": "504dd1ec950803b8",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The Hugging Face incident and the road ahead",
-      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead",
-      "published": "Wed, 26 Aug 2026 00:00:00 GMT",
-      "seenAt": "2026-12-12T16:11:56.391Z"
-    },
-    {
-      "id": "d34e82eae2f299fc",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How loveholidays is making everyone a builder with Codex",
-      "url": "https://openai.com/index/loveholidays",
-      "published": "Wed, 26 Aug 2026 00:00:00 GMT",
-      "seenAt": "2026-12-12T16:11:56.391Z"
-    },
-    {
-      "id": "a0beaac744c1327e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "published": "Fri, 11 Dec 2026 19:00:00 GMT",
-      "seenAt": "2026-12-12T01:42:47.871Z"
-    },
-    {
-      "id": "e9e709dd7903baff",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "published": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "seenAt": "2026-12-12T01:42:47.871Z"
-    },
-    {
-      "id": "19672c4832d4c9bc",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Research acceleration: The view inside OpenAI",
-      "url": "https://openai.com/index/research-acceleration-view-inside-openai",
-      "published": "Sun, 06 Sep 2026 08:00:00 GMT",
-      "seenAt": "2026-12-12T01:42:47.871Z"
-    },
-    {
-      "id": "5190d2a1dccd48dc",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Daybreak for Frontline Defenders: $1B to protect essential services",
-      "url": "https://openai.com/index/daybreak-for-frontline-defenders",
-      "published": "Thu, 03 Sep 2026 13:15:00 GMT",
-      "seenAt": "2026-12-12T01:42:47.871Z"
     }
   ]
 }
