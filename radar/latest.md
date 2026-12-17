@@ -1,9 +1,21 @@
 # 📡 Radar veille IA
 
-Dernier scan : 2026-12-17T20:06:18.843Z (toutes les 30 min, sources officielles).
+Dernier scan : 2026-12-17T23:42:52.632Z (toutes les 30 min, sources officielles).
 
 Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner contre le journal avant d'écrire.
 
+- **OpenAI** — [PRC-linked influence operations are targeting AI debates in the US](https://openai.com/index/prc-linked-influence-operations-ai-debates) (Wed, 10 Jun 2026 12:00:00 GMT) _détecté 2026-12-17 23:42 UTC_
+- **OpenAI** — [From data to decisions: how LSEG is scaling trusted AI](https://openai.com/index/lseg) (Wed, 10 Jun 2026 00:00:00 GMT) _détecté 2026-12-17 23:42 UTC_
+- **OpenAI** — [How engineers at Nextdoor use Codex to build without limits](https://openai.com/index/nextdoor) (Tue, 09 Jun 2026 12:00:00 GMT) _détecté 2026-12-17 23:42 UTC_
+- **OpenAI** — [What Codex unlocks for Notion](https://openai.com/index/notion) (Tue, 09 Jun 2026 10:00:00 GMT) _détecté 2026-12-17 23:42 UTC_
+- **OpenAI** — [Industrial policy for the Intelligence Age](https://openai.com/index/industrial-policy-for-the-intelligence-age) (Tue, 09 Jun 2026 00:00:00 GMT) _détecté 2026-12-17 23:42 UTC_
+- **OpenAI** — [Confidential submission of draft S-1 to the SEC](https://openai.com/index/openai-submits-confidential-s-1) (Mon, 08 Jun 2026 14:00:00 GMT) _détecté 2026-12-17 23:42 UTC_
+- **OpenAI** — [Built to benefit everyone: our plan](https://openai.com/index/built-to-benefit-everyone-our-plan) (Mon, 08 Jun 2026 01:30:00 GMT) _détecté 2026-12-17 23:42 UTC_
+- **OpenAI** — [Introducing the OpenAI Economic Research Exchange](https://openai.com/index/introducing-the-openai-economic-research-exchange) (Mon, 08 Jun 2026 00:00:00 GMT) _détecté 2026-12-17 23:42 UTC_
+- **OpenAI** — [How Endava is redesigning software delivery around AI agents](https://openai.com/index/endava-frontiers) (Thu, 04 Jun 2026 12:00:00 GMT) _détecté 2026-12-17 23:42 UTC_
+- **OpenAI** — [Dreaming: Better memory for a more helpful ChatGPT](https://openai.com/index/chatgpt-memory-dreaming) (Thu, 04 Jun 2026 09:00:00 GMT) _détecté 2026-12-17 23:42 UTC_
+- **OpenAI** — [Biodefense in the Intelligence Age](https://openai.com/index/biodefense-in-the-intelligence-age) (Thu, 04 Jun 2026 00:00:00 GMT) _détecté 2026-12-17 23:42 UTC_
+- **OpenAI** — [Introducing new capabilities to GPT-Rosalind](https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind) (Wed, 03 Jun 2026 13:15:00 GMT) _détecté 2026-12-17 23:42 UTC_
 - **OpenAI** — [Global post-election report](https://openai.com/index/global-post-election-report) (Thu, 17 Dec 2026 17:00:00 GMT) _détecté 2026-12-17 20:06 UTC_
 - **OpenAI** — [A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry](https://openai.com/index/ai-chemist-improves-reaction) (Wed, 17 Jun 2026 10:00:00 GMT) _détecté 2026-12-17 20:06 UTC_
 - **OpenAI** — [Introducing LifeSciBench](https://openai.com/index/introducing-life-sci-bench) (Wed, 17 Jun 2026 00:00:00 GMT) _détecté 2026-12-17 20:06 UTC_
@@ -12,15 +24,3 @@ Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner
 - **OpenAI** — [New OpenAI Academy courses for the next era of work](https://openai.com/index/academy-courses-applying-ai-at-work) (Fri, 12 Jun 2026 10:00:00 GMT) _détecté 2026-12-17 20:06 UTC_
 - **OpenAI** — [How Preply combines AI and human tutors to personalize learning](https://openai.com/index/preply) (Fri, 12 Jun 2026 00:00:00 GMT) _détecté 2026-12-17 20:06 UTC_
 - **OpenAI** — [How an astrophysicist uses Codex to help simulate black holes](https://openai.com/index/using-codex-to-simulate-black-holes) (Thu, 11 Jun 2026 00:00:00 GMT) _détecté 2026-12-17 20:06 UTC_
-- **OpenAI** — [Supporting Europe’s work in ensuring a trustworthy AI ecosystem](https://openai.com/index/supporting-eu-trustworthy-ai-ecosystem) (Thu, 11 Jun 2026 00:00:00 GMT) _détecté 2026-12-17 20:06 UTC_
-- **OpenAI** — [OpenAI to acquire Ona](https://openai.com/index/openai-to-acquire-ona) (Thu, 11 Jun 2026 00:00:00 GMT) _détecté 2026-12-17 20:06 UTC_
-- **OpenAI** — [BBVA puts AI at the core of banking with OpenAI](https://openai.com/index/bbva) (Thu, 11 Jun 2026 00:00:00 GMT) _détecté 2026-12-17 20:06 UTC_
-- **OpenAI** — [Access OpenAI models and Codex through your Oracle cloud commitment](https://openai.com/index/openai-on-oracle-cloud) (Wed, 10 Jun 2026 20:00:00 GMT) _détecté 2026-12-17 20:06 UTC_
-- **OpenAI** — [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted) (Thu, 17 Dec 2026 00:00:00 GMT) _détecté 2026-12-17 15:39 UTC_
-- **OpenAI** — [OpenAI and Broadcom unveil LLM-optimized inference chip](https://openai.com/index/openai-broadcom-jalapeno-inference-chip) (Wed, 24 Jun 2026 06:00:00 GMT) _détecté 2026-12-17 15:39 UTC_
-- **OpenAI** — [Helping build shared standards for advanced AI](https://openai.com/index/helping-build-shared-standards-for-advanced-ai) (Tue, 23 Jun 2026 13:00:00 GMT) _détecté 2026-12-17 15:39 UTC_
-- **OpenAI** — [How GPT-5 helped immunologist Derya Unutmaz solve a 3-year-old mystery](https://openai.com/index/gpt-5-immunology-mystery) (Tue, 23 Jun 2026 17:00:00 GMT) _détecté 2026-12-17 15:39 UTC_
-- **OpenAI** — [How Omio is building the future of conversational travel](https://openai.com/index/omio) (Tue, 23 Jun 2026 00:00:00 GMT) _détecté 2026-12-17 15:39 UTC_
-- **OpenAI** — [Daybreak: Tools for securing every organization in the world](https://openai.com/index/daybreak-securing-the-world) (Mon, 22 Jun 2026 10:00:00 GMT) _détecté 2026-12-17 15:39 UTC_
-- **OpenAI** — [Patch the Planet: a Daybreak initiative to support open source maintainers](https://openai.com/index/patch-the-planet) (Mon, 22 Jun 2026 10:00:00 GMT) _détecté 2026-12-17 15:39 UTC_
-- **OpenAI** — [Codex-maxxing for long-running work](https://openai.com/index/codex-maxxing-long-running-work) (Mon, 22 Jun 2026 00:00:00 GMT) _détecté 2026-12-17 15:39 UTC_
