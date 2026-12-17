@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-17T08:59:56.621Z",
+  "updatedAt": "2026-12-17T15:39:14.644Z",
   "count": 100,
   "items": [
+    {
+      "id": "3bf7f4bcfffbb288",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-17T15:39:14.644Z"
+    },
+    {
+      "id": "1a015f5dfa42958d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and Broadcom unveil LLM-optimized inference chip",
+      "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip",
+      "published": "Wed, 24 Jun 2026 06:00:00 GMT",
+      "seenAt": "2026-12-17T15:39:14.644Z"
+    },
+    {
+      "id": "6507bbb3977767d1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Helping build shared standards for advanced AI",
+      "url": "https://openai.com/index/helping-build-shared-standards-for-advanced-ai",
+      "published": "Tue, 23 Jun 2026 13:00:00 GMT",
+      "seenAt": "2026-12-17T15:39:14.644Z"
+    },
+    {
+      "id": "7c36fb32c6285fc2",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How GPT-5 helped immunologist Derya Unutmaz solve a 3-year-old mystery",
+      "url": "https://openai.com/index/gpt-5-immunology-mystery",
+      "published": "Tue, 23 Jun 2026 17:00:00 GMT",
+      "seenAt": "2026-12-17T15:39:14.644Z"
+    },
+    {
+      "id": "0c794cbb255ff771",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Omio is building the future of conversational travel",
+      "url": "https://openai.com/index/omio",
+      "published": "Tue, 23 Jun 2026 00:00:00 GMT",
+      "seenAt": "2026-12-17T15:39:14.644Z"
+    },
+    {
+      "id": "f7e9d38ae7326e72",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Daybreak: Tools for securing every organization in the world",
+      "url": "https://openai.com/index/daybreak-securing-the-world",
+      "published": "Mon, 22 Jun 2026 10:00:00 GMT",
+      "seenAt": "2026-12-17T15:39:14.644Z"
+    },
+    {
+      "id": "f0ab1740b8b7f5b3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Patch the Planet: a Daybreak initiative to support open source maintainers",
+      "url": "https://openai.com/index/patch-the-planet",
+      "published": "Mon, 22 Jun 2026 10:00:00 GMT",
+      "seenAt": "2026-12-17T15:39:14.644Z"
+    },
+    {
+      "id": "6fdda2fdc1d813da",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Codex-maxxing for long-running work",
+      "url": "https://openai.com/index/codex-maxxing-long-running-work",
+      "published": "Mon, 22 Jun 2026 00:00:00 GMT",
+      "seenAt": "2026-12-17T15:39:14.644Z"
+    },
+    {
+      "id": "eebdb7f63bb5dd4f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Samsung Electronics brings ChatGPT and Codex to employees",
+      "url": "https://openai.com/index/samsung-electronics-chatgpt-codex-deployment",
+      "published": "Sun, 21 Jun 2026 23:00:00 GMT",
+      "seenAt": "2026-12-17T15:39:14.644Z"
+    },
+    {
+      "id": "217d8a1a56f1c727",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "New usage analytics and updated spend controls for enterprises",
+      "url": "https://openai.com/index/chatgpt-enterprise-spend-controls",
+      "published": "Thu, 18 Jun 2026 17:00:00 GMT",
+      "seenAt": "2026-12-17T15:39:14.644Z"
+    },
+    {
+      "id": "33383567514a4fc8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Improving health intelligence in ChatGPT",
+      "url": "https://openai.com/index/improving-health-intelligence-in-chatgpt",
+      "published": "Thu, 18 Jun 2026 11:00:00 GMT",
+      "seenAt": "2026-12-17T15:39:14.644Z"
+    },
+    {
+      "id": "2155d7cb8c43e82f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Using AI to help physicians diagnose rare genetic diseases affecting children",
+      "url": "https://openai.com/index/diagnose-rare-childhood-diseases",
+      "published": "Thu, 18 Jun 2026 08:00:00 GMT",
+      "seenAt": "2026-12-17T15:39:14.644Z"
+    },
     {
       "id": "de92863115274012",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/asana",
       "published": "Tue, 18 Aug 2026 07:00:00 GMT",
       "seenAt": "2026-12-13T22:24:05.490Z"
-    },
-    {
-      "id": "f137d9ea2f9f034d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The Defender’s Window",
-      "url": "https://openai.com/index/the-defenders-window",
-      "published": "Mon, 17 Aug 2026 05:30:00 GMT",
-      "seenAt": "2026-12-13T22:24:05.490Z"
-    },
-    {
-      "id": "ad5623d5cc7091de",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI joins PORTS-Pike project",
-      "url": "https://openai.com/index/openai-joins-ports-pike-project",
-      "published": "Mon, 17 Aug 2026 05:00:00 GMT",
-      "seenAt": "2026-12-13T22:24:05.490Z"
-    },
-    {
-      "id": "96670aeff66e996d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "New policy ideas for the Intelligence Age",
-      "url": "https://openai.com/index/new-policy-ideas-for-the-intelligence-age",
-      "published": "Mon, 17 Aug 2026 03:15:00 GMT",
-      "seenAt": "2026-12-13T22:24:05.490Z"
-    },
-    {
-      "id": "855fa77e93e122bb",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The builder’s guide to GPT‑5.6",
-      "url": "https://openai.com/index/builders-guide-to-gpt-5-6",
-      "published": "Thu, 13 Aug 2026 11:00:00 GMT",
-      "seenAt": "2026-12-13T22:24:05.490Z"
-    },
-    {
-      "id": "6357d7795d215a7f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Previewing Ultrafast mode: GPT-5.6 Sol at up to 14X the speed",
-      "url": "https://openai.com/index/previewing-ultrafast",
-      "published": "Thu, 13 Aug 2026 10:00:00 GMT",
-      "seenAt": "2026-12-13T22:24:05.490Z"
-    },
-    {
-      "id": "9e022b7caa78cba4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI appoints Dali Rajic as Chief Revenue Officer",
-      "url": "https://openai.com/index/dali-rajic-chief-revenue-officer",
-      "published": "Thu, 13 Aug 2026 09:00:00 GMT",
-      "seenAt": "2026-12-13T22:24:05.490Z"
-    },
-    {
-      "id": "fb21820d806b1b78",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "From assistance to execution: How enterprises put AI to work",
-      "url": "https://openai.com/index/how-enterprises-put-ai-to-work",
-      "published": "Wed, 12 Aug 2026 06:00:00 GMT",
-      "seenAt": "2026-12-13T22:24:05.490Z"
-    },
-    {
-      "id": "cad35e6294feba2f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How RingCentral builds AI-native work from engineering to ops",
-      "url": "https://openai.com/index/ringcentral",
-      "published": "Wed, 12 Aug 2026 00:00:00 GMT",
-      "seenAt": "2026-12-13T22:24:05.490Z"
-    },
-    {
-      "id": "829e237a888dfb1d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The full stack behind abundant intelligence",
-      "url": "https://openai.com/index/the-full-stack-behind-abundant-intelligence",
-      "published": "Tue, 25 Aug 2026 07:05:00 GMT",
-      "seenAt": "2026-12-13T06:32:13.542Z"
-    },
-    {
-      "id": "9ad99bb5f40a3110",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Jalapeño’s first results show industry-leading speed and efficiency in AI inference",
-      "url": "https://openai.com/index/jalapeno-first-results",
-      "published": "Tue, 25 Aug 2026 07:00:00 GMT",
-      "seenAt": "2026-12-13T06:32:13.542Z"
-    },
-    {
-      "id": "da55f7d7bd9decaa",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Disrupting a new covert influence campaign from Russia",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia",
-      "published": "Tue, 25 Aug 2026 00:00:00 GMT",
-      "seenAt": "2026-12-13T06:32:13.542Z"
-    },
-    {
-      "id": "cfc376addf8c8224",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing the Admin plugin for ChatGPT Work and Codex",
-      "url": "https://openai.com/index/introducing-admin-plugin",
-      "published": "Tue, 25 Aug 2026 00:00:00 GMT",
-      "seenAt": "2026-12-13T06:32:13.542Z"
     }
   ]
 }
