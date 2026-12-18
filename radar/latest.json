@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-17T23:42:52.632Z",
+  "updatedAt": "2026-12-18T02:58:33.769Z",
   "count": 100,
   "items": [
+    {
+      "id": "8929ed18dbbc30cf",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Wasmer used Codex to build a Node.js runtime for the edge",
+      "url": "https://openai.com/index/wasmer",
+      "published": "Wed, 03 Jun 2026 12:00:00 GMT",
+      "seenAt": "2026-12-18T02:58:33.769Z"
+    },
+    {
+      "id": "fae173f5fba9c3cb",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "A blueprint for democratic governance of frontier AI",
+      "url": "https://openai.com/index/frontier-safety-blueprint",
+      "published": "Wed, 03 Jun 2026 10:00:00 GMT",
+      "seenAt": "2026-12-18T02:58:33.769Z"
+    },
+    {
+      "id": "0a440e310365f466",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI public policy agenda",
+      "url": "https://openai.com/index/public-policy-agenda",
+      "published": "Wed, 03 Jun 2026 10:00:00 GMT",
+      "seenAt": "2026-12-18T02:58:33.769Z"
+    },
+    {
+      "id": "6421a7340260ea9b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Travelers deploys AI-powered claims countrywide with OpenAI",
+      "url": "https://openai.com/index/travelers",
+      "published": "Tue, 02 Jun 2026 12:00:00 GMT",
+      "seenAt": "2026-12-18T02:58:33.769Z"
+    },
+    {
+      "id": "4740b2087d5dca54",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "ChatGPT Sites",
+      "url": "https://openai.com/academy/chatgpt-sites",
+      "published": "Tue, 02 Jun 2026 10:00:00 GMT",
+      "seenAt": "2026-12-18T02:58:33.769Z"
+    },
+    {
+      "id": "597005b4447f780c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Codex for every role, tool, and workflow",
+      "url": "https://openai.com/index/codex-for-every-role-tool-workflow",
+      "published": "Tue, 02 Jun 2026 09:00:00 GMT",
+      "seenAt": "2026-12-18T02:58:33.769Z"
+    },
+    {
+      "id": "00e733aa15929819",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Advancing youth safety and opportunity through global leadership",
+      "url": "https://openai.com/index/advancing-youth-safety-and-opportunity-through-global-leadership",
+      "published": "Tue, 02 Jun 2026 07:00:00 GMT",
+      "seenAt": "2026-12-18T02:58:33.769Z"
+    },
+    {
+      "id": "8c810ea5d0c79d2f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Codex is becoming a productivity tool for everyone",
+      "url": "https://openai.com/index/codex-for-knowledge-work",
+      "published": "Tue, 02 Jun 2026 02:00:00 GMT",
+      "seenAt": "2026-12-18T02:58:33.769Z"
+    },
+    {
+      "id": "c8b9a6b007c10efd",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Our views on AI policy and political advocacy",
+      "url": "https://openai.com/index/our-views-on-ai-policy-and-political-advocacy",
+      "published": "Mon, 01 Jun 2026 17:00:00 GMT",
+      "seenAt": "2026-12-18T02:58:33.769Z"
+    },
+    {
+      "id": "dadd123def02abdb",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Building the infrastructure for the Intelligence Age in Michigan",
+      "url": "https://openai.com/index/stargate-michigan-data-center",
+      "published": "Mon, 01 Jun 2026 12:00:00 GMT",
+      "seenAt": "2026-12-18T02:58:33.769Z"
+    },
+    {
+      "id": "00ed5eb9be7b5a27",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI frontier models and Codex are now available on AWS",
+      "url": "https://openai.com/index/openai-frontier-models-and-codex-are-now-available-on-aws",
+      "published": "Mon, 01 Jun 2026 10:00:00 GMT",
+      "seenAt": "2026-12-18T02:58:33.769Z"
+    },
+    {
+      "id": "b365f6c426caef5e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "“Tech and Tariffs” Campaign: Influence activity targeting US tech policy",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-tech-and-tariffs",
+      "published": "Mon, 01 Jun 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T02:58:33.769Z"
+    },
     {
       "id": "c71f854be1a8bcbe",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "published": "Tue, 15 Dec 2026 08:00:00 GMT",
       "seenAt": "2026-12-16T03:18:02.939Z"
-    },
-    {
-      "id": "2163b413300de52f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Apple is getting this wrong",
-      "url": "https://openai.com/index/apple-is-getting-this-wrong",
-      "published": "Mon, 03 Aug 2026 22:00:00 GMT",
-      "seenAt": "2026-12-16T03:18:02.939Z"
-    },
-    {
-      "id": "d04cc35bd3ccb8a5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How we built a realtime system for responsive voice AI in six months",
-      "url": "https://openai.com/index/continuous-voice-interaction-with-gpt-live",
-      "published": "Mon, 03 Aug 2026 07:00:00 GMT",
-      "seenAt": "2026-12-16T03:18:02.939Z"
-    },
-    {
-      "id": "54e616a32e5ede38",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Circles powers telco personalization with OpenAI technology",
-      "url": "https://openai.com/index/circles",
-      "published": "Mon, 03 Aug 2026 00:00:00 GMT",
-      "seenAt": "2026-12-16T03:18:02.939Z"
-    },
-    {
-      "id": "6d58997b466ca59f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Ten advances in mathematics and theoretical computer science",
-      "url": "https://openai.com/index/ten-advances-in-mathematics",
-      "published": "Sat, 01 Aug 2026 00:00:00 GMT",
-      "seenAt": "2026-12-16T03:18:02.939Z"
-    },
-    {
-      "id": "b86dc435d64acf26",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Advancing responsible AI across Europe",
-      "url": "https://openai.com/index/advancing-responsible-ai-across-europe",
-      "published": "Fri, 31 Jul 2026 15:00:00 GMT",
-      "seenAt": "2026-12-16T03:18:02.939Z"
-    },
-    {
-      "id": "6e145b017b5af327",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Building abundant intelligence",
-      "url": "https://openai.com/index/building-abundant-intelligence",
-      "published": "Fri, 31 Jul 2026 15:00:00 GMT",
-      "seenAt": "2026-12-16T03:18:02.939Z"
-    },
-    {
-      "id": "4879819590782b03",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Univé builds an AI-ready workforce",
-      "url": "https://openai.com/index/unive",
-      "published": "Fri, 31 Jul 2026 07:00:00 GMT",
-      "seenAt": "2026-12-16T03:18:02.939Z"
-    },
-    {
-      "id": "c5ad624a6ffb30ef",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Disrupting a Cambodia-based criminal scam operation",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation",
-      "published": "Fri, 31 Jul 2026 00:00:00 GMT",
-      "seenAt": "2026-12-16T03:18:02.939Z"
-    },
-    {
-      "id": "596894ac2d3e333e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "published": "Mon, 14 Dec 2026 20:00:00 GMT",
-      "seenAt": "2026-12-15T07:49:26.926Z"
-    },
-    {
-      "id": "250fe17bbcbb989e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "published": "Mon, 14 Dec 2026 18:00:00 GMT",
-      "seenAt": "2026-12-15T07:49:26.926Z"
-    },
-    {
-      "id": "763f7b94f11864e5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "published": "Mon, 14 Dec 2026 12:00:00 GMT",
-      "seenAt": "2026-12-15T07:49:26.926Z"
-    },
-    {
-      "id": "6b47347d51fbf3ad",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "published": "Mon, 14 Dec 2026 18:00:00 GMT",
-      "seenAt": "2026-12-15T07:49:26.926Z"
     }
   ]
 }
