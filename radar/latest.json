@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-18T20:12:15.685Z",
+  "updatedAt": "2026-12-18T23:46:14.340Z",
   "count": 100,
   "items": [
+    {
+      "id": "d89c0cd582d77935",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T23:46:14.340Z"
+    },
+    {
+      "id": "c31ba2e9026be78e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "What Parameter Golf taught us about AI-assisted research",
+      "url": "https://openai.com/index/what-parameter-golf-taught-us",
+      "published": "Tue, 12 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T23:46:14.340Z"
+    },
+    {
+      "id": "6498bc3d305077ce",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How NVIDIA engineers and researchers build with Codex",
+      "url": "https://openai.com/index/nvidia",
+      "published": "Tue, 12 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T23:46:14.340Z"
+    },
+    {
+      "id": "8a196e8c3ae2cd2b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "AutoScout24 scales engineering with AI-powered workflows",
+      "url": "https://openai.com/index/autoscout24",
+      "published": "Tue, 12 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T23:46:14.340Z"
+    },
+    {
+      "id": "e13dc335beb06d7d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How ChatGPT adoption broadened in early 2026",
+      "url": "https://openai.com/signals/research/2026q1-update",
+      "published": "Mon, 11 May 2026 15:00:00 GMT",
+      "seenAt": "2026-12-18T23:46:14.340Z"
+    },
+    {
+      "id": "ee5564e4d43f9040",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI Campus Network: Student club interest form",
+      "url": "https://openai.com/index/openai-campus-network-student-club-interest-form",
+      "published": "Mon, 11 May 2026 10:00:00 GMT",
+      "seenAt": "2026-12-18T23:46:14.340Z"
+    },
+    {
+      "id": "4ca12da2ae6a65c2",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How enterprises are scaling AI",
+      "url": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+      "published": "Mon, 11 May 2026 10:00:00 GMT",
+      "seenAt": "2026-12-18T23:46:14.340Z"
+    },
+    {
+      "id": "68e94ee2f13a7ca6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI launches DeployCo to help businesses build around intelligence",
+      "url": "https://openai.com/index/openai-launches-the-deployment-company",
+      "published": "Mon, 11 May 2026 06:00:00 GMT",
+      "seenAt": "2026-12-18T23:46:14.340Z"
+    },
+    {
+      "id": "91ec1ce9a5cf0cec",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Running Codex safely at OpenAI",
+      "url": "https://openai.com/index/running-codex-safely",
+      "published": "Fri, 08 May 2026 12:30:00 GMT",
+      "seenAt": "2026-12-18T23:46:14.340Z"
+    },
+    {
+      "id": "288ea344bbe070b9",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Scaling Trusted Access for Cyber with GPT-5.5 and GPT-5.5-Cyber",
+      "url": "https://openai.com/index/gpt-5-5-with-trusted-access-for-cyber",
+      "published": "Thu, 07 May 2026 13:00:00 GMT",
+      "seenAt": "2026-12-18T23:46:14.340Z"
+    },
+    {
+      "id": "e41b9b9c2133078d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Parloa builds service agents customers want to talk to",
+      "url": "https://openai.com/index/parloa",
+      "published": "Thu, 07 May 2026 11:00:00 GMT",
+      "seenAt": "2026-12-18T23:46:14.340Z"
+    },
+    {
+      "id": "4ba89a634a8ba847",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Advancing voice intelligence with new models in the API",
+      "url": "https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api",
+      "published": "Thu, 07 May 2026 10:00:00 GMT",
+      "seenAt": "2026-12-18T23:46:14.340Z"
+    },
     {
       "id": "7937d54a3be5daec",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/mufg",
       "published": "Tue, 07 Jul 2026 00:00:00 GMT",
       "seenAt": "2026-12-17T08:59:56.621Z"
-    },
-    {
-      "id": "fb435a036a32d4b8",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How ChatGPT adoption has expanded",
-      "url": "https://openai.com/index/how-chatgpt-adoption-has-expanded",
-      "published": "Tue, 30 Jun 2026 09:00:00 GMT",
-      "seenAt": "2026-12-17T08:59:56.621Z"
-    },
-    {
-      "id": "200e6c5f82a034d1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Inside Genebench-Pro",
-      "url": "https://openai.com/index/genebench-pro/case-studies",
-      "published": "Tue, 30 Jun 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T08:59:56.621Z"
-    },
-    {
-      "id": "3c923494434c3145",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing GeneBench-Pro",
-      "url": "https://openai.com/index/introducing-genebench-pro",
-      "published": "Tue, 30 Jun 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T08:59:56.621Z"
-    },
-    {
-      "id": "4c4d91d3ce63907b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Core dump epidemiology: fixing an 18-year-old bug",
-      "url": "https://openai.com/index/core-dump-epidemiology-data-infrastructure-bug",
-      "published": "Tue, 30 Jun 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T08:59:56.621Z"
-    },
-    {
-      "id": "5b79476b114204df",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Mapping Europe’s AI Workforce Opportunity",
-      "url": "https://openai.com/index/mapping-ai-jobs-transition-eu",
-      "published": "Mon, 29 Jun 2026 07:00:00 GMT",
-      "seenAt": "2026-12-17T08:59:56.621Z"
-    },
-    {
-      "id": "1ae317c00ced77b0",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "HP Inc. launches Frontier strategic partnership with OpenAI",
-      "url": "https://openai.com/index/hp-frontier-partnership",
-      "published": "Sun, 28 Jun 2026 17:00:00 GMT",
-      "seenAt": "2026-12-17T08:59:56.621Z"
-    },
-    {
-      "id": "adbd50c1b1db1eb7",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Previewing GPT-5.6 Sol: a next-generation model",
-      "url": "https://openai.com/index/previewing-gpt-5-6-sol",
-      "published": "Fri, 26 Jun 2026 10:00:00 GMT",
-      "seenAt": "2026-12-17T08:59:56.621Z"
-    },
-    {
-      "id": "2b6976f96bb5f02f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How agents are transforming work",
-      "url": "https://openai.com/index/how-agents-are-transforming-work",
-      "published": "Thu, 25 Jun 2026 02:00:00 GMT",
-      "seenAt": "2026-12-17T08:59:56.621Z"
-    },
-    {
-      "id": "ee230258f27f8a0d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-Red: Unlocking Self-Improvement for Robustness",
-      "url": "https://openai.com/index/unlocking-self-improvement-gpt-red",
-      "published": "Wed, 15 Jul 2026 10:00:00 GMT",
-      "seenAt": "2026-12-17T02:37:45.116Z"
-    },
-    {
-      "id": "92ab1f77dd8ccf54",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How to manage AI investments in the agentic era",
-      "url": "https://openai.com/index/managing-ai-investments-in-agentic-era",
-      "published": "Tue, 14 Jul 2026 10:00:00 GMT",
-      "seenAt": "2026-12-17T02:37:45.116Z"
-    },
-    {
-      "id": "40d7f59e47186db1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Sales workflows with ChatGPT",
-      "url": "https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex",
-      "published": "Tue, 14 Jul 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T02:37:45.116Z"
-    },
-    {
-      "id": "b9a7811027c857a9",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Data science workflows with ChatGPT",
-      "url": "https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex",
-      "published": "Tue, 14 Jul 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T02:37:45.116Z"
     }
   ]
 }
