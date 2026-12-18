@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-18T09:08:53.051Z",
+  "updatedAt": "2026-12-18T15:52:32.724Z",
   "count": 100,
   "items": [
+    {
+      "id": "2958e44acb3bbf99",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI, Grupo Folha and Grupo UOL announce strategic content partnership",
+      "url": "https://openai.com/index/grupo-folha-grupo-uol-partnership",
+      "published": "Mon, 25 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T15:52:32.724Z"
+    },
+    {
+      "id": "4ce39150a4dcc4b8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Virgin Atlantic ships faster with Codex",
+      "url": "https://openai.com/index/virgin-atlantic",
+      "published": "Fri, 22 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T15:52:32.724Z"
+    },
+    {
+      "id": "ef1db9edff97d09f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI named a Leader in enterprise coding agents by Gartner",
+      "url": "https://openai.com/index/gartner-2026-agentic-coding-leader",
+      "published": "Fri, 22 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T15:52:32.724Z"
+    },
+    {
+      "id": "85a3fdb43c804c3b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "AdventHealth advances whole-person care with OpenAI",
+      "url": "https://openai.com/index/adventhealth",
+      "published": "Thu, 21 May 2026 12:00:00 GMT",
+      "seenAt": "2026-12-18T15:52:32.724Z"
+    },
+    {
+      "id": "52bd1afbd88b0592",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The next phase of OpenAI’s Education for Countries",
+      "url": "https://openai.com/index/the-next-phase-of-education-for-countries",
+      "published": "Wed, 20 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T15:52:32.724Z"
+    },
+    {
+      "id": "cb920945cfca046c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Ramp engineers accelerate code review with Codex",
+      "url": "https://openai.com/index/ramp",
+      "published": "Wed, 20 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T15:52:32.724Z"
+    },
+    {
+      "id": "7f625f66633806e0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "An OpenAI model has disproved a central conjecture in discrete geometry",
+      "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture",
+      "published": "Wed, 20 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T15:52:32.724Z"
+    },
+    {
+      "id": "e0640ad0320ce67f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing OpenAI for Singapore",
+      "url": "https://openai.com/index/introducing-openai-for-singapore",
+      "published": "Tue, 19 May 2026 20:30:00 GMT",
+      "seenAt": "2026-12-18T15:52:32.724Z"
+    },
+    {
+      "id": "4f1431164463c271",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Advancing content provenance for a safer, more transparent AI ecosystem",
+      "url": "https://openai.com/index/advancing-content-provenance",
+      "published": "Tue, 19 May 2026 10:45:00 GMT",
+      "seenAt": "2026-12-18T15:52:32.724Z"
+    },
+    {
+      "id": "210c7a7c78264981",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and Dell partner to bring Codex to hybrid and on-premise enterprise environments",
+      "url": "https://openai.com/index/dell-codex-enterprise-partnership",
+      "published": "Mon, 18 May 2026 10:00:00 GMT",
+      "seenAt": "2026-12-18T15:52:32.724Z"
+    },
+    {
+      "id": "f0106247dee486f0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and Malta partner to bring ChatGPT Plus to all citizens",
+      "url": "https://openai.com/index/malta-chatgpt-plus-partnership",
+      "published": "Sat, 16 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T15:52:32.724Z"
+    },
+    {
+      "id": "ada6c1425188ba30",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "A new personal finance experience in ChatGPT",
+      "url": "https://openai.com/index/personal-finance-chatgpt",
+      "published": "Fri, 15 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T15:52:32.724Z"
+    },
     {
       "id": "b021d026b0eb12b9",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/introducing-chatgpt-small-business-program",
       "published": "Tue, 21 Jul 2026 17:00:00 GMT",
       "seenAt": "2026-12-16T22:26:06.923Z"
-    },
-    {
-      "id": "20b0eb2d5c149974",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and Hugging Face partner to address security incident during model evaluation",
-      "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident",
-      "published": "Tue, 21 Jul 2026 07:00:00 GMT",
-      "seenAt": "2026-12-16T22:26:06.923Z"
-    },
-    {
-      "id": "40359dbf5a246645",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "David Vélez and Robin Vince join the boards of the OpenAI Foundation and OpenAI Group PBC",
-      "url": "https://openai.com/index/david-velez-robin-vince-join-openai-boards",
-      "published": "Tue, 21 Jul 2026 00:00:00 GMT",
-      "seenAt": "2026-12-16T22:26:06.923Z"
-    },
-    {
-      "id": "d4ff9ec891b78868",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Safety and alignment in an era of long-horizon models",
-      "url": "https://openai.com/index/safety-alignment-long-horizon-models",
-      "published": "Mon, 20 Jul 2026 10:00:00 GMT",
-      "seenAt": "2026-12-16T22:26:06.923Z"
-    },
-    {
-      "id": "3ebda52fc80ebe33",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "A scorecard for the AI age",
-      "url": "https://openai.com/index/a-scorecard-for-the-ai-age",
-      "published": "Fri, 17 Jul 2026 10:00:00 GMT",
-      "seenAt": "2026-12-16T22:26:06.923Z"
-    },
-    {
-      "id": "8fe39edff791751d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Why teens deserve access to safe AI",
-      "url": "https://openai.com/index/why-teens-deserve-access-safe-ai",
-      "published": "Thu, 16 Jul 2026 16:00:00 GMT",
-      "seenAt": "2026-12-16T22:26:06.923Z"
-    },
-    {
-      "id": "eeac6a04af4fa80e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Codex became a collaborator for OpenAI’s creative team",
-      "url": "https://openai.com/index/codex-collaborator-creative-team",
-      "published": "Thu, 16 Jul 2026 07:00:00 GMT",
-      "seenAt": "2026-12-16T22:26:06.923Z"
-    },
-    {
-      "id": "6f16a999c8ddd889",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Cars24 scales conversations and builds faster with OpenAI",
-      "url": "https://openai.com/index/cars24",
-      "published": "Thu, 16 Jul 2026 00:00:00 GMT",
-      "seenAt": "2026-12-16T22:26:06.923Z"
-    },
-    {
-      "id": "1e97faa490facd0c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The US is advancing AI safety through state and federal action",
-      "url": "https://openai.com/index/advancing-ai-safety-through-state-and-federal-action",
-      "published": "Wed, 15 Jul 2026 12:00:00 GMT",
-      "seenAt": "2026-12-16T22:26:06.923Z"
-    },
-    {
-      "id": "bab42aca1526c7eb",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "published": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "seenAt": "2026-12-16T14:40:20.781Z"
-    },
-    {
-      "id": "fc362ba711f59d44",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Advancing the price-performance frontier with GPT-5.6",
-      "url": "https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6",
-      "published": "Thu, 30 Jul 2026 10:00:00 GMT",
-      "seenAt": "2026-12-16T14:40:20.781Z"
-    },
-    {
-      "id": "9146ff1756af0f60",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How avatarin built a 24/7 retail agent with GPT-Realtime",
-      "url": "https://openai.com/index/avatarin",
-      "published": "Thu, 30 Jul 2026 00:00:00 GMT",
-      "seenAt": "2026-12-16T14:40:20.781Z"
-    },
-    {
-      "id": "cc8e132c619995d1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How enabling two settings tripled our scores on the ARC-AGI-3 benchmark",
-      "url": "https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores",
-      "published": "Wed, 29 Jul 2026 15:00:00 GMT",
-      "seenAt": "2026-12-16T14:40:20.781Z"
     }
   ]
 }
