@@ -1,9 +1,21 @@
 # 📡 Radar veille IA
 
-Dernier scan : 2026-12-18T02:58:33.769Z (toutes les 30 min, sources officielles).
+Dernier scan : 2026-12-18T09:08:53.051Z (toutes les 30 min, sources officielles).
 
 Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner contre le journal avant d'écrire.
 
+- **OpenAI** — [“Data Center Bandwagon” Campaign: US-targeted influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-data-center-bandwagon) (Mon, 01 Jun 2026 00:00:00 GMT) _détecté 2026-12-18 09:08 UTC_
+- **OpenAI** — [Boston Children’s uses AI to unlock new diagnoses](https://openai.com/index/boston-childrens-hospital) (Fri, 29 May 2026 12:00:00 GMT) _détecté 2026-12-18 09:08 UTC_
+- **OpenAI** — [How Braintrust turns customer requests into code with Codex](https://openai.com/index/braintrust) (Fri, 29 May 2026 12:00:00 GMT) _détecté 2026-12-18 09:08 UTC_
+- **OpenAI** — [Strengthening societal resilience with Rosalind Biodefense](https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense) (Fri, 29 May 2026 03:00:00 GMT) _détecté 2026-12-18 09:08 UTC_
+- **OpenAI** — [A shared playbook for trustworthy third party evaluations](https://openai.com/index/trustworthy-third-party-evaluations-foundations) (Fri, 29 May 2026 00:00:00 GMT) _détecté 2026-12-18 09:08 UTC_
+- **OpenAI** — [How Endava builds an agentic organization with Codex](https://openai.com/index/endava) (Thu, 28 May 2026 12:00:00 GMT) _détecté 2026-12-18 09:08 UTC_
+- **OpenAI** — [OpenAI’s Frontier Governance Framework](https://openai.com/index/openai-frontier-governance-framework) (Thu, 28 May 2026 00:00:00 GMT) _détecté 2026-12-18 09:08 UTC_
+- **OpenAI** — [Cisco and OpenAI redefine enterprise engineering with Codex](https://openai.com/index/cisco) (Wed, 27 May 2026 11:00:00 GMT) _détecté 2026-12-18 09:08 UTC_
+- **OpenAI** — [Building self-improving tax agents with Codex](https://openai.com/index/building-self-improving-tax-agents-with-codex) (Wed, 27 May 2026 07:00:00 GMT) _détecté 2026-12-18 09:08 UTC_
+- **OpenAI** — [Election information and safeguards in 2026](https://openai.com/index/election-safeguards-2026) (Wed, 27 May 2026 00:00:00 GMT) _détecté 2026-12-18 09:08 UTC_
+- **OpenAI** — [Warp’s big bet on building open source with GPT-5.5](https://openai.com/index/warp) (Wed, 27 May 2026 00:00:00 GMT) _détecté 2026-12-18 09:08 UTC_
+- **OpenAI** — [AI is becoming a first hire for small businesses](https://openai.com/index/ai-first-hire-small-business) (Mon, 25 May 2026 00:00:00 GMT) _détecté 2026-12-18 09:08 UTC_
 - **OpenAI** — [How Wasmer used Codex to build a Node.js runtime for the edge](https://openai.com/index/wasmer) (Wed, 03 Jun 2026 12:00:00 GMT) _détecté 2026-12-18 02:58 UTC_
 - **OpenAI** — [A blueprint for democratic governance of frontier AI](https://openai.com/index/frontier-safety-blueprint) (Wed, 03 Jun 2026 10:00:00 GMT) _détecté 2026-12-18 02:58 UTC_
 - **OpenAI** — [OpenAI public policy agenda](https://openai.com/index/public-policy-agenda) (Wed, 03 Jun 2026 10:00:00 GMT) _détecté 2026-12-18 02:58 UTC_
@@ -12,15 +24,3 @@ Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner
 - **OpenAI** — [Codex for every role, tool, and workflow](https://openai.com/index/codex-for-every-role-tool-workflow) (Tue, 02 Jun 2026 09:00:00 GMT) _détecté 2026-12-18 02:58 UTC_
 - **OpenAI** — [Advancing youth safety and opportunity through global leadership](https://openai.com/index/advancing-youth-safety-and-opportunity-through-global-leadership) (Tue, 02 Jun 2026 07:00:00 GMT) _détecté 2026-12-18 02:58 UTC_
 - **OpenAI** — [Codex is becoming a productivity tool for everyone](https://openai.com/index/codex-for-knowledge-work) (Tue, 02 Jun 2026 02:00:00 GMT) _détecté 2026-12-18 02:58 UTC_
-- **OpenAI** — [Our views on AI policy and political advocacy](https://openai.com/index/our-views-on-ai-policy-and-political-advocacy) (Mon, 01 Jun 2026 17:00:00 GMT) _détecté 2026-12-18 02:58 UTC_
-- **OpenAI** — [Building the infrastructure for the Intelligence Age in Michigan](https://openai.com/index/stargate-michigan-data-center) (Mon, 01 Jun 2026 12:00:00 GMT) _détecté 2026-12-18 02:58 UTC_
-- **OpenAI** — [OpenAI frontier models and Codex are now available on AWS](https://openai.com/index/openai-frontier-models-and-codex-are-now-available-on-aws) (Mon, 01 Jun 2026 10:00:00 GMT) _détecté 2026-12-18 02:58 UTC_
-- **OpenAI** — [“Tech and Tariffs” Campaign: Influence activity targeting US tech policy](https://openai.com/index/disrupting-malicious-uses-of-ai-tech-and-tariffs) (Mon, 01 Jun 2026 00:00:00 GMT) _détecté 2026-12-18 02:58 UTC_
-- **OpenAI** — [PRC-linked influence operations are targeting AI debates in the US](https://openai.com/index/prc-linked-influence-operations-ai-debates) (Wed, 10 Jun 2026 12:00:00 GMT) _détecté 2026-12-17 23:42 UTC_
-- **OpenAI** — [From data to decisions: how LSEG is scaling trusted AI](https://openai.com/index/lseg) (Wed, 10 Jun 2026 00:00:00 GMT) _détecté 2026-12-17 23:42 UTC_
-- **OpenAI** — [How engineers at Nextdoor use Codex to build without limits](https://openai.com/index/nextdoor) (Tue, 09 Jun 2026 12:00:00 GMT) _détecté 2026-12-17 23:42 UTC_
-- **OpenAI** — [What Codex unlocks for Notion](https://openai.com/index/notion) (Tue, 09 Jun 2026 10:00:00 GMT) _détecté 2026-12-17 23:42 UTC_
-- **OpenAI** — [Industrial policy for the Intelligence Age](https://openai.com/index/industrial-policy-for-the-intelligence-age) (Tue, 09 Jun 2026 00:00:00 GMT) _détecté 2026-12-17 23:42 UTC_
-- **OpenAI** — [Confidential submission of draft S-1 to the SEC](https://openai.com/index/openai-submits-confidential-s-1) (Mon, 08 Jun 2026 14:00:00 GMT) _détecté 2026-12-17 23:42 UTC_
-- **OpenAI** — [Built to benefit everyone: our plan](https://openai.com/index/built-to-benefit-everyone-our-plan) (Mon, 08 Jun 2026 01:30:00 GMT) _détecté 2026-12-17 23:42 UTC_
-- **OpenAI** — [Introducing the OpenAI Economic Research Exchange](https://openai.com/index/introducing-the-openai-economic-research-exchange) (Mon, 08 Jun 2026 00:00:00 GMT) _détecté 2026-12-17 23:42 UTC_

@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-18T02:58:33.769Z",
+  "updatedAt": "2026-12-18T09:08:53.051Z",
   "count": 100,
   "items": [
+    {
+      "id": "b021d026b0eb12b9",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "“Data Center Bandwagon” Campaign: US-targeted influence activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-data-center-bandwagon",
+      "published": "Mon, 01 Jun 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T09:08:53.051Z"
+    },
+    {
+      "id": "e63fa88b5624cf9a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Boston Children’s uses AI to unlock new diagnoses",
+      "url": "https://openai.com/index/boston-childrens-hospital",
+      "published": "Fri, 29 May 2026 12:00:00 GMT",
+      "seenAt": "2026-12-18T09:08:53.051Z"
+    },
+    {
+      "id": "507ec0fdf6297e19",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Braintrust turns customer requests into code with Codex",
+      "url": "https://openai.com/index/braintrust",
+      "published": "Fri, 29 May 2026 12:00:00 GMT",
+      "seenAt": "2026-12-18T09:08:53.051Z"
+    },
+    {
+      "id": "8337eeb248ea1830",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Strengthening societal resilience with Rosalind Biodefense",
+      "url": "https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense",
+      "published": "Fri, 29 May 2026 03:00:00 GMT",
+      "seenAt": "2026-12-18T09:08:53.051Z"
+    },
+    {
+      "id": "33e1df4abe4ea5f3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "A shared playbook for trustworthy third party evaluations",
+      "url": "https://openai.com/index/trustworthy-third-party-evaluations-foundations",
+      "published": "Fri, 29 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T09:08:53.051Z"
+    },
+    {
+      "id": "c4a9a577612daa8d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Endava builds an agentic organization with Codex",
+      "url": "https://openai.com/index/endava",
+      "published": "Thu, 28 May 2026 12:00:00 GMT",
+      "seenAt": "2026-12-18T09:08:53.051Z"
+    },
+    {
+      "id": "3e9dde27d0980f78",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI’s Frontier Governance Framework",
+      "url": "https://openai.com/index/openai-frontier-governance-framework",
+      "published": "Thu, 28 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T09:08:53.051Z"
+    },
+    {
+      "id": "a1f161b6a344e4fa",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Cisco and OpenAI redefine enterprise engineering with Codex",
+      "url": "https://openai.com/index/cisco",
+      "published": "Wed, 27 May 2026 11:00:00 GMT",
+      "seenAt": "2026-12-18T09:08:53.051Z"
+    },
+    {
+      "id": "9da64821c60f866d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Building self-improving tax agents with Codex",
+      "url": "https://openai.com/index/building-self-improving-tax-agents-with-codex",
+      "published": "Wed, 27 May 2026 07:00:00 GMT",
+      "seenAt": "2026-12-18T09:08:53.051Z"
+    },
+    {
+      "id": "fae225528858b04c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Election information and safeguards in 2026",
+      "url": "https://openai.com/index/election-safeguards-2026",
+      "published": "Wed, 27 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T09:08:53.051Z"
+    },
+    {
+      "id": "b36c91942c4f0187",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Warp’s big bet on building open source with GPT-5.5",
+      "url": "https://openai.com/index/warp",
+      "published": "Wed, 27 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T09:08:53.051Z"
+    },
+    {
+      "id": "ed9f6061321c89ed",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "AI is becoming a first hire for small businesses",
+      "url": "https://openai.com/index/ai-first-hire-small-business",
+      "published": "Mon, 25 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T09:08:53.051Z"
+    },
     {
       "id": "8929ed18dbbc30cf",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores",
       "published": "Wed, 29 Jul 2026 15:00:00 GMT",
       "seenAt": "2026-12-16T14:40:20.781Z"
-    },
-    {
-      "id": "14fd05ad34f9923e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Accelerating scientific discovery with ChatGPT for Academic Researchers",
-      "url": "https://openai.com/index/chatgpt-for-academic-researchers",
-      "published": "Wed, 29 Jul 2026 10:00:00 GMT",
-      "seenAt": "2026-12-16T14:40:20.781Z"
-    },
-    {
-      "id": "6d964f10c3337bbc",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How GPT-5.6 fuses frontier intelligence with frontier efficiency",
-      "url": "https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency",
-      "published": "Wed, 29 Jul 2026 00:00:00 GMT",
-      "seenAt": "2026-12-16T14:40:20.781Z"
-    },
-    {
-      "id": "df22037e3e0ff3ea",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Scientific computing in the age of agentic AI",
-      "url": "https://openai.com/index/scientific-computing-agentic-ai",
-      "published": "Tue, 28 Jul 2026 17:00:00 GMT",
-      "seenAt": "2026-12-16T14:40:20.781Z"
-    },
-    {
-      "id": "f143efbfe201f040",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How AI is expanding what people do at work",
-      "url": "https://openai.com/index/how-ai-is-expanding-what-people-do-at-work",
-      "published": "Mon, 27 Jul 2026 03:30:00 GMT",
-      "seenAt": "2026-12-16T14:40:20.781Z"
-    },
-    {
-      "id": "7569338ee0d35289",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Launching Health in ChatGPT",
-      "url": "https://openai.com/index/health-in-chatgpt",
-      "published": "Thu, 23 Jul 2026 00:00:00 GMT",
-      "seenAt": "2026-12-16T14:40:20.781Z"
-    },
-    {
-      "id": "bd6ce42035f55001",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Building AI infrastructure with the Effingham County community",
-      "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community",
-      "published": "Wed, 22 Jul 2026 13:00:00 GMT",
-      "seenAt": "2026-12-16T14:40:20.781Z"
-    },
-    {
-      "id": "130e23c4bd2f87cb",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How news organizations are using AI to advance their vital missions",
-      "url": "https://openai.com/index/how-news-organizations-are-using-ai",
-      "published": "Wed, 22 Jul 2026 13:00:00 GMT",
-      "seenAt": "2026-12-16T14:40:20.781Z"
-    },
-    {
-      "id": "fc3528d001b5387a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Advancing the next era of national science",
-      "url": "https://openai.com/index/advancing-the-next-era-of-national-science",
-      "published": "Wed, 22 Jul 2026 12:00:00 GMT",
-      "seenAt": "2026-12-16T14:40:20.781Z"
-    },
-    {
-      "id": "3234257a61f6ade9",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "published": "Tue, 15 Dec 2026 18:00:00 GMT",
-      "seenAt": "2026-12-16T03:18:02.939Z"
-    },
-    {
-      "id": "4474ad40f1555cd4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "published": "Tue, 15 Dec 2026 18:00:00 GMT",
-      "seenAt": "2026-12-16T03:18:02.939Z"
-    },
-    {
-      "id": "6276ecf02783ca15",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "published": "Tue, 15 Dec 2026 06:00:00 GMT",
-      "seenAt": "2026-12-16T03:18:02.939Z"
-    },
-    {
-      "id": "b998739adf02806a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
-      "seenAt": "2026-12-16T03:18:02.939Z"
     }
   ]
 }
