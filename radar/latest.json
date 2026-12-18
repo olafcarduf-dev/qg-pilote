@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-18T15:52:32.724Z",
+  "updatedAt": "2026-12-18T20:12:15.685Z",
   "count": 100,
   "items": [
+    {
+      "id": "7937d54a3be5daec",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published": "Fri, 18 Dec 2026 11:30:00 GMT",
+      "seenAt": "2026-12-18T20:12:15.685Z"
+    },
+    {
+      "id": "d7e1ba763c15f50e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "seenAt": "2026-12-18T20:12:15.685Z"
+    },
+    {
+      "id": "3aeade938fbaf241",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "seenAt": "2026-12-18T20:12:15.685Z"
+    },
+    {
+      "id": "73dd2a7b8870ab58",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T20:12:15.685Z"
+    },
+    {
+      "id": "c64312c3121cafd6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Databricks brings GPT-5.5 to enterprise agent workflows",
+      "url": "https://openai.com/index/databricks",
+      "published": "Fri, 15 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T20:12:15.685Z"
+    },
+    {
+      "id": "f486b6f8ef6c8c01",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Operations workflows with ChatGPT",
+      "url": "https://openai.com/academy/chatgpt-work/how-business-operations-teams-use-codex",
+      "published": "Fri, 15 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T20:12:15.685Z"
+    },
+    {
+      "id": "ca03c8de33d6b9a6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Sea's View on the Future of Agentic Software Development with Codex",
+      "url": "https://openai.com/index/sea-david-chen",
+      "published": "Thu, 14 May 2026 20:30:00 GMT",
+      "seenAt": "2026-12-18T20:12:15.685Z"
+    },
+    {
+      "id": "3e12c692082774f4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Work with Codex from anywhere",
+      "url": "https://openai.com/index/work-with-codex-from-anywhere",
+      "published": "Thu, 14 May 2026 13:00:00 GMT",
+      "seenAt": "2026-12-18T20:12:15.685Z"
+    },
+    {
+      "id": "fd608667e64cf7a5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Helping ChatGPT better recognize context in sensitive conversations",
+      "url": "https://openai.com/index/chatgpt-recognize-context-in-sensitive-conversations",
+      "published": "Thu, 14 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T20:12:15.685Z"
+    },
+    {
+      "id": "5502a50a46d6e39e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Building a safe, effective sandbox to enable Codex on Windows",
+      "url": "https://openai.com/index/building-codex-windows-sandbox",
+      "published": "Wed, 13 May 2026 11:00:00 GMT",
+      "seenAt": "2026-12-18T20:12:15.685Z"
+    },
+    {
+      "id": "49432bd70e0887aa",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Our response to the TanStack npm supply chain attack",
+      "url": "https://openai.com/index/our-response-to-the-tanstack-npm-supply-chain-attack",
+      "published": "Wed, 13 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-18T20:12:15.685Z"
+    },
+    {
+      "id": "7d12c750a4ea6f38",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Finance workflows with ChatGPT Work",
+      "url": "https://openai.com/academy/how-finance-teams-use-codex",
+      "published": "Tue, 12 May 2026 15:00:00 GMT",
+      "seenAt": "2026-12-18T20:12:15.685Z"
+    },
     {
       "id": "2958e44acb3bbf99",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex",
       "published": "Tue, 14 Jul 2026 00:00:00 GMT",
       "seenAt": "2026-12-17T02:37:45.116Z"
-    },
-    {
-      "id": "027b05f9d0faae18",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Deutsche Telekom is rewiring telecommunications with AI",
-      "url": "https://openai.com/index/deutsche-telekom",
-      "published": "Fri, 10 Jul 2026 07:00:00 GMT",
-      "seenAt": "2026-12-17T02:37:45.116Z"
-    },
-    {
-      "id": "2c539797fe263ec5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Getting started with ChatGPT",
-      "url": "https://openai.com/academy/getting-started",
-      "published": "Fri, 10 Jul 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T02:37:45.116Z"
-    },
-    {
-      "id": "e799563c0958e055",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-5.6 is now the preferred model in Microsoft 365 Copilot",
-      "url": "https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot",
-      "published": "Thu, 09 Jul 2026 13:00:00 GMT",
-      "seenAt": "2026-12-17T02:37:45.116Z"
-    },
-    {
-      "id": "8fd74bd3f51991b5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-5.5 Bio Bug Bounty",
-      "url": "https://openai.com/index/bio-bug-bounty",
-      "published": "Thu, 09 Jul 2026 10:00:00 GMT",
-      "seenAt": "2026-12-17T02:37:45.116Z"
-    },
-    {
-      "id": "5941cef110c0f469",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "ChatGPT is now a partner for your most ambitious work",
-      "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work",
-      "published": "Thu, 09 Jul 2026 10:00:00 GMT",
-      "seenAt": "2026-12-17T02:37:45.116Z"
-    },
-    {
-      "id": "54ee76ae9206d639",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-5.6: Frontier intelligence that scales with your ambition",
-      "url": "https://openai.com/index/gpt-5-6",
-      "published": "Thu, 09 Jul 2026 10:00:00 GMT",
-      "seenAt": "2026-12-17T02:37:45.116Z"
-    },
-    {
-      "id": "41b85c9cdb7a0122",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Our approach to government and national security partnerships",
-      "url": "https://openai.com/index/government-national-security-partnerships",
-      "published": "Wed, 08 Jul 2026 13:30:00 GMT",
-      "seenAt": "2026-12-17T02:37:45.116Z"
-    },
-    {
-      "id": "eaad4cbcfa7f5327",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Separating signal from noise in coding evaluations",
-      "url": "https://openai.com/index/separating-signal-from-noise-coding-evaluations",
-      "published": "Wed, 08 Jul 2026 13:00:00 GMT",
-      "seenAt": "2026-12-17T02:37:45.116Z"
-    },
-    {
-      "id": "4c652b4198480763",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "published": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "seenAt": "2026-12-16T22:26:06.923Z"
-    },
-    {
-      "id": "c54f46e53d48e304",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing OpenAI Presence",
-      "url": "https://openai.com/index/introducing-openai-presence",
-      "published": "Wed, 22 Jul 2026 05:30:00 GMT",
-      "seenAt": "2026-12-16T22:26:06.923Z"
-    },
-    {
-      "id": "ce627deb992812da",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "NTT DATA Group cuts incident analysis to 30 minutes with Codex",
-      "url": "https://openai.com/index/ntt-data",
-      "published": "Wed, 22 Jul 2026 00:00:00 GMT",
-      "seenAt": "2026-12-16T22:26:06.923Z"
-    },
-    {
-      "id": "d42362617c640879",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing the ChatGPT for small business program",
-      "url": "https://openai.com/index/introducing-chatgpt-small-business-program",
-      "published": "Tue, 21 Jul 2026 17:00:00 GMT",
-      "seenAt": "2026-12-16T22:26:06.923Z"
     }
   ]
 }
