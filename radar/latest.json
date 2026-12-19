@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-19T08:46:38.451Z",
+  "updatedAt": "2026-12-19T14:47:31.944Z",
   "count": 100,
   "items": [
+    {
+      "id": "29e3d13268b3eecb",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "An open-source spec for orchestration: Symphony",
+      "url": "https://openai.com/index/open-source-codex-orchestration-symphony",
+      "published": "Mon, 27 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T14:47:31.944Z"
+    },
+    {
+      "id": "bc507498ac479287",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Choco automates food distribution with AI agents",
+      "url": "https://openai.com/index/choco",
+      "published": "Mon, 27 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T14:47:31.944Z"
+    },
+    {
+      "id": "e1e83761f7ea575f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Our principles",
+      "url": "https://openai.com/index/our-principles",
+      "published": "Sun, 26 Apr 2026 16:00:00 GMT",
+      "seenAt": "2026-12-19T14:47:31.944Z"
+    },
+    {
+      "id": "3fd9feef2846dd33",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Modeling an AI jobs transition",
+      "url": "https://openai.com/index/modeling-ai-jobs-transition",
+      "published": "Sat, 25 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T14:47:31.944Z"
+    },
+    {
+      "id": "cfbb97f4e142ddd9",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-5.5 System Card",
+      "url": "https://openai.com/index/gpt-5-5-system-card",
+      "published": "Thu, 23 Apr 2026 11:00:00 GMT",
+      "seenAt": "2026-12-19T14:47:31.944Z"
+    },
+    {
+      "id": "6e6cdaf0d6010b44",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing GPT-5.5",
+      "url": "https://openai.com/index/introducing-gpt-5-5",
+      "published": "Thu, 23 Apr 2026 11:00:00 GMT",
+      "seenAt": "2026-12-19T14:47:31.944Z"
+    },
+    {
+      "id": "c007a279159d94ea",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Everyday work with ChatGPT",
+      "url": "https://openai.com/academy/how-to-use-chatgpt-work-for-everyday-tasks",
+      "published": "Thu, 23 Apr 2026 10:00:00 GMT",
+      "seenAt": "2026-12-19T14:47:31.944Z"
+    },
+    {
+      "id": "b9cfd90c4451bd3b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Making ChatGPT better for clinicians",
+      "url": "https://openai.com/index/making-chatgpt-better-for-clinicians",
+      "published": "Wed, 22 Apr 2026 15:00:00 GMT",
+      "seenAt": "2026-12-19T14:47:31.944Z"
+    },
+    {
+      "id": "5278705df0e56402",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Speeding up agentic workflows with WebSockets in the Responses API",
+      "url": "https://openai.com/index/speeding-up-agentic-workflows-with-websockets",
+      "published": "Wed, 22 Apr 2026 10:00:00 GMT",
+      "seenAt": "2026-12-19T14:47:31.944Z"
+    },
+    {
+      "id": "1b162ea8d4aa8cdf",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Workspace agents",
+      "url": "https://openai.com/academy/workspace-agents",
+      "published": "Wed, 22 Apr 2026 10:00:00 GMT",
+      "seenAt": "2026-12-19T14:47:31.944Z"
+    },
+    {
+      "id": "c30ec7b01482ca08",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing workspace agents in ChatGPT",
+      "url": "https://openai.com/index/introducing-workspace-agents-in-chatgpt",
+      "published": "Wed, 22 Apr 2026 10:00:00 GMT",
+      "seenAt": "2026-12-19T14:47:31.944Z"
+    },
+    {
+      "id": "e2bf2733d05a142a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing OpenAI Privacy Filter",
+      "url": "https://openai.com/index/introducing-openai-privacy-filter",
+      "published": "Wed, 22 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T14:47:31.944Z"
+    },
     {
       "id": "cc69235e023ba5a2",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/notion",
       "published": "Tue, 09 Jun 2026 10:00:00 GMT",
       "seenAt": "2026-12-17T23:42:52.632Z"
-    },
-    {
-      "id": "31f4bff2af385a2c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Industrial policy for the Intelligence Age",
-      "url": "https://openai.com/index/industrial-policy-for-the-intelligence-age",
-      "published": "Tue, 09 Jun 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T23:42:52.632Z"
-    },
-    {
-      "id": "41e74c1497e421b7",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Confidential submission of draft S-1 to the SEC",
-      "url": "https://openai.com/index/openai-submits-confidential-s-1",
-      "published": "Mon, 08 Jun 2026 14:00:00 GMT",
-      "seenAt": "2026-12-17T23:42:52.632Z"
-    },
-    {
-      "id": "e26a6d525948de9b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Built to benefit everyone: our plan",
-      "url": "https://openai.com/index/built-to-benefit-everyone-our-plan",
-      "published": "Mon, 08 Jun 2026 01:30:00 GMT",
-      "seenAt": "2026-12-17T23:42:52.632Z"
-    },
-    {
-      "id": "2afbcd6f57d21f3c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing the OpenAI Economic Research Exchange",
-      "url": "https://openai.com/index/introducing-the-openai-economic-research-exchange",
-      "published": "Mon, 08 Jun 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T23:42:52.632Z"
-    },
-    {
-      "id": "d0841d29a3627d47",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Endava is redesigning software delivery around AI agents",
-      "url": "https://openai.com/index/endava-frontiers",
-      "published": "Thu, 04 Jun 2026 12:00:00 GMT",
-      "seenAt": "2026-12-17T23:42:52.632Z"
-    },
-    {
-      "id": "58a72a3a66c9437c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Dreaming: Better memory for a more helpful ChatGPT",
-      "url": "https://openai.com/index/chatgpt-memory-dreaming",
-      "published": "Thu, 04 Jun 2026 09:00:00 GMT",
-      "seenAt": "2026-12-17T23:42:52.632Z"
-    },
-    {
-      "id": "dbb39445d06ec7b9",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Biodefense in the Intelligence Age",
-      "url": "https://openai.com/index/biodefense-in-the-intelligence-age",
-      "published": "Thu, 04 Jun 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T23:42:52.632Z"
-    },
-    {
-      "id": "bfb45dcad644b624",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing new capabilities to GPT-Rosalind",
-      "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind",
-      "published": "Wed, 03 Jun 2026 13:15:00 GMT",
-      "seenAt": "2026-12-17T23:42:52.632Z"
-    },
-    {
-      "id": "7379159793efdd5e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "published": "Thu, 17 Dec 2026 17:00:00 GMT",
-      "seenAt": "2026-12-17T20:06:18.843Z"
-    },
-    {
-      "id": "1a8cd099cf1eaeb6",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry",
-      "url": "https://openai.com/index/ai-chemist-improves-reaction",
-      "published": "Wed, 17 Jun 2026 10:00:00 GMT",
-      "seenAt": "2026-12-17T20:06:18.843Z"
-    },
-    {
-      "id": "0088b66458750462",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing LifeSciBench",
-      "url": "https://openai.com/index/introducing-life-sci-bench",
-      "published": "Wed, 17 Jun 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T20:06:18.843Z"
-    },
-    {
-      "id": "b387731f4f83720d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Predicting model behavior before release by simulating deployment",
-      "url": "https://openai.com/index/deployment-simulation",
-      "published": "Tue, 16 Jun 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T20:06:18.843Z"
     }
   ]
 }

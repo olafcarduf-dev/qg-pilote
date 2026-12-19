@@ -1,9 +1,21 @@
 # 📡 Radar veille IA
 
-Dernier scan : 2026-12-19T08:46:38.451Z (toutes les 30 min, sources officielles).
+Dernier scan : 2026-12-19T14:47:31.944Z (toutes les 30 min, sources officielles).
 
 Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner contre le journal avant d'écrire.
 
+- **OpenAI** — [An open-source spec for orchestration: Symphony](https://openai.com/index/open-source-codex-orchestration-symphony) (Mon, 27 Apr 2026 00:00:00 GMT) _détecté 2026-12-19 14:47 UTC_
+- **OpenAI** — [Choco automates food distribution with AI agents](https://openai.com/index/choco) (Mon, 27 Apr 2026 00:00:00 GMT) _détecté 2026-12-19 14:47 UTC_
+- **OpenAI** — [Our principles](https://openai.com/index/our-principles) (Sun, 26 Apr 2026 16:00:00 GMT) _détecté 2026-12-19 14:47 UTC_
+- **OpenAI** — [Modeling an AI jobs transition](https://openai.com/index/modeling-ai-jobs-transition) (Sat, 25 Apr 2026 00:00:00 GMT) _détecté 2026-12-19 14:47 UTC_
+- **OpenAI** — [GPT-5.5 System Card](https://openai.com/index/gpt-5-5-system-card) (Thu, 23 Apr 2026 11:00:00 GMT) _détecté 2026-12-19 14:47 UTC_
+- **OpenAI** — [Introducing GPT-5.5](https://openai.com/index/introducing-gpt-5-5) (Thu, 23 Apr 2026 11:00:00 GMT) _détecté 2026-12-19 14:47 UTC_
+- **OpenAI** — [Everyday work with ChatGPT](https://openai.com/academy/how-to-use-chatgpt-work-for-everyday-tasks) (Thu, 23 Apr 2026 10:00:00 GMT) _détecté 2026-12-19 14:47 UTC_
+- **OpenAI** — [Making ChatGPT better for clinicians](https://openai.com/index/making-chatgpt-better-for-clinicians) (Wed, 22 Apr 2026 15:00:00 GMT) _détecté 2026-12-19 14:47 UTC_
+- **OpenAI** — [Speeding up agentic workflows with WebSockets in the Responses API](https://openai.com/index/speeding-up-agentic-workflows-with-websockets) (Wed, 22 Apr 2026 10:00:00 GMT) _détecté 2026-12-19 14:47 UTC_
+- **OpenAI** — [Workspace agents](https://openai.com/academy/workspace-agents) (Wed, 22 Apr 2026 10:00:00 GMT) _détecté 2026-12-19 14:47 UTC_
+- **OpenAI** — [Introducing workspace agents in ChatGPT](https://openai.com/index/introducing-workspace-agents-in-chatgpt) (Wed, 22 Apr 2026 10:00:00 GMT) _détecté 2026-12-19 14:47 UTC_
+- **OpenAI** — [Introducing OpenAI Privacy Filter](https://openai.com/index/introducing-openai-privacy-filter) (Wed, 22 Apr 2026 00:00:00 GMT) _détecté 2026-12-19 14:47 UTC_
 - **OpenAI** — [Advancing youth safety and wellbeing in EMEA](https://openai.com/index/advancing-youth-safety-in-emea) (Tue, 05 May 2026 00:00:00 GMT) _détecté 2026-12-19 08:46 UTC_
 - **OpenAI** — [New ways to buy ChatGPT ads](https://openai.com/index/new-ways-to-buy-chatgpt-ads) (Tue, 05 May 2026 00:00:00 GMT) _détecté 2026-12-19 08:46 UTC_
 - **OpenAI** — [OpenAI and PwC collaborate to reimagine the office of the CFO](https://openai.com/index/openai-pwc-finance-collaboration) (Mon, 04 May 2026 21:00:00 GMT) _détecté 2026-12-19 08:46 UTC_
@@ -12,15 +24,3 @@ Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner
 - **OpenAI** — [Where the goblins came from](https://openai.com/index/where-the-goblins-came-from) (Wed, 29 Apr 2026 20:00:00 GMT) _détecté 2026-12-19 08:46 UTC_
 - **OpenAI** — [Building the compute infrastructure for the Intelligence Age](https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age) (Wed, 29 Apr 2026 15:00:00 GMT) _détecté 2026-12-19 08:46 UTC_
 - **OpenAI** — [Cybersecurity in the Intelligence Age](https://openai.com/index/cybersecurity-in-the-intelligence-age) (Wed, 29 Apr 2026 04:00:00 GMT) _détecté 2026-12-19 08:46 UTC_
-- **OpenAI** — [Our commitment to community safety](https://openai.com/index/our-commitment-to-community-safety) (Tue, 28 Apr 2026 00:00:00 GMT) _détecté 2026-12-19 08:46 UTC_
-- **OpenAI** — [OpenAI models, Codex, and Managed Agents come to AWS](https://openai.com/index/openai-on-aws) (Tue, 28 Apr 2026 00:00:00 GMT) _détecté 2026-12-19 08:46 UTC_
-- **OpenAI** — [OpenAI available at FedRAMP Moderate](https://openai.com/index/openai-available-at-fedramp-moderate) (Mon, 27 Apr 2026 14:00:00 GMT) _détecté 2026-12-19 08:46 UTC_
-- **OpenAI** — [The next phase of the Microsoft OpenAI partnership](https://openai.com/index/next-phase-of-microsoft-partnership) (Mon, 27 Apr 2026 06:00:00 GMT) _détecté 2026-12-19 08:46 UTC_
-- **OpenAI** — [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors) (Fri, 18 Dec 2026 00:00:00 GMT) _détecté 2026-12-19 02:55 UTC_
-- **OpenAI** — [Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo) (Fri, 18 Dec 2026 00:00:00 GMT) _détecté 2026-12-19 02:55 UTC_
-- **OpenAI** — [Introducing Trusted Contact in ChatGPT](https://openai.com/index/introducing-trusted-contact-in-chatgpt) (Thu, 07 May 2026 00:00:00 GMT) _détecté 2026-12-19 02:55 UTC_
-- **OpenAI** — [Simplex rethinks software development with Codex](https://openai.com/index/simplex) (Thu, 07 May 2026 00:00:00 GMT) _détecté 2026-12-19 02:55 UTC_
-- **OpenAI** — [How ChatGPT learns about the world while protecting privacy](https://openai.com/index/how-chatgpt-protects-privacy) (Wed, 06 May 2026 08:00:00 GMT) _détecté 2026-12-19 02:55 UTC_
-- **OpenAI** — [Singular Bank helps bankers move fast with ChatGPT and Codex](https://openai.com/index/singular-bank) (Wed, 06 May 2026 00:00:00 GMT) _détecté 2026-12-19 02:55 UTC_
-- **OpenAI** — [How frontier firms are pulling ahead](https://openai.com/index/introducing-b2b-signals) (Wed, 06 May 2026 00:00:00 GMT) _détecté 2026-12-19 02:55 UTC_
-- **OpenAI** — [Uber uses OpenAI to help people earn smarter and book faster](https://openai.com/index/uber) (Wed, 06 May 2026 00:00:00 GMT) _détecté 2026-12-19 02:55 UTC_
