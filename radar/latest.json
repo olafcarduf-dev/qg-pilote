@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-19T14:47:31.944Z",
+  "updatedAt": "2026-12-19T18:57:03.122Z",
   "count": 100,
   "items": [
+    {
+      "id": "84d8ed5de18a7300",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing ChatGPT Images 2.0",
+      "url": "https://openai.com/index/introducing-chatgpt-images-2-0",
+      "published": "Tue, 21 Apr 2026 12:00:00 GMT",
+      "seenAt": "2026-12-19T18:57:03.122Z"
+    },
+    {
+      "id": "d9639e2fcb88555e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Scaling Codex to enterprises worldwide",
+      "url": "https://openai.com/index/scaling-codex-to-enterprises-worldwide",
+      "published": "Tue, 21 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T18:57:03.122Z"
+    },
+    {
+      "id": "5e9e3b8754062286",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI helps Hyatt advance AI among colleagues",
+      "url": "https://openai.com/index/hyatt-advances-ai-with-chatgpt-enterprise",
+      "published": "Mon, 20 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T18:57:03.122Z"
+    },
+    {
+      "id": "bed35cf1aaf90dde",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Codex for (almost) everything",
+      "url": "https://openai.com/index/codex-for-almost-everything",
+      "published": "Thu, 16 Apr 2026 10:00:00 GMT",
+      "seenAt": "2026-12-19T18:57:03.122Z"
+    },
+    {
+      "id": "086b474abb81ae20",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing GPT-Rosalind for life sciences research",
+      "url": "https://openai.com/index/introducing-gpt-rosalind",
+      "published": "Thu, 16 Apr 2026 01:00:00 GMT",
+      "seenAt": "2026-12-19T18:57:03.122Z"
+    },
+    {
+      "id": "75a4499fe0eb83f1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Accelerating the cyber defense ecosystem that protects us all",
+      "url": "https://openai.com/index/accelerating-cyber-defense-ecosystem",
+      "published": "Thu, 16 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T18:57:03.122Z"
+    },
+    {
+      "id": "f5300dfb721c84fc",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The next evolution of the Agents SDK",
+      "url": "https://openai.com/index/the-next-evolution-of-the-agents-sdk",
+      "published": "Wed, 15 Apr 2026 10:00:00 GMT",
+      "seenAt": "2026-12-19T18:57:03.122Z"
+    },
+    {
+      "id": "88ece0f5d540703f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Trusted access for the next era of cyber defense",
+      "url": "https://openai.com/index/scaling-trusted-access-for-cyber-defense",
+      "published": "Tue, 14 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T18:57:03.122Z"
+    },
+    {
+      "id": "f3e62d489285a827",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Enterprises power agentic workflows in Cloudflare Agent Cloud with OpenAI",
+      "url": "https://openai.com/index/cloudflare-openai-agent-cloud",
+      "published": "Mon, 13 Apr 2026 06:00:00 GMT",
+      "seenAt": "2026-12-19T18:57:03.122Z"
+    },
+    {
+      "id": "11c496abc34e390b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Financial services",
+      "url": "https://openai.com/academy/financial-services",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T18:57:03.122Z"
+    },
+    {
+      "id": "6bccb64e94d4be82",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Creating images with ChatGPT",
+      "url": "https://openai.com/academy/image-generation",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T18:57:03.122Z"
+    },
+    {
+      "id": "e626cbb736ceaf97",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Research with ChatGPT",
+      "url": "https://openai.com/academy/search-and-deep-research",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T18:57:03.122Z"
+    },
     {
       "id": "29e3d13268b3eecb",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/travelers",
       "published": "Tue, 02 Jun 2026 12:00:00 GMT",
       "seenAt": "2026-12-18T02:58:33.769Z"
-    },
-    {
-      "id": "4740b2087d5dca54",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "ChatGPT Sites",
-      "url": "https://openai.com/academy/chatgpt-sites",
-      "published": "Tue, 02 Jun 2026 10:00:00 GMT",
-      "seenAt": "2026-12-18T02:58:33.769Z"
-    },
-    {
-      "id": "597005b4447f780c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Codex for every role, tool, and workflow",
-      "url": "https://openai.com/index/codex-for-every-role-tool-workflow",
-      "published": "Tue, 02 Jun 2026 09:00:00 GMT",
-      "seenAt": "2026-12-18T02:58:33.769Z"
-    },
-    {
-      "id": "00e733aa15929819",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Advancing youth safety and opportunity through global leadership",
-      "url": "https://openai.com/index/advancing-youth-safety-and-opportunity-through-global-leadership",
-      "published": "Tue, 02 Jun 2026 07:00:00 GMT",
-      "seenAt": "2026-12-18T02:58:33.769Z"
-    },
-    {
-      "id": "8c810ea5d0c79d2f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Codex is becoming a productivity tool for everyone",
-      "url": "https://openai.com/index/codex-for-knowledge-work",
-      "published": "Tue, 02 Jun 2026 02:00:00 GMT",
-      "seenAt": "2026-12-18T02:58:33.769Z"
-    },
-    {
-      "id": "c8b9a6b007c10efd",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Our views on AI policy and political advocacy",
-      "url": "https://openai.com/index/our-views-on-ai-policy-and-political-advocacy",
-      "published": "Mon, 01 Jun 2026 17:00:00 GMT",
-      "seenAt": "2026-12-18T02:58:33.769Z"
-    },
-    {
-      "id": "dadd123def02abdb",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Building the infrastructure for the Intelligence Age in Michigan",
-      "url": "https://openai.com/index/stargate-michigan-data-center",
-      "published": "Mon, 01 Jun 2026 12:00:00 GMT",
-      "seenAt": "2026-12-18T02:58:33.769Z"
-    },
-    {
-      "id": "00ed5eb9be7b5a27",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI frontier models and Codex are now available on AWS",
-      "url": "https://openai.com/index/openai-frontier-models-and-codex-are-now-available-on-aws",
-      "published": "Mon, 01 Jun 2026 10:00:00 GMT",
-      "seenAt": "2026-12-18T02:58:33.769Z"
-    },
-    {
-      "id": "b365f6c426caef5e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "“Tech and Tariffs” Campaign: Influence activity targeting US tech policy",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-tech-and-tariffs",
-      "published": "Mon, 01 Jun 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T02:58:33.769Z"
-    },
-    {
-      "id": "c71f854be1a8bcbe",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "PRC-linked influence operations are targeting AI debates in the US",
-      "url": "https://openai.com/index/prc-linked-influence-operations-ai-debates",
-      "published": "Wed, 10 Jun 2026 12:00:00 GMT",
-      "seenAt": "2026-12-17T23:42:52.632Z"
-    },
-    {
-      "id": "2be94cf799401d49",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "From data to decisions: how LSEG is scaling trusted AI",
-      "url": "https://openai.com/index/lseg",
-      "published": "Wed, 10 Jun 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T23:42:52.632Z"
-    },
-    {
-      "id": "d484de5576e8df56",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How engineers at Nextdoor use Codex to build without limits",
-      "url": "https://openai.com/index/nextdoor",
-      "published": "Tue, 09 Jun 2026 12:00:00 GMT",
-      "seenAt": "2026-12-17T23:42:52.632Z"
-    },
-    {
-      "id": "e8e11bcb3ae64036",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "What Codex unlocks for Notion",
-      "url": "https://openai.com/index/notion",
-      "published": "Tue, 09 Jun 2026 10:00:00 GMT",
-      "seenAt": "2026-12-17T23:42:52.632Z"
     }
   ]
 }
