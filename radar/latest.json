@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-19T18:57:03.122Z",
+  "updatedAt": "2026-12-19T21:49:03.175Z",
   "count": 100,
   "items": [
+    {
+      "id": "183d0cc9c6c922a3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Learn ChatGPT workflows for sales teams",
+      "url": "https://openai.com/academy/sales",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T21:49:03.175Z"
+    },
+    {
+      "id": "c792fea6548e9ed6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Healthcare",
+      "url": "https://openai.com/academy/healthcare",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T21:49:03.175Z"
+    },
+    {
+      "id": "a018ae9534a7624b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Prompting fundamentals",
+      "url": "https://openai.com/academy/prompting",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T21:49:03.175Z"
+    },
+    {
+      "id": "e781bd1ce513b721",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Analyzing data with ChatGPT",
+      "url": "https://openai.com/academy/data-analysis",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T21:49:03.175Z"
+    },
+    {
+      "id": "4914e2b883325f11",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "ChatGPT for research",
+      "url": "https://openai.com/academy/research",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T21:49:03.175Z"
+    },
+    {
+      "id": "4dbb1c1ec2bea53d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Writing with ChatGPT",
+      "url": "https://openai.com/academy/writing",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T21:49:03.175Z"
+    },
+    {
+      "id": "42d64f92ad888846",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Our response to the Axios developer tool compromise",
+      "url": "https://openai.com/index/axios-developer-tool-compromise",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T21:49:03.175Z"
+    },
+    {
+      "id": "bab5fd7819ac7355",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Personalizing ChatGPT",
+      "url": "https://openai.com/academy/personalization",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T21:49:03.175Z"
+    },
+    {
+      "id": "f670b81480b30549",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "ChatGPT for operations teams",
+      "url": "https://openai.com/academy/operations",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T21:49:03.175Z"
+    },
+    {
+      "id": "6ee77fd7519883f4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "ChatGPT for managers",
+      "url": "https://openai.com/academy/managers",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T21:49:03.175Z"
+    },
+    {
+      "id": "15f4dca3d35a5110",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "ChatGPT for customer success teams",
+      "url": "https://openai.com/academy/customer-success",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T21:49:03.175Z"
+    },
+    {
+      "id": "909c28a2bf070247",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "AI fundamentals",
+      "url": "https://openai.com/academy/what-is-ai",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T21:49:03.175Z"
+    },
     {
       "id": "84d8ed5de18a7300",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense",
       "published": "Fri, 29 May 2026 03:00:00 GMT",
       "seenAt": "2026-12-18T09:08:53.051Z"
-    },
-    {
-      "id": "33e1df4abe4ea5f3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "A shared playbook for trustworthy third party evaluations",
-      "url": "https://openai.com/index/trustworthy-third-party-evaluations-foundations",
-      "published": "Fri, 29 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T09:08:53.051Z"
-    },
-    {
-      "id": "c4a9a577612daa8d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Endava builds an agentic organization with Codex",
-      "url": "https://openai.com/index/endava",
-      "published": "Thu, 28 May 2026 12:00:00 GMT",
-      "seenAt": "2026-12-18T09:08:53.051Z"
-    },
-    {
-      "id": "3e9dde27d0980f78",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI’s Frontier Governance Framework",
-      "url": "https://openai.com/index/openai-frontier-governance-framework",
-      "published": "Thu, 28 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T09:08:53.051Z"
-    },
-    {
-      "id": "a1f161b6a344e4fa",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Cisco and OpenAI redefine enterprise engineering with Codex",
-      "url": "https://openai.com/index/cisco",
-      "published": "Wed, 27 May 2026 11:00:00 GMT",
-      "seenAt": "2026-12-18T09:08:53.051Z"
-    },
-    {
-      "id": "9da64821c60f866d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Building self-improving tax agents with Codex",
-      "url": "https://openai.com/index/building-self-improving-tax-agents-with-codex",
-      "published": "Wed, 27 May 2026 07:00:00 GMT",
-      "seenAt": "2026-12-18T09:08:53.051Z"
-    },
-    {
-      "id": "fae225528858b04c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Election information and safeguards in 2026",
-      "url": "https://openai.com/index/election-safeguards-2026",
-      "published": "Wed, 27 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T09:08:53.051Z"
-    },
-    {
-      "id": "b36c91942c4f0187",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Warp’s big bet on building open source with GPT-5.5",
-      "url": "https://openai.com/index/warp",
-      "published": "Wed, 27 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T09:08:53.051Z"
-    },
-    {
-      "id": "ed9f6061321c89ed",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "AI is becoming a first hire for small businesses",
-      "url": "https://openai.com/index/ai-first-hire-small-business",
-      "published": "Mon, 25 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T09:08:53.051Z"
-    },
-    {
-      "id": "8929ed18dbbc30cf",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Wasmer used Codex to build a Node.js runtime for the edge",
-      "url": "https://openai.com/index/wasmer",
-      "published": "Wed, 03 Jun 2026 12:00:00 GMT",
-      "seenAt": "2026-12-18T02:58:33.769Z"
-    },
-    {
-      "id": "fae173f5fba9c3cb",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "A blueprint for democratic governance of frontier AI",
-      "url": "https://openai.com/index/frontier-safety-blueprint",
-      "published": "Wed, 03 Jun 2026 10:00:00 GMT",
-      "seenAt": "2026-12-18T02:58:33.769Z"
-    },
-    {
-      "id": "0a440e310365f466",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI public policy agenda",
-      "url": "https://openai.com/index/public-policy-agenda",
-      "published": "Wed, 03 Jun 2026 10:00:00 GMT",
-      "seenAt": "2026-12-18T02:58:33.769Z"
-    },
-    {
-      "id": "6421a7340260ea9b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Travelers deploys AI-powered claims countrywide with OpenAI",
-      "url": "https://openai.com/index/travelers",
-      "published": "Tue, 02 Jun 2026 12:00:00 GMT",
-      "seenAt": "2026-12-18T02:58:33.769Z"
     }
   ]
 }
