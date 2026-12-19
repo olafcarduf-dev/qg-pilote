@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-18T23:46:14.340Z",
+  "updatedAt": "2026-12-19T02:55:48.275Z",
   "count": 100,
   "items": [
+    {
+      "id": "82e2ef08ecd121b5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T02:55:48.275Z"
+    },
+    {
+      "id": "d0c14dbf5a76a849",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T02:55:48.275Z"
+    },
+    {
+      "id": "fe948365c4d6a69e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing Trusted Contact in ChatGPT",
+      "url": "https://openai.com/index/introducing-trusted-contact-in-chatgpt",
+      "published": "Thu, 07 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T02:55:48.275Z"
+    },
+    {
+      "id": "eed85cf61ed43c59",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Simplex rethinks software development with Codex",
+      "url": "https://openai.com/index/simplex",
+      "published": "Thu, 07 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T02:55:48.275Z"
+    },
+    {
+      "id": "9195cc0cde7d7074",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How ChatGPT learns about the world while protecting privacy",
+      "url": "https://openai.com/index/how-chatgpt-protects-privacy",
+      "published": "Wed, 06 May 2026 08:00:00 GMT",
+      "seenAt": "2026-12-19T02:55:48.275Z"
+    },
+    {
+      "id": "94a93b54a777d726",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Singular Bank helps bankers move fast with ChatGPT and Codex",
+      "url": "https://openai.com/index/singular-bank",
+      "published": "Wed, 06 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T02:55:48.275Z"
+    },
+    {
+      "id": "94f58b450581f2c9",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How frontier firms are pulling ahead",
+      "url": "https://openai.com/index/introducing-b2b-signals",
+      "published": "Wed, 06 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T02:55:48.275Z"
+    },
+    {
+      "id": "8665a96e70ff0510",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Uber uses OpenAI to help people earn smarter and book faster",
+      "url": "https://openai.com/index/uber",
+      "published": "Wed, 06 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T02:55:48.275Z"
+    },
+    {
+      "id": "bdecd9008a33c651",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing ChatGPT Futures: Class of 2026",
+      "url": "https://openai.com/index/introducing-chatgpt-futures-class-of-2026",
+      "published": "Wed, 06 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T02:55:48.275Z"
+    },
+    {
+      "id": "76cbe027f6a80fda",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-5.5 Instant System Card",
+      "url": "https://openai.com/index/gpt-5-5-instant-system-card",
+      "published": "Tue, 05 May 2026 10:00:00 GMT",
+      "seenAt": "2026-12-19T02:55:48.275Z"
+    },
+    {
+      "id": "e9800213f3cd4b8c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-5.5 Instant: smarter, clearer, and more personalized",
+      "url": "https://openai.com/index/gpt-5-5-instant",
+      "published": "Tue, 05 May 2026 10:00:00 GMT",
+      "seenAt": "2026-12-19T02:55:48.275Z"
+    },
+    {
+      "id": "a654fb66813e953f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Unlocking large scale AI training networks with MRC (Multipath Reliable Connection)",
+      "url": "https://openai.com/index/mrc-supercomputer-networking",
+      "published": "Tue, 05 May 2026 10:00:00 GMT",
+      "seenAt": "2026-12-19T02:55:48.275Z"
+    },
     {
       "id": "d89c0cd582d77935",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/gpt-5-immunology-mystery",
       "published": "Tue, 23 Jun 2026 17:00:00 GMT",
       "seenAt": "2026-12-17T15:39:14.644Z"
-    },
-    {
-      "id": "0c794cbb255ff771",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Omio is building the future of conversational travel",
-      "url": "https://openai.com/index/omio",
-      "published": "Tue, 23 Jun 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T15:39:14.644Z"
-    },
-    {
-      "id": "f7e9d38ae7326e72",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Daybreak: Tools for securing every organization in the world",
-      "url": "https://openai.com/index/daybreak-securing-the-world",
-      "published": "Mon, 22 Jun 2026 10:00:00 GMT",
-      "seenAt": "2026-12-17T15:39:14.644Z"
-    },
-    {
-      "id": "f0ab1740b8b7f5b3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Patch the Planet: a Daybreak initiative to support open source maintainers",
-      "url": "https://openai.com/index/patch-the-planet",
-      "published": "Mon, 22 Jun 2026 10:00:00 GMT",
-      "seenAt": "2026-12-17T15:39:14.644Z"
-    },
-    {
-      "id": "6fdda2fdc1d813da",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Codex-maxxing for long-running work",
-      "url": "https://openai.com/index/codex-maxxing-long-running-work",
-      "published": "Mon, 22 Jun 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T15:39:14.644Z"
-    },
-    {
-      "id": "eebdb7f63bb5dd4f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Samsung Electronics brings ChatGPT and Codex to employees",
-      "url": "https://openai.com/index/samsung-electronics-chatgpt-codex-deployment",
-      "published": "Sun, 21 Jun 2026 23:00:00 GMT",
-      "seenAt": "2026-12-17T15:39:14.644Z"
-    },
-    {
-      "id": "217d8a1a56f1c727",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "New usage analytics and updated spend controls for enterprises",
-      "url": "https://openai.com/index/chatgpt-enterprise-spend-controls",
-      "published": "Thu, 18 Jun 2026 17:00:00 GMT",
-      "seenAt": "2026-12-17T15:39:14.644Z"
-    },
-    {
-      "id": "33383567514a4fc8",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Improving health intelligence in ChatGPT",
-      "url": "https://openai.com/index/improving-health-intelligence-in-chatgpt",
-      "published": "Thu, 18 Jun 2026 11:00:00 GMT",
-      "seenAt": "2026-12-17T15:39:14.644Z"
-    },
-    {
-      "id": "2155d7cb8c43e82f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Using AI to help physicians diagnose rare genetic diseases affecting children",
-      "url": "https://openai.com/index/diagnose-rare-childhood-diseases",
-      "published": "Thu, 18 Jun 2026 08:00:00 GMT",
-      "seenAt": "2026-12-17T15:39:14.644Z"
-    },
-    {
-      "id": "de92863115274012",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Helping K–12 educators build practical AI skills",
-      "url": "https://openai.com/index/k-12-educators-practical-skills",
-      "published": "Wed, 08 Jul 2026 10:00:00 GMT",
-      "seenAt": "2026-12-17T08:59:56.621Z"
-    },
-    {
-      "id": "d7499a6963c6e5c4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing GPT-Live",
-      "url": "https://openai.com/index/introducing-gpt-live",
-      "published": "Wed, 08 Jul 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T08:59:56.621Z"
-    },
-    {
-      "id": "60d1b56766e3b677",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Australian Payments Plus moves faster with ChatGPT and Codex",
-      "url": "https://openai.com/index/australian-payments-plus",
-      "published": "Tue, 07 Jul 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T08:59:56.621Z"
-    },
-    {
-      "id": "cb031b5cf3e3be67",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "MUFG aims to become AI-native with OpenAI",
-      "url": "https://openai.com/index/mufg",
-      "published": "Tue, 07 Jul 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T08:59:56.621Z"
     }
   ]
 }
