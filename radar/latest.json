@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-19T02:55:48.275Z",
+  "updatedAt": "2026-12-19T08:46:38.451Z",
   "count": 100,
   "items": [
+    {
+      "id": "cc69235e023ba5a2",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Advancing youth safety and wellbeing in EMEA",
+      "url": "https://openai.com/index/advancing-youth-safety-in-emea",
+      "published": "Tue, 05 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T08:46:38.451Z"
+    },
+    {
+      "id": "c885d324429eab0f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "New ways to buy ChatGPT ads",
+      "url": "https://openai.com/index/new-ways-to-buy-chatgpt-ads",
+      "published": "Tue, 05 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T08:46:38.451Z"
+    },
+    {
+      "id": "9807ae0752f785d8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and PwC collaborate to reimagine the office of the CFO",
+      "url": "https://openai.com/index/openai-pwc-finance-collaboration",
+      "published": "Mon, 04 May 2026 21:00:00 GMT",
+      "seenAt": "2026-12-19T08:46:38.451Z"
+    },
+    {
+      "id": "d6581b92c87ef014",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How OpenAI delivers low-latency voice AI at scale",
+      "url": "https://openai.com/index/delivering-low-latency-voice-ai-at-scale",
+      "published": "Mon, 04 May 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T08:46:38.451Z"
+    },
+    {
+      "id": "92f8ee26a85afd65",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing Advanced Account Security",
+      "url": "https://openai.com/index/advanced-account-security",
+      "published": "Thu, 30 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T08:46:38.451Z"
+    },
+    {
+      "id": "6ce07af346a49ef2",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Where the goblins came from",
+      "url": "https://openai.com/index/where-the-goblins-came-from",
+      "published": "Wed, 29 Apr 2026 20:00:00 GMT",
+      "seenAt": "2026-12-19T08:46:38.451Z"
+    },
+    {
+      "id": "0889e6f0be8e183a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Building the compute infrastructure for the Intelligence Age",
+      "url": "https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age",
+      "published": "Wed, 29 Apr 2026 15:00:00 GMT",
+      "seenAt": "2026-12-19T08:46:38.451Z"
+    },
+    {
+      "id": "6d737041e91d8e01",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Cybersecurity in the Intelligence Age",
+      "url": "https://openai.com/index/cybersecurity-in-the-intelligence-age",
+      "published": "Wed, 29 Apr 2026 04:00:00 GMT",
+      "seenAt": "2026-12-19T08:46:38.451Z"
+    },
+    {
+      "id": "e6284b864c34a324",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Our commitment to community safety",
+      "url": "https://openai.com/index/our-commitment-to-community-safety",
+      "published": "Tue, 28 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T08:46:38.451Z"
+    },
+    {
+      "id": "368128e6f2812923",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI models, Codex, and Managed Agents come to AWS",
+      "url": "https://openai.com/index/openai-on-aws",
+      "published": "Tue, 28 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-19T08:46:38.451Z"
+    },
+    {
+      "id": "bc680bc14e9fe206",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI available at FedRAMP Moderate",
+      "url": "https://openai.com/index/openai-available-at-fedramp-moderate",
+      "published": "Mon, 27 Apr 2026 14:00:00 GMT",
+      "seenAt": "2026-12-19T08:46:38.451Z"
+    },
+    {
+      "id": "ce52abc8a3f020a5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The next phase of the Microsoft OpenAI partnership",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership",
+      "published": "Mon, 27 Apr 2026 06:00:00 GMT",
+      "seenAt": "2026-12-19T08:46:38.451Z"
+    },
     {
       "id": "82e2ef08ecd121b5",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/deployment-simulation",
       "published": "Tue, 16 Jun 2026 00:00:00 GMT",
       "seenAt": "2026-12-17T20:06:18.843Z"
-    },
-    {
-      "id": "888bd1de6f406f7a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing the OpenAI Partner Network",
-      "url": "https://openai.com/index/introducing-openai-partner-network",
-      "published": "Sun, 14 Jun 2026 17:00:00 GMT",
-      "seenAt": "2026-12-17T20:06:18.843Z"
-    },
-    {
-      "id": "e17db83823d25ce6",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "New OpenAI Academy courses for the next era of work",
-      "url": "https://openai.com/index/academy-courses-applying-ai-at-work",
-      "published": "Fri, 12 Jun 2026 10:00:00 GMT",
-      "seenAt": "2026-12-17T20:06:18.843Z"
-    },
-    {
-      "id": "dcc2fd07a9e82426",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Preply combines AI and human tutors to personalize learning",
-      "url": "https://openai.com/index/preply",
-      "published": "Fri, 12 Jun 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T20:06:18.843Z"
-    },
-    {
-      "id": "436a674e3bf2eef7",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How an astrophysicist uses Codex to help simulate black holes",
-      "url": "https://openai.com/index/using-codex-to-simulate-black-holes",
-      "published": "Thu, 11 Jun 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T20:06:18.843Z"
-    },
-    {
-      "id": "8875a0080daca525",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Supporting Europe’s work in ensuring a trustworthy AI ecosystem",
-      "url": "https://openai.com/index/supporting-eu-trustworthy-ai-ecosystem",
-      "published": "Thu, 11 Jun 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T20:06:18.843Z"
-    },
-    {
-      "id": "6600f3e4b9646c4b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI to acquire Ona",
-      "url": "https://openai.com/index/openai-to-acquire-ona",
-      "published": "Thu, 11 Jun 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T20:06:18.843Z"
-    },
-    {
-      "id": "a9f0898c4190e001",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "BBVA puts AI at the core of banking with OpenAI",
-      "url": "https://openai.com/index/bbva",
-      "published": "Thu, 11 Jun 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T20:06:18.843Z"
-    },
-    {
-      "id": "4600462b11c1a928",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Access OpenAI models and Codex through your Oracle cloud commitment",
-      "url": "https://openai.com/index/openai-on-oracle-cloud",
-      "published": "Wed, 10 Jun 2026 20:00:00 GMT",
-      "seenAt": "2026-12-17T20:06:18.843Z"
-    },
-    {
-      "id": "3bf7f4bcfffbb288",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "published": "Thu, 17 Dec 2026 00:00:00 GMT",
-      "seenAt": "2026-12-17T15:39:14.644Z"
-    },
-    {
-      "id": "1a015f5dfa42958d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and Broadcom unveil LLM-optimized inference chip",
-      "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip",
-      "published": "Wed, 24 Jun 2026 06:00:00 GMT",
-      "seenAt": "2026-12-17T15:39:14.644Z"
-    },
-    {
-      "id": "6507bbb3977767d1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Helping build shared standards for advanced AI",
-      "url": "https://openai.com/index/helping-build-shared-standards-for-advanced-ai",
-      "published": "Tue, 23 Jun 2026 13:00:00 GMT",
-      "seenAt": "2026-12-17T15:39:14.644Z"
-    },
-    {
-      "id": "7c36fb32c6285fc2",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How GPT-5 helped immunologist Derya Unutmaz solve a 3-year-old mystery",
-      "url": "https://openai.com/index/gpt-5-immunology-mystery",
-      "published": "Tue, 23 Jun 2026 17:00:00 GMT",
-      "seenAt": "2026-12-17T15:39:14.644Z"
     }
   ]
 }
