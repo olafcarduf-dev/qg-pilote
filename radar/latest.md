@@ -1,9 +1,21 @@
 # 📡 Radar veille IA
 
-Dernier scan : 2026-12-20T10:58:25.390Z (toutes les 30 min, sources officielles).
+Dernier scan : 2026-12-20T15:56:29.547Z (toutes les 30 min, sources officielles).
 
 Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner contre le journal avant d'écrire.
 
+- **OpenAI** — [Codex Security: now in research preview](https://openai.com/index/codex-security-now-in-research-preview) (Fri, 06 Mar 2026 10:00:00 GMT) _détecté 2026-12-20 15:56 UTC_
+- **OpenAI** — [How Descript engineers multilingual video dubbing at scale](https://openai.com/index/descript) (Fri, 06 Mar 2026 00:00:00 GMT) _détecté 2026-12-20 15:56 UTC_
+- **OpenAI** — [How Balyasny Asset Management built an AI research engine](https://openai.com/index/balyasny-asset-management) (Fri, 06 Mar 2026 00:00:00 GMT) _détecté 2026-12-20 15:56 UTC_
+- **OpenAI** — [Introducing GPT-5.4](https://openai.com/index/introducing-gpt-5-4) (Thu, 05 Mar 2026 10:00:00 GMT) _détecté 2026-12-20 15:56 UTC_
+- **OpenAI** — [Reasoning models struggle to control their chains of thought, and that’s good](https://openai.com/index/reasoning-models-chain-of-thought-controllability) (Thu, 05 Mar 2026 10:00:00 GMT) _détecté 2026-12-20 15:56 UTC_
+- **OpenAI** — [GPT-5.4 Thinking System Card](https://openai.com/index/gpt-5-4-thinking-system-card) (Thu, 05 Mar 2026 10:00:00 GMT) _détecté 2026-12-20 15:56 UTC_
+- **OpenAI** — [Ensuring AI use in education leads to opportunity](https://openai.com/index/ai-education-opportunity) (Thu, 05 Mar 2026 09:00:00 GMT) _détecté 2026-12-20 15:56 UTC_
+- **OpenAI** — [VfL Wolfsburg turns ChatGPT into a club-wide capability](https://openai.com/index/vfl-wolfsburg) (Thu, 05 Mar 2026 00:00:00 GMT) _détecté 2026-12-20 15:56 UTC_
+- **OpenAI** — [Introducing the Adoption news channel](https://openai.com/index/introducing-the-adoption-news-channel) (Thu, 05 Mar 2026 00:00:00 GMT) _détecté 2026-12-20 15:56 UTC_
+- **OpenAI** — [Introducing ChatGPT for Excel and new financial data integrations](https://openai.com/index/chatgpt-for-excel) (Thu, 05 Mar 2026 00:00:00 GMT) _détecté 2026-12-20 15:56 UTC_
+- **OpenAI** — [The five AI value models driving business reinvention](https://openai.com/index/the-five-ai-value-models-driving-business-reinvention) (Thu, 05 Mar 2026 00:00:00 GMT) _détecté 2026-12-20 15:56 UTC_
+- **OpenAI** — [Extending single-minus amplitudes to gravitons](https://openai.com/index/extending-single-minus-amplitudes-to-gravitons) (Wed, 04 Mar 2026 10:00:00 GMT) _détecté 2026-12-20 15:56 UTC_
 - **OpenAI** — [How we monitor internal coding agents for misalignment](https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment) (Thu, 19 Mar 2026 10:00:00 GMT) _détecté 2026-12-20 10:58 UTC_
 - **OpenAI** — [OpenAI to acquire Astral](https://openai.com/index/openai-to-acquire-astral) (Thu, 19 Mar 2026 00:00:00 GMT) _détecté 2026-12-20 10:58 UTC_
 - **OpenAI** — [OpenAI Japan announces Japan Teen Safety Blueprint to put teen safety first](https://openai.com/index/japan-teen-safety-blueprint) (Tue, 17 Mar 2026 10:00:00 GMT) _détecté 2026-12-20 10:58 UTC_
@@ -12,15 +24,3 @@ Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner
 - **OpenAI** — [Why Codex Security Doesn’t Include a SAST Report](https://openai.com/index/why-codex-security-doesnt-include-sast) (Mon, 16 Mar 2026 00:00:00 GMT) _détecté 2026-12-20 10:58 UTC_
 - **OpenAI** — [Designing AI agents to resist prompt injection](https://openai.com/index/designing-agents-to-resist-prompt-injection) (Wed, 11 Mar 2026 11:30:00 GMT) _détecté 2026-12-20 10:58 UTC_
 - **OpenAI** — [From model to agent: Equipping the Responses API with a computer environment](https://openai.com/index/equip-responses-api-computer-environment) (Wed, 11 Mar 2026 11:00:00 GMT) _détecté 2026-12-20 10:58 UTC_
-- **OpenAI** — [Rakuten fixes issues twice as fast with Codex](https://openai.com/index/rakuten) (Wed, 11 Mar 2026 00:00:00 GMT) _détecté 2026-12-20 10:58 UTC_
-- **OpenAI** — [Improving instruction hierarchy in frontier LLMs](https://openai.com/index/instruction-hierarchy-challenge) (Tue, 10 Mar 2026 11:00:00 GMT) _détecté 2026-12-20 10:58 UTC_
-- **OpenAI** — [New ways to learn math and science in ChatGPT](https://openai.com/index/new-ways-to-learn-math-and-science-in-chatgpt) (Tue, 10 Mar 2026 10:00:00 GMT) _détecté 2026-12-20 10:58 UTC_
-- **OpenAI** — [OpenAI to acquire Promptfoo](https://openai.com/index/openai-to-acquire-promptfoo) (Mon, 09 Mar 2026 10:00:00 GMT) _détecté 2026-12-20 10:58 UTC_
-- **OpenAI** — [OpenAI acquires TBPN](https://openai.com/index/openai-acquires-tbpn) (Thu, 02 Apr 2026 10:30:00 GMT) _détecté 2026-12-20 05:25 UTC_
-- **OpenAI** — [Codex now offers more flexible pricing for teams](https://openai.com/index/codex-flexible-pricing-for-teams) (Thu, 02 Apr 2026 10:00:00 GMT) _détecté 2026-12-20 05:25 UTC_
-- **OpenAI** — [Gradient Labs gives every bank customer an AI account manager](https://openai.com/index/gradient-labs) (Wed, 01 Apr 2026 02:00:00 GMT) _détecté 2026-12-20 05:25 UTC_
-- **OpenAI** — [Accelerating the next phase of AI](https://openai.com/index/accelerating-the-next-phase-ai) (Tue, 31 Mar 2026 13:00:00 GMT) _détecté 2026-12-20 05:25 UTC_
-- **OpenAI** — [Helping disaster response teams turn AI into action across Asia](https://openai.com/index/helping-disaster-response-teams-asia) (Sun, 29 Mar 2026 22:15:00 GMT) _détecté 2026-12-20 05:25 UTC_
-- **OpenAI** — [STADLER reshapes knowledge work at a 230-year-old company](https://openai.com/index/stadler) (Fri, 27 Mar 2026 22:00:00 GMT) _détecté 2026-12-20 05:25 UTC_
-- **OpenAI** — [Inside our approach to the Model Spec](https://openai.com/index/our-approach-to-the-model-spec) (Wed, 25 Mar 2026 10:00:00 GMT) _détecté 2026-12-20 05:25 UTC_
-- **OpenAI** — [Introducing the OpenAI Safety Bug Bounty program](https://openai.com/index/safety-bug-bounty) (Wed, 25 Mar 2026 00:00:00 GMT) _détecté 2026-12-20 05:25 UTC_

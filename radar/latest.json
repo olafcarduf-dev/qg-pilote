@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-20T10:58:25.390Z",
+  "updatedAt": "2026-12-20T15:56:29.547Z",
   "count": 100,
   "items": [
+    {
+      "id": "f15850658adf779c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Codex Security: now in research preview",
+      "url": "https://openai.com/index/codex-security-now-in-research-preview",
+      "published": "Fri, 06 Mar 2026 10:00:00 GMT",
+      "seenAt": "2026-12-20T15:56:29.547Z"
+    },
+    {
+      "id": "40055e516fc43941",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Descript engineers multilingual video dubbing at scale",
+      "url": "https://openai.com/index/descript",
+      "published": "Fri, 06 Mar 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T15:56:29.547Z"
+    },
+    {
+      "id": "73e2b443794ec4f0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Balyasny Asset Management built an AI research engine",
+      "url": "https://openai.com/index/balyasny-asset-management",
+      "published": "Fri, 06 Mar 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T15:56:29.547Z"
+    },
+    {
+      "id": "778534f656319cb0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing GPT-5.4",
+      "url": "https://openai.com/index/introducing-gpt-5-4",
+      "published": "Thu, 05 Mar 2026 10:00:00 GMT",
+      "seenAt": "2026-12-20T15:56:29.547Z"
+    },
+    {
+      "id": "70d73a6e0656491b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Reasoning models struggle to control their chains of thought, and that’s good",
+      "url": "https://openai.com/index/reasoning-models-chain-of-thought-controllability",
+      "published": "Thu, 05 Mar 2026 10:00:00 GMT",
+      "seenAt": "2026-12-20T15:56:29.547Z"
+    },
+    {
+      "id": "cb4caaecf3d1defa",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-5.4 Thinking System Card",
+      "url": "https://openai.com/index/gpt-5-4-thinking-system-card",
+      "published": "Thu, 05 Mar 2026 10:00:00 GMT",
+      "seenAt": "2026-12-20T15:56:29.547Z"
+    },
+    {
+      "id": "e535c691836b5eb1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Ensuring AI use in education leads to opportunity",
+      "url": "https://openai.com/index/ai-education-opportunity",
+      "published": "Thu, 05 Mar 2026 09:00:00 GMT",
+      "seenAt": "2026-12-20T15:56:29.547Z"
+    },
+    {
+      "id": "2e8458dbf71dbf51",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "VfL Wolfsburg turns ChatGPT into a club-wide capability",
+      "url": "https://openai.com/index/vfl-wolfsburg",
+      "published": "Thu, 05 Mar 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T15:56:29.547Z"
+    },
+    {
+      "id": "4ceb746850375586",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing the Adoption news channel",
+      "url": "https://openai.com/index/introducing-the-adoption-news-channel",
+      "published": "Thu, 05 Mar 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T15:56:29.547Z"
+    },
+    {
+      "id": "70299260bcc5a827",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing ChatGPT for Excel and new financial data integrations",
+      "url": "https://openai.com/index/chatgpt-for-excel",
+      "published": "Thu, 05 Mar 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T15:56:29.547Z"
+    },
+    {
+      "id": "fe905f44e7a8cbe2",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The five AI value models driving business reinvention",
+      "url": "https://openai.com/index/the-five-ai-value-models-driving-business-reinvention",
+      "published": "Thu, 05 Mar 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T15:56:29.547Z"
+    },
+    {
+      "id": "3c9cf98258b71f9c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Extending single-minus amplitudes to gravitons",
+      "url": "https://openai.com/index/extending-single-minus-amplitudes-to-gravitons",
+      "published": "Wed, 04 Mar 2026 10:00:00 GMT",
+      "seenAt": "2026-12-20T15:56:29.547Z"
+    },
     {
       "id": "fd3208099b40794a",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/simplex",
       "published": "Thu, 07 May 2026 00:00:00 GMT",
       "seenAt": "2026-12-19T02:55:48.275Z"
-    },
-    {
-      "id": "9195cc0cde7d7074",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How ChatGPT learns about the world while protecting privacy",
-      "url": "https://openai.com/index/how-chatgpt-protects-privacy",
-      "published": "Wed, 06 May 2026 08:00:00 GMT",
-      "seenAt": "2026-12-19T02:55:48.275Z"
-    },
-    {
-      "id": "94a93b54a777d726",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Singular Bank helps bankers move fast with ChatGPT and Codex",
-      "url": "https://openai.com/index/singular-bank",
-      "published": "Wed, 06 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T02:55:48.275Z"
-    },
-    {
-      "id": "94f58b450581f2c9",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How frontier firms are pulling ahead",
-      "url": "https://openai.com/index/introducing-b2b-signals",
-      "published": "Wed, 06 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T02:55:48.275Z"
-    },
-    {
-      "id": "8665a96e70ff0510",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Uber uses OpenAI to help people earn smarter and book faster",
-      "url": "https://openai.com/index/uber",
-      "published": "Wed, 06 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T02:55:48.275Z"
-    },
-    {
-      "id": "bdecd9008a33c651",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing ChatGPT Futures: Class of 2026",
-      "url": "https://openai.com/index/introducing-chatgpt-futures-class-of-2026",
-      "published": "Wed, 06 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T02:55:48.275Z"
-    },
-    {
-      "id": "76cbe027f6a80fda",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-5.5 Instant System Card",
-      "url": "https://openai.com/index/gpt-5-5-instant-system-card",
-      "published": "Tue, 05 May 2026 10:00:00 GMT",
-      "seenAt": "2026-12-19T02:55:48.275Z"
-    },
-    {
-      "id": "e9800213f3cd4b8c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-5.5 Instant: smarter, clearer, and more personalized",
-      "url": "https://openai.com/index/gpt-5-5-instant",
-      "published": "Tue, 05 May 2026 10:00:00 GMT",
-      "seenAt": "2026-12-19T02:55:48.275Z"
-    },
-    {
-      "id": "a654fb66813e953f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Unlocking large scale AI training networks with MRC (Multipath Reliable Connection)",
-      "url": "https://openai.com/index/mrc-supercomputer-networking",
-      "published": "Tue, 05 May 2026 10:00:00 GMT",
-      "seenAt": "2026-12-19T02:55:48.275Z"
-    },
-    {
-      "id": "d89c0cd582d77935",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T23:46:14.340Z"
-    },
-    {
-      "id": "c31ba2e9026be78e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "What Parameter Golf taught us about AI-assisted research",
-      "url": "https://openai.com/index/what-parameter-golf-taught-us",
-      "published": "Tue, 12 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T23:46:14.340Z"
-    },
-    {
-      "id": "6498bc3d305077ce",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How NVIDIA engineers and researchers build with Codex",
-      "url": "https://openai.com/index/nvidia",
-      "published": "Tue, 12 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T23:46:14.340Z"
-    },
-    {
-      "id": "8a196e8c3ae2cd2b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "AutoScout24 scales engineering with AI-powered workflows",
-      "url": "https://openai.com/index/autoscout24",
-      "published": "Tue, 12 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T23:46:14.340Z"
     }
   ]
 }
