@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-20T15:56:29.547Z",
+  "updatedAt": "2026-12-20T19:42:50.377Z",
   "count": 100,
   "items": [
+    {
+      "id": "4408edb280a0419a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Understanding AI and learning outcomes",
+      "url": "https://openai.com/index/understanding-ai-and-learning-outcomes",
+      "published": "Wed, 04 Mar 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T19:42:50.377Z"
+    },
+    {
+      "id": "47744e1c25f2fe4c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Axios uses AI to help deliver high-impact local journalism",
+      "url": "https://openai.com/index/axios-allison-murphy",
+      "published": "Wed, 04 Mar 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T19:42:50.377Z"
+    },
+    {
+      "id": "dff56ece1971ce54",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-5.3 Instant: Smoother, more useful everyday conversations",
+      "url": "https://openai.com/index/gpt-5-3-instant",
+      "published": "Tue, 03 Mar 2026 10:00:00 GMT",
+      "seenAt": "2026-12-20T19:42:50.377Z"
+    },
+    {
+      "id": "f44579b21e9e5fdb",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-5.3 Instant System Card",
+      "url": "https://openai.com/index/gpt-5-3-instant-system-card",
+      "published": "Tue, 03 Mar 2026 10:00:00 GMT",
+      "seenAt": "2026-12-20T19:42:50.377Z"
+    },
+    {
+      "id": "7fc87634da57c097",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Our agreement with the Department of War",
+      "url": "https://openai.com/index/our-agreement-with-the-department-of-war",
+      "published": "Sat, 28 Feb 2026 12:30:00 GMT",
+      "seenAt": "2026-12-20T19:42:50.377Z"
+    },
+    {
+      "id": "8c87fa05a78ceb8f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Joint Statement from OpenAI and Microsoft",
+      "url": "https://openai.com/index/continuing-microsoft-partnership",
+      "published": "Fri, 27 Feb 2026 05:30:00 GMT",
+      "seenAt": "2026-12-20T19:42:50.377Z"
+    },
+    {
+      "id": "794d4515e72219ef",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Scaling AI for everyone",
+      "url": "https://openai.com/index/scaling-ai-for-everyone",
+      "published": "Fri, 27 Feb 2026 05:30:00 GMT",
+      "seenAt": "2026-12-20T19:42:50.377Z"
+    },
+    {
+      "id": "11f28611545f156e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and Amazon announce strategic partnership",
+      "url": "https://openai.com/index/amazon-partnership",
+      "published": "Fri, 27 Feb 2026 05:30:00 GMT",
+      "seenAt": "2026-12-20T19:42:50.377Z"
+    },
+    {
+      "id": "0b6632a60f074d90",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock",
+      "url": "https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock",
+      "published": "Fri, 27 Feb 2026 05:30:00 GMT",
+      "seenAt": "2026-12-20T19:42:50.377Z"
+    },
+    {
+      "id": "54ea56b76bbab583",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "An update on our mental health-related work",
+      "url": "https://openai.com/index/update-on-mental-health-related-work",
+      "published": "Fri, 27 Feb 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T19:42:50.377Z"
+    },
+    {
+      "id": "5087a3cf6418e62f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Pacific Northwest National Laboratory and OpenAI partner to accelerate federal permitting",
+      "url": "https://openai.com/index/pacific-northwest-national-laboratory",
+      "published": "Thu, 26 Feb 2026 10:00:00 GMT",
+      "seenAt": "2026-12-20T19:42:50.377Z"
+    },
+    {
+      "id": "32604a90d1aea354",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI Codex and Figma launch seamless code-to-design experience",
+      "url": "https://openai.com/index/figma-partnership",
+      "published": "Thu, 26 Feb 2026 06:00:00 GMT",
+      "seenAt": "2026-12-20T19:42:50.377Z"
+    },
     {
       "id": "f15850658adf779c",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/delivering-low-latency-voice-ai-at-scale",
       "published": "Mon, 04 May 2026 00:00:00 GMT",
       "seenAt": "2026-12-19T08:46:38.451Z"
-    },
-    {
-      "id": "92f8ee26a85afd65",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing Advanced Account Security",
-      "url": "https://openai.com/index/advanced-account-security",
-      "published": "Thu, 30 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T08:46:38.451Z"
-    },
-    {
-      "id": "6ce07af346a49ef2",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Where the goblins came from",
-      "url": "https://openai.com/index/where-the-goblins-came-from",
-      "published": "Wed, 29 Apr 2026 20:00:00 GMT",
-      "seenAt": "2026-12-19T08:46:38.451Z"
-    },
-    {
-      "id": "0889e6f0be8e183a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Building the compute infrastructure for the Intelligence Age",
-      "url": "https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age",
-      "published": "Wed, 29 Apr 2026 15:00:00 GMT",
-      "seenAt": "2026-12-19T08:46:38.451Z"
-    },
-    {
-      "id": "6d737041e91d8e01",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Cybersecurity in the Intelligence Age",
-      "url": "https://openai.com/index/cybersecurity-in-the-intelligence-age",
-      "published": "Wed, 29 Apr 2026 04:00:00 GMT",
-      "seenAt": "2026-12-19T08:46:38.451Z"
-    },
-    {
-      "id": "e6284b864c34a324",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Our commitment to community safety",
-      "url": "https://openai.com/index/our-commitment-to-community-safety",
-      "published": "Tue, 28 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T08:46:38.451Z"
-    },
-    {
-      "id": "368128e6f2812923",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI models, Codex, and Managed Agents come to AWS",
-      "url": "https://openai.com/index/openai-on-aws",
-      "published": "Tue, 28 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T08:46:38.451Z"
-    },
-    {
-      "id": "bc680bc14e9fe206",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI available at FedRAMP Moderate",
-      "url": "https://openai.com/index/openai-available-at-fedramp-moderate",
-      "published": "Mon, 27 Apr 2026 14:00:00 GMT",
-      "seenAt": "2026-12-19T08:46:38.451Z"
-    },
-    {
-      "id": "ce52abc8a3f020a5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The next phase of the Microsoft OpenAI partnership",
-      "url": "https://openai.com/index/next-phase-of-microsoft-partnership",
-      "published": "Mon, 27 Apr 2026 06:00:00 GMT",
-      "seenAt": "2026-12-19T08:46:38.451Z"
-    },
-    {
-      "id": "82e2ef08ecd121b5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T02:55:48.275Z"
-    },
-    {
-      "id": "d0c14dbf5a76a849",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T02:55:48.275Z"
-    },
-    {
-      "id": "fe948365c4d6a69e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing Trusted Contact in ChatGPT",
-      "url": "https://openai.com/index/introducing-trusted-contact-in-chatgpt",
-      "published": "Thu, 07 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T02:55:48.275Z"
-    },
-    {
-      "id": "eed85cf61ed43c59",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Simplex rethinks software development with Codex",
-      "url": "https://openai.com/index/simplex",
-      "published": "Thu, 07 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T02:55:48.275Z"
     }
   ]
 }
