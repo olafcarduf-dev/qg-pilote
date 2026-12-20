@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-20T05:25:23.466Z",
+  "updatedAt": "2026-12-20T10:58:25.390Z",
   "count": 100,
   "items": [
+    {
+      "id": "fd3208099b40794a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How we monitor internal coding agents for misalignment",
+      "url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment",
+      "published": "Thu, 19 Mar 2026 10:00:00 GMT",
+      "seenAt": "2026-12-20T10:58:25.390Z"
+    },
+    {
+      "id": "625785a3d5f593f2",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI to acquire Astral",
+      "url": "https://openai.com/index/openai-to-acquire-astral",
+      "published": "Thu, 19 Mar 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T10:58:25.390Z"
+    },
+    {
+      "id": "1e673d33f79738b4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI Japan announces Japan Teen Safety Blueprint to put teen safety first",
+      "url": "https://openai.com/index/japan-teen-safety-blueprint",
+      "published": "Tue, 17 Mar 2026 10:00:00 GMT",
+      "seenAt": "2026-12-20T10:58:25.390Z"
+    },
+    {
+      "id": "c3d41e50070e87e4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing GPT-5.4 mini and nano",
+      "url": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano",
+      "published": "Tue, 17 Mar 2026 10:00:00 GMT",
+      "seenAt": "2026-12-20T10:58:25.390Z"
+    },
+    {
+      "id": "e4cbc2849b39c989",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Equipping workers with insights about compensation",
+      "url": "https://openai.com/index/equipping-workers-with-insights-about-compensation",
+      "published": "Tue, 17 Mar 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T10:58:25.390Z"
+    },
+    {
+      "id": "bae4347eaebc2477",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Why Codex Security Doesn’t Include a SAST Report",
+      "url": "https://openai.com/index/why-codex-security-doesnt-include-sast",
+      "published": "Mon, 16 Mar 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T10:58:25.390Z"
+    },
+    {
+      "id": "86852cb22192e820",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Designing AI agents to resist prompt injection",
+      "url": "https://openai.com/index/designing-agents-to-resist-prompt-injection",
+      "published": "Wed, 11 Mar 2026 11:30:00 GMT",
+      "seenAt": "2026-12-20T10:58:25.390Z"
+    },
+    {
+      "id": "d4732a41e5a2e0ab",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "From model to agent: Equipping the Responses API with a computer environment",
+      "url": "https://openai.com/index/equip-responses-api-computer-environment",
+      "published": "Wed, 11 Mar 2026 11:00:00 GMT",
+      "seenAt": "2026-12-20T10:58:25.390Z"
+    },
+    {
+      "id": "34e6351b3e4dcc30",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Rakuten fixes issues twice as fast with Codex",
+      "url": "https://openai.com/index/rakuten",
+      "published": "Wed, 11 Mar 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T10:58:25.390Z"
+    },
+    {
+      "id": "458a72f18aa6f987",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Improving instruction hierarchy in frontier LLMs",
+      "url": "https://openai.com/index/instruction-hierarchy-challenge",
+      "published": "Tue, 10 Mar 2026 11:00:00 GMT",
+      "seenAt": "2026-12-20T10:58:25.390Z"
+    },
+    {
+      "id": "88306bd64ac11846",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "New ways to learn math and science in ChatGPT",
+      "url": "https://openai.com/index/new-ways-to-learn-math-and-science-in-chatgpt",
+      "published": "Tue, 10 Mar 2026 10:00:00 GMT",
+      "seenAt": "2026-12-20T10:58:25.390Z"
+    },
+    {
+      "id": "bdffd4a95bf1bb86",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI to acquire Promptfoo",
+      "url": "https://openai.com/index/openai-to-acquire-promptfoo",
+      "published": "Mon, 09 Mar 2026 10:00:00 GMT",
+      "seenAt": "2026-12-20T10:58:25.390Z"
+    },
     {
       "id": "627413d21cd79941",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/autoscout24",
       "published": "Tue, 12 May 2026 00:00:00 GMT",
       "seenAt": "2026-12-18T23:46:14.340Z"
-    },
-    {
-      "id": "e13dc335beb06d7d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How ChatGPT adoption broadened in early 2026",
-      "url": "https://openai.com/signals/research/2026q1-update",
-      "published": "Mon, 11 May 2026 15:00:00 GMT",
-      "seenAt": "2026-12-18T23:46:14.340Z"
-    },
-    {
-      "id": "ee5564e4d43f9040",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI Campus Network: Student club interest form",
-      "url": "https://openai.com/index/openai-campus-network-student-club-interest-form",
-      "published": "Mon, 11 May 2026 10:00:00 GMT",
-      "seenAt": "2026-12-18T23:46:14.340Z"
-    },
-    {
-      "id": "4ca12da2ae6a65c2",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How enterprises are scaling AI",
-      "url": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
-      "published": "Mon, 11 May 2026 10:00:00 GMT",
-      "seenAt": "2026-12-18T23:46:14.340Z"
-    },
-    {
-      "id": "68e94ee2f13a7ca6",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI launches DeployCo to help businesses build around intelligence",
-      "url": "https://openai.com/index/openai-launches-the-deployment-company",
-      "published": "Mon, 11 May 2026 06:00:00 GMT",
-      "seenAt": "2026-12-18T23:46:14.340Z"
-    },
-    {
-      "id": "91ec1ce9a5cf0cec",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Running Codex safely at OpenAI",
-      "url": "https://openai.com/index/running-codex-safely",
-      "published": "Fri, 08 May 2026 12:30:00 GMT",
-      "seenAt": "2026-12-18T23:46:14.340Z"
-    },
-    {
-      "id": "288ea344bbe070b9",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Scaling Trusted Access for Cyber with GPT-5.5 and GPT-5.5-Cyber",
-      "url": "https://openai.com/index/gpt-5-5-with-trusted-access-for-cyber",
-      "published": "Thu, 07 May 2026 13:00:00 GMT",
-      "seenAt": "2026-12-18T23:46:14.340Z"
-    },
-    {
-      "id": "e41b9b9c2133078d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Parloa builds service agents customers want to talk to",
-      "url": "https://openai.com/index/parloa",
-      "published": "Thu, 07 May 2026 11:00:00 GMT",
-      "seenAt": "2026-12-18T23:46:14.340Z"
-    },
-    {
-      "id": "4ba89a634a8ba847",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Advancing voice intelligence with new models in the API",
-      "url": "https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api",
-      "published": "Thu, 07 May 2026 10:00:00 GMT",
-      "seenAt": "2026-12-18T23:46:14.340Z"
-    },
-    {
-      "id": "7937d54a3be5daec",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "published": "Fri, 18 Dec 2026 11:30:00 GMT",
-      "seenAt": "2026-12-18T20:12:15.685Z"
-    },
-    {
-      "id": "d7e1ba763c15f50e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "seenAt": "2026-12-18T20:12:15.685Z"
-    },
-    {
-      "id": "3aeade938fbaf241",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "seenAt": "2026-12-18T20:12:15.685Z"
-    },
-    {
-      "id": "73dd2a7b8870ab58",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T20:12:15.685Z"
     }
   ]
 }
