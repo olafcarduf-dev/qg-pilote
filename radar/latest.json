@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-20T19:42:50.377Z",
+  "updatedAt": "2026-12-20T22:55:49.409Z",
   "count": 100,
   "items": [
+    {
+      "id": "bc176ad0fcac98cf",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Disrupting malicious uses of AI | February 2026",
+      "url": "https://openai.com/index/disrupting-malicious-ai-uses",
+      "published": "Wed, 25 Feb 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T22:55:49.409Z"
+    },
+    {
+      "id": "2ef2d61adeb4fb2f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Arvind KC appointed Chief People Officer",
+      "url": "https://openai.com/index/arvind-kc-chief-people-officer",
+      "published": "Tue, 24 Feb 2026 13:40:00 GMT",
+      "seenAt": "2026-12-20T22:55:49.409Z"
+    },
+    {
+      "id": "b958e58176b78cc8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Why we no longer evaluate SWE-bench Verified",
+      "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified",
+      "published": "Mon, 23 Feb 2026 11:00:00 GMT",
+      "seenAt": "2026-12-20T22:55:49.409Z"
+    },
+    {
+      "id": "4526d33ef1a20060",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI announces Frontier Alliance Partners",
+      "url": "https://openai.com/index/frontier-alliance-partners",
+      "published": "Mon, 23 Feb 2026 05:30:00 GMT",
+      "seenAt": "2026-12-20T22:55:49.409Z"
+    },
+    {
+      "id": "198248560f4d2066",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Our First Proof submissions",
+      "url": "https://openai.com/index/first-proof-submissions",
+      "published": "Fri, 20 Feb 2026 14:30:00 GMT",
+      "seenAt": "2026-12-20T22:55:49.409Z"
+    },
+    {
+      "id": "a3ef4d9d087b8866",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Advancing independent research on AI alignment",
+      "url": "https://openai.com/index/advancing-independent-research-ai-alignment",
+      "published": "Thu, 19 Feb 2026 18:00:00 GMT",
+      "seenAt": "2026-12-20T22:55:49.409Z"
+    },
+    {
+      "id": "14da3f6649257f2e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing OpenAI for India",
+      "url": "https://openai.com/index/openai-for-india",
+      "published": "Wed, 18 Feb 2026 21:00:00 GMT",
+      "seenAt": "2026-12-20T22:55:49.409Z"
+    },
+    {
+      "id": "71e1d3f50bfa8a6e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing EVMbench",
+      "url": "https://openai.com/index/introducing-evmbench",
+      "published": "Wed, 18 Feb 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T22:55:49.409Z"
+    },
+    {
+      "id": "71e8d02564c57357",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-5.2 derives a new result in theoretical physics",
+      "url": "https://openai.com/index/new-result-theoretical-physics",
+      "published": "Fri, 13 Feb 2026 11:00:00 GMT",
+      "seenAt": "2026-12-20T22:55:49.409Z"
+    },
+    {
+      "id": "8e5f6dedd5975991",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing Lockdown Mode and Elevated Risk labels in ChatGPT",
+      "url": "https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt",
+      "published": "Fri, 13 Feb 2026 10:00:00 GMT",
+      "seenAt": "2026-12-20T22:55:49.409Z"
+    },
+    {
+      "id": "956f105c951f523f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Beyond rate limits: scaling access to Codex and Sora",
+      "url": "https://openai.com/index/beyond-rate-limits",
+      "published": "Fri, 13 Feb 2026 09:00:00 GMT",
+      "seenAt": "2026-12-20T22:55:49.409Z"
+    },
+    {
+      "id": "d480f86c234cd54d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Scaling social science research",
+      "url": "https://openai.com/index/scaling-social-science-research",
+      "published": "Fri, 13 Feb 2026 09:00:00 GMT",
+      "seenAt": "2026-12-20T22:55:49.409Z"
+    },
     {
       "id": "4408edb280a0419a",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/modeling-ai-jobs-transition",
       "published": "Sat, 25 Apr 2026 00:00:00 GMT",
       "seenAt": "2026-12-19T14:47:31.944Z"
-    },
-    {
-      "id": "cfbb97f4e142ddd9",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-5.5 System Card",
-      "url": "https://openai.com/index/gpt-5-5-system-card",
-      "published": "Thu, 23 Apr 2026 11:00:00 GMT",
-      "seenAt": "2026-12-19T14:47:31.944Z"
-    },
-    {
-      "id": "6e6cdaf0d6010b44",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing GPT-5.5",
-      "url": "https://openai.com/index/introducing-gpt-5-5",
-      "published": "Thu, 23 Apr 2026 11:00:00 GMT",
-      "seenAt": "2026-12-19T14:47:31.944Z"
-    },
-    {
-      "id": "c007a279159d94ea",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Everyday work with ChatGPT",
-      "url": "https://openai.com/academy/how-to-use-chatgpt-work-for-everyday-tasks",
-      "published": "Thu, 23 Apr 2026 10:00:00 GMT",
-      "seenAt": "2026-12-19T14:47:31.944Z"
-    },
-    {
-      "id": "b9cfd90c4451bd3b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Making ChatGPT better for clinicians",
-      "url": "https://openai.com/index/making-chatgpt-better-for-clinicians",
-      "published": "Wed, 22 Apr 2026 15:00:00 GMT",
-      "seenAt": "2026-12-19T14:47:31.944Z"
-    },
-    {
-      "id": "5278705df0e56402",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Speeding up agentic workflows with WebSockets in the Responses API",
-      "url": "https://openai.com/index/speeding-up-agentic-workflows-with-websockets",
-      "published": "Wed, 22 Apr 2026 10:00:00 GMT",
-      "seenAt": "2026-12-19T14:47:31.944Z"
-    },
-    {
-      "id": "1b162ea8d4aa8cdf",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Workspace agents",
-      "url": "https://openai.com/academy/workspace-agents",
-      "published": "Wed, 22 Apr 2026 10:00:00 GMT",
-      "seenAt": "2026-12-19T14:47:31.944Z"
-    },
-    {
-      "id": "c30ec7b01482ca08",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing workspace agents in ChatGPT",
-      "url": "https://openai.com/index/introducing-workspace-agents-in-chatgpt",
-      "published": "Wed, 22 Apr 2026 10:00:00 GMT",
-      "seenAt": "2026-12-19T14:47:31.944Z"
-    },
-    {
-      "id": "e2bf2733d05a142a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing OpenAI Privacy Filter",
-      "url": "https://openai.com/index/introducing-openai-privacy-filter",
-      "published": "Wed, 22 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T14:47:31.944Z"
-    },
-    {
-      "id": "cc69235e023ba5a2",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Advancing youth safety and wellbeing in EMEA",
-      "url": "https://openai.com/index/advancing-youth-safety-in-emea",
-      "published": "Tue, 05 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T08:46:38.451Z"
-    },
-    {
-      "id": "c885d324429eab0f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "New ways to buy ChatGPT ads",
-      "url": "https://openai.com/index/new-ways-to-buy-chatgpt-ads",
-      "published": "Tue, 05 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T08:46:38.451Z"
-    },
-    {
-      "id": "9807ae0752f785d8",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and PwC collaborate to reimagine the office of the CFO",
-      "url": "https://openai.com/index/openai-pwc-finance-collaboration",
-      "published": "Mon, 04 May 2026 21:00:00 GMT",
-      "seenAt": "2026-12-19T08:46:38.451Z"
-    },
-    {
-      "id": "d6581b92c87ef014",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How OpenAI delivers low-latency voice AI at scale",
-      "url": "https://openai.com/index/delivering-low-latency-voice-ai-at-scale",
-      "published": "Mon, 04 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T08:46:38.451Z"
     }
   ]
 }
