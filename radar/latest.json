@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-19T21:49:03.175Z",
+  "updatedAt": "2026-12-20T00:14:47.830Z",
   "count": 100,
   "items": [
+    {
+      "id": "67274246ea9f6d1f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Using projects in ChatGPT",
+      "url": "https://openai.com/academy/projects",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T00:14:47.830Z"
+    },
+    {
+      "id": "39c29e13e298c113",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Using skills",
+      "url": "https://openai.com/academy/skills",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T00:14:47.830Z"
+    },
+    {
+      "id": "51ce8504ce132f3e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "ChatGPT for marketing teams",
+      "url": "https://openai.com/academy/marketing",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T00:14:47.830Z"
+    },
+    {
+      "id": "a73b17417cccc9d9",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Learn ChatGPT workflows for finance teams",
+      "url": "https://openai.com/academy/finance",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T00:14:47.830Z"
+    },
+    {
+      "id": "bc7e7f5c918d52a4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Applications of AI at OpenAI",
+      "url": "https://openai.com/academy/applications-of-ai",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T00:14:47.830Z"
+    },
+    {
+      "id": "4c2fa33ea84fbefa",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Working with files in ChatGPT",
+      "url": "https://openai.com/academy/working-with-files",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T00:14:47.830Z"
+    },
+    {
+      "id": "e7ee83693ccb7abf",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Responsible and safe use of AI",
+      "url": "https://openai.com/academy/responsible-and-safe-use",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T00:14:47.830Z"
+    },
+    {
+      "id": "534a735927e04020",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Brainstorming with ChatGPT",
+      "url": "https://openai.com/academy/brainstorming",
+      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T00:14:47.830Z"
+    },
+    {
+      "id": "284df27bcb93b21d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "CyberAgent moves faster with ChatGPT Enterprise and Codex",
+      "url": "https://openai.com/index/cyberagent",
+      "published": "Thu, 09 Apr 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T00:14:47.830Z"
+    },
+    {
+      "id": "1c7f2b6158ff540e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The next phase of enterprise AI",
+      "url": "https://openai.com/index/next-phase-of-enterprise-ai",
+      "published": "Wed, 08 Apr 2026 14:00:00 GMT",
+      "seenAt": "2026-12-20T00:14:47.830Z"
+    },
+    {
+      "id": "54bfe59297d42836",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing the Child Safety Blueprint",
+      "url": "https://openai.com/index/introducing-child-safety-blueprint",
+      "published": "Wed, 08 Apr 2026 05:00:00 GMT",
+      "seenAt": "2026-12-20T00:14:47.830Z"
+    },
+    {
+      "id": "703e1a7c3252b257",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Announcing the OpenAI Safety Fellowship",
+      "url": "https://openai.com/index/introducing-openai-safety-fellowship",
+      "published": "Mon, 06 Apr 2026 10:00:00 GMT",
+      "seenAt": "2026-12-20T00:14:47.830Z"
+    },
     {
       "id": "183d0cc9c6c922a3",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/adventhealth",
       "published": "Thu, 21 May 2026 12:00:00 GMT",
       "seenAt": "2026-12-18T15:52:32.724Z"
-    },
-    {
-      "id": "52bd1afbd88b0592",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The next phase of OpenAI’s Education for Countries",
-      "url": "https://openai.com/index/the-next-phase-of-education-for-countries",
-      "published": "Wed, 20 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T15:52:32.724Z"
-    },
-    {
-      "id": "cb920945cfca046c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Ramp engineers accelerate code review with Codex",
-      "url": "https://openai.com/index/ramp",
-      "published": "Wed, 20 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T15:52:32.724Z"
-    },
-    {
-      "id": "7f625f66633806e0",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "An OpenAI model has disproved a central conjecture in discrete geometry",
-      "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture",
-      "published": "Wed, 20 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T15:52:32.724Z"
-    },
-    {
-      "id": "e0640ad0320ce67f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing OpenAI for Singapore",
-      "url": "https://openai.com/index/introducing-openai-for-singapore",
-      "published": "Tue, 19 May 2026 20:30:00 GMT",
-      "seenAt": "2026-12-18T15:52:32.724Z"
-    },
-    {
-      "id": "4f1431164463c271",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Advancing content provenance for a safer, more transparent AI ecosystem",
-      "url": "https://openai.com/index/advancing-content-provenance",
-      "published": "Tue, 19 May 2026 10:45:00 GMT",
-      "seenAt": "2026-12-18T15:52:32.724Z"
-    },
-    {
-      "id": "210c7a7c78264981",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and Dell partner to bring Codex to hybrid and on-premise enterprise environments",
-      "url": "https://openai.com/index/dell-codex-enterprise-partnership",
-      "published": "Mon, 18 May 2026 10:00:00 GMT",
-      "seenAt": "2026-12-18T15:52:32.724Z"
-    },
-    {
-      "id": "f0106247dee486f0",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and Malta partner to bring ChatGPT Plus to all citizens",
-      "url": "https://openai.com/index/malta-chatgpt-plus-partnership",
-      "published": "Sat, 16 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T15:52:32.724Z"
-    },
-    {
-      "id": "ada6c1425188ba30",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "A new personal finance experience in ChatGPT",
-      "url": "https://openai.com/index/personal-finance-chatgpt",
-      "published": "Fri, 15 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T15:52:32.724Z"
-    },
-    {
-      "id": "b021d026b0eb12b9",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "“Data Center Bandwagon” Campaign: US-targeted influence activity",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-data-center-bandwagon",
-      "published": "Mon, 01 Jun 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T09:08:53.051Z"
-    },
-    {
-      "id": "e63fa88b5624cf9a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Boston Children’s uses AI to unlock new diagnoses",
-      "url": "https://openai.com/index/boston-childrens-hospital",
-      "published": "Fri, 29 May 2026 12:00:00 GMT",
-      "seenAt": "2026-12-18T09:08:53.051Z"
-    },
-    {
-      "id": "507ec0fdf6297e19",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Braintrust turns customer requests into code with Codex",
-      "url": "https://openai.com/index/braintrust",
-      "published": "Fri, 29 May 2026 12:00:00 GMT",
-      "seenAt": "2026-12-18T09:08:53.051Z"
-    },
-    {
-      "id": "8337eeb248ea1830",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Strengthening societal resilience with Rosalind Biodefense",
-      "url": "https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense",
-      "published": "Fri, 29 May 2026 03:00:00 GMT",
-      "seenAt": "2026-12-18T09:08:53.051Z"
     }
   ]
 }
