@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-20T00:14:47.830Z",
+  "updatedAt": "2026-12-20T05:25:23.466Z",
   "count": 100,
   "items": [
+    {
+      "id": "627413d21cd79941",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI acquires TBPN",
+      "url": "https://openai.com/index/openai-acquires-tbpn",
+      "published": "Thu, 02 Apr 2026 10:30:00 GMT",
+      "seenAt": "2026-12-20T05:25:23.466Z"
+    },
+    {
+      "id": "b681370c7a53bb6a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Codex now offers more flexible pricing for teams",
+      "url": "https://openai.com/index/codex-flexible-pricing-for-teams",
+      "published": "Thu, 02 Apr 2026 10:00:00 GMT",
+      "seenAt": "2026-12-20T05:25:23.466Z"
+    },
+    {
+      "id": "a9b4cf584547554d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Gradient Labs gives every bank customer an AI account manager",
+      "url": "https://openai.com/index/gradient-labs",
+      "published": "Wed, 01 Apr 2026 02:00:00 GMT",
+      "seenAt": "2026-12-20T05:25:23.466Z"
+    },
+    {
+      "id": "092ef1a3b23417a8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Accelerating the next phase of AI",
+      "url": "https://openai.com/index/accelerating-the-next-phase-ai",
+      "published": "Tue, 31 Mar 2026 13:00:00 GMT",
+      "seenAt": "2026-12-20T05:25:23.466Z"
+    },
+    {
+      "id": "1e6c9d1cec804f86",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Helping disaster response teams turn AI into action across Asia",
+      "url": "https://openai.com/index/helping-disaster-response-teams-asia",
+      "published": "Sun, 29 Mar 2026 22:15:00 GMT",
+      "seenAt": "2026-12-20T05:25:23.466Z"
+    },
+    {
+      "id": "757698a9a08dffe5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "STADLER reshapes knowledge work at a 230-year-old company",
+      "url": "https://openai.com/index/stadler",
+      "published": "Fri, 27 Mar 2026 22:00:00 GMT",
+      "seenAt": "2026-12-20T05:25:23.466Z"
+    },
+    {
+      "id": "d046884ba608b2b1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Inside our approach to the Model Spec",
+      "url": "https://openai.com/index/our-approach-to-the-model-spec",
+      "published": "Wed, 25 Mar 2026 10:00:00 GMT",
+      "seenAt": "2026-12-20T05:25:23.466Z"
+    },
+    {
+      "id": "7414617764709a8c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing the OpenAI Safety Bug Bounty program",
+      "url": "https://openai.com/index/safety-bug-bounty",
+      "published": "Wed, 25 Mar 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T05:25:23.466Z"
+    },
+    {
+      "id": "5aac17e98eb60c88",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Helping developers build safer AI experiences for teens",
+      "url": "https://openai.com/index/teen-safety-policies-gpt-oss-safeguard",
+      "published": "Tue, 24 Mar 2026 11:00:00 GMT",
+      "seenAt": "2026-12-20T05:25:23.466Z"
+    },
+    {
+      "id": "508e5e5933454f44",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Update on the OpenAI Foundation",
+      "url": "https://openai.com/index/update-on-the-openai-foundation",
+      "published": "Tue, 24 Mar 2026 09:00:00 GMT",
+      "seenAt": "2026-12-20T05:25:23.466Z"
+    },
+    {
+      "id": "49a9730ea52b0ee7",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Powering product discovery in ChatGPT",
+      "url": "https://openai.com/index/powering-product-discovery-in-chatgpt",
+      "published": "Tue, 24 Mar 2026 09:00:00 GMT",
+      "seenAt": "2026-12-20T05:25:23.466Z"
+    },
+    {
+      "id": "acec20302c9edaac",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Creating with Sora Safely",
+      "url": "https://openai.com/index/creating-with-sora-safely",
+      "published": "Mon, 23 Mar 2026 00:00:00 GMT",
+      "seenAt": "2026-12-20T05:25:23.466Z"
+    },
     {
       "id": "67274246ea9f6d1f",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/market-beyond-your-means",
       "published": "Fri, 18 Dec 2026 00:00:00 GMT",
       "seenAt": "2026-12-18T20:12:15.685Z"
-    },
-    {
-      "id": "c64312c3121cafd6",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Databricks brings GPT-5.5 to enterprise agent workflows",
-      "url": "https://openai.com/index/databricks",
-      "published": "Fri, 15 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T20:12:15.685Z"
-    },
-    {
-      "id": "f486b6f8ef6c8c01",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Operations workflows with ChatGPT",
-      "url": "https://openai.com/academy/chatgpt-work/how-business-operations-teams-use-codex",
-      "published": "Fri, 15 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T20:12:15.685Z"
-    },
-    {
-      "id": "ca03c8de33d6b9a6",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Sea's View on the Future of Agentic Software Development with Codex",
-      "url": "https://openai.com/index/sea-david-chen",
-      "published": "Thu, 14 May 2026 20:30:00 GMT",
-      "seenAt": "2026-12-18T20:12:15.685Z"
-    },
-    {
-      "id": "3e12c692082774f4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Work with Codex from anywhere",
-      "url": "https://openai.com/index/work-with-codex-from-anywhere",
-      "published": "Thu, 14 May 2026 13:00:00 GMT",
-      "seenAt": "2026-12-18T20:12:15.685Z"
-    },
-    {
-      "id": "fd608667e64cf7a5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Helping ChatGPT better recognize context in sensitive conversations",
-      "url": "https://openai.com/index/chatgpt-recognize-context-in-sensitive-conversations",
-      "published": "Thu, 14 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T20:12:15.685Z"
-    },
-    {
-      "id": "5502a50a46d6e39e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Building a safe, effective sandbox to enable Codex on Windows",
-      "url": "https://openai.com/index/building-codex-windows-sandbox",
-      "published": "Wed, 13 May 2026 11:00:00 GMT",
-      "seenAt": "2026-12-18T20:12:15.685Z"
-    },
-    {
-      "id": "49432bd70e0887aa",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Our response to the TanStack npm supply chain attack",
-      "url": "https://openai.com/index/our-response-to-the-tanstack-npm-supply-chain-attack",
-      "published": "Wed, 13 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T20:12:15.685Z"
-    },
-    {
-      "id": "7d12c750a4ea6f38",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Finance workflows with ChatGPT Work",
-      "url": "https://openai.com/academy/how-finance-teams-use-codex",
-      "published": "Tue, 12 May 2026 15:00:00 GMT",
-      "seenAt": "2026-12-18T20:12:15.685Z"
-    },
-    {
-      "id": "2958e44acb3bbf99",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI, Grupo Folha and Grupo UOL announce strategic content partnership",
-      "url": "https://openai.com/index/grupo-folha-grupo-uol-partnership",
-      "published": "Mon, 25 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T15:52:32.724Z"
-    },
-    {
-      "id": "4ce39150a4dcc4b8",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Virgin Atlantic ships faster with Codex",
-      "url": "https://openai.com/index/virgin-atlantic",
-      "published": "Fri, 22 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T15:52:32.724Z"
-    },
-    {
-      "id": "ef1db9edff97d09f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI named a Leader in enterprise coding agents by Gartner",
-      "url": "https://openai.com/index/gartner-2026-agentic-coding-leader",
-      "published": "Fri, 22 May 2026 00:00:00 GMT",
-      "seenAt": "2026-12-18T15:52:32.724Z"
-    },
-    {
-      "id": "85a3fdb43c804c3b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "AdventHealth advances whole-person care with OpenAI",
-      "url": "https://openai.com/index/adventhealth",
-      "published": "Thu, 21 May 2026 12:00:00 GMT",
-      "seenAt": "2026-12-18T15:52:32.724Z"
     }
   ]
 }
