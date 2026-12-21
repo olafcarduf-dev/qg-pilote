@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-21T08:00:36.585Z",
+  "updatedAt": "2026-12-21T18:00:24.904Z",
   "count": 100,
   "items": [
+    {
+      "id": "6c6bf9729b708b2e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "published": "Mon, 21 Dec 2026 14:00:00 GMT",
+      "seenAt": "2026-12-21T18:00:24.904Z"
+    },
+    {
+      "id": "161319e6b534ba7a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "published": "Mon, 21 Dec 2026 06:00:00 GMT",
+      "seenAt": "2026-12-21T18:00:24.904Z"
+    },
+    {
+      "id": "f63c4d8b71c53fa6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "published": "Mon, 21 Dec 2026 05:44:00 GMT",
+      "seenAt": "2026-12-21T18:00:24.904Z"
+    },
+    {
+      "id": "075fc545e694cb4c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The next chapter for AI in the EU",
+      "url": "https://openai.com/index/the-next-chapter-for-ai-in-the-eu",
+      "published": "Wed, 28 Jan 2026 01:00:00 GMT",
+      "seenAt": "2026-12-21T18:00:24.904Z"
+    },
+    {
+      "id": "cf58b7400fc9862a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "EMEA Youth & Wellbeing Grant",
+      "url": "https://openai.com/index/emea-youth-and-wellbeing-grant",
+      "published": "Wed, 28 Jan 2026 01:00:00 GMT",
+      "seenAt": "2026-12-21T18:00:24.904Z"
+    },
+    {
+      "id": "63508e9ab1881d12",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Keeping your data safe when an AI agent clicks a link",
+      "url": "https://openai.com/index/ai-agent-link-safety",
+      "published": "Wed, 28 Jan 2026 00:00:00 GMT",
+      "seenAt": "2026-12-21T18:00:24.904Z"
+    },
+    {
+      "id": "53560453084e2688",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "PVH reimagines the future of fashion with OpenAI",
+      "url": "https://openai.com/index/pvh-future-of-fashion",
+      "published": "Tue, 27 Jan 2026 06:00:00 GMT",
+      "seenAt": "2026-12-21T18:00:24.904Z"
+    },
+    {
+      "id": "2c97344d1f8434bf",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing Prism",
+      "url": "https://openai.com/index/introducing-prism",
+      "published": "Tue, 27 Jan 2026 00:00:00 GMT",
+      "seenAt": "2026-12-21T18:00:24.904Z"
+    },
+    {
+      "id": "42533aa4f8b59e4f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "TRUSTBANK uses AI agents to personalize Furusato Nozei gifts",
+      "url": "https://openai.com/index/trustbank",
+      "published": "Tue, 27 Jan 2026 00:00:00 GMT",
+      "seenAt": "2026-12-21T18:00:24.904Z"
+    },
+    {
+      "id": "67722d7f2046c386",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Indeed uses AI to help evolve the job search",
+      "url": "https://openai.com/index/indeed-maggie-hulce",
+      "published": "Mon, 26 Jan 2026 00:00:00 GMT",
+      "seenAt": "2026-12-21T18:00:24.904Z"
+    },
+    {
+      "id": "5d4a0e56b42a3034",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Unrolling the Codex agent loop",
+      "url": "https://openai.com/index/unrolling-the-codex-agent-loop",
+      "published": "Fri, 23 Jan 2026 12:00:00 GMT",
+      "seenAt": "2026-12-21T18:00:24.904Z"
+    },
+    {
+      "id": "a2a546c0e3c5a9ca",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Think Bigger: How Small Teams Win with ChatGPT",
+      "url": "https://openai.com/business/guides-and-resources/chatgpt-business-smb-guide",
+      "published": "Thu, 22 Jan 2026 21:12:55 GMT",
+      "seenAt": "2026-12-21T18:00:24.904Z"
+    },
     {
       "id": "15315cc38e8625f6",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/academy/finance",
       "published": "Fri, 10 Apr 2026 00:00:00 GMT",
       "seenAt": "2026-12-20T00:14:47.830Z"
-    },
-    {
-      "id": "bc7e7f5c918d52a4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Applications of AI at OpenAI",
-      "url": "https://openai.com/academy/applications-of-ai",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T00:14:47.830Z"
-    },
-    {
-      "id": "4c2fa33ea84fbefa",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Working with files in ChatGPT",
-      "url": "https://openai.com/academy/working-with-files",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T00:14:47.830Z"
-    },
-    {
-      "id": "e7ee83693ccb7abf",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Responsible and safe use of AI",
-      "url": "https://openai.com/academy/responsible-and-safe-use",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T00:14:47.830Z"
-    },
-    {
-      "id": "534a735927e04020",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Brainstorming with ChatGPT",
-      "url": "https://openai.com/academy/brainstorming",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T00:14:47.830Z"
-    },
-    {
-      "id": "284df27bcb93b21d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "CyberAgent moves faster with ChatGPT Enterprise and Codex",
-      "url": "https://openai.com/index/cyberagent",
-      "published": "Thu, 09 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T00:14:47.830Z"
-    },
-    {
-      "id": "1c7f2b6158ff540e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The next phase of enterprise AI",
-      "url": "https://openai.com/index/next-phase-of-enterprise-ai",
-      "published": "Wed, 08 Apr 2026 14:00:00 GMT",
-      "seenAt": "2026-12-20T00:14:47.830Z"
-    },
-    {
-      "id": "54bfe59297d42836",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing the Child Safety Blueprint",
-      "url": "https://openai.com/index/introducing-child-safety-blueprint",
-      "published": "Wed, 08 Apr 2026 05:00:00 GMT",
-      "seenAt": "2026-12-20T00:14:47.830Z"
-    },
-    {
-      "id": "703e1a7c3252b257",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Announcing the OpenAI Safety Fellowship",
-      "url": "https://openai.com/index/introducing-openai-safety-fellowship",
-      "published": "Mon, 06 Apr 2026 10:00:00 GMT",
-      "seenAt": "2026-12-20T00:14:47.830Z"
-    },
-    {
-      "id": "183d0cc9c6c922a3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Learn ChatGPT workflows for sales teams",
-      "url": "https://openai.com/academy/sales",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T21:49:03.175Z"
-    },
-    {
-      "id": "c792fea6548e9ed6",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Healthcare",
-      "url": "https://openai.com/academy/healthcare",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T21:49:03.175Z"
-    },
-    {
-      "id": "a018ae9534a7624b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Prompting fundamentals",
-      "url": "https://openai.com/academy/prompting",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T21:49:03.175Z"
-    },
-    {
-      "id": "e781bd1ce513b721",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Analyzing data with ChatGPT",
-      "url": "https://openai.com/academy/data-analysis",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T21:49:03.175Z"
     }
   ]
 }
