@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-21T01:41:57.276Z",
+  "updatedAt": "2026-12-21T08:00:36.585Z",
   "count": 100,
   "items": [
+    {
+      "id": "15315cc38e8625f6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing the Codex app",
+      "url": "https://openai.com/index/introducing-the-codex-app",
+      "published": "Mon, 02 Feb 2026 00:00:00 GMT",
+      "seenAt": "2026-12-21T08:00:36.585Z"
+    },
+    {
+      "id": "39006a4759c98f28",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Operation “Trolling Stone”: Russia-linked influence activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-trolling-stone",
+      "published": "Sun, 01 Feb 2026 00:00:00 GMT",
+      "seenAt": "2026-12-21T08:00:36.585Z"
+    },
+    {
+      "id": "058ca73c5a562371",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Operation “Date Bait”: AI-enabled scam targeting loveseekers",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-date-bait",
+      "published": "Sun, 01 Feb 2026 00:00:00 GMT",
+      "seenAt": "2026-12-21T08:00:36.585Z"
+    },
+    {
+      "id": "d79d3cfea9e71630",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "“Cyber Special Operations”: China-linked influence planning",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-special-operations",
+      "published": "Sun, 01 Feb 2026 00:00:00 GMT",
+      "seenAt": "2026-12-21T08:00:36.585Z"
+    },
+    {
+      "id": "933c8171721165e1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Operation “No Bell”: Coordinated criticism of the US and allies",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-no-bell",
+      "published": "Sun, 01 Feb 2026 00:00:00 GMT",
+      "seenAt": "2026-12-21T08:00:36.585Z"
+    },
+    {
+      "id": "83963d7e8f25ca04",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Operation “Fish Food”: Russia-origin content farm activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-fish-food",
+      "published": "Sun, 01 Feb 2026 00:00:00 GMT",
+      "seenAt": "2026-12-21T08:00:36.585Z"
+    },
+    {
+      "id": "86bf234034bcfad3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Operation “False Witness”: Fake recovery service impersonating authorities",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-false-witness",
+      "published": "Sun, 01 Feb 2026 00:00:00 GMT",
+      "seenAt": "2026-12-21T08:00:36.585Z"
+    },
+    {
+      "id": "8d26aa196c15887d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Romance scams: AI-enabled romance scam workflows",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-romance-scam",
+      "published": "Sun, 01 Feb 2026 00:00:00 GMT",
+      "seenAt": "2026-12-21T08:00:36.585Z"
+    },
+    {
+      "id": "a863cf70af228d3e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Silver lining playbook: Likely China-origin activity targeting US persons",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-silver-lining-playbook",
+      "published": "Sun, 01 Feb 2026 00:00:00 GMT",
+      "seenAt": "2026-12-21T08:00:36.585Z"
+    },
+    {
+      "id": "efcfc2c531995d14",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Inside OpenAI’s in-house data agent",
+      "url": "https://openai.com/index/inside-our-in-house-data-agent",
+      "published": "Thu, 29 Jan 2026 10:00:00 GMT",
+      "seenAt": "2026-12-21T08:00:36.585Z"
+    },
+    {
+      "id": "a856111bf1044d53",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Taisei Corporation shapes the next generation of talent with AI",
+      "url": "https://openai.com/index/taisei",
+      "published": "Thu, 29 Jan 2026 00:00:00 GMT",
+      "seenAt": "2026-12-21T08:00:36.585Z"
+    },
+    {
+      "id": "f582e053a20ed453",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Retiring GPT-4o, GPT-4.1, GPT-4.1 mini, and OpenAI o4-mini in ChatGPT",
+      "url": "https://openai.com/index/retiring-gpt-4o-and-older-models",
+      "published": "Thu, 29 Jan 2026 00:00:00 GMT",
+      "seenAt": "2026-12-21T08:00:36.585Z"
+    },
     {
       "id": "8c59d007b8cb8a85",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/academy/data-analysis",
       "published": "Fri, 10 Apr 2026 00:00:00 GMT",
       "seenAt": "2026-12-19T21:49:03.175Z"
-    },
-    {
-      "id": "4914e2b883325f11",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "ChatGPT for research",
-      "url": "https://openai.com/academy/research",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T21:49:03.175Z"
-    },
-    {
-      "id": "4dbb1c1ec2bea53d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Writing with ChatGPT",
-      "url": "https://openai.com/academy/writing",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T21:49:03.175Z"
-    },
-    {
-      "id": "42d64f92ad888846",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Our response to the Axios developer tool compromise",
-      "url": "https://openai.com/index/axios-developer-tool-compromise",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T21:49:03.175Z"
-    },
-    {
-      "id": "bab5fd7819ac7355",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Personalizing ChatGPT",
-      "url": "https://openai.com/academy/personalization",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T21:49:03.175Z"
-    },
-    {
-      "id": "f670b81480b30549",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "ChatGPT for operations teams",
-      "url": "https://openai.com/academy/operations",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T21:49:03.175Z"
-    },
-    {
-      "id": "6ee77fd7519883f4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "ChatGPT for managers",
-      "url": "https://openai.com/academy/managers",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T21:49:03.175Z"
-    },
-    {
-      "id": "15f4dca3d35a5110",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "ChatGPT for customer success teams",
-      "url": "https://openai.com/academy/customer-success",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T21:49:03.175Z"
-    },
-    {
-      "id": "909c28a2bf070247",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "AI fundamentals",
-      "url": "https://openai.com/academy/what-is-ai",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T21:49:03.175Z"
-    },
-    {
-      "id": "84d8ed5de18a7300",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing ChatGPT Images 2.0",
-      "url": "https://openai.com/index/introducing-chatgpt-images-2-0",
-      "published": "Tue, 21 Apr 2026 12:00:00 GMT",
-      "seenAt": "2026-12-19T18:57:03.122Z"
-    },
-    {
-      "id": "d9639e2fcb88555e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Scaling Codex to enterprises worldwide",
-      "url": "https://openai.com/index/scaling-codex-to-enterprises-worldwide",
-      "published": "Tue, 21 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T18:57:03.122Z"
-    },
-    {
-      "id": "5e9e3b8754062286",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI helps Hyatt advance AI among colleagues",
-      "url": "https://openai.com/index/hyatt-advances-ai-with-chatgpt-enterprise",
-      "published": "Mon, 20 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T18:57:03.122Z"
-    },
-    {
-      "id": "bed35cf1aaf90dde",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Codex for (almost) everything",
-      "url": "https://openai.com/index/codex-for-almost-everything",
-      "published": "Thu, 16 Apr 2026 10:00:00 GMT",
-      "seenAt": "2026-12-19T18:57:03.122Z"
     }
   ]
 }

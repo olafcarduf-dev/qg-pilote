@@ -1,9 +1,21 @@
 # 📡 Radar veille IA
 
-Dernier scan : 2026-12-21T01:41:57.276Z (toutes les 30 min, sources officielles).
+Dernier scan : 2026-12-21T08:00:36.585Z (toutes les 30 min, sources officielles).
 
 Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner contre le journal avant d'écrire.
 
+- **OpenAI** — [Introducing the Codex app](https://openai.com/index/introducing-the-codex-app) (Mon, 02 Feb 2026 00:00:00 GMT) _détecté 2026-12-21 08:00 UTC_
+- **OpenAI** — [Operation “Trolling Stone”: Russia-linked influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-trolling-stone) (Sun, 01 Feb 2026 00:00:00 GMT) _détecté 2026-12-21 08:00 UTC_
+- **OpenAI** — [Operation “Date Bait”: AI-enabled scam targeting loveseekers](https://openai.com/index/disrupting-malicious-uses-of-ai-date-bait) (Sun, 01 Feb 2026 00:00:00 GMT) _détecté 2026-12-21 08:00 UTC_
+- **OpenAI** — [“Cyber Special Operations”: China-linked influence planning](https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-special-operations) (Sun, 01 Feb 2026 00:00:00 GMT) _détecté 2026-12-21 08:00 UTC_
+- **OpenAI** — [Operation “No Bell”: Coordinated criticism of the US and allies](https://openai.com/index/disrupting-malicious-uses-of-ai-no-bell) (Sun, 01 Feb 2026 00:00:00 GMT) _détecté 2026-12-21 08:00 UTC_
+- **OpenAI** — [Operation “Fish Food”: Russia-origin content farm activity](https://openai.com/index/disrupting-malicious-uses-of-ai-fish-food) (Sun, 01 Feb 2026 00:00:00 GMT) _détecté 2026-12-21 08:00 UTC_
+- **OpenAI** — [Operation “False Witness”: Fake recovery service impersonating authorities](https://openai.com/index/disrupting-malicious-uses-of-ai-false-witness) (Sun, 01 Feb 2026 00:00:00 GMT) _détecté 2026-12-21 08:00 UTC_
+- **OpenAI** — [Romance scams: AI-enabled romance scam workflows](https://openai.com/index/disrupting-malicious-uses-of-ai-romance-scam) (Sun, 01 Feb 2026 00:00:00 GMT) _détecté 2026-12-21 08:00 UTC_
+- **OpenAI** — [Silver lining playbook: Likely China-origin activity targeting US persons](https://openai.com/index/disrupting-malicious-uses-of-ai-silver-lining-playbook) (Sun, 01 Feb 2026 00:00:00 GMT) _détecté 2026-12-21 08:00 UTC_
+- **OpenAI** — [Inside OpenAI’s in-house data agent](https://openai.com/index/inside-our-in-house-data-agent) (Thu, 29 Jan 2026 10:00:00 GMT) _détecté 2026-12-21 08:00 UTC_
+- **OpenAI** — [Taisei Corporation shapes the next generation of talent with AI](https://openai.com/index/taisei) (Thu, 29 Jan 2026 00:00:00 GMT) _détecté 2026-12-21 08:00 UTC_
+- **OpenAI** — [Retiring GPT-4o, GPT-4.1, GPT-4.1 mini, and OpenAI o4-mini in ChatGPT](https://openai.com/index/retiring-gpt-4o-and-older-models) (Thu, 29 Jan 2026 00:00:00 GMT) _détecté 2026-12-21 08:00 UTC_
 - **OpenAI** — [Introducing GPT-5.3-Codex-Spark](https://openai.com/index/introducing-gpt-5-3-codex-spark) (Thu, 12 Feb 2026 10:00:00 GMT) _détecté 2026-12-21 01:41 UTC_
 - **OpenAI** — [Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering) (Wed, 11 Feb 2026 09:00:00 GMT) _détecté 2026-12-21 01:41 UTC_
 - **OpenAI** — [Bringing ChatGPT to GenAI.mil](https://openai.com/index/bringing-chatgpt-to-genaimil) (Mon, 09 Feb 2026 11:00:00 GMT) _détecté 2026-12-21 01:41 UTC_
@@ -12,15 +24,3 @@ Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner
 - **OpenAI** — [Introducing Trusted Access for Cyber](https://openai.com/index/trusted-access-for-cyber) (Thu, 05 Feb 2026 10:00:00 GMT) _détecté 2026-12-21 01:41 UTC_
 - **OpenAI** — [Introducing OpenAI Frontier](https://openai.com/index/introducing-openai-frontier) (Thu, 05 Feb 2026 06:00:00 GMT) _détecté 2026-12-21 01:41 UTC_
 - **OpenAI** — [GPT-5.3-Codex System Card](https://openai.com/index/gpt-5-3-codex-system-card) (Thu, 05 Feb 2026 00:00:00 GMT) _détecté 2026-12-21 01:41 UTC_
-- **OpenAI** — [Introducing GPT-5.3-Codex](https://openai.com/index/introducing-gpt-5-3-codex) (Thu, 05 Feb 2026 00:00:00 GMT) _détecté 2026-12-21 01:41 UTC_
-- **OpenAI** — [Unlocking the Codex harness: how we built the App Server](https://openai.com/index/unlocking-the-codex-harness) (Wed, 04 Feb 2026 13:00:00 GMT) _détecté 2026-12-21 01:41 UTC_
-- **OpenAI** — [The Sora feed philosophy](https://openai.com/index/sora-feed-philosophy) (Tue, 03 Feb 2026 00:00:00 GMT) _détecté 2026-12-21 01:41 UTC_
-- **OpenAI** — [Snowflake and OpenAI partner to bring frontier intelligence to enterprise data](https://openai.com/index/snowflake-partnership) (Mon, 02 Feb 2026 06:00:00 GMT) _détecté 2026-12-21 01:41 UTC_
-- **OpenAI** — [Disrupting malicious uses of AI | February 2026](https://openai.com/index/disrupting-malicious-ai-uses) (Wed, 25 Feb 2026 00:00:00 GMT) _détecté 2026-12-20 22:55 UTC_
-- **OpenAI** — [Arvind KC appointed Chief People Officer](https://openai.com/index/arvind-kc-chief-people-officer) (Tue, 24 Feb 2026 13:40:00 GMT) _détecté 2026-12-20 22:55 UTC_
-- **OpenAI** — [Why we no longer evaluate SWE-bench Verified](https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified) (Mon, 23 Feb 2026 11:00:00 GMT) _détecté 2026-12-20 22:55 UTC_
-- **OpenAI** — [OpenAI announces Frontier Alliance Partners](https://openai.com/index/frontier-alliance-partners) (Mon, 23 Feb 2026 05:30:00 GMT) _détecté 2026-12-20 22:55 UTC_
-- **OpenAI** — [Our First Proof submissions](https://openai.com/index/first-proof-submissions) (Fri, 20 Feb 2026 14:30:00 GMT) _détecté 2026-12-20 22:55 UTC_
-- **OpenAI** — [Advancing independent research on AI alignment](https://openai.com/index/advancing-independent-research-ai-alignment) (Thu, 19 Feb 2026 18:00:00 GMT) _détecté 2026-12-20 22:55 UTC_
-- **OpenAI** — [Introducing OpenAI for India](https://openai.com/index/openai-for-india) (Wed, 18 Feb 2026 21:00:00 GMT) _détecté 2026-12-20 22:55 UTC_
-- **OpenAI** — [Introducing EVMbench](https://openai.com/index/introducing-evmbench) (Wed, 18 Feb 2026 00:00:00 GMT) _détecté 2026-12-20 22:55 UTC_
