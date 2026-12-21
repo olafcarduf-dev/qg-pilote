@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-20T22:55:49.409Z",
+  "updatedAt": "2026-12-21T01:41:57.276Z",
   "count": 100,
   "items": [
+    {
+      "id": "8c59d007b8cb8a85",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing GPT-5.3-Codex-Spark",
+      "url": "https://openai.com/index/introducing-gpt-5-3-codex-spark",
+      "published": "Thu, 12 Feb 2026 10:00:00 GMT",
+      "seenAt": "2026-12-21T01:41:57.276Z"
+    },
+    {
+      "id": "989e332f832c8987",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Harness engineering: leveraging Codex in an agent-first world",
+      "url": "https://openai.com/index/harness-engineering",
+      "published": "Wed, 11 Feb 2026 09:00:00 GMT",
+      "seenAt": "2026-12-21T01:41:57.276Z"
+    },
+    {
+      "id": "3d72134cdaba3173",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Bringing ChatGPT to GenAI.mil",
+      "url": "https://openai.com/index/bringing-chatgpt-to-genaimil",
+      "published": "Mon, 09 Feb 2026 11:00:00 GMT",
+      "seenAt": "2026-12-21T01:41:57.276Z"
+    },
+    {
+      "id": "8f4bb7dd8ed5aaa3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Making AI work for everyone, everywhere: our approach to localization",
+      "url": "https://openai.com/index/our-approach-to-localization",
+      "published": "Fri, 06 Feb 2026 10:00:00 GMT",
+      "seenAt": "2026-12-21T01:41:57.276Z"
+    },
+    {
+      "id": "df0b4d474a022be6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-5 lowers the cost of cell-free protein synthesis",
+      "url": "https://openai.com/index/gpt-5-lowers-protein-synthesis-cost",
+      "published": "Thu, 05 Feb 2026 11:00:00 GMT",
+      "seenAt": "2026-12-21T01:41:57.276Z"
+    },
+    {
+      "id": "4a49a2171babb1e4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing Trusted Access for Cyber",
+      "url": "https://openai.com/index/trusted-access-for-cyber",
+      "published": "Thu, 05 Feb 2026 10:00:00 GMT",
+      "seenAt": "2026-12-21T01:41:57.276Z"
+    },
+    {
+      "id": "537f97d9df022e3a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing OpenAI Frontier",
+      "url": "https://openai.com/index/introducing-openai-frontier",
+      "published": "Thu, 05 Feb 2026 06:00:00 GMT",
+      "seenAt": "2026-12-21T01:41:57.276Z"
+    },
+    {
+      "id": "8a0c8c7ac88d6956",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-5.3-Codex System Card",
+      "url": "https://openai.com/index/gpt-5-3-codex-system-card",
+      "published": "Thu, 05 Feb 2026 00:00:00 GMT",
+      "seenAt": "2026-12-21T01:41:57.276Z"
+    },
+    {
+      "id": "1f7427a9e036922c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing GPT-5.3-Codex",
+      "url": "https://openai.com/index/introducing-gpt-5-3-codex",
+      "published": "Thu, 05 Feb 2026 00:00:00 GMT",
+      "seenAt": "2026-12-21T01:41:57.276Z"
+    },
+    {
+      "id": "a45c7ee6fc086348",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Unlocking the Codex harness: how we built the App Server",
+      "url": "https://openai.com/index/unlocking-the-codex-harness",
+      "published": "Wed, 04 Feb 2026 13:00:00 GMT",
+      "seenAt": "2026-12-21T01:41:57.276Z"
+    },
+    {
+      "id": "1d2f67546cfdfedb",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The Sora feed philosophy",
+      "url": "https://openai.com/index/sora-feed-philosophy",
+      "published": "Tue, 03 Feb 2026 00:00:00 GMT",
+      "seenAt": "2026-12-21T01:41:57.276Z"
+    },
+    {
+      "id": "bea71e9121e97715",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Snowflake and OpenAI partner to bring frontier intelligence to enterprise data",
+      "url": "https://openai.com/index/snowflake-partnership",
+      "published": "Mon, 02 Feb 2026 06:00:00 GMT",
+      "seenAt": "2026-12-21T01:41:57.276Z"
+    },
     {
       "id": "bc176ad0fcac98cf",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/codex-for-almost-everything",
       "published": "Thu, 16 Apr 2026 10:00:00 GMT",
       "seenAt": "2026-12-19T18:57:03.122Z"
-    },
-    {
-      "id": "086b474abb81ae20",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing GPT-Rosalind for life sciences research",
-      "url": "https://openai.com/index/introducing-gpt-rosalind",
-      "published": "Thu, 16 Apr 2026 01:00:00 GMT",
-      "seenAt": "2026-12-19T18:57:03.122Z"
-    },
-    {
-      "id": "75a4499fe0eb83f1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Accelerating the cyber defense ecosystem that protects us all",
-      "url": "https://openai.com/index/accelerating-cyber-defense-ecosystem",
-      "published": "Thu, 16 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T18:57:03.122Z"
-    },
-    {
-      "id": "f5300dfb721c84fc",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The next evolution of the Agents SDK",
-      "url": "https://openai.com/index/the-next-evolution-of-the-agents-sdk",
-      "published": "Wed, 15 Apr 2026 10:00:00 GMT",
-      "seenAt": "2026-12-19T18:57:03.122Z"
-    },
-    {
-      "id": "88ece0f5d540703f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Trusted access for the next era of cyber defense",
-      "url": "https://openai.com/index/scaling-trusted-access-for-cyber-defense",
-      "published": "Tue, 14 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T18:57:03.122Z"
-    },
-    {
-      "id": "f3e62d489285a827",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Enterprises power agentic workflows in Cloudflare Agent Cloud with OpenAI",
-      "url": "https://openai.com/index/cloudflare-openai-agent-cloud",
-      "published": "Mon, 13 Apr 2026 06:00:00 GMT",
-      "seenAt": "2026-12-19T18:57:03.122Z"
-    },
-    {
-      "id": "11c496abc34e390b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Financial services",
-      "url": "https://openai.com/academy/financial-services",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T18:57:03.122Z"
-    },
-    {
-      "id": "6bccb64e94d4be82",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Creating images with ChatGPT",
-      "url": "https://openai.com/academy/image-generation",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T18:57:03.122Z"
-    },
-    {
-      "id": "e626cbb736ceaf97",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Research with ChatGPT",
-      "url": "https://openai.com/academy/search-and-deep-research",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T18:57:03.122Z"
-    },
-    {
-      "id": "29e3d13268b3eecb",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "An open-source spec for orchestration: Symphony",
-      "url": "https://openai.com/index/open-source-codex-orchestration-symphony",
-      "published": "Mon, 27 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T14:47:31.944Z"
-    },
-    {
-      "id": "bc507498ac479287",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Choco automates food distribution with AI agents",
-      "url": "https://openai.com/index/choco",
-      "published": "Mon, 27 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T14:47:31.944Z"
-    },
-    {
-      "id": "e1e83761f7ea575f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Our principles",
-      "url": "https://openai.com/index/our-principles",
-      "published": "Sun, 26 Apr 2026 16:00:00 GMT",
-      "seenAt": "2026-12-19T14:47:31.944Z"
-    },
-    {
-      "id": "3fd9feef2846dd33",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Modeling an AI jobs transition",
-      "url": "https://openai.com/index/modeling-ai-jobs-transition",
-      "published": "Sat, 25 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-19T14:47:31.944Z"
     }
   ]
 }
