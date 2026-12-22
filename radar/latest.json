@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-21T18:00:24.904Z",
+  "updatedAt": "2026-12-22T00:52:48.577Z",
   "count": 100,
   "items": [
+    {
+      "id": "996a2b0ffaad8494",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-22T00:52:48.577Z"
+    },
+    {
+      "id": "2217be69bc002c56",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Firmware Vulnerability Research With Codex",
+      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+      "published": "Thu, 10 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-22T00:52:48.577Z"
+    },
+    {
+      "id": "0e9e0157f3735024",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Scaling PostgreSQL to power 800 million ChatGPT users",
+      "url": "https://openai.com/index/scaling-postgresql",
+      "published": "Thu, 22 Jan 2026 12:00:00 GMT",
+      "seenAt": "2026-12-22T00:52:48.577Z"
+    },
+    {
+      "id": "a3ce7a8e25fd480e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Inside GPT-5 for Work: How Businesses Use GPT-5",
+      "url": "https://openai.com/business/guides-and-resources/chatgpt-usage-and-adoption-patterns-at-work",
+      "published": "Thu, 22 Jan 2026 00:00:00 GMT",
+      "seenAt": "2026-12-22T00:52:48.577Z"
+    },
+    {
+      "id": "27ae54dbecf4ae26",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Inside Praktika's conversational approach to language learning",
+      "url": "https://openai.com/index/praktika",
+      "published": "Thu, 22 Jan 2026 00:00:00 GMT",
+      "seenAt": "2026-12-22T00:52:48.577Z"
+    },
+    {
+      "id": "71c27c70d137893d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Higgsfield turns simple ideas into cinematic social videos",
+      "url": "https://openai.com/index/higgsfield",
+      "published": "Wed, 21 Jan 2026 10:00:00 GMT",
+      "seenAt": "2026-12-22T00:52:48.577Z"
+    },
+    {
+      "id": "03d0ef228762264d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing Edu for Countries",
+      "url": "https://openai.com/index/edu-for-countries",
+      "published": "Wed, 21 Jan 2026 01:00:00 GMT",
+      "seenAt": "2026-12-22T00:52:48.577Z"
+    },
+    {
+      "id": "aca3ad17ccab0721",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How countries can end the capability overhang",
+      "url": "https://openai.com/index/how-countries-can-end-the-capability-overhang",
+      "published": "Wed, 21 Jan 2026 01:00:00 GMT",
+      "seenAt": "2026-12-22T00:52:48.577Z"
+    },
+    {
+      "id": "6ed9efa8b174bfbb",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Horizon 1000: Advancing AI for primary healthcare",
+      "url": "https://openai.com/index/horizon-1000",
+      "published": "Tue, 20 Jan 2026 21:00:00 GMT",
+      "seenAt": "2026-12-22T00:52:48.577Z"
+    },
+    {
+      "id": "90314fb861a514e1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Stargate Community",
+      "url": "https://openai.com/index/stargate-community",
+      "published": "Tue, 20 Jan 2026 19:00:00 GMT",
+      "seenAt": "2026-12-22T00:52:48.577Z"
+    },
+    {
+      "id": "8fe35db9d836ff52",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "ServiceNow powers actionable enterprise AI with OpenAI",
+      "url": "https://openai.com/index/servicenow-powers-actionable-enterprise-ai-with-openai",
+      "published": "Tue, 20 Jan 2026 05:45:00 GMT",
+      "seenAt": "2026-12-22T00:52:48.577Z"
+    },
+    {
+      "id": "4628896343fc2384",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Our approach to age prediction",
+      "url": "https://openai.com/index/our-approach-to-age-prediction",
+      "published": "Tue, 20 Jan 2026 00:00:00 GMT",
+      "seenAt": "2026-12-22T00:52:48.577Z"
+    },
     {
       "id": "6c6bf9729b708b2e",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/accelerating-the-next-phase-ai",
       "published": "Tue, 31 Mar 2026 13:00:00 GMT",
       "seenAt": "2026-12-20T05:25:23.466Z"
-    },
-    {
-      "id": "1e6c9d1cec804f86",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Helping disaster response teams turn AI into action across Asia",
-      "url": "https://openai.com/index/helping-disaster-response-teams-asia",
-      "published": "Sun, 29 Mar 2026 22:15:00 GMT",
-      "seenAt": "2026-12-20T05:25:23.466Z"
-    },
-    {
-      "id": "757698a9a08dffe5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "STADLER reshapes knowledge work at a 230-year-old company",
-      "url": "https://openai.com/index/stadler",
-      "published": "Fri, 27 Mar 2026 22:00:00 GMT",
-      "seenAt": "2026-12-20T05:25:23.466Z"
-    },
-    {
-      "id": "d046884ba608b2b1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Inside our approach to the Model Spec",
-      "url": "https://openai.com/index/our-approach-to-the-model-spec",
-      "published": "Wed, 25 Mar 2026 10:00:00 GMT",
-      "seenAt": "2026-12-20T05:25:23.466Z"
-    },
-    {
-      "id": "7414617764709a8c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing the OpenAI Safety Bug Bounty program",
-      "url": "https://openai.com/index/safety-bug-bounty",
-      "published": "Wed, 25 Mar 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T05:25:23.466Z"
-    },
-    {
-      "id": "5aac17e98eb60c88",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Helping developers build safer AI experiences for teens",
-      "url": "https://openai.com/index/teen-safety-policies-gpt-oss-safeguard",
-      "published": "Tue, 24 Mar 2026 11:00:00 GMT",
-      "seenAt": "2026-12-20T05:25:23.466Z"
-    },
-    {
-      "id": "508e5e5933454f44",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Update on the OpenAI Foundation",
-      "url": "https://openai.com/index/update-on-the-openai-foundation",
-      "published": "Tue, 24 Mar 2026 09:00:00 GMT",
-      "seenAt": "2026-12-20T05:25:23.466Z"
-    },
-    {
-      "id": "49a9730ea52b0ee7",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Powering product discovery in ChatGPT",
-      "url": "https://openai.com/index/powering-product-discovery-in-chatgpt",
-      "published": "Tue, 24 Mar 2026 09:00:00 GMT",
-      "seenAt": "2026-12-20T05:25:23.466Z"
-    },
-    {
-      "id": "acec20302c9edaac",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Creating with Sora Safely",
-      "url": "https://openai.com/index/creating-with-sora-safely",
-      "published": "Mon, 23 Mar 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T05:25:23.466Z"
-    },
-    {
-      "id": "67274246ea9f6d1f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Using projects in ChatGPT",
-      "url": "https://openai.com/academy/projects",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T00:14:47.830Z"
-    },
-    {
-      "id": "39c29e13e298c113",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Using skills",
-      "url": "https://openai.com/academy/skills",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T00:14:47.830Z"
-    },
-    {
-      "id": "51ce8504ce132f3e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "ChatGPT for marketing teams",
-      "url": "https://openai.com/academy/marketing",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T00:14:47.830Z"
-    },
-    {
-      "id": "a73b17417cccc9d9",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Learn ChatGPT workflows for finance teams",
-      "url": "https://openai.com/academy/finance",
-      "published": "Fri, 10 Apr 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T00:14:47.830Z"
     }
   ]
 }
