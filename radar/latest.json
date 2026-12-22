@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-22T15:09:29.056Z",
+  "updatedAt": "2026-12-22T20:55:03.812Z",
   "count": 100,
   "items": [
+    {
+      "id": "aeb6ccc70b9b6bc6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "seenAt": "2026-12-22T20:55:03.812Z"
+    },
+    {
+      "id": "c0efd3bb69fc754a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "published": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "seenAt": "2026-12-22T20:55:03.812Z"
+    },
+    {
+      "id": "721cf9e2fe4ae04f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Deepening our collaboration with the U.S. Department of Energy",
+      "url": "https://openai.com/index/us-department-of-energy-collaboration",
+      "published": "Thu, 18 Dec 2025 11:00:00 GMT",
+      "seenAt": "2026-12-22T20:55:03.812Z"
+    },
+    {
+      "id": "f432645645e4166e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Updating our Model Spec with teen protections",
+      "url": "https://openai.com/index/updating-model-spec-with-teen-protections",
+      "published": "Thu, 18 Dec 2025 11:00:00 GMT",
+      "seenAt": "2026-12-22T20:55:03.812Z"
+    },
+    {
+      "id": "aa0a7b7f208fb951",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing GPT-5.2-Codex",
+      "url": "https://openai.com/index/introducing-gpt-5-2-codex",
+      "published": "Thu, 18 Dec 2025 00:00:00 GMT",
+      "seenAt": "2026-12-22T20:55:03.812Z"
+    },
+    {
+      "id": "39f1595b994ae730",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Addendum to GPT-5.2 System Card: GPT-5.2-Codex",
+      "url": "https://openai.com/index/gpt-5-2-codex-system-card",
+      "published": "Thu, 18 Dec 2025 00:00:00 GMT",
+      "seenAt": "2026-12-22T20:55:03.812Z"
+    },
+    {
+      "id": "e23cb28ae8c9fce3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing OpenAI Academy for News Organizations",
+      "url": "https://openai.com/index/openai-academy-for-news-organizations",
+      "published": "Wed, 17 Dec 2025 06:00:00 GMT",
+      "seenAt": "2026-12-22T20:55:03.812Z"
+    },
+    {
+      "id": "d0b2cf7c48996a03",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The state of enterprise AI",
+      "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report",
+      "published": "Wed, 17 Dec 2025 00:00:00 GMT",
+      "seenAt": "2026-12-22T20:55:03.812Z"
+    },
+    {
+      "id": "732bcc4ce70d2d74",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Developers can now submit apps to ChatGPT",
+      "url": "https://openai.com/index/developers-can-now-submit-apps-to-chatgpt",
+      "published": "Wed, 17 Dec 2025 00:00:00 GMT",
+      "seenAt": "2026-12-22T20:55:03.812Z"
+    },
+    {
+      "id": "c8771e7bd03bc839",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Evaluating AI’s ability to perform scientific research tasks",
+      "url": "https://openai.com/index/frontierscience",
+      "published": "Tue, 16 Dec 2025 09:00:00 GMT",
+      "seenAt": "2026-12-22T20:55:03.812Z"
+    },
+    {
+      "id": "e63ddad45fc635a4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Measuring AI’s capability to accelerate biological research",
+      "url": "https://openai.com/index/accelerating-biological-research-in-the-wet-lab",
+      "published": "Tue, 16 Dec 2025 08:00:00 GMT",
+      "seenAt": "2026-12-22T20:55:03.812Z"
+    },
+    {
+      "id": "b42f6fefb200c9c0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing ChatGPT Images and GPT‑Image‑1.5",
+      "url": "https://openai.com/index/new-chatgpt-images-is-here",
+      "published": "Tue, 16 Dec 2025 00:00:00 GMT",
+      "seenAt": "2026-12-22T20:55:03.812Z"
+    },
     {
       "id": "28d968d7b7b008c0",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/gpt-5-3-instant-system-card",
       "published": "Tue, 03 Mar 2026 10:00:00 GMT",
       "seenAt": "2026-12-20T19:42:50.377Z"
-    },
-    {
-      "id": "7fc87634da57c097",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Our agreement with the Department of War",
-      "url": "https://openai.com/index/our-agreement-with-the-department-of-war",
-      "published": "Sat, 28 Feb 2026 12:30:00 GMT",
-      "seenAt": "2026-12-20T19:42:50.377Z"
-    },
-    {
-      "id": "8c87fa05a78ceb8f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Joint Statement from OpenAI and Microsoft",
-      "url": "https://openai.com/index/continuing-microsoft-partnership",
-      "published": "Fri, 27 Feb 2026 05:30:00 GMT",
-      "seenAt": "2026-12-20T19:42:50.377Z"
-    },
-    {
-      "id": "794d4515e72219ef",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Scaling AI for everyone",
-      "url": "https://openai.com/index/scaling-ai-for-everyone",
-      "published": "Fri, 27 Feb 2026 05:30:00 GMT",
-      "seenAt": "2026-12-20T19:42:50.377Z"
-    },
-    {
-      "id": "11f28611545f156e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and Amazon announce strategic partnership",
-      "url": "https://openai.com/index/amazon-partnership",
-      "published": "Fri, 27 Feb 2026 05:30:00 GMT",
-      "seenAt": "2026-12-20T19:42:50.377Z"
-    },
-    {
-      "id": "0b6632a60f074d90",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock",
-      "url": "https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock",
-      "published": "Fri, 27 Feb 2026 05:30:00 GMT",
-      "seenAt": "2026-12-20T19:42:50.377Z"
-    },
-    {
-      "id": "54ea56b76bbab583",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "An update on our mental health-related work",
-      "url": "https://openai.com/index/update-on-mental-health-related-work",
-      "published": "Fri, 27 Feb 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T19:42:50.377Z"
-    },
-    {
-      "id": "5087a3cf6418e62f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Pacific Northwest National Laboratory and OpenAI partner to accelerate federal permitting",
-      "url": "https://openai.com/index/pacific-northwest-national-laboratory",
-      "published": "Thu, 26 Feb 2026 10:00:00 GMT",
-      "seenAt": "2026-12-20T19:42:50.377Z"
-    },
-    {
-      "id": "32604a90d1aea354",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI Codex and Figma launch seamless code-to-design experience",
-      "url": "https://openai.com/index/figma-partnership",
-      "published": "Thu, 26 Feb 2026 06:00:00 GMT",
-      "seenAt": "2026-12-20T19:42:50.377Z"
-    },
-    {
-      "id": "f15850658adf779c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Codex Security: now in research preview",
-      "url": "https://openai.com/index/codex-security-now-in-research-preview",
-      "published": "Fri, 06 Mar 2026 10:00:00 GMT",
-      "seenAt": "2026-12-20T15:56:29.547Z"
-    },
-    {
-      "id": "40055e516fc43941",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Descript engineers multilingual video dubbing at scale",
-      "url": "https://openai.com/index/descript",
-      "published": "Fri, 06 Mar 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T15:56:29.547Z"
-    },
-    {
-      "id": "73e2b443794ec4f0",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Balyasny Asset Management built an AI research engine",
-      "url": "https://openai.com/index/balyasny-asset-management",
-      "published": "Fri, 06 Mar 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T15:56:29.547Z"
-    },
-    {
-      "id": "778534f656319cb0",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing GPT-5.4",
-      "url": "https://openai.com/index/introducing-gpt-5-4",
-      "published": "Thu, 05 Mar 2026 10:00:00 GMT",
-      "seenAt": "2026-12-20T15:56:29.547Z"
     }
   ]
 }
