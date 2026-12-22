@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-22T07:09:13.242Z",
+  "updatedAt": "2026-12-22T15:09:29.056Z",
   "count": 100,
   "items": [
+    {
+      "id": "28d968d7b7b008c0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "published": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-22T15:09:29.056Z"
+    },
+    {
+      "id": "1d2d99cb07efa9d6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and SoftBank Group partner with SB Energy",
+      "url": "https://openai.com/index/stargate-sb-energy-partnership",
+      "published": "Fri, 09 Jan 2026 11:00:00 GMT",
+      "seenAt": "2026-12-22T15:09:29.056Z"
+    },
+    {
+      "id": "09944dd5bab1dbae",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Datadog uses Codex for system-level code review",
+      "url": "https://openai.com/index/datadog",
+      "published": "Fri, 09 Jan 2026 00:00:00 GMT",
+      "seenAt": "2026-12-22T15:09:29.056Z"
+    },
+    {
+      "id": "bb41bbc5572091aa",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI for Healthcare",
+      "url": "https://openai.com/index/openai-for-healthcare",
+      "published": "Thu, 08 Jan 2026 12:00:00 GMT",
+      "seenAt": "2026-12-22T15:09:29.056Z"
+    },
+    {
+      "id": "0f7e9213fe84e168",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Netomi’s lessons for scaling agentic systems into the enterprise",
+      "url": "https://openai.com/index/netomi",
+      "published": "Thu, 08 Jan 2026 00:00:00 GMT",
+      "seenAt": "2026-12-22T15:09:29.056Z"
+    },
+    {
+      "id": "9f2f745e33d60b2d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Tolan builds voice-first AI with GPT-5.1",
+      "url": "https://openai.com/index/tolan",
+      "published": "Wed, 07 Jan 2026 10:00:00 GMT",
+      "seenAt": "2026-12-22T15:09:29.056Z"
+    },
+    {
+      "id": "164e984cf63846e5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing ChatGPT Health",
+      "url": "https://openai.com/index/introducing-chatgpt-health",
+      "published": "Wed, 07 Jan 2026 00:00:00 GMT",
+      "seenAt": "2026-12-22T15:09:29.056Z"
+    },
+    {
+      "id": "26d74e12ea3d76d3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Announcing OpenAI Grove Cohort 2",
+      "url": "https://openai.com/index/openai-grove",
+      "published": "Fri, 02 Jan 2026 10:00:00 GMT",
+      "seenAt": "2026-12-22T15:09:29.056Z"
+    },
+    {
+      "id": "5eaa0a6872844b5a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "One in a million: celebrating the customers shaping AI’s future",
+      "url": "https://openai.com/index/one-in-a-million-customers",
+      "published": "Mon, 22 Dec 2025 00:00:00 GMT",
+      "seenAt": "2026-12-22T15:09:29.056Z"
+    },
+    {
+      "id": "bdf9e2904ced24a9",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Continuously hardening ChatGPT Atlas against prompt injection",
+      "url": "https://openai.com/index/hardening-atlas-against-prompt-injection",
+      "published": "Mon, 22 Dec 2025 00:00:00 GMT",
+      "seenAt": "2026-12-22T15:09:29.056Z"
+    },
+    {
+      "id": "a534d4ec9c005b06",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Evaluating chain-of-thought monitorability",
+      "url": "https://openai.com/index/evaluating-chain-of-thought-monitorability",
+      "published": "Thu, 18 Dec 2025 12:00:00 GMT",
+      "seenAt": "2026-12-22T15:09:29.056Z"
+    },
+    {
+      "id": "4bb4ed9e91b10234",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "AI literacy resources for teens and parents",
+      "url": "https://openai.com/index/ai-literacy-resources-for-teens-and-parents",
+      "published": "Thu, 18 Dec 2025 11:00:00 GMT",
+      "seenAt": "2026-12-22T15:09:29.056Z"
+    },
     {
       "id": "1c9692f315920718",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/introducing-gpt-5-4",
       "published": "Thu, 05 Mar 2026 10:00:00 GMT",
       "seenAt": "2026-12-20T15:56:29.547Z"
-    },
-    {
-      "id": "70d73a6e0656491b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Reasoning models struggle to control their chains of thought, and that’s good",
-      "url": "https://openai.com/index/reasoning-models-chain-of-thought-controllability",
-      "published": "Thu, 05 Mar 2026 10:00:00 GMT",
-      "seenAt": "2026-12-20T15:56:29.547Z"
-    },
-    {
-      "id": "cb4caaecf3d1defa",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-5.4 Thinking System Card",
-      "url": "https://openai.com/index/gpt-5-4-thinking-system-card",
-      "published": "Thu, 05 Mar 2026 10:00:00 GMT",
-      "seenAt": "2026-12-20T15:56:29.547Z"
-    },
-    {
-      "id": "e535c691836b5eb1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Ensuring AI use in education leads to opportunity",
-      "url": "https://openai.com/index/ai-education-opportunity",
-      "published": "Thu, 05 Mar 2026 09:00:00 GMT",
-      "seenAt": "2026-12-20T15:56:29.547Z"
-    },
-    {
-      "id": "2e8458dbf71dbf51",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "VfL Wolfsburg turns ChatGPT into a club-wide capability",
-      "url": "https://openai.com/index/vfl-wolfsburg",
-      "published": "Thu, 05 Mar 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T15:56:29.547Z"
-    },
-    {
-      "id": "4ceb746850375586",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing the Adoption news channel",
-      "url": "https://openai.com/index/introducing-the-adoption-news-channel",
-      "published": "Thu, 05 Mar 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T15:56:29.547Z"
-    },
-    {
-      "id": "70299260bcc5a827",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing ChatGPT for Excel and new financial data integrations",
-      "url": "https://openai.com/index/chatgpt-for-excel",
-      "published": "Thu, 05 Mar 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T15:56:29.547Z"
-    },
-    {
-      "id": "fe905f44e7a8cbe2",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The five AI value models driving business reinvention",
-      "url": "https://openai.com/index/the-five-ai-value-models-driving-business-reinvention",
-      "published": "Thu, 05 Mar 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T15:56:29.547Z"
-    },
-    {
-      "id": "3c9cf98258b71f9c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Extending single-minus amplitudes to gravitons",
-      "url": "https://openai.com/index/extending-single-minus-amplitudes-to-gravitons",
-      "published": "Wed, 04 Mar 2026 10:00:00 GMT",
-      "seenAt": "2026-12-20T15:56:29.547Z"
-    },
-    {
-      "id": "fd3208099b40794a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How we monitor internal coding agents for misalignment",
-      "url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment",
-      "published": "Thu, 19 Mar 2026 10:00:00 GMT",
-      "seenAt": "2026-12-20T10:58:25.390Z"
-    },
-    {
-      "id": "625785a3d5f593f2",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI to acquire Astral",
-      "url": "https://openai.com/index/openai-to-acquire-astral",
-      "published": "Thu, 19 Mar 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T10:58:25.390Z"
-    },
-    {
-      "id": "1e673d33f79738b4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI Japan announces Japan Teen Safety Blueprint to put teen safety first",
-      "url": "https://openai.com/index/japan-teen-safety-blueprint",
-      "published": "Tue, 17 Mar 2026 10:00:00 GMT",
-      "seenAt": "2026-12-20T10:58:25.390Z"
-    },
-    {
-      "id": "c3d41e50070e87e4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing GPT-5.4 mini and nano",
-      "url": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano",
-      "published": "Tue, 17 Mar 2026 10:00:00 GMT",
-      "seenAt": "2026-12-20T10:58:25.390Z"
     }
   ]
 }
