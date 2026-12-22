@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-22T00:52:48.577Z",
+  "updatedAt": "2026-12-22T07:09:13.242Z",
   "count": 100,
   "items": [
+    {
+      "id": "1c9692f315920718",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-22T07:09:13.242Z"
+    },
+    {
+      "id": "68ceabf8f6bf2a56",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "A business that scales with the value of intelligence",
+      "url": "https://openai.com/index/a-business-that-scales-with-the-value-of-intelligence",
+      "published": "Sun, 18 Jan 2026 10:00:00 GMT",
+      "seenAt": "2026-12-22T07:09:13.242Z"
+    },
+    {
+      "id": "61959f22e780056a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Our approach to advertising and expanding access to ChatGPT",
+      "url": "https://openai.com/index/our-approach-to-advertising-and-expanding-access",
+      "published": "Fri, 16 Jan 2026 00:00:00 GMT",
+      "seenAt": "2026-12-22T07:09:13.242Z"
+    },
+    {
+      "id": "0f1e6ca37d64d873",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing ChatGPT Go, now available worldwide",
+      "url": "https://openai.com/index/introducing-chatgpt-go",
+      "published": "Fri, 16 Jan 2026 00:00:00 GMT",
+      "seenAt": "2026-12-22T07:09:13.242Z"
+    },
+    {
+      "id": "c379418780318c58",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Investing in Merge Labs",
+      "url": "https://openai.com/index/investing-in-merge-labs",
+      "published": "Thu, 15 Jan 2026 07:00:00 GMT",
+      "seenAt": "2026-12-22T07:09:13.242Z"
+    },
+    {
+      "id": "0072654de9edf8f3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "A Practical Guide to Building AI Agents",
+      "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents",
+      "published": "Thu, 15 Jan 2026 00:25:16 GMT",
+      "seenAt": "2026-12-22T07:09:13.242Z"
+    },
+    {
+      "id": "13df0b4540935c59",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Building with the GPT-5 Model Series: A Practical Guide",
+      "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-with-ai",
+      "published": "Thu, 15 Jan 2026 00:09:56 GMT",
+      "seenAt": "2026-12-22T07:09:13.242Z"
+    },
+    {
+      "id": "3cea822d9d3ce9ae",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Strengthening the U.S. AI supply chain through domestic manufacturing",
+      "url": "https://openai.com/index/strengthening-the-us-ai-supply-chain",
+      "published": "Thu, 15 Jan 2026 00:00:00 GMT",
+      "seenAt": "2026-12-22T07:09:13.242Z"
+    },
+    {
+      "id": "3b6563cf9ee9dc77",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Inside GPT-5 for Work",
+      "url": "https://openai.com/business/guides-and-resources/inside-gpt5-our-best-model-for-work",
+      "published": "Wed, 14 Jan 2026 21:43:17 GMT",
+      "seenAt": "2026-12-22T07:09:13.242Z"
+    },
+    {
+      "id": "82be2561b8d68786",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How OpenAI Uses Codex to Accelerate Engineering",
+      "url": "https://openai.com/business/learn/how-openai-uses-codex",
+      "published": "Wed, 14 Jan 2026 21:27:09 GMT",
+      "seenAt": "2026-12-22T07:09:13.242Z"
+    },
+    {
+      "id": "8566227622a63b43",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI partners with Cerebras",
+      "url": "https://openai.com/index/cerebras-partnership",
+      "published": "Wed, 14 Jan 2026 14:00:00 GMT",
+      "seenAt": "2026-12-22T07:09:13.242Z"
+    },
+    {
+      "id": "0ab97666c3ce6f01",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Zenken boosts a lean sales team with ChatGPT Enterprise",
+      "url": "https://openai.com/index/zenken",
+      "published": "Tue, 13 Jan 2026 16:00:00 GMT",
+      "seenAt": "2026-12-22T07:09:13.242Z"
+    },
     {
       "id": "996a2b0ffaad8494",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano",
       "published": "Tue, 17 Mar 2026 10:00:00 GMT",
       "seenAt": "2026-12-20T10:58:25.390Z"
-    },
-    {
-      "id": "e4cbc2849b39c989",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Equipping workers with insights about compensation",
-      "url": "https://openai.com/index/equipping-workers-with-insights-about-compensation",
-      "published": "Tue, 17 Mar 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T10:58:25.390Z"
-    },
-    {
-      "id": "bae4347eaebc2477",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Why Codex Security Doesn’t Include a SAST Report",
-      "url": "https://openai.com/index/why-codex-security-doesnt-include-sast",
-      "published": "Mon, 16 Mar 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T10:58:25.390Z"
-    },
-    {
-      "id": "86852cb22192e820",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Designing AI agents to resist prompt injection",
-      "url": "https://openai.com/index/designing-agents-to-resist-prompt-injection",
-      "published": "Wed, 11 Mar 2026 11:30:00 GMT",
-      "seenAt": "2026-12-20T10:58:25.390Z"
-    },
-    {
-      "id": "d4732a41e5a2e0ab",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "From model to agent: Equipping the Responses API with a computer environment",
-      "url": "https://openai.com/index/equip-responses-api-computer-environment",
-      "published": "Wed, 11 Mar 2026 11:00:00 GMT",
-      "seenAt": "2026-12-20T10:58:25.390Z"
-    },
-    {
-      "id": "34e6351b3e4dcc30",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Rakuten fixes issues twice as fast with Codex",
-      "url": "https://openai.com/index/rakuten",
-      "published": "Wed, 11 Mar 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T10:58:25.390Z"
-    },
-    {
-      "id": "458a72f18aa6f987",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Improving instruction hierarchy in frontier LLMs",
-      "url": "https://openai.com/index/instruction-hierarchy-challenge",
-      "published": "Tue, 10 Mar 2026 11:00:00 GMT",
-      "seenAt": "2026-12-20T10:58:25.390Z"
-    },
-    {
-      "id": "88306bd64ac11846",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "New ways to learn math and science in ChatGPT",
-      "url": "https://openai.com/index/new-ways-to-learn-math-and-science-in-chatgpt",
-      "published": "Tue, 10 Mar 2026 10:00:00 GMT",
-      "seenAt": "2026-12-20T10:58:25.390Z"
-    },
-    {
-      "id": "bdffd4a95bf1bb86",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI to acquire Promptfoo",
-      "url": "https://openai.com/index/openai-to-acquire-promptfoo",
-      "published": "Mon, 09 Mar 2026 10:00:00 GMT",
-      "seenAt": "2026-12-20T10:58:25.390Z"
-    },
-    {
-      "id": "627413d21cd79941",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI acquires TBPN",
-      "url": "https://openai.com/index/openai-acquires-tbpn",
-      "published": "Thu, 02 Apr 2026 10:30:00 GMT",
-      "seenAt": "2026-12-20T05:25:23.466Z"
-    },
-    {
-      "id": "b681370c7a53bb6a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Codex now offers more flexible pricing for teams",
-      "url": "https://openai.com/index/codex-flexible-pricing-for-teams",
-      "published": "Thu, 02 Apr 2026 10:00:00 GMT",
-      "seenAt": "2026-12-20T05:25:23.466Z"
-    },
-    {
-      "id": "a9b4cf584547554d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Gradient Labs gives every bank customer an AI account manager",
-      "url": "https://openai.com/index/gradient-labs",
-      "published": "Wed, 01 Apr 2026 02:00:00 GMT",
-      "seenAt": "2026-12-20T05:25:23.466Z"
-    },
-    {
-      "id": "092ef1a3b23417a8",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Accelerating the next phase of AI",
-      "url": "https://openai.com/index/accelerating-the-next-phase-ai",
-      "published": "Tue, 31 Mar 2026 13:00:00 GMT",
-      "seenAt": "2026-12-20T05:25:23.466Z"
     }
   ]
 }
