@@ -1,9 +1,21 @@
 # 📡 Radar veille IA
 
-Dernier scan : 2026-12-22T20:55:03.812Z (toutes les 30 min, sources officielles).
+Dernier scan : 2026-12-23T00:51:26.822Z (toutes les 30 min, sources officielles).
 
 Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner contre le journal avant d'écrire.
 
+- **OpenAI** — [Staying ahead in the age of AI](https://openai.com/business/guides-and-resources/staying-ahead-in-the-age-of-ai) (Tue, 16 Dec 2025 00:00:00 GMT) _détecté 2026-12-23 00:51 UTC_
+- **OpenAI** — [BNY builds “AI for everyone, everywhere” with OpenAI](https://openai.com/index/bny) (Fri, 12 Dec 2025 00:00:00 GMT) _détecté 2026-12-23 00:51 UTC_
+- **OpenAI** — [BBVA and OpenAI collaborate to transform global banking](https://openai.com/index/bbva-collaboration-expansion) (Fri, 12 Dec 2025 00:00:00 GMT) _détecté 2026-12-23 00:51 UTC_
+- **OpenAI** — [How We Used Codex to Ship Sora for Android in 28 Days](https://openai.com/index/shipping-sora-for-android-with-codex) (Fri, 12 Dec 2025 00:00:00 GMT) _détecté 2026-12-23 00:51 UTC_
+- **OpenAI** — [Advancing science and math with GPT-5.2](https://openai.com/index/gpt-5-2-for-science-and-math) (Thu, 11 Dec 2025 10:00:00 GMT) _détecté 2026-12-23 00:51 UTC_
+- **OpenAI** — [Update to GPT-5 System Card: GPT-5.2](https://openai.com/index/gpt-5-system-card-update-gpt-5-2) (Thu, 11 Dec 2025 00:00:00 GMT) _détecté 2026-12-23 00:51 UTC_
+- **OpenAI** — [How Podium is arming 10,000+ SMBs with AI agents](https://openai.com/index/podium) (Thu, 11 Dec 2025 00:00:00 GMT) _détecté 2026-12-23 00:51 UTC_
+- **OpenAI** — [The Walt Disney Company and OpenAI reach landmark agreement to bring beloved characters to Sora](https://openai.com/index/disney-sora-agreement) (Thu, 11 Dec 2025 00:00:00 GMT) _détecté 2026-12-23 00:51 UTC_
+- **OpenAI** — [Introducing GPT-5.2](https://openai.com/index/introducing-gpt-5-2) (Thu, 11 Dec 2025 00:00:00 GMT) _détecté 2026-12-23 00:51 UTC_
+- **OpenAI** — [Ten years](https://openai.com/index/ten-years) (Thu, 11 Dec 2025 00:00:00 GMT) _détecté 2026-12-23 00:51 UTC_
+- **OpenAI** — [Strengthening cyber resilience as AI capabilities advance](https://openai.com/index/strengthening-cyber-resilience) (Wed, 10 Dec 2025 12:00:00 GMT) _détecté 2026-12-23 00:51 UTC_
+- **OpenAI** — [How Scout24 is building the next generation of real-estate search with AI](https://openai.com/index/scout24) (Tue, 09 Dec 2025 16:00:00 GMT) _détecté 2026-12-23 00:51 UTC_
 - **OpenAI** — [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) (Tue, 22 Dec 2026 19:00:00 GMT) _détecté 2026-12-22 20:55 UTC_
 - **OpenAI** — [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update) (Tue, 22 Dec 2026 12:00:00 GMT) _détecté 2026-12-22 20:55 UTC_
 - **OpenAI** — [Deepening our collaboration with the U.S. Department of Energy](https://openai.com/index/us-department-of-energy-collaboration) (Thu, 18 Dec 2025 11:00:00 GMT) _détecté 2026-12-22 20:55 UTC_
@@ -12,15 +24,3 @@ Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner
 - **OpenAI** — [Addendum to GPT-5.2 System Card: GPT-5.2-Codex](https://openai.com/index/gpt-5-2-codex-system-card) (Thu, 18 Dec 2025 00:00:00 GMT) _détecté 2026-12-22 20:55 UTC_
 - **OpenAI** — [Introducing OpenAI Academy for News Organizations](https://openai.com/index/openai-academy-for-news-organizations) (Wed, 17 Dec 2025 06:00:00 GMT) _détecté 2026-12-22 20:55 UTC_
 - **OpenAI** — [The state of enterprise AI](https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report) (Wed, 17 Dec 2025 00:00:00 GMT) _détecté 2026-12-22 20:55 UTC_
-- **OpenAI** — [Developers can now submit apps to ChatGPT](https://openai.com/index/developers-can-now-submit-apps-to-chatgpt) (Wed, 17 Dec 2025 00:00:00 GMT) _détecté 2026-12-22 20:55 UTC_
-- **OpenAI** — [Evaluating AI’s ability to perform scientific research tasks](https://openai.com/index/frontierscience) (Tue, 16 Dec 2025 09:00:00 GMT) _détecté 2026-12-22 20:55 UTC_
-- **OpenAI** — [Measuring AI’s capability to accelerate biological research](https://openai.com/index/accelerating-biological-research-in-the-wet-lab) (Tue, 16 Dec 2025 08:00:00 GMT) _détecté 2026-12-22 20:55 UTC_
-- **OpenAI** — [Introducing ChatGPT Images and GPT‑Image‑1.5](https://openai.com/index/new-chatgpt-images-is-here) (Tue, 16 Dec 2025 00:00:00 GMT) _détecté 2026-12-22 20:55 UTC_
-- **OpenAI** — [Opening an OpenAI Office in Canada](https://openai.com/index/opening-an-openai-office-in-canada) (Tue, 22 Dec 2026 00:00:00 GMT) _détecté 2026-12-22 15:09 UTC_
-- **OpenAI** — [OpenAI and SoftBank Group partner with SB Energy](https://openai.com/index/stargate-sb-energy-partnership) (Fri, 09 Jan 2026 11:00:00 GMT) _détecté 2026-12-22 15:09 UTC_
-- **OpenAI** — [Datadog uses Codex for system-level code review](https://openai.com/index/datadog) (Fri, 09 Jan 2026 00:00:00 GMT) _détecté 2026-12-22 15:09 UTC_
-- **OpenAI** — [OpenAI for Healthcare](https://openai.com/index/openai-for-healthcare) (Thu, 08 Jan 2026 12:00:00 GMT) _détecté 2026-12-22 15:09 UTC_
-- **OpenAI** — [Netomi’s lessons for scaling agentic systems into the enterprise](https://openai.com/index/netomi) (Thu, 08 Jan 2026 00:00:00 GMT) _détecté 2026-12-22 15:09 UTC_
-- **OpenAI** — [How Tolan builds voice-first AI with GPT-5.1](https://openai.com/index/tolan) (Wed, 07 Jan 2026 10:00:00 GMT) _détecté 2026-12-22 15:09 UTC_
-- **OpenAI** — [Introducing ChatGPT Health](https://openai.com/index/introducing-chatgpt-health) (Wed, 07 Jan 2026 00:00:00 GMT) _détecté 2026-12-22 15:09 UTC_
-- **OpenAI** — [Announcing OpenAI Grove Cohort 2](https://openai.com/index/openai-grove) (Fri, 02 Jan 2026 10:00:00 GMT) _détecté 2026-12-22 15:09 UTC_

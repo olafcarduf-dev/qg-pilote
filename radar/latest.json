@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-22T20:55:03.812Z",
+  "updatedAt": "2026-12-23T00:51:26.822Z",
   "count": 100,
   "items": [
+    {
+      "id": "4ee4e44c53add491",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Staying ahead in the age of AI",
+      "url": "https://openai.com/business/guides-and-resources/staying-ahead-in-the-age-of-ai",
+      "published": "Tue, 16 Dec 2025 00:00:00 GMT",
+      "seenAt": "2026-12-23T00:51:26.822Z"
+    },
+    {
+      "id": "f3eda620bd44336a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "BNY builds “AI for everyone, everywhere” with OpenAI",
+      "url": "https://openai.com/index/bny",
+      "published": "Fri, 12 Dec 2025 00:00:00 GMT",
+      "seenAt": "2026-12-23T00:51:26.822Z"
+    },
+    {
+      "id": "b0923f0323a034bd",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "BBVA and OpenAI collaborate to transform global banking",
+      "url": "https://openai.com/index/bbva-collaboration-expansion",
+      "published": "Fri, 12 Dec 2025 00:00:00 GMT",
+      "seenAt": "2026-12-23T00:51:26.822Z"
+    },
+    {
+      "id": "6009bfe89b232a65",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How We Used Codex to Ship Sora for Android in 28 Days",
+      "url": "https://openai.com/index/shipping-sora-for-android-with-codex",
+      "published": "Fri, 12 Dec 2025 00:00:00 GMT",
+      "seenAt": "2026-12-23T00:51:26.822Z"
+    },
+    {
+      "id": "b219e69539472b90",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Advancing science and math with GPT-5.2",
+      "url": "https://openai.com/index/gpt-5-2-for-science-and-math",
+      "published": "Thu, 11 Dec 2025 10:00:00 GMT",
+      "seenAt": "2026-12-23T00:51:26.822Z"
+    },
+    {
+      "id": "02eec89574a854f6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Update to GPT-5 System Card: GPT-5.2",
+      "url": "https://openai.com/index/gpt-5-system-card-update-gpt-5-2",
+      "published": "Thu, 11 Dec 2025 00:00:00 GMT",
+      "seenAt": "2026-12-23T00:51:26.822Z"
+    },
+    {
+      "id": "d4a2d9acc1fe81bd",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Podium is arming 10,000+ SMBs with AI agents",
+      "url": "https://openai.com/index/podium",
+      "published": "Thu, 11 Dec 2025 00:00:00 GMT",
+      "seenAt": "2026-12-23T00:51:26.822Z"
+    },
+    {
+      "id": "17fe1c1675c8a1a7",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The Walt Disney Company and OpenAI reach landmark agreement to bring beloved characters to Sora",
+      "url": "https://openai.com/index/disney-sora-agreement",
+      "published": "Thu, 11 Dec 2025 00:00:00 GMT",
+      "seenAt": "2026-12-23T00:51:26.822Z"
+    },
+    {
+      "id": "646b28649285a4b3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing GPT-5.2",
+      "url": "https://openai.com/index/introducing-gpt-5-2",
+      "published": "Thu, 11 Dec 2025 00:00:00 GMT",
+      "seenAt": "2026-12-23T00:51:26.822Z"
+    },
+    {
+      "id": "cad609eeb5014c4c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Ten years",
+      "url": "https://openai.com/index/ten-years",
+      "published": "Thu, 11 Dec 2025 00:00:00 GMT",
+      "seenAt": "2026-12-23T00:51:26.822Z"
+    },
+    {
+      "id": "b129d60f25bb8ac4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Strengthening cyber resilience as AI capabilities advance",
+      "url": "https://openai.com/index/strengthening-cyber-resilience",
+      "published": "Wed, 10 Dec 2025 12:00:00 GMT",
+      "seenAt": "2026-12-23T00:51:26.822Z"
+    },
+    {
+      "id": "6f02985cfa1d64d1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Scout24 is building the next generation of real-estate search with AI",
+      "url": "https://openai.com/index/scout24",
+      "published": "Tue, 09 Dec 2025 16:00:00 GMT",
+      "seenAt": "2026-12-23T00:51:26.822Z"
+    },
     {
       "id": "aeb6ccc70b9b6bc6",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/frontier-alliance-partners",
       "published": "Mon, 23 Feb 2026 05:30:00 GMT",
       "seenAt": "2026-12-20T22:55:49.409Z"
-    },
-    {
-      "id": "198248560f4d2066",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Our First Proof submissions",
-      "url": "https://openai.com/index/first-proof-submissions",
-      "published": "Fri, 20 Feb 2026 14:30:00 GMT",
-      "seenAt": "2026-12-20T22:55:49.409Z"
-    },
-    {
-      "id": "a3ef4d9d087b8866",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Advancing independent research on AI alignment",
-      "url": "https://openai.com/index/advancing-independent-research-ai-alignment",
-      "published": "Thu, 19 Feb 2026 18:00:00 GMT",
-      "seenAt": "2026-12-20T22:55:49.409Z"
-    },
-    {
-      "id": "14da3f6649257f2e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing OpenAI for India",
-      "url": "https://openai.com/index/openai-for-india",
-      "published": "Wed, 18 Feb 2026 21:00:00 GMT",
-      "seenAt": "2026-12-20T22:55:49.409Z"
-    },
-    {
-      "id": "71e1d3f50bfa8a6e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing EVMbench",
-      "url": "https://openai.com/index/introducing-evmbench",
-      "published": "Wed, 18 Feb 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T22:55:49.409Z"
-    },
-    {
-      "id": "71e8d02564c57357",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-5.2 derives a new result in theoretical physics",
-      "url": "https://openai.com/index/new-result-theoretical-physics",
-      "published": "Fri, 13 Feb 2026 11:00:00 GMT",
-      "seenAt": "2026-12-20T22:55:49.409Z"
-    },
-    {
-      "id": "8e5f6dedd5975991",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing Lockdown Mode and Elevated Risk labels in ChatGPT",
-      "url": "https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt",
-      "published": "Fri, 13 Feb 2026 10:00:00 GMT",
-      "seenAt": "2026-12-20T22:55:49.409Z"
-    },
-    {
-      "id": "956f105c951f523f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Beyond rate limits: scaling access to Codex and Sora",
-      "url": "https://openai.com/index/beyond-rate-limits",
-      "published": "Fri, 13 Feb 2026 09:00:00 GMT",
-      "seenAt": "2026-12-20T22:55:49.409Z"
-    },
-    {
-      "id": "d480f86c234cd54d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Scaling social science research",
-      "url": "https://openai.com/index/scaling-social-science-research",
-      "published": "Fri, 13 Feb 2026 09:00:00 GMT",
-      "seenAt": "2026-12-20T22:55:49.409Z"
-    },
-    {
-      "id": "4408edb280a0419a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Understanding AI and learning outcomes",
-      "url": "https://openai.com/index/understanding-ai-and-learning-outcomes",
-      "published": "Wed, 04 Mar 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T19:42:50.377Z"
-    },
-    {
-      "id": "47744e1c25f2fe4c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Axios uses AI to help deliver high-impact local journalism",
-      "url": "https://openai.com/index/axios-allison-murphy",
-      "published": "Wed, 04 Mar 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T19:42:50.377Z"
-    },
-    {
-      "id": "dff56ece1971ce54",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-5.3 Instant: Smoother, more useful everyday conversations",
-      "url": "https://openai.com/index/gpt-5-3-instant",
-      "published": "Tue, 03 Mar 2026 10:00:00 GMT",
-      "seenAt": "2026-12-20T19:42:50.377Z"
-    },
-    {
-      "id": "f44579b21e9e5fdb",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-5.3 Instant System Card",
-      "url": "https://openai.com/index/gpt-5-3-instant-system-card",
-      "published": "Tue, 03 Mar 2026 10:00:00 GMT",
-      "seenAt": "2026-12-20T19:42:50.377Z"
     }
   ]
 }
