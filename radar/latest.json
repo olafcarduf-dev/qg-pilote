@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-23T00:51:26.822Z",
+  "updatedAt": "2026-12-23T06:42:40.352Z",
   "count": 100,
   "items": [
+    {
+      "id": "16821e032fa033b4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI co-founds Agentic AI Foundation, donates AGENTS.md",
+      "url": "https://openai.com/index/agentic-ai-foundation",
+      "published": "Tue, 09 Dec 2025 09:00:00 GMT",
+      "seenAt": "2026-12-23T06:42:40.352Z"
+    },
+    {
+      "id": "9a85e117fda2cdaa",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Launching our first OpenAI Certifications courses",
+      "url": "https://openai.com/index/openai-certificate-courses",
+      "published": "Tue, 09 Dec 2025 06:00:00 GMT",
+      "seenAt": "2026-12-23T06:42:40.352Z"
+    },
+    {
+      "id": "dd8b3c77e471ce37",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI appoints Denise Dresser as Chief Revenue Officer",
+      "url": "https://openai.com/index/openai-appoints-denise-dresser",
+      "published": "Tue, 09 Dec 2025 00:00:00 GMT",
+      "seenAt": "2026-12-23T06:42:40.352Z"
+    },
+    {
+      "id": "e8c744380d8b61e9",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Bringing powerful AI to millions across Europe with Deutsche Telekom",
+      "url": "https://openai.com/index/deutsche-telekom-collaboration",
+      "published": "Tue, 09 Dec 2025 00:00:00 GMT",
+      "seenAt": "2026-12-23T06:42:40.352Z"
+    },
+    {
+      "id": "9983b0e62490135f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Commonwealth Bank of Australia builds AI fluency at scale",
+      "url": "https://openai.com/index/commonwealth-bank-of-australia",
+      "published": "Tue, 09 Dec 2025 00:00:00 GMT",
+      "seenAt": "2026-12-23T06:42:40.352Z"
+    },
+    {
+      "id": "2715c98ab4bda5a3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Instacart and OpenAI partner on AI shopping experiences",
+      "url": "https://openai.com/index/instacart-partnership",
+      "published": "Mon, 08 Dec 2025 06:00:00 GMT",
+      "seenAt": "2026-12-23T06:42:40.352Z"
+    },
+    {
+      "id": "1c26a12c7f0fd773",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The state of enterprise AI",
+      "url": "https://openai.com/index/the-state-of-enterprise-ai-2025-report",
+      "published": "Mon, 08 Dec 2025 04:00:00 GMT",
+      "seenAt": "2026-12-23T06:42:40.352Z"
+    },
+    {
+      "id": "bcd69a9e8a00aa64",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Virgin Atlantic uses AI to enhance every step of travel",
+      "url": "https://openai.com/index/virgin-atlantic-oliver-byers",
+      "published": "Mon, 08 Dec 2025 00:00:00 GMT",
+      "seenAt": "2026-12-23T06:42:40.352Z"
+    },
+    {
+      "id": "0bbc00badf858bb0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing OpenAI for Australia",
+      "url": "https://openai.com/global-affairs/openai-for-australia",
+      "published": "Thu, 04 Dec 2025 19:00:00 GMT",
+      "seenAt": "2026-12-23T06:42:40.352Z"
+    },
+    {
+      "id": "b796c43e7637c8bb",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI to acquire Neptune",
+      "url": "https://openai.com/index/openai-to-acquire-neptune",
+      "published": "Wed, 03 Dec 2025 10:00:00 GMT",
+      "seenAt": "2026-12-23T06:42:40.352Z"
+    },
+    {
+      "id": "eef0a375a4236a70",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How confessions can keep language models honest",
+      "url": "https://openai.com/index/how-confessions-can-keep-language-models-honest",
+      "published": "Wed, 03 Dec 2025 10:00:00 GMT",
+      "seenAt": "2026-12-23T06:42:40.352Z"
+    },
+    {
+      "id": "08dcc7546106aebc",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Announcing the initial People-First AI Fund grantees",
+      "url": "https://openai.com/index/people-first-ai-fund-grantees",
+      "published": "Wed, 03 Dec 2025 08:00:00 GMT",
+      "seenAt": "2026-12-23T06:42:40.352Z"
+    },
     {
       "id": "4ee4e44c53add491",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/our-approach-to-localization",
       "published": "Fri, 06 Feb 2026 10:00:00 GMT",
       "seenAt": "2026-12-21T01:41:57.276Z"
-    },
-    {
-      "id": "df0b4d474a022be6",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-5 lowers the cost of cell-free protein synthesis",
-      "url": "https://openai.com/index/gpt-5-lowers-protein-synthesis-cost",
-      "published": "Thu, 05 Feb 2026 11:00:00 GMT",
-      "seenAt": "2026-12-21T01:41:57.276Z"
-    },
-    {
-      "id": "4a49a2171babb1e4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing Trusted Access for Cyber",
-      "url": "https://openai.com/index/trusted-access-for-cyber",
-      "published": "Thu, 05 Feb 2026 10:00:00 GMT",
-      "seenAt": "2026-12-21T01:41:57.276Z"
-    },
-    {
-      "id": "537f97d9df022e3a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing OpenAI Frontier",
-      "url": "https://openai.com/index/introducing-openai-frontier",
-      "published": "Thu, 05 Feb 2026 06:00:00 GMT",
-      "seenAt": "2026-12-21T01:41:57.276Z"
-    },
-    {
-      "id": "8a0c8c7ac88d6956",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-5.3-Codex System Card",
-      "url": "https://openai.com/index/gpt-5-3-codex-system-card",
-      "published": "Thu, 05 Feb 2026 00:00:00 GMT",
-      "seenAt": "2026-12-21T01:41:57.276Z"
-    },
-    {
-      "id": "1f7427a9e036922c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing GPT-5.3-Codex",
-      "url": "https://openai.com/index/introducing-gpt-5-3-codex",
-      "published": "Thu, 05 Feb 2026 00:00:00 GMT",
-      "seenAt": "2026-12-21T01:41:57.276Z"
-    },
-    {
-      "id": "a45c7ee6fc086348",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Unlocking the Codex harness: how we built the App Server",
-      "url": "https://openai.com/index/unlocking-the-codex-harness",
-      "published": "Wed, 04 Feb 2026 13:00:00 GMT",
-      "seenAt": "2026-12-21T01:41:57.276Z"
-    },
-    {
-      "id": "1d2f67546cfdfedb",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The Sora feed philosophy",
-      "url": "https://openai.com/index/sora-feed-philosophy",
-      "published": "Tue, 03 Feb 2026 00:00:00 GMT",
-      "seenAt": "2026-12-21T01:41:57.276Z"
-    },
-    {
-      "id": "bea71e9121e97715",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Snowflake and OpenAI partner to bring frontier intelligence to enterprise data",
-      "url": "https://openai.com/index/snowflake-partnership",
-      "published": "Mon, 02 Feb 2026 06:00:00 GMT",
-      "seenAt": "2026-12-21T01:41:57.276Z"
-    },
-    {
-      "id": "bc176ad0fcac98cf",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Disrupting malicious uses of AI | February 2026",
-      "url": "https://openai.com/index/disrupting-malicious-ai-uses",
-      "published": "Wed, 25 Feb 2026 00:00:00 GMT",
-      "seenAt": "2026-12-20T22:55:49.409Z"
-    },
-    {
-      "id": "2ef2d61adeb4fb2f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Arvind KC appointed Chief People Officer",
-      "url": "https://openai.com/index/arvind-kc-chief-people-officer",
-      "published": "Tue, 24 Feb 2026 13:40:00 GMT",
-      "seenAt": "2026-12-20T22:55:49.409Z"
-    },
-    {
-      "id": "b958e58176b78cc8",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Why we no longer evaluate SWE-bench Verified",
-      "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified",
-      "published": "Mon, 23 Feb 2026 11:00:00 GMT",
-      "seenAt": "2026-12-20T22:55:49.409Z"
-    },
-    {
-      "id": "4526d33ef1a20060",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI announces Frontier Alliance Partners",
-      "url": "https://openai.com/index/frontier-alliance-partners",
-      "published": "Mon, 23 Feb 2026 05:30:00 GMT",
-      "seenAt": "2026-12-20T22:55:49.409Z"
     }
   ]
 }
