@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-23T06:42:40.352Z",
+  "updatedAt": "2026-12-23T14:29:33.811Z",
   "count": 100,
   "items": [
+    {
+      "id": "007df06b65ea8a7c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Inside Mirakl's agentic commerce vision",
+      "url": "https://openai.com/index/mirakl",
+      "published": "Mon, 01 Dec 2025 22:00:00 GMT",
+      "seenAt": "2026-12-23T14:29:33.811Z"
+    },
+    {
+      "id": "1e0105875961cdfe",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Funding grants for new research into AI and mental health",
+      "url": "https://openai.com/index/ai-mental-health-research-grants",
+      "published": "Mon, 01 Dec 2025 12:00:00 GMT",
+      "seenAt": "2026-12-23T14:29:33.811Z"
+    },
+    {
+      "id": "2e16efff67ee1326",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and NORAD team up to bring new magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-holiday-collaboration",
+      "published": "Mon, 01 Dec 2025 06:00:00 GMT",
+      "seenAt": "2026-12-23T14:29:33.811Z"
+    },
+    {
+      "id": "2ccaba4cac6c3c2a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Accenture and OpenAI accelerate enterprise AI success",
+      "url": "https://openai.com/index/accenture-partnership",
+      "published": "Mon, 01 Dec 2025 05:00:00 GMT",
+      "seenAt": "2026-12-23T14:29:33.811Z"
+    },
+    {
+      "id": "d40028f6468c263b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI takes an ownership stake in Thrive Holdings to accelerate enterprise AI adoption",
+      "url": "https://openai.com/index/thrive-holdings",
+      "published": "Mon, 01 Dec 2025 05:00:00 GMT",
+      "seenAt": "2026-12-23T14:29:33.811Z"
+    },
+    {
+      "id": "92c787efe61cb10f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Mixpanel security incident: what OpenAI users need to know",
+      "url": "https://openai.com/index/mixpanel-incident",
+      "published": "Wed, 26 Nov 2025 19:00:00 GMT",
+      "seenAt": "2026-12-23T14:29:33.811Z"
+    },
+    {
+      "id": "bd488ee6e84b082e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Expanding data residency access to business customers worldwide",
+      "url": "https://openai.com/index/expanding-data-residency-access-to-business-customers-worldwide",
+      "published": "Tue, 25 Nov 2025 22:00:00 GMT",
+      "seenAt": "2026-12-23T14:29:33.811Z"
+    },
+    {
+      "id": "b0c37808a985d1c4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Inside JetBrains—the company reshaping how the world writes code",
+      "url": "https://openai.com/index/jetbrains-2025",
+      "published": "Tue, 25 Nov 2025 00:00:00 GMT",
+      "seenAt": "2026-12-23T14:29:33.811Z"
+    },
+    {
+      "id": "6a6843d45760838d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-5 and the future of mathematical discovery",
+      "url": "https://openai.com/index/gpt-5-mathematical-discovery",
+      "published": "Mon, 24 Nov 2025 00:00:00 GMT",
+      "seenAt": "2026-12-23T14:29:33.811Z"
+    },
+    {
+      "id": "165ac4cbc8a7530c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing shopping research in ChatGPT",
+      "url": "https://openai.com/index/chatgpt-shopping-research",
+      "published": "Mon, 24 Nov 2025 00:00:00 GMT",
+      "seenAt": "2026-12-23T14:29:33.811Z"
+    },
+    {
+      "id": "af0822c9154187c7",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and Foxconn collaborate to strengthen U.S. manufacturing across the AI supply chain",
+      "url": "https://openai.com/index/openai-and-foxconn-collaborate",
+      "published": "Thu, 20 Nov 2025 14:50:00 GMT",
+      "seenAt": "2026-12-23T14:29:33.811Z"
+    },
+    {
+      "id": "100e175c23a33c7b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Helping 1,000 small businesses build with AI",
+      "url": "https://openai.com/index/small-business-ai-jam",
+      "published": "Thu, 20 Nov 2025 06:00:00 GMT",
+      "seenAt": "2026-12-23T14:29:33.811Z"
+    },
     {
       "id": "16821e032fa033b4",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-special-operations",
       "published": "Sun, 01 Feb 2026 00:00:00 GMT",
       "seenAt": "2026-12-21T08:00:36.585Z"
-    },
-    {
-      "id": "933c8171721165e1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Operation “No Bell”: Coordinated criticism of the US and allies",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-no-bell",
-      "published": "Sun, 01 Feb 2026 00:00:00 GMT",
-      "seenAt": "2026-12-21T08:00:36.585Z"
-    },
-    {
-      "id": "83963d7e8f25ca04",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Operation “Fish Food”: Russia-origin content farm activity",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-fish-food",
-      "published": "Sun, 01 Feb 2026 00:00:00 GMT",
-      "seenAt": "2026-12-21T08:00:36.585Z"
-    },
-    {
-      "id": "86bf234034bcfad3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Operation “False Witness”: Fake recovery service impersonating authorities",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-false-witness",
-      "published": "Sun, 01 Feb 2026 00:00:00 GMT",
-      "seenAt": "2026-12-21T08:00:36.585Z"
-    },
-    {
-      "id": "8d26aa196c15887d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Romance scams: AI-enabled romance scam workflows",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-romance-scam",
-      "published": "Sun, 01 Feb 2026 00:00:00 GMT",
-      "seenAt": "2026-12-21T08:00:36.585Z"
-    },
-    {
-      "id": "a863cf70af228d3e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Silver lining playbook: Likely China-origin activity targeting US persons",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-silver-lining-playbook",
-      "published": "Sun, 01 Feb 2026 00:00:00 GMT",
-      "seenAt": "2026-12-21T08:00:36.585Z"
-    },
-    {
-      "id": "efcfc2c531995d14",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Inside OpenAI’s in-house data agent",
-      "url": "https://openai.com/index/inside-our-in-house-data-agent",
-      "published": "Thu, 29 Jan 2026 10:00:00 GMT",
-      "seenAt": "2026-12-21T08:00:36.585Z"
-    },
-    {
-      "id": "a856111bf1044d53",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Taisei Corporation shapes the next generation of talent with AI",
-      "url": "https://openai.com/index/taisei",
-      "published": "Thu, 29 Jan 2026 00:00:00 GMT",
-      "seenAt": "2026-12-21T08:00:36.585Z"
-    },
-    {
-      "id": "f582e053a20ed453",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Retiring GPT-4o, GPT-4.1, GPT-4.1 mini, and OpenAI o4-mini in ChatGPT",
-      "url": "https://openai.com/index/retiring-gpt-4o-and-older-models",
-      "published": "Thu, 29 Jan 2026 00:00:00 GMT",
-      "seenAt": "2026-12-21T08:00:36.585Z"
-    },
-    {
-      "id": "8c59d007b8cb8a85",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing GPT-5.3-Codex-Spark",
-      "url": "https://openai.com/index/introducing-gpt-5-3-codex-spark",
-      "published": "Thu, 12 Feb 2026 10:00:00 GMT",
-      "seenAt": "2026-12-21T01:41:57.276Z"
-    },
-    {
-      "id": "989e332f832c8987",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Harness engineering: leveraging Codex in an agent-first world",
-      "url": "https://openai.com/index/harness-engineering",
-      "published": "Wed, 11 Feb 2026 09:00:00 GMT",
-      "seenAt": "2026-12-21T01:41:57.276Z"
-    },
-    {
-      "id": "3d72134cdaba3173",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Bringing ChatGPT to GenAI.mil",
-      "url": "https://openai.com/index/bringing-chatgpt-to-genaimil",
-      "published": "Mon, 09 Feb 2026 11:00:00 GMT",
-      "seenAt": "2026-12-21T01:41:57.276Z"
-    },
-    {
-      "id": "8f4bb7dd8ed5aaa3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Making AI work for everyone, everywhere: our approach to localization",
-      "url": "https://openai.com/index/our-approach-to-localization",
-      "published": "Fri, 06 Feb 2026 10:00:00 GMT",
-      "seenAt": "2026-12-21T01:41:57.276Z"
     }
   ]
 }
