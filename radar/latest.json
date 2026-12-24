@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-24T00:32:58.956Z",
+  "updatedAt": "2026-12-24T06:53:21.341Z",
   "count": 100,
   "items": [
+    {
+      "id": "11af01232ac10b2f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "seenAt": "2026-12-24T06:53:21.341Z"
+    },
+    {
+      "id": "b6c65e17cd7d8661",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "AI progress and recommendations",
+      "url": "https://openai.com/index/ai-progress-and-recommendations",
+      "published": "Thu, 06 Nov 2025 00:00:00 GMT",
+      "seenAt": "2026-12-24T06:53:21.341Z"
+    },
+    {
+      "id": "50849b864b1b764e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing the Teen Safety Blueprint",
+      "url": "https://openai.com/index/introducing-the-teen-safety-blueprint",
+      "published": "Thu, 06 Nov 2025 00:00:00 GMT",
+      "seenAt": "2026-12-24T06:53:21.341Z"
+    },
+    {
+      "id": "3f392d240af10ea1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How CRED is tapping AI to deliver premium customer experiences",
+      "url": "https://openai.com/index/cred-swamy-seetharaman",
+      "published": "Wed, 05 Nov 2025 21:30:00 GMT",
+      "seenAt": "2026-12-24T06:53:21.341Z"
+    },
+    {
+      "id": "9e4244bc3b0f357a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Chime is redefining marketing through AI",
+      "url": "https://openai.com/index/chime-vineet-mehra",
+      "published": "Wed, 05 Nov 2025 15:00:00 GMT",
+      "seenAt": "2026-12-24T06:53:21.341Z"
+    },
+    {
+      "id": "6f9bafaa17ff11ac",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "1 million business customers putting AI to work",
+      "url": "https://openai.com/index/1-million-businesses-putting-ai-to-work",
+      "published": "Wed, 05 Nov 2025 05:00:00 GMT",
+      "seenAt": "2026-12-24T06:53:21.341Z"
+    },
+    {
+      "id": "639f15e3c81d5b7f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing IndQA",
+      "url": "https://openai.com/index/introducing-indqa",
+      "published": "Mon, 03 Nov 2025 22:30:00 GMT",
+      "seenAt": "2026-12-24T06:53:21.341Z"
+    },
+    {
+      "id": "a9f97454d62e09aa",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "AWS and OpenAI announce multi-year strategic partnership",
+      "url": "https://openai.com/index/aws-and-openai-partnership",
+      "published": "Mon, 03 Nov 2025 06:00:00 GMT",
+      "seenAt": "2026-12-24T06:53:21.341Z"
+    },
+    {
+      "id": "4dc8c1bc29aac821",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Expanding Stargate to Michigan",
+      "url": "https://openai.com/index/expanding-stargate-to-michigan",
+      "published": "Thu, 30 Oct 2025 13:30:00 GMT",
+      "seenAt": "2026-12-24T06:53:21.341Z"
+    },
+    {
+      "id": "aa20070d4f3c7951",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing Aardvark: OpenAI’s agentic security researcher",
+      "url": "https://openai.com/index/introducing-aardvark",
+      "published": "Thu, 30 Oct 2025 11:00:00 GMT",
+      "seenAt": "2026-12-24T06:53:21.341Z"
+    },
+    {
+      "id": "b5d0db5c03e72f8c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How we built OWL, the new architecture behind our ChatGPT-based browser, Atlas",
+      "url": "https://openai.com/index/building-chatgpt-atlas",
+      "published": "Thu, 30 Oct 2025 00:00:00 GMT",
+      "seenAt": "2026-12-24T06:53:21.341Z"
+    },
+    {
+      "id": "990af187793cbc71",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "gpt-oss-safeguard technical report",
+      "url": "https://openai.com/index/gpt-oss-safeguard-technical-report",
+      "published": "Wed, 29 Oct 2025 00:00:00 GMT",
+      "seenAt": "2026-12-24T06:53:21.341Z"
+    },
     {
       "id": "862429ef7fc559ed",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/introducing-chatgpt-go",
       "published": "Fri, 16 Jan 2026 00:00:00 GMT",
       "seenAt": "2026-12-22T07:09:13.242Z"
-    },
-    {
-      "id": "c379418780318c58",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Investing in Merge Labs",
-      "url": "https://openai.com/index/investing-in-merge-labs",
-      "published": "Thu, 15 Jan 2026 07:00:00 GMT",
-      "seenAt": "2026-12-22T07:09:13.242Z"
-    },
-    {
-      "id": "0072654de9edf8f3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "A Practical Guide to Building AI Agents",
-      "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents",
-      "published": "Thu, 15 Jan 2026 00:25:16 GMT",
-      "seenAt": "2026-12-22T07:09:13.242Z"
-    },
-    {
-      "id": "13df0b4540935c59",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Building with the GPT-5 Model Series: A Practical Guide",
-      "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-with-ai",
-      "published": "Thu, 15 Jan 2026 00:09:56 GMT",
-      "seenAt": "2026-12-22T07:09:13.242Z"
-    },
-    {
-      "id": "3cea822d9d3ce9ae",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Strengthening the U.S. AI supply chain through domestic manufacturing",
-      "url": "https://openai.com/index/strengthening-the-us-ai-supply-chain",
-      "published": "Thu, 15 Jan 2026 00:00:00 GMT",
-      "seenAt": "2026-12-22T07:09:13.242Z"
-    },
-    {
-      "id": "3b6563cf9ee9dc77",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Inside GPT-5 for Work",
-      "url": "https://openai.com/business/guides-and-resources/inside-gpt5-our-best-model-for-work",
-      "published": "Wed, 14 Jan 2026 21:43:17 GMT",
-      "seenAt": "2026-12-22T07:09:13.242Z"
-    },
-    {
-      "id": "82be2561b8d68786",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How OpenAI Uses Codex to Accelerate Engineering",
-      "url": "https://openai.com/business/learn/how-openai-uses-codex",
-      "published": "Wed, 14 Jan 2026 21:27:09 GMT",
-      "seenAt": "2026-12-22T07:09:13.242Z"
-    },
-    {
-      "id": "8566227622a63b43",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI partners with Cerebras",
-      "url": "https://openai.com/index/cerebras-partnership",
-      "published": "Wed, 14 Jan 2026 14:00:00 GMT",
-      "seenAt": "2026-12-22T07:09:13.242Z"
-    },
-    {
-      "id": "0ab97666c3ce6f01",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Zenken boosts a lean sales team with ChatGPT Enterprise",
-      "url": "https://openai.com/index/zenken",
-      "published": "Tue, 13 Jan 2026 16:00:00 GMT",
-      "seenAt": "2026-12-22T07:09:13.242Z"
-    },
-    {
-      "id": "996a2b0ffaad8494",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "published": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "seenAt": "2026-12-22T00:52:48.577Z"
-    },
-    {
-      "id": "2217be69bc002c56",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Firmware Vulnerability Research With Codex",
-      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
-      "published": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "seenAt": "2026-12-22T00:52:48.577Z"
-    },
-    {
-      "id": "0e9e0157f3735024",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Scaling PostgreSQL to power 800 million ChatGPT users",
-      "url": "https://openai.com/index/scaling-postgresql",
-      "published": "Thu, 22 Jan 2026 12:00:00 GMT",
-      "seenAt": "2026-12-22T00:52:48.577Z"
-    },
-    {
-      "id": "a3ce7a8e25fd480e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Inside GPT-5 for Work: How Businesses Use GPT-5",
-      "url": "https://openai.com/business/guides-and-resources/chatgpt-usage-and-adoption-patterns-at-work",
-      "published": "Thu, 22 Jan 2026 00:00:00 GMT",
-      "seenAt": "2026-12-22T00:52:48.577Z"
     }
   ]
 }
