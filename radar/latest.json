@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-24T06:53:21.341Z",
+  "updatedAt": "2026-12-24T14:29:46.176Z",
   "count": 100,
   "items": [
+    {
+      "id": "18a7c3ac918155b0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing gpt-oss-safeguard",
+      "url": "https://openai.com/index/introducing-gpt-oss-safeguard",
+      "published": "Wed, 29 Oct 2025 00:00:00 GMT",
+      "seenAt": "2026-12-24T14:29:46.176Z"
+    },
+    {
+      "id": "6b53b6f6f17ef9a4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Advancing organizational transformation for business innovation",
+      "url": "https://openai.com/index/dai-nippon-printing",
+      "published": "Tue, 28 Oct 2025 17:00:00 GMT",
+      "seenAt": "2026-12-24T14:29:46.176Z"
+    },
+    {
+      "id": "15a10a3d45a37a66",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Doppel’s AI defense system stops attacks before they spread",
+      "url": "https://openai.com/index/doppel",
+      "published": "Tue, 28 Oct 2025 10:00:00 GMT",
+      "seenAt": "2026-12-24T14:29:46.176Z"
+    },
+    {
+      "id": "4c569bc2a162829d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Built to benefit everyone",
+      "url": "https://openai.com/index/built-to-benefit-everyone",
+      "published": "Tue, 28 Oct 2025 06:00:00 GMT",
+      "seenAt": "2026-12-24T14:29:46.176Z"
+    },
+    {
+      "id": "574e7f80ba9c4d46",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The next chapter of the Microsoft–OpenAI partnership",
+      "url": "https://openai.com/index/next-chapter-of-microsoft-openai-partnership",
+      "published": "Tue, 28 Oct 2025 06:00:00 GMT",
+      "seenAt": "2026-12-24T14:29:46.176Z"
+    },
+    {
+      "id": "e3c64905aace8cf0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Seizing the AI opportunity",
+      "url": "https://openai.com/global-affairs/seizing-the-ai-opportunity",
+      "published": "Mon, 27 Oct 2025 12:00:00 GMT",
+      "seenAt": "2026-12-24T14:29:46.176Z"
+    },
+    {
+      "id": "20e407c370e6b8f5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Strengthening ChatGPT’s responses in sensitive conversations",
+      "url": "https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations",
+      "published": "Mon, 27 Oct 2025 10:00:00 GMT",
+      "seenAt": "2026-12-24T14:29:46.176Z"
+    },
+    {
+      "id": "04c08ebc91c93a12",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Addendum to GPT-5 System Card: Sensitive conversations",
+      "url": "https://openai.com/index/gpt-5-system-card-sensitive-conversations",
+      "published": "Mon, 27 Oct 2025 10:00:00 GMT",
+      "seenAt": "2026-12-24T14:29:46.176Z"
+    },
+    {
+      "id": "3330bf30a082c333",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Steuerrecht.com delivers client-ready legal analysis with ChatGPT",
+      "url": "https://openai.com/index/steuerrecht",
+      "published": "Mon, 27 Oct 2025 00:00:00 GMT",
+      "seenAt": "2026-12-24T14:29:46.176Z"
+    },
+    {
+      "id": "1968096b3fc18df4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI acquires Software Applications Incorporated, maker of Sky",
+      "url": "https://openai.com/index/openai-acquires-software-applications-incorporated",
+      "published": "Thu, 23 Oct 2025 10:00:00 GMT",
+      "seenAt": "2026-12-24T14:29:46.176Z"
+    },
+    {
+      "id": "a55a242b4910ba9c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Consensus accelerates research with GPT-5 and Responses API",
+      "url": "https://openai.com/index/consensus",
+      "published": "Thu, 23 Oct 2025 09:00:00 GMT",
+      "seenAt": "2026-12-24T14:29:46.176Z"
+    },
+    {
+      "id": "79fd6da8df02242b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Work smarter with your company knowledge in ChatGPT",
+      "url": "https://openai.com/index/introducing-company-knowledge",
+      "published": "Thu, 23 Oct 2025 00:00:00 GMT",
+      "seenAt": "2026-12-24T14:29:46.176Z"
+    },
     {
       "id": "11af01232ac10b2f",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/openai-for-healthcare",
       "published": "Thu, 08 Jan 2026 12:00:00 GMT",
       "seenAt": "2026-12-22T15:09:29.056Z"
-    },
-    {
-      "id": "0f7e9213fe84e168",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Netomi’s lessons for scaling agentic systems into the enterprise",
-      "url": "https://openai.com/index/netomi",
-      "published": "Thu, 08 Jan 2026 00:00:00 GMT",
-      "seenAt": "2026-12-22T15:09:29.056Z"
-    },
-    {
-      "id": "9f2f745e33d60b2d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Tolan builds voice-first AI with GPT-5.1",
-      "url": "https://openai.com/index/tolan",
-      "published": "Wed, 07 Jan 2026 10:00:00 GMT",
-      "seenAt": "2026-12-22T15:09:29.056Z"
-    },
-    {
-      "id": "164e984cf63846e5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing ChatGPT Health",
-      "url": "https://openai.com/index/introducing-chatgpt-health",
-      "published": "Wed, 07 Jan 2026 00:00:00 GMT",
-      "seenAt": "2026-12-22T15:09:29.056Z"
-    },
-    {
-      "id": "26d74e12ea3d76d3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Announcing OpenAI Grove Cohort 2",
-      "url": "https://openai.com/index/openai-grove",
-      "published": "Fri, 02 Jan 2026 10:00:00 GMT",
-      "seenAt": "2026-12-22T15:09:29.056Z"
-    },
-    {
-      "id": "5eaa0a6872844b5a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "One in a million: celebrating the customers shaping AI’s future",
-      "url": "https://openai.com/index/one-in-a-million-customers",
-      "published": "Mon, 22 Dec 2025 00:00:00 GMT",
-      "seenAt": "2026-12-22T15:09:29.056Z"
-    },
-    {
-      "id": "bdf9e2904ced24a9",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Continuously hardening ChatGPT Atlas against prompt injection",
-      "url": "https://openai.com/index/hardening-atlas-against-prompt-injection",
-      "published": "Mon, 22 Dec 2025 00:00:00 GMT",
-      "seenAt": "2026-12-22T15:09:29.056Z"
-    },
-    {
-      "id": "a534d4ec9c005b06",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Evaluating chain-of-thought monitorability",
-      "url": "https://openai.com/index/evaluating-chain-of-thought-monitorability",
-      "published": "Thu, 18 Dec 2025 12:00:00 GMT",
-      "seenAt": "2026-12-22T15:09:29.056Z"
-    },
-    {
-      "id": "4bb4ed9e91b10234",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "AI literacy resources for teens and parents",
-      "url": "https://openai.com/index/ai-literacy-resources-for-teens-and-parents",
-      "published": "Thu, 18 Dec 2025 11:00:00 GMT",
-      "seenAt": "2026-12-22T15:09:29.056Z"
-    },
-    {
-      "id": "1c9692f315920718",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "published": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "seenAt": "2026-12-22T07:09:13.242Z"
-    },
-    {
-      "id": "68ceabf8f6bf2a56",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "A business that scales with the value of intelligence",
-      "url": "https://openai.com/index/a-business-that-scales-with-the-value-of-intelligence",
-      "published": "Sun, 18 Jan 2026 10:00:00 GMT",
-      "seenAt": "2026-12-22T07:09:13.242Z"
-    },
-    {
-      "id": "61959f22e780056a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Our approach to advertising and expanding access to ChatGPT",
-      "url": "https://openai.com/index/our-approach-to-advertising-and-expanding-access",
-      "published": "Fri, 16 Jan 2026 00:00:00 GMT",
-      "seenAt": "2026-12-22T07:09:13.242Z"
-    },
-    {
-      "id": "0f1e6ca37d64d873",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing ChatGPT Go, now available worldwide",
-      "url": "https://openai.com/index/introducing-chatgpt-go",
-      "published": "Fri, 16 Jan 2026 00:00:00 GMT",
-      "seenAt": "2026-12-22T07:09:13.242Z"
     }
   ]
 }

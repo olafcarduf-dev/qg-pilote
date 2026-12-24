@@ -1,9 +1,21 @@
 # 📡 Radar veille IA
 
-Dernier scan : 2026-12-24T06:53:21.341Z (toutes les 30 min, sources officielles).
+Dernier scan : 2026-12-24T14:29:46.176Z (toutes les 30 min, sources officielles).
 
 Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner contre le journal avant d'écrire.
 
+- **OpenAI** — [Introducing gpt-oss-safeguard](https://openai.com/index/introducing-gpt-oss-safeguard) (Wed, 29 Oct 2025 00:00:00 GMT) _détecté 2026-12-24 14:29 UTC_
+- **OpenAI** — [Advancing organizational transformation for business innovation](https://openai.com/index/dai-nippon-printing) (Tue, 28 Oct 2025 17:00:00 GMT) _détecté 2026-12-24 14:29 UTC_
+- **OpenAI** — [Doppel’s AI defense system stops attacks before they spread](https://openai.com/index/doppel) (Tue, 28 Oct 2025 10:00:00 GMT) _détecté 2026-12-24 14:29 UTC_
+- **OpenAI** — [Built to benefit everyone](https://openai.com/index/built-to-benefit-everyone) (Tue, 28 Oct 2025 06:00:00 GMT) _détecté 2026-12-24 14:29 UTC_
+- **OpenAI** — [The next chapter of the Microsoft–OpenAI partnership](https://openai.com/index/next-chapter-of-microsoft-openai-partnership) (Tue, 28 Oct 2025 06:00:00 GMT) _détecté 2026-12-24 14:29 UTC_
+- **OpenAI** — [Seizing the AI opportunity](https://openai.com/global-affairs/seizing-the-ai-opportunity) (Mon, 27 Oct 2025 12:00:00 GMT) _détecté 2026-12-24 14:29 UTC_
+- **OpenAI** — [Strengthening ChatGPT’s responses in sensitive conversations](https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations) (Mon, 27 Oct 2025 10:00:00 GMT) _détecté 2026-12-24 14:29 UTC_
+- **OpenAI** — [Addendum to GPT-5 System Card: Sensitive conversations](https://openai.com/index/gpt-5-system-card-sensitive-conversations) (Mon, 27 Oct 2025 10:00:00 GMT) _détecté 2026-12-24 14:29 UTC_
+- **OpenAI** — [Steuerrecht.com delivers client-ready legal analysis with ChatGPT](https://openai.com/index/steuerrecht) (Mon, 27 Oct 2025 00:00:00 GMT) _détecté 2026-12-24 14:29 UTC_
+- **OpenAI** — [OpenAI acquires Software Applications Incorporated, maker of Sky](https://openai.com/index/openai-acquires-software-applications-incorporated) (Thu, 23 Oct 2025 10:00:00 GMT) _détecté 2026-12-24 14:29 UTC_
+- **OpenAI** — [Consensus accelerates research with GPT-5 and Responses API](https://openai.com/index/consensus) (Thu, 23 Oct 2025 09:00:00 GMT) _détecté 2026-12-24 14:29 UTC_
+- **OpenAI** — [Work smarter with your company knowledge in ChatGPT](https://openai.com/index/introducing-company-knowledge) (Thu, 23 Oct 2025 00:00:00 GMT) _détecté 2026-12-24 14:29 UTC_
 - **OpenAI** — [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1) (Wed, 23 Dec 2026 00:00:00 GMT) _détecté 2026-12-24 06:53 UTC_
 - **OpenAI** — [AI progress and recommendations](https://openai.com/index/ai-progress-and-recommendations) (Thu, 06 Nov 2025 00:00:00 GMT) _détecté 2026-12-24 06:53 UTC_
 - **OpenAI** — [Introducing the Teen Safety Blueprint](https://openai.com/index/introducing-the-teen-safety-blueprint) (Thu, 06 Nov 2025 00:00:00 GMT) _détecté 2026-12-24 06:53 UTC_
@@ -12,15 +24,3 @@ Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner
 - **OpenAI** — [1 million business customers putting AI to work](https://openai.com/index/1-million-businesses-putting-ai-to-work) (Wed, 05 Nov 2025 05:00:00 GMT) _détecté 2026-12-24 06:53 UTC_
 - **OpenAI** — [Introducing IndQA](https://openai.com/index/introducing-indqa) (Mon, 03 Nov 2025 22:30:00 GMT) _détecté 2026-12-24 06:53 UTC_
 - **OpenAI** — [AWS and OpenAI announce multi-year strategic partnership](https://openai.com/index/aws-and-openai-partnership) (Mon, 03 Nov 2025 06:00:00 GMT) _détecté 2026-12-24 06:53 UTC_
-- **OpenAI** — [Expanding Stargate to Michigan](https://openai.com/index/expanding-stargate-to-michigan) (Thu, 30 Oct 2025 13:30:00 GMT) _détecté 2026-12-24 06:53 UTC_
-- **OpenAI** — [Introducing Aardvark: OpenAI’s agentic security researcher](https://openai.com/index/introducing-aardvark) (Thu, 30 Oct 2025 11:00:00 GMT) _détecté 2026-12-24 06:53 UTC_
-- **OpenAI** — [How we built OWL, the new architecture behind our ChatGPT-based browser, Atlas](https://openai.com/index/building-chatgpt-atlas) (Thu, 30 Oct 2025 00:00:00 GMT) _détecté 2026-12-24 06:53 UTC_
-- **OpenAI** — [gpt-oss-safeguard technical report](https://openai.com/index/gpt-oss-safeguard-technical-report) (Wed, 29 Oct 2025 00:00:00 GMT) _détecté 2026-12-24 06:53 UTC_
-- **OpenAI** — [OpenAI named Emerging Leader in Generative AI](https://openai.com/index/gartner-2025-emerging-leader) (Mon, 17 Nov 2025 10:00:00 GMT) _détecté 2026-12-24 00:32 UTC_
-- **OpenAI** — [Introducing OpenAI for Ireland](https://openai.com/index/openai-for-ireland) (Fri, 14 Nov 2025 04:00:00 GMT) _détecté 2026-12-24 00:32 UTC_
-- **OpenAI** — [Understanding neural networks through sparse circuits](https://openai.com/index/understanding-neural-networks-through-sparse-circuits) (Thu, 13 Nov 2025 10:00:00 GMT) _détecté 2026-12-24 00:32 UTC_
-- **OpenAI** — [Introducing group chats in ChatGPT](https://openai.com/index/group-chats-in-chatgpt) (Thu, 13 Nov 2025 00:00:00 GMT) _détecté 2026-12-24 00:32 UTC_
-- **OpenAI** — [Introducing GPT-5.1 for developers](https://openai.com/index/gpt-5-1-for-developers) (Thu, 13 Nov 2025 00:00:00 GMT) _détecté 2026-12-24 00:32 UTC_
-- **OpenAI** — [How Philips is scaling AI literacy across 70,000 employees](https://openai.com/index/philips) (Thu, 13 Nov 2025 00:00:00 GMT) _détecté 2026-12-24 00:32 UTC_
-- **OpenAI** — [Neuro drives national retail wins with ChatGPT Business](https://openai.com/index/neurogum) (Wed, 12 Nov 2025 11:00:00 GMT) _détecté 2026-12-24 00:32 UTC_
-- **OpenAI** — [Fighting the New York Times’ invasion of user privacy](https://openai.com/index/fighting-nyt-user-privacy-invasion) (Wed, 12 Nov 2025 06:00:00 GMT) _détecté 2026-12-24 00:32 UTC_
