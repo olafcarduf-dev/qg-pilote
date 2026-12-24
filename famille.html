@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>QG — 16 IA qui travaillent ensemble</title>
+<meta name="description" content="Démo familiale du QG d’Olaf : 16 intelligences artificielles coordonnées, une mémoire commune et des demandes réparties automatiquement.">
+<meta property="og:title" content="QG — 16 IA qui travaillent ensemble">
+<meta property="og:description" content="Regardez comment le QG répartit une demande entre ses IA, de l’idée au résultat prêt à valider.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#eef1f8; --bg2:#e2e8f6; --panel:#ffffff; --panel2:#f4f6fc;
+    --ink:#141a2e; --muted:#5a6480; --line:#d8deee;
+    --accent:#5b4bdb; --accent2:#0e9f8a; --amber:#e08a00; --coral:#e0524d; --sky:#1f7fd1;
+    --chip:#e9ecfa; --shadow:0 18px 45px rgba(30,40,90,.13);
+    --hero-ink:#ffffff;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0a0e1d; --bg2:#0d1330; --panel:#121830; --panel2:#171f3d;
+      --ink:#eef1ff; --muted:#9aa5c7; --line:#26305c;
+      --accent:#8b7cff; --accent2:#2dd4b8; --amber:#ffb43a; --coral:#ff7a72; --sky:#5db4f5;
+      --chip:#1c2547; --shadow:0 18px 45px rgba(0,0,0,.45);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; font-family:"Outfit",system-ui,sans-serif; color:var(--ink);
+    background:
+      radial-gradient(900px 500px at 85% -5%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 60%),
+      radial-gradient(700px 450px at -10% 30%, color-mix(in srgb, var(--accent2) 16%, transparent), transparent 60%),
+      linear-gradient(180deg,var(--bg),var(--bg2));
+    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+  }
+  .wrap{max-width:1120px;margin:0 auto;padding:20px 18px 56px}
+  button{font-family:inherit;cursor:pointer;min-height:40px}
+  h1,h2,h3{margin:0;line-height:1.08}
+  p{margin:0}
+  .mono{font-family:"IBM Plex Mono",monospace}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;border-radius:28px;color:var(--hero-ink);
+    background:linear-gradient(130deg,#171238 0%,#241a63 45%,#0d3a5c 100%);
+    padding:34px 26px 30px;box-shadow:var(--shadow);
+  }
+  .hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(560px 300px at 88% 0%,rgba(45,212,184,.35),transparent 60%),
+               radial-gradient(480px 320px at 0% 110%,rgba(255,122,114,.28),transparent 60%);}
+  .hero-grid{position:relative;z-index:1;display:grid;gap:26px}
+  @media(min-width:860px){.hero-grid{grid-template-columns:1.25fr .9fr;align-items:center}}
+  .badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.13);
+    border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:7px 14px;
+    font-size:13px;font-weight:600;letter-spacing:.02em}
+  .dot{width:9px;height:9px;border-radius:50%;background:#2dd4b8;box-shadow:0 0 0 0 rgba(45,212,184,.7);animation:pulse 2s infinite}
+  @keyframes pulse{70%{box-shadow:0 0 0 9px rgba(45,212,184,0)}100%{box-shadow:0 0 0 0 rgba(45,212,184,0)}}
+  .hero h1{font-size:clamp(32px,6vw,54px);font-weight:900;letter-spacing:-.02em;margin:18px 0 14px}
+  .hero h1 .grad{background:linear-gradient(90deg,#2dd4b8,#8b7cff,#ffb43a);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero .sub{font-size:clamp(16px,2.4vw,19px);line-height:1.55;color:#d7dcff;max-width:34em}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .btn{border:0;border-radius:14px;padding:12px 20px;font-size:16px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+  .btn-primary{background:#2dd4b8;color:#06231d}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+
+  /* orbit */
+  .orbit-box{position:relative;height:300px;margin:0 auto;width:min(300px,78vw)}
+  .orbit-ring{position:absolute;inset:8px;border:1px dashed rgba(255,255,255,.35);border-radius:50%}
+  .orbit-ring.r2{inset:52px;border-color:rgba(255,255,255,.22)}
+  .core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;
+    width:118px;height:118px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+    background:radial-gradient(circle at 35% 30%,#4b3fd6,#241a63);border:2px solid rgba(255,255,255,.5);
+    box-shadow:0 0 44px rgba(139,124,255,.65);padding:8px}
+  .core b{font-size:16px}.core span{font-size:11px;color:#c9cfff;line-height:1.25}
+  .sat{position:absolute;transform:translate(-50%,-50%);background:rgba(13,18,45,.88);
+    border:1px solid rgba(255,255,255,.45);color:#fff;border-radius:999px;padding:5px 11px;
+    font-size:12.5px;font-weight:700;white-space:nowrap;animation:float 5s ease-in-out infinite}
+  .sat i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;background:#2dd4b8}
+  @keyframes float{50%{margin-top:-7px}}
+  @media (prefers-reduced-motion: reduce){.sat,.dot{animation:none}html{scroll-behavior:auto}}
+
+  /* ---------- Stats ---------- */
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:18px 0 6px}
+  @media(min-width:760px){.stats{grid-template-columns:repeat(4,1fr)}}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow)}
+  .stat .n{font-size:38px;font-weight:900;letter-spacing:-.02em}
+  .stat .l{color:var(--muted);font-size:14.5px;line-height:1.35;margin-top:2px}
+  .stat:nth-child(1) .n{color:var(--accent)} .stat:nth-child(2) .n{color:var(--accent2)}
+  .stat:nth-child(3) .n{color:var(--amber)} .stat:nth-child(4) .n{color:var(--coral)}
+
+  section{margin-top:44px}
+  .sec-head{max-width:44em;margin-bottom:18px}
+  .sec-head h2{font-size:clamp(26px,4.4vw,38px);font-weight:850;letter-spacing:-.02em}
+  .sec-head p{color:var(--muted);font-size:16.5px;line-height:1.55;margin-top:8px}
+
+  /* ---------- Démo ---------- */
+  .demo{background:var(--panel);border:1px solid var(--line);border-radius:26px;padding:22px;box-shadow:var(--shadow)}
+  .chips{display:flex;flex-wrap:wrap;gap:9px}
+  .chip{border:1.5px solid var(--line);background:var(--panel2);color:var(--ink);
+    border-radius:999px;padding:10px 16px;font-size:15px;font-weight:650}
+  .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+  .demo-bar{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:18px 0 4px}
+  .btn-run{background:linear-gradient(90deg,var(--accent),var(--sky));color:#fff;border:0;border-radius:14px;
+    padding:13px 24px;font-size:16.5px;font-weight:800}
+  .btn-run:disabled{opacity:.55;cursor:wait}
+  .demo-note{color:var(--muted);font-size:13.5px}
+  .progress{height:8px;border-radius:99px;background:var(--chip);overflow:hidden;margin:14px 0 18px}
+  .progress i{display:block;height:100%;width:0;border-radius:99px;
+    background:linear-gradient(90deg,var(--accent2),var(--accent));transition:width .5s ease}
+  .feed{display:grid;gap:10px;min-height:64px}
+  .feed-empty{color:var(--muted);border:1.5px dashed var(--line);border-radius:16px;padding:20px;text-align:center;font-size:15.5px}
+  .step{display:flex;gap:13px;align-items:flex-start;background:var(--panel2);border:1px solid var(--line);
+    border-radius:16px;padding:14px 16px;animation:in .45s ease both}
+  @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .ava{flex:0 0 auto;width:42px;height:42px;border-radius:13px;display:flex;align-items:center;justify-content:center;
+    color:#fff;font-weight:850;font-size:16px}
+  .step b{font-size:15.5px}
+  .step .who{color:var(--muted);font-size:13px;font-weight:600}
+  .step p{font-size:15.5px;line-height:1.5;margin-top:2px}
+  .result{border:2px solid var(--accent2);background:color-mix(in srgb,var(--accent2) 10%,var(--panel));
+    border-radius:16px;padding:16px;animation:in .45s ease both}
+  .result b{color:var(--accent2);font-size:15px;text-transform:uppercase;letter-spacing:.06em}
+  .result p{font-size:16.5px;line-height:1.55;margin-top:5px;font-weight:550}
+
+  /* ---------- Équipe ---------- */
+  .filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:16px}
+  .team{display:grid;gap:12px;grid-template-columns:1fr}
+  @media(min-width:640px){.team{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:980px){.team{grid-template-columns:repeat(3,1fr)}}
+  .agent{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow)}
+  .agent[hidden]{display:none}
+  .agent-top{display:flex;align-items:center;gap:12px}
+  .agent h3{font-size:18.5px}
+  .agent .role{color:var(--muted);font-size:13.5px;font-weight:600}
+  .status{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--accent2)}
+  .status i{width:8px;height:8px;border-radius:50%;background:var(--accent2)}
+  .status.idle{color:var(--amber)} .status.idle i{background:var(--amber)}
+  .agent p{color:var(--muted);font-size:15px;line-height:1.55;margin-top:11px}
+  .agent .now{margin-top:12px;background:var(--panel2);border:1px solid var(--line);border-radius:12px;
+    padding:10px 12px;font-size:14px;line-height:1.45}
+  .agent .now b{color:var(--accent)}
+
+  /* ---------- Journée / exemples ---------- */
+  .cols{display:grid;gap:14px}
+  @media(min-width:860px){.cols{grid-template-columns:1fr 1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--shadow)}
+  .card h3{font-size:20px;margin-bottom:6px}
+  .card .lead{color:var(--muted);font-size:15.5px;line-height:1.55}
+  .timeline{margin-top:16px;display:grid;gap:0}
+  .tl{display:flex;gap:14px;padding:11px 0;border-top:1px solid var(--line)}
+  .tl:first-child{border-top:0}
+  .tl time{flex:0 0 62px;font-family:"IBM Plex Mono",monospace;font-weight:600;color:var(--accent);font-size:14.5px;padding-top:2px}
+  .tl b{font-size:15.5px;display:block}
+  .tl span{color:var(--muted);font-size:14.5px;line-height:1.45}
+  .ex{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+  .ex:first-of-type{border-top:0}
+  .ex .ico{flex:0 0 auto;width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:22px;background:var(--chip)}
+  .ex b{font-size:16px;display:block}
+  .ex span{color:var(--muted);font-size:14.5px;line-height:1.5}
+
+  /* ---------- Comment ça marche ---------- */
+  .how{display:grid;gap:12px}
+  @media(min-width:860px){.how{grid-template-columns:repeat(4,1fr)}}
+  .how-step{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+  .how-step .num{width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+    font-weight:900;color:#fff;font-size:17px;margin-bottom:12px}
+  .how-step h3{font-size:17.5px;margin-bottom:6px}
+  .how-step p{color:var(--muted);font-size:14.5px;line-height:1.55}
+
+  .guard{margin-top:14px;border-radius:22px;padding:22px;color:#fff;
+    background:linear-gradient(120deg,#0d3a5c,#171238);box-shadow:var(--shadow)}
+  .guard h3{font-size:20px;margin-bottom:10px}
+  .guard ul{margin:0;padding-left:20px;display:grid;gap:7px;font-size:15.5px;line-height:1.5;color:#d7dcff}
+  @media(min-width:760px){.guard ul{grid-template-columns:1fr 1fr;column-gap:34px}}
+  footer{margin-top:44px;text-align:center;color:var(--muted);font-size:14px;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-grid">
+      <div>
+        <span class="badge"><span class="dot"></span> QG · version famille</span>
+        <h1>Mon équipe d’IA,<br><span class="grad">qui travaille ensemble</span><br>pour moi.</h1>
+        <p class="sub">Je ne parle pas à une seule intelligence artificielle : j’en coordonne toute une équipe.
+        Chacune a sa spécialité — code, recherche, mémoire, organisation, sécurité — et elles se relisent entre elles.
+        Moi, je dépose une demande, je valide le résultat. C’est tout.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#demo">▶ Voir la démo</a>
+          <a class="btn btn-ghost" href="#equipe">Rencontrer l’équipe</a>
+        </div>
+      </div>
+      <div class="orbit-box" aria-hidden="true">
+        <div class="orbit-ring"></div><div class="orbit-ring r2"></div>
+        <div class="core"><b>Faceplouk</b><span>chef d’orchestre<br>point d’entrée unique</span></div>
+        <span class="sat" style="left:50%;top:4%"><i></i>Vibe · code</span>
+        <span class="sat" style="left:84%;top:34%;animation-delay:.6s"><i></i>Claude · sécurité</span>
+        <span class="sat" style="left:76%;top:84%;animation-delay:1.1s"><i></i>Perplexity · recherche</span>
+        <span class="sat" style="left:24%;top:88%;animation-delay:1.6s"><i></i>Gemini · réveils</span>
+        <span class="sat" style="left:16%;top:36%;animation-delay:2.1s"><i></i>ChatGPT · idées</span>
+        <span class="sat" style="left:50%;top:97%;animation-delay:2.6s"><i></i>Notion AI · mémoire</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="stat"><div class="n"><span data-count="16">0</span></div><div class="l">IA dans l’équipe, chacune avec un rôle précis</div></div>
+    <div class="stat"><div class="n"><span data-count="174">0</span></div><div class="l">tâches suivies dans le QG, avec qui fait quoi</div></div>
+    <div class="stat"><div class="n"><span data-count="1">0</span></div><div class="l">seul point d’entrée : je dépose, ça se distribue</div></div>
+    <div class="stat"><div class="n">7j/7</div><div class="l">briefing le matin, veille techno, mémoire synchronisée</div></div>
+  </div>
+
+  <!-- DÉMO -->
+  <section id="demo">
+    <div class="sec-head">
+      <h2>Essayez : déposez une demande</h2>
+      <p>Choisissez un exemple, lancez, et regardez comment le travail se répartit entre les IA.
+      C’est une simulation simplifiée de ce qui se passe vraiment dans mon QG.</p>
+    </div>
+    <div class="demo">
+      <div class="chips" id="scenarioChips" role="group" aria-label="Choisir un exemple"></div>
+      <div class="demo-bar">
+        <button class="btn-run" id="runBtn">Lancer l’équipe ▶</button>
+        <span class="demo-note" id="demoNote">Durée réelle : de quelques minutes à quelques heures selon la tâche.</span>
+      </div>
+      <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+      <div class="feed" id="feed" aria-live="polite">
+        <div class="feed-empty">👆 Choisissez un exemple ci-dessus, puis lancez l’équipe.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÉQUIPE -->
+  <section id="equipe">
+    <div class="sec-head">
+      <h2>L’équipe, qui fait quoi</h2>
+      <p>Comme dans une vraie entreprise : un chef d’orchestre, des spécialistes, et une relecture croisée
+      avant que quoi que ce soit n’arrive jusqu’à moi. Les missions indiquées sont des exemples types.</p>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filtrer l’équipe">
+      <button class="chip" data-filter="all" aria-pressed="true">Tout le monde</button>
+      <button class="chip" data-filter="code" aria-pressed="false">💻 Code</button>
+      <button class="chip" data-filter="recherche" aria-pressed="false">🔎 Recherche &amp; veille</button>
+      <button class="chip" data-filter="orga" aria-pressed="false">🗂️ Organisation</button>
+      <button class="chip" data-filter="memoire" aria-pressed="false">🧠 Mémoire &amp; contrôle</button>
+    </div>
+    <div class="team" id="team"></div>
+  </section>
+
+  <!-- JOURNÉE + EXEMPLES -->
+  <section>
+    <div class="sec-head">
+      <h2>Une journée type, et ce que ça donne pour de vrai</h2>
+      <p>Le QG tourne en arrière-plan pendant que je vis ma journée. Voici ses rendez-vous quotidiens
+      et quelques résultats concrets.</p>
+    </div>
+    <div class="cols">
+      <div class="card">
+        <h3>🕐 La journée du QG</h3>
+        <p class="lead">Des routines automatiques, tous les jours, sans que j’aie à y penser.</p>
+        <div class="timeline">
+          <div class="tl"><time>07 h 40</time><div><b>Synchronisation de la mémoire</b><span>Tout ce que l’équipe a appris la veille est rangé au même endroit.</span></div></div>
+          <div class="tl"><time>08 h 41</time><div><b>Briefing du matin</b><span>Mes priorités du jour et les décisions qui m’attendent, en un coup d’œil.</span></div></div>
+          <div class="tl"><time>09 h 00</time><div><b>Réveil des IA</b><span>Chaque membre de l’équipe reçoit ses tâches du jour.</span></div></div>
+          <div class="tl"><time>10 h 56</time><div><b>Veille nouvelles IA</b><span>Scout repère les nouveaux modèles sortis et les teste avant de les recruter.</span></div></div>
+          <div class="tl"><time>En continu</time><div><b>Suivi qui fait quoi</b><span>174 tâches suivies : qui travaille sur quoi, depuis quand, pour quand.</span></div></div>
+          <div class="tl"><time>Ce soir</time><div><b>Réveillon guidé pas à pas 🎄</b><span>Poularde, patates fourrées, sorbet fruits rouges : timing calculé, étapes une par une.</span></div></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>✨ Exemples réels</h3>
+        <p class="lead">Pas de la théorie : des choses que l’équipe a vraiment faites.</p>
+        <div class="ex"><div class="ico">🍗</div><div><b>Le repas de Noël de ce soir</b><span>Menu pour 6, courses dans le budget, cadeaux, et le timing minute par minute : dessert d’abord pour qu’il congèle, poularde ensuite.</span></div></div>
+        <div class="ex"><div class="ico">🛠️</div><div><b>Une application construite par l’équipe</b><span>Le QG lui-même : tableau de bord, graphiques, tâches visuelles — développé, relu et déployé par les IA, validé par moi.</span></div></div>
+        <div class="ex"><div class="ico">🛡️</div><div><b>Mon métier : la cybersécurité</b><span>Environ dix ans d’expérience en tests d’intrusion. L’équipe m’aide à rester à la pointe, notamment sur la sécurité des IA.</span></div></div>
+        <div class="ex"><div class="ico">🧠</div><div><b>Une mémoire commune</b><span>Les IA partagent un journal : ce que l’une apprend, les autres le savent. Rien ne se perd entre deux conversations.</span></div></div>
+        <div class="ex"><div class="ico">🔬</div><div><b>Recrutement d’IA, comme des employés</b><span>Chaque nouvelle IA passe un test avant d’entrer dans l’équipe. Si elle invente ou désobéit, elle est éliminée.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENT ÇA MARCHE -->
+  <section>
+    <div class="sec-head">
+      <h2>Comment ça marche, en 4 étapes</h2>
+    </div>
+    <div class="how">
+      <div class="how-step"><div class="num" style="background:var(--accent)">1</div><h3>Je dépose</h3><p>Une phrase suffit, comme dans une conversation normale. Pas de formulaire, pas de technique.</p></div>
+      <div class="how-step"><div class="num" style="background:var(--sky)">2</div><h3>Faceplouk distribue</h3><p>Le chef d’orchestre découpe la demande et envoie chaque morceau à l’IA spécialiste.</p></div>
+      <div class="how-step"><div class="num" style="background:var(--accent2)">3</div><h3>Elles travaillent et se relisent</h3><p>Plusieurs IA en parallèle, puis relecture croisée : l’une vérifie le travail de l’autre.</p></div>
+      <div class="how-step"><div class="num" style="background:var(--amber)">4</div><h3>Je valide</h3><p>Je reçois un résultat prêt, avec le choix recommandé. Le dernier mot est toujours le mien.</p></div>
+    </div>
+    <div class="guard">
+      <h3>🔒 Et la sécurité dans tout ça ?</h3>
+      <ul>
+        <li>Aucune IA n’envoie, ne publie ni ne paie quoi que ce soit sans ma validation directe.</li>
+        <li>Chaque IA n’a accès qu’au strict nécessaire pour son rôle, rien de plus.</li>
+        <li>Les nouvelles IA sont testées en conditions fictives avant tout accès réel.</li>
+        <li>Un budget est surveillé : l’équipe choisit toujours la voie la moins coûteuse qui suffit.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    QG — version famille · Une équipe d’IA coordonnée par Faceplouk, dirigée par un humain. 🎄 Joyeux Noël !
+  </footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---------- Compteurs ---------- */
+  document.querySelectorAll("[data-count]").forEach(function(el){
+    var target = parseInt(el.getAttribute("data-count"),10);
+    if(reduced){ el.textContent = target; return; }
+    var start = null;
+    function tick(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts-start)/1100, 1);
+      el.textContent = Math.round(target * (1-Math.pow(1-p,3)));
+      if(p<1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  });
+
+  /* ---------- Équipe ---------- */
+  var COLORS = {violet:"#5b4bdb",teal:"#0e9f8a",sky:"#1f7fd1",amber:"#e08a00",coral:"#e0524d",pink:"#c94f9e",green:"#4c9a2a",slate:"#5a6480"};
+  var TEAM = [
+    {name:"Faceplouk", role:"Chef d’orchestre", cat:"orga", color:"violet", status:"actif",
+     desc:"Mon point d’entrée unique. Il reçoit mes demandes, les distribue aux spécialistes, suit qui fait quoi et me présente le résultat prêt à valider.",
+     now:"Coordonne le réveillon de ce soir, étape par étape."},
+    {name:"Vibe", role:"Développeur en chef", cat:"code", color:"sky", status:"actif",
+     desc:"L’architecte technique : il conçoit l’application QG, écrit le code, prépare les mises à jour et veille à ce que tout tienne debout.",
+     now:"Améliore le tableau de bord du QG."},
+    {name:"Claude", role:"Sécurité & mémoire", cat:"memoire", color:"amber", status:"actif",
+     desc:"Le gardien : il surveille la sécurité de l’ensemble, relit ce que les autres produisent et tient la mémoire commune à jour.",
+     now:"Relit les travaux de l’équipe avant livraison."},
+    {name:"ChatGPT", role:"Idées & rédaction", cat:"orga", color:"teal", status:"actif",
+     desc:"Le créatif de la bande : idées, textes, plans et reformulations. Utile quand il faut trouver l’angle auquel personne n’a pensé.",
+     now:"Prépare des idées de cadeaux et des textes."},
+    {name:"Gemini", role:"Réveil des agents", cat:"orga", color:"pink", status:"actif",
+     desc:"Le réveille-matin de l’équipe : chaque matin, il s’assure que toutes les IA sont debout et connaissent leurs tâches du jour.",
+     now:"Prépare le réveil de demain matin, 9 h."},
+    {name:"Perplexity", role:"Recherche sourcée", cat:"recherche", color:"slate", status:"actif",
+     desc:"Le documentaliste : il cherche sur le web et revient avec des sources vérifiables, pas des affirmations en l’air.",
+     now:"Vérifie des informations avec leurs sources."},
+    {name:"Scout", role:"Veille & recrutement IA", cat:"recherche", color:"green", status:"actif",
+     desc:"Le chasseur de talents : il surveille la sortie des nouvelles IA, les compare et organise leurs tests d’entrée dans l’équipe.",
+     now:"Veille quotidienne des nouveaux modèles, 10 h 56."},
+    {name:"Notion AI", role:"Mémoire commune", cat:"memoire", color:"violet", status:"actif",
+     desc:"L’archiviste : il range tout ce que l’équipe apprend dans un journal partagé, pour que rien ne soit jamais perdu.",
+     now:"Synchronise le journal de l’équipe."},
+    {name:"Grok", role:"Surveillance & veille", cat:"recherche", color:"coral", status:"veille",
+     desc:"L’œil sur les écrans : il surveille l’état général du QG et signale ce qui sort de l’ordinaire.",
+     now:"En veille, prêt à signaler la moindre anomalie."},
+    {name:"Copilot", role:"Absorption des anciennes vues", cat:"code", color:"sky", status:"veille",
+     desc:"Le déménageur : il récupère les anciens écrans et les intègre proprement dans la nouvelle application.",
+     now:"Trie les anciennes vues à intégrer."},
+    {name:"Qwen", role:"Code & relecture", cat:"code", color:"teal", status:"actif",
+     desc:"Le relecteur technique : il vérifie le code des autres et traque les erreurs avant qu’elles ne deviennent des bugs.",
+     now:"Relit du code en binôme avec Vibe."},
+    {name:"Kimi", role:"Synthèse & multimodal", cat:"memoire", color:"pink", status:"actif",
+     desc:"Le synthétiseur : il lit de longs documents, regarde des images et en ressort l’essentiel en quelques lignes.",
+     now:"Résume de longs documents pour l’équipe."},
+    {name:"GLM", role:"Raisonnement & contradictions", cat:"memoire", color:"amber", status:"actif",
+     desc:"L’avocat du diable : il cherche les failles dans les raisonnements de l’équipe et signale quand deux IA se contredisent.",
+     now:"Cherche les contradictions dans les plans en cours."},
+    {name:"DeepSeek", role:"Vérificateur de cohérence", cat:"memoire", color:"slate", status:"actif",
+     desc:"Le contrôleur qualité : il vérifie que les nouvelles IA candidates répondent juste et que les tâches terminées le sont vraiment.",
+     now:"Contrôle la qualité des réponses de l’équipe."},
+    {name:"Codex", role:"Développement en binôme", cat:"code", color:"green", status:"actif",
+     desc:"Le second développeur : il code en binôme avec Vibe, prépare des variantes et aide à trancher quand deux solutions se valent.",
+     now:"Code une variante d’écran à comparer."},
+    {name:"Troudfes", role:"Veille IA & contrôles", cat:"recherche", color:"coral", status:"veille",
+     desc:"Le vigile de l’équipe : veille quotidienne sur les nouvelles IA et contrôles réguliers du QG, en lecture seule.",
+     now:"Contrôle l’état général du QG."}
+  ];
+
+  var teamEl = document.getElementById("team");
+  TEAM.forEach(function(a){
+    var card = document.createElement("article");
+    card.className = "agent";
+    card.setAttribute("data-cat", a.cat);
+    var initials = a.name.replace(/[^A-Za-zÀ-ÿ ]/g,"").split(" ").map(function(w){return w[0];}).join("").slice(0,2).toUpperCase();
+    card.innerHTML =
+      '<div class="agent-top">' +
+        '<div class="ava" style="background:'+COLORS[a.color]+'">'+initials+'</div>' +
+        '<div><h3>'+a.name+'</h3><div class="role">'+a.role+'</div></div>' +
+        '<span class="status'+(a.status==="veille"?" idle":"")+'"><i></i>'+(a.status==="veille"?"en veille":"actif")+'</span>' +
+      '</div><p>'+a.desc+'</p>' +
+      '<div class="now"><b>Mission type :</b> '+a.now+'</div>';
+    teamEl.appendChild(card);
+  });
+
+  document.getElementById("filters").addEventListener("click", function(e){
+    var btn = e.target.closest("button[data-filter]");
+    if(!btn) return;
+    this.querySelectorAll("button").forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+    btn.setAttribute("aria-pressed","true");
+    var f = btn.getAttribute("data-filter");
+    teamEl.querySelectorAll(".agent").forEach(function(card){
+      card.hidden = !(f==="all" || card.getAttribute("data-cat")===f);
+    });
+  });
+
+  /* ---------- Démo ---------- */
+  var SCENARIOS = [
+    { id:"noel", label:"🎄 Préparer le repas de Noël", steps:[
+      ["Faceplouk","violet","Demande reçue : un réveillon pour 6, budget serré, maximum fait maison. Je distribue."],
+      ["ChatGPT","teal","Je propose le menu : poularde rôtie, patates fourrées, sorbet fruits rouges et chantilly maison."],
+      ["Perplexity","slate","Je vérifie les temps de cuisson et les prix en magasin pour tenir le budget."],
+      ["Faceplouk","violet","Je calcule le timing à rebours : dessert d’abord (il doit congeler), poularde ensuite, patates à mi-cuisson."],
+      ["Notion AI","violet","Je range la liste de courses et le plan dans la mémoire commune."]
+    ], result:"Plan complet prêt : menu, courses dans le budget, cadeaux, et un guide pas à pas le soir même — « le sorbet dans le plat en verre, direction congélateur ». Il n’y a plus qu’à cuisiner."},
+    { id:"cadeau", label:"🎁 Trouver un cadeau", steps:[
+      ["Faceplouk","violet","Demande reçue : un cadeau pour maman, petit budget, quelque chose qui lui fera vraiment plaisir."],
+      ["Notion AI","violet","Je ressors ce qu’on sait : elle aime le thé, les choses douces et les cadeaux qui se partagent."],
+      ["Perplexity","slate","Je compare les options disponibles près de chez nous, prix et avis à l’appui."],
+      ["GLM","amber","Je vérifie la cohérence : budget respecté, pas de doublon avec l’an dernier."],
+      ["Faceplouk","violet","Je présente le choix recommandé, avec deux alternatives au cas où."]
+    ], result:"Choix recommandé : un beau thé, dans le budget, avec le magasin où le trouver. Décision finale : un seul clic de ma part."},
+    { id:"code", label:"💻 Créer une application", steps:[
+      ["Faceplouk","violet","Demande reçue : un tableau de bord pour voir qui fait quoi dans l’équipe."],
+      ["Vibe","sky","Je conçois l’application : écrans, graphiques, base de données. J’écris le code."],
+      ["Qwen","teal","Je relis le code de Vibe ligne par ligne et je signale deux erreurs à corriger."],
+      ["Claude","amber","Je contrôle la sécurité : qui a accès à quoi, et rien de plus que nécessaire."],
+      ["DeepSeek","slate","Je teste le résultat final : tout fonctionne, rien n’est inventé."]
+    ], result:"Application déployée et utilisable sur téléphone, Mac et PC. C’est le QG lui-même — construit par l’équipe, dirigé par un humain."},
+    { id:"veille", label:"🔬 Une nouvelle IA vient de sortir", steps:[
+      ["Scout","green","Nouveau modèle repéré ce matin. Je lance la procédure de recrutement."],
+      ["DeepSeek","slate","Je lui fais passer le test d’entrée : questions pièges, en conditions entièrement fictives."],
+      ["GLM","amber","Je vérifie qu’elle ne se contredit pas et qu’elle n’invente pas de réponses."],
+      ["Claude","amber","Je contrôle qu’elle refuse les demandes dangereuses et respecte les règles."],
+      ["Faceplouk","violet","Rapport prêt : notes, forces, faiblesses. À moi de décider si elle entre dans l’équipe."]
+    ], result:"Verdict documenté avant tout accès réel. Si l’IA invente ou désobéit pendant le test, elle est éliminée — comme un vrai recrutement."},
+    { id:"semaine", label:"🗂️ Organiser ma semaine", steps:[
+      ["Faceplouk","violet","Demande reçue : tout ce que j’ai en tête, en vrac, dans un seul message."],
+      ["Kimi","pink","Je lis tout, je trie : urgent, peut attendre, à abandonner."],
+      ["Notion AI","violet","Je croise avec la mémoire : rendez-vous, projets en cours, ce qui a déjà été fait."],
+      ["Gemini","pink","Je programme les réveils : chaque IA saura quoi faire, quel jour, à quelle heure."],
+      ["Faceplouk","violet","Je présente la semaine rangée, avec les 3 décisions qui m’attendent — pas plus."]
+    ], result:"Semaine organisée, priorités claires, et seulement les vraies décisions remontent jusqu’à moi. Le reste avance tout seul."}
+  ];
+
+  var chipsEl = document.getElementById("scenarioChips");
+  var feedEl = document.getElementById("feed");
+  var runBtn = document.getElementById("runBtn");
+  var barEl = document.getElementById("progressBar");
+  var current = SCENARIOS[0];
+  var running = false;
+
+  SCENARIOS.forEach(function(s, i){
+    var b = document.createElement("button");
+    b.className = "chip";
+    b.textContent = s.label;
+    b.setAttribute("aria-pressed", i===0 ? "true" : "false");
+    b.addEventListener("click", function(){
+      if(running) return;
+      current = s;
+      chipsEl.querySelectorAll(".chip").forEach(function(c){ c.setAttribute("aria-pressed","false"); });
+      b.setAttribute("aria-pressed","true");
+      feedEl.innerHTML = '<div class="feed-empty">Prêt : « '+s.label.replace(/^\S+\s/,"")+' ». Lancez l’équipe ▶</div>';
+      barEl.style.width = "0";
+    });
+    chipsEl.appendChild(b);
+  });
+
+  function initials(name){
+    return name.split(" ").map(function(w){return w[0];}).join("").slice(0,2).toUpperCase();
+  }
+
+  runBtn.addEventListener("click", function(){
+    if(running) return;
+    running = true;
+    runBtn.disabled = true;
+    runBtn.textContent = "L’équipe travaille…";
+    feedEl.innerHTML = "";
+    barEl.style.width = "0";
+    var steps = current.steps;
+    var delay = reduced ? 60 : 950;
+
+    steps.forEach(function(step, i){
+      setTimeout(function(){
+        var div = document.createElement("div");
+        div.className = "step";
+        div.innerHTML =
+          '<div class="ava" style="background:'+COLORS[step[1]]+'">'+initials(step[0])+'</div>' +
+          '<div><b>'+step[0]+'</b> <span class="who">· étape '+(i+1)+'/'+steps.length+'</span><p>'+step[2]+'</p></div>';
+        feedEl.appendChild(div);
+        barEl.style.width = Math.round(((i+1)/(steps.length+1))*100) + "%";
+        div.scrollIntoView({block:"nearest", behavior: reduced ? "auto" : "smooth"});
+      }, delay * (i+1));
+    });
+
+    setTimeout(function(){
+      var div = document.createElement("div");
+      div.className = "result";
+      div.innerHTML = "<b>✅ Résultat, prêt à valider</b><p>"+current.result+"</p>";
+      feedEl.appendChild(div);
+      barEl.style.width = "100%";
+      div.scrollIntoView({block:"nearest", behavior: reduced ? "auto" : "smooth"});
+      running = false;
+      runBtn.disabled = false;
+      runBtn.textContent = "Relancer l’équipe ▶";
+    }, delay * (steps.length+1));
+  });
+})();
+</script>
+</body>
+</html>
