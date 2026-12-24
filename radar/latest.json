@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-23T20:05:21.763Z",
+  "updatedAt": "2026-12-24T00:32:58.956Z",
   "count": 100,
   "items": [
+    {
+      "id": "862429ef7fc559ed",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI named Emerging Leader in Generative AI",
+      "url": "https://openai.com/index/gartner-2025-emerging-leader",
+      "published": "Mon, 17 Nov 2025 10:00:00 GMT",
+      "seenAt": "2026-12-24T00:32:58.956Z"
+    },
+    {
+      "id": "451501fb6faa80c4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing OpenAI for Ireland",
+      "url": "https://openai.com/index/openai-for-ireland",
+      "published": "Fri, 14 Nov 2025 04:00:00 GMT",
+      "seenAt": "2026-12-24T00:32:58.956Z"
+    },
+    {
+      "id": "8dfbb146fdc5662c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Understanding neural networks through sparse circuits",
+      "url": "https://openai.com/index/understanding-neural-networks-through-sparse-circuits",
+      "published": "Thu, 13 Nov 2025 10:00:00 GMT",
+      "seenAt": "2026-12-24T00:32:58.956Z"
+    },
+    {
+      "id": "ea99386f70d1d6a2",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing group chats in ChatGPT",
+      "url": "https://openai.com/index/group-chats-in-chatgpt",
+      "published": "Thu, 13 Nov 2025 00:00:00 GMT",
+      "seenAt": "2026-12-24T00:32:58.956Z"
+    },
+    {
+      "id": "ab82e746093945a1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing GPT-5.1 for developers",
+      "url": "https://openai.com/index/gpt-5-1-for-developers",
+      "published": "Thu, 13 Nov 2025 00:00:00 GMT",
+      "seenAt": "2026-12-24T00:32:58.956Z"
+    },
+    {
+      "id": "eae8fc7429288466",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Philips is scaling AI literacy across 70,000 employees",
+      "url": "https://openai.com/index/philips",
+      "published": "Thu, 13 Nov 2025 00:00:00 GMT",
+      "seenAt": "2026-12-24T00:32:58.956Z"
+    },
+    {
+      "id": "b63d5450177786c6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Neuro drives national retail wins with ChatGPT Business",
+      "url": "https://openai.com/index/neurogum",
+      "published": "Wed, 12 Nov 2025 11:00:00 GMT",
+      "seenAt": "2026-12-24T00:32:58.956Z"
+    },
+    {
+      "id": "1fd45a6403697e66",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Fighting the New York Times’ invasion of user privacy",
+      "url": "https://openai.com/index/fighting-nyt-user-privacy-invasion",
+      "published": "Wed, 12 Nov 2025 06:00:00 GMT",
+      "seenAt": "2026-12-24T00:32:58.956Z"
+    },
+    {
+      "id": "454c479882297cd1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-5.1 Instant and GPT-5.1 Thinking System Card Addendum",
+      "url": "https://openai.com/index/gpt-5-system-card-addendum-gpt-5-1",
+      "published": "Wed, 12 Nov 2025 00:00:00 GMT",
+      "seenAt": "2026-12-24T00:32:58.956Z"
+    },
+    {
+      "id": "bc8a3ff5ec4ffb85",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-5.1: A smarter, more conversational ChatGPT",
+      "url": "https://openai.com/index/gpt-5-1",
+      "published": "Wed, 12 Nov 2025 00:00:00 GMT",
+      "seenAt": "2026-12-24T00:32:58.956Z"
+    },
+    {
+      "id": "c44aac1cdbc8f276",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Free ChatGPT for transitioning U.S. servicemembers and veterans",
+      "url": "https://openai.com/index/chatgpt-for-veterans",
+      "published": "Mon, 10 Nov 2025 02:00:00 GMT",
+      "seenAt": "2026-12-24T00:32:58.956Z"
+    },
+    {
+      "id": "39f8d47cf4408f8b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Understanding prompt injections: a frontier security challenge",
+      "url": "https://openai.com/index/prompt-injections",
+      "published": "Fri, 07 Nov 2025 11:30:00 GMT",
+      "seenAt": "2026-12-24T00:32:58.956Z"
+    },
     {
       "id": "47c8b3394061b9a3",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/business/guides-and-resources/chatgpt-usage-and-adoption-patterns-at-work",
       "published": "Thu, 22 Jan 2026 00:00:00 GMT",
       "seenAt": "2026-12-22T00:52:48.577Z"
-    },
-    {
-      "id": "27ae54dbecf4ae26",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Inside Praktika's conversational approach to language learning",
-      "url": "https://openai.com/index/praktika",
-      "published": "Thu, 22 Jan 2026 00:00:00 GMT",
-      "seenAt": "2026-12-22T00:52:48.577Z"
-    },
-    {
-      "id": "71c27c70d137893d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Higgsfield turns simple ideas into cinematic social videos",
-      "url": "https://openai.com/index/higgsfield",
-      "published": "Wed, 21 Jan 2026 10:00:00 GMT",
-      "seenAt": "2026-12-22T00:52:48.577Z"
-    },
-    {
-      "id": "03d0ef228762264d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing Edu for Countries",
-      "url": "https://openai.com/index/edu-for-countries",
-      "published": "Wed, 21 Jan 2026 01:00:00 GMT",
-      "seenAt": "2026-12-22T00:52:48.577Z"
-    },
-    {
-      "id": "aca3ad17ccab0721",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How countries can end the capability overhang",
-      "url": "https://openai.com/index/how-countries-can-end-the-capability-overhang",
-      "published": "Wed, 21 Jan 2026 01:00:00 GMT",
-      "seenAt": "2026-12-22T00:52:48.577Z"
-    },
-    {
-      "id": "6ed9efa8b174bfbb",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Horizon 1000: Advancing AI for primary healthcare",
-      "url": "https://openai.com/index/horizon-1000",
-      "published": "Tue, 20 Jan 2026 21:00:00 GMT",
-      "seenAt": "2026-12-22T00:52:48.577Z"
-    },
-    {
-      "id": "90314fb861a514e1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Stargate Community",
-      "url": "https://openai.com/index/stargate-community",
-      "published": "Tue, 20 Jan 2026 19:00:00 GMT",
-      "seenAt": "2026-12-22T00:52:48.577Z"
-    },
-    {
-      "id": "8fe35db9d836ff52",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "ServiceNow powers actionable enterprise AI with OpenAI",
-      "url": "https://openai.com/index/servicenow-powers-actionable-enterprise-ai-with-openai",
-      "published": "Tue, 20 Jan 2026 05:45:00 GMT",
-      "seenAt": "2026-12-22T00:52:48.577Z"
-    },
-    {
-      "id": "4628896343fc2384",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Our approach to age prediction",
-      "url": "https://openai.com/index/our-approach-to-age-prediction",
-      "published": "Tue, 20 Jan 2026 00:00:00 GMT",
-      "seenAt": "2026-12-22T00:52:48.577Z"
-    },
-    {
-      "id": "6c6bf9729b708b2e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "published": "Mon, 21 Dec 2026 14:00:00 GMT",
-      "seenAt": "2026-12-21T18:00:24.904Z"
-    },
-    {
-      "id": "161319e6b534ba7a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "published": "Mon, 21 Dec 2026 06:00:00 GMT",
-      "seenAt": "2026-12-21T18:00:24.904Z"
-    },
-    {
-      "id": "f63c4d8b71c53fa6",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The next generation of game development",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "published": "Mon, 21 Dec 2026 05:44:00 GMT",
-      "seenAt": "2026-12-21T18:00:24.904Z"
-    },
-    {
-      "id": "075fc545e694cb4c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The next chapter for AI in the EU",
-      "url": "https://openai.com/index/the-next-chapter-for-ai-in-the-eu",
-      "published": "Wed, 28 Jan 2026 01:00:00 GMT",
-      "seenAt": "2026-12-21T18:00:24.904Z"
     }
   ]
 }
