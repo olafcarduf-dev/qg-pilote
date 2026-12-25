@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-25T06:39:32.069Z",
+  "updatedAt": "2026-12-25T14:23:21.722Z",
   "count": 100,
   "items": [
+    {
+      "id": "e3fe5d35b19aaa81",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Improving support with every interaction at OpenAI",
+      "url": "https://openai.com/index/openai-support-model",
+      "published": "Mon, 29 Sep 2025 13:30:00 GMT",
+      "seenAt": "2026-12-25T14:23:21.722Z"
+    },
+    {
+      "id": "547b61e7f3995152",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing parental controls",
+      "url": "https://openai.com/index/introducing-parental-controls",
+      "published": "Mon, 29 Sep 2025 03:00:00 GMT",
+      "seenAt": "2026-12-25T14:23:21.722Z"
+    },
+    {
+      "id": "01b4df8f20314117",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Combating online child sexual exploitation & abuse",
+      "url": "https://openai.com/index/combating-online-child-sexual-exploitation-abuse",
+      "published": "Mon, 29 Sep 2025 03:00:00 GMT",
+      "seenAt": "2026-12-25T14:23:21.722Z"
+    },
+    {
+      "id": "feac9f29d2c8661a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Buy it in ChatGPT: Instant Checkout and the Agentic Commerce Protocol",
+      "url": "https://openai.com/index/buy-it-in-chatgpt",
+      "published": "Mon, 29 Sep 2025 00:00:00 GMT",
+      "seenAt": "2026-12-25T14:23:21.722Z"
+    },
+    {
+      "id": "3e28c88dca269869",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Partnering with AARP to help keep older adults safe online",
+      "url": "https://openai.com/index/aarp-partnership-older-adults-online-safety",
+      "published": "Fri, 26 Sep 2025 06:00:00 GMT",
+      "seenAt": "2026-12-25T14:23:21.722Z"
+    },
+    {
+      "id": "6a247e1bdfa57a4d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "More ways to work with your team and tools in ChatGPT",
+      "url": "https://openai.com/index/more-ways-to-work-with-your-team",
+      "published": "Thu, 25 Sep 2025 11:00:00 GMT",
+      "seenAt": "2026-12-25T14:23:21.722Z"
+    },
+    {
+      "id": "4335714f4d0c2f7f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Measuring the performance of our models on real-world tasks",
+      "url": "https://openai.com/index/gdpval",
+      "published": "Thu, 25 Sep 2025 09:00:00 GMT",
+      "seenAt": "2026-12-25T14:23:21.722Z"
+    },
+    {
+      "id": "79631049fc1314ba",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing ChatGPT Pulse",
+      "url": "https://openai.com/index/introducing-chatgpt-pulse",
+      "published": "Thu, 25 Sep 2025 00:00:00 GMT",
+      "seenAt": "2026-12-25T14:23:21.722Z"
+    },
+    {
+      "id": "c70a231e612f960d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "ENEOS Materials brings ChatGPT Enterprise to manufacturing",
+      "url": "https://openai.com/index/eneos-materials",
+      "published": "Wed, 24 Sep 2025 17:00:00 GMT",
+      "seenAt": "2026-12-25T14:23:21.722Z"
+    },
+    {
+      "id": "becdb7a47715517f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "SAP and OpenAI partner to launch sovereign ‘OpenAI for Germany’",
+      "url": "https://openai.com/global-affairs/openai-for-germany",
+      "published": "Wed, 24 Sep 2025 04:00:00 GMT",
+      "seenAt": "2026-12-25T14:23:21.722Z"
+    },
+    {
+      "id": "201fb5865e32dbca",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI, Oracle, and SoftBank expand Stargate with five new AI datacenter sites",
+      "url": "https://openai.com/index/five-new-stargate-sites",
+      "published": "Tue, 23 Sep 2025 14:00:00 GMT",
+      "seenAt": "2026-12-25T14:23:21.722Z"
+    },
+    {
+      "id": "e43c93fa3bad334a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "CNA is transforming its newsroom with AI",
+      "url": "https://openai.com/index/cna-walter-fernandez",
+      "published": "Mon, 22 Sep 2025 17:17:00 GMT",
+      "seenAt": "2026-12-25T14:23:21.722Z"
+    },
     {
       "id": "b63194cca71d7dd8",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/accenture-partnership",
       "published": "Mon, 01 Dec 2025 05:00:00 GMT",
       "seenAt": "2026-12-23T14:29:33.811Z"
-    },
-    {
-      "id": "d40028f6468c263b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI takes an ownership stake in Thrive Holdings to accelerate enterprise AI adoption",
-      "url": "https://openai.com/index/thrive-holdings",
-      "published": "Mon, 01 Dec 2025 05:00:00 GMT",
-      "seenAt": "2026-12-23T14:29:33.811Z"
-    },
-    {
-      "id": "92c787efe61cb10f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Mixpanel security incident: what OpenAI users need to know",
-      "url": "https://openai.com/index/mixpanel-incident",
-      "published": "Wed, 26 Nov 2025 19:00:00 GMT",
-      "seenAt": "2026-12-23T14:29:33.811Z"
-    },
-    {
-      "id": "bd488ee6e84b082e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Expanding data residency access to business customers worldwide",
-      "url": "https://openai.com/index/expanding-data-residency-access-to-business-customers-worldwide",
-      "published": "Tue, 25 Nov 2025 22:00:00 GMT",
-      "seenAt": "2026-12-23T14:29:33.811Z"
-    },
-    {
-      "id": "b0c37808a985d1c4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Inside JetBrains—the company reshaping how the world writes code",
-      "url": "https://openai.com/index/jetbrains-2025",
-      "published": "Tue, 25 Nov 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T14:29:33.811Z"
-    },
-    {
-      "id": "6a6843d45760838d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-5 and the future of mathematical discovery",
-      "url": "https://openai.com/index/gpt-5-mathematical-discovery",
-      "published": "Mon, 24 Nov 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T14:29:33.811Z"
-    },
-    {
-      "id": "165ac4cbc8a7530c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing shopping research in ChatGPT",
-      "url": "https://openai.com/index/chatgpt-shopping-research",
-      "published": "Mon, 24 Nov 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T14:29:33.811Z"
-    },
-    {
-      "id": "af0822c9154187c7",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and Foxconn collaborate to strengthen U.S. manufacturing across the AI supply chain",
-      "url": "https://openai.com/index/openai-and-foxconn-collaborate",
-      "published": "Thu, 20 Nov 2025 14:50:00 GMT",
-      "seenAt": "2026-12-23T14:29:33.811Z"
-    },
-    {
-      "id": "100e175c23a33c7b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Helping 1,000 small businesses build with AI",
-      "url": "https://openai.com/index/small-business-ai-jam",
-      "published": "Thu, 20 Nov 2025 06:00:00 GMT",
-      "seenAt": "2026-12-23T14:29:33.811Z"
-    },
-    {
-      "id": "16821e032fa033b4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI co-founds Agentic AI Foundation, donates AGENTS.md",
-      "url": "https://openai.com/index/agentic-ai-foundation",
-      "published": "Tue, 09 Dec 2025 09:00:00 GMT",
-      "seenAt": "2026-12-23T06:42:40.352Z"
-    },
-    {
-      "id": "9a85e117fda2cdaa",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Launching our first OpenAI Certifications courses",
-      "url": "https://openai.com/index/openai-certificate-courses",
-      "published": "Tue, 09 Dec 2025 06:00:00 GMT",
-      "seenAt": "2026-12-23T06:42:40.352Z"
-    },
-    {
-      "id": "dd8b3c77e471ce37",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI appoints Denise Dresser as Chief Revenue Officer",
-      "url": "https://openai.com/index/openai-appoints-denise-dresser",
-      "published": "Tue, 09 Dec 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T06:42:40.352Z"
-    },
-    {
-      "id": "e8c744380d8b61e9",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Bringing powerful AI to millions across Europe with Deutsche Telekom",
-      "url": "https://openai.com/index/deutsche-telekom-collaboration",
-      "published": "Tue, 09 Dec 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T06:42:40.352Z"
     }
   ]
 }
