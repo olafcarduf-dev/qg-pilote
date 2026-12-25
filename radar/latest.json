@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-24T20:09:15.771Z",
+  "updatedAt": "2026-12-25T00:26:18.534Z",
   "count": 100,
   "items": [
+    {
+      "id": "934fa4b0881483c3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Disrupting malicious uses of AI: October 2025",
+      "url": "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai-october-2025",
+      "published": "Tue, 07 Oct 2025 03:00:00 GMT",
+      "seenAt": "2026-12-25T00:26:18.534Z"
+    },
+    {
+      "id": "fdc7cb0be231b60a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Codex is now generally available",
+      "url": "https://openai.com/index/codex-now-generally-available",
+      "published": "Mon, 06 Oct 2025 10:50:00 GMT",
+      "seenAt": "2026-12-25T00:26:18.534Z"
+    },
+    {
+      "id": "d42ac4b39a558513",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing apps in ChatGPT and the new Apps SDK",
+      "url": "https://openai.com/index/introducing-apps-in-chatgpt",
+      "published": "Mon, 06 Oct 2025 10:00:00 GMT",
+      "seenAt": "2026-12-25T00:26:18.534Z"
+    },
+    {
+      "id": "a90f41cc88c1aa5b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "AMD and OpenAI announce strategic partnership to deploy 6 gigawatts of AMD GPUs",
+      "url": "https://openai.com/index/openai-amd-strategic-partnership",
+      "published": "Mon, 06 Oct 2025 06:00:00 GMT",
+      "seenAt": "2026-12-25T00:26:18.534Z"
+    },
+    {
+      "id": "3f4d97580c7b0091",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing AgentKit, new Evals, and RFT for agents",
+      "url": "https://openai.com/index/introducing-agentkit",
+      "published": "Mon, 06 Oct 2025 00:00:00 GMT",
+      "seenAt": "2026-12-25T00:26:18.534Z"
+    },
+    {
+      "id": "6510370f7f002df3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Accelerating AI adoption in Europe",
+      "url": "https://openai.com/global-affairs/accelerating-ai-uptake-in-europe",
+      "published": "Mon, 06 Oct 2025 00:00:00 GMT",
+      "seenAt": "2026-12-25T00:26:18.534Z"
+    },
+    {
+      "id": "a3e0671889992401",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "With GPT-5, Wrtn builds lifestyle AI for millions in Korea",
+      "url": "https://openai.com/index/wrtn",
+      "published": "Thu, 02 Oct 2025 10:00:00 GMT",
+      "seenAt": "2026-12-25T00:26:18.534Z"
+    },
+    {
+      "id": "e93a3b209d30b0b0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI announces strategic collaboration with Japan’s Digital Agency",
+      "url": "https://openai.com/global-affairs/strategic-collaboration-with-japan-digital-agency",
+      "published": "Thu, 02 Oct 2025 00:00:00 GMT",
+      "seenAt": "2026-12-25T00:26:18.534Z"
+    },
+    {
+      "id": "f2bc43a6d7e74461",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Samsung and SK join OpenAI’s Stargate initiative to advance global AI infrastructure",
+      "url": "https://openai.com/index/samsung-and-sk-join-stargate",
+      "published": "Wed, 01 Oct 2025 03:00:00 GMT",
+      "seenAt": "2026-12-25T00:26:18.534Z"
+    },
+    {
+      "id": "ccc2e1335b03991e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Scam operations: Online fraud networks",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-scam-operations",
+      "published": "Wed, 01 Oct 2025 00:00:00 GMT",
+      "seenAt": "2026-12-25T00:26:18.534Z"
+    },
+    {
+      "id": "2723c023fed104de",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "PRC-linked abuse: Surveillance and influence activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-prc-linked-abuse",
+      "published": "Wed, 01 Oct 2025 00:00:00 GMT",
+      "seenAt": "2026-12-25T00:26:18.534Z"
+    },
+    {
+      "id": "6f47a8de778c4393",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Operation “Nine–emdash Line”: Regional influence activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-nine-emdash-line",
+      "published": "Wed, 01 Oct 2025 00:00:00 GMT",
+      "seenAt": "2026-12-25T00:26:18.534Z"
+    },
     {
       "id": "f6641cd7f3f81f0f",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/shipping-sora-for-android-with-codex",
       "published": "Fri, 12 Dec 2025 00:00:00 GMT",
       "seenAt": "2026-12-23T00:51:26.822Z"
-    },
-    {
-      "id": "b219e69539472b90",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Advancing science and math with GPT-5.2",
-      "url": "https://openai.com/index/gpt-5-2-for-science-and-math",
-      "published": "Thu, 11 Dec 2025 10:00:00 GMT",
-      "seenAt": "2026-12-23T00:51:26.822Z"
-    },
-    {
-      "id": "02eec89574a854f6",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Update to GPT-5 System Card: GPT-5.2",
-      "url": "https://openai.com/index/gpt-5-system-card-update-gpt-5-2",
-      "published": "Thu, 11 Dec 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T00:51:26.822Z"
-    },
-    {
-      "id": "d4a2d9acc1fe81bd",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Podium is arming 10,000+ SMBs with AI agents",
-      "url": "https://openai.com/index/podium",
-      "published": "Thu, 11 Dec 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T00:51:26.822Z"
-    },
-    {
-      "id": "17fe1c1675c8a1a7",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The Walt Disney Company and OpenAI reach landmark agreement to bring beloved characters to Sora",
-      "url": "https://openai.com/index/disney-sora-agreement",
-      "published": "Thu, 11 Dec 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T00:51:26.822Z"
-    },
-    {
-      "id": "646b28649285a4b3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing GPT-5.2",
-      "url": "https://openai.com/index/introducing-gpt-5-2",
-      "published": "Thu, 11 Dec 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T00:51:26.822Z"
-    },
-    {
-      "id": "cad609eeb5014c4c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Ten years",
-      "url": "https://openai.com/index/ten-years",
-      "published": "Thu, 11 Dec 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T00:51:26.822Z"
-    },
-    {
-      "id": "b129d60f25bb8ac4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Strengthening cyber resilience as AI capabilities advance",
-      "url": "https://openai.com/index/strengthening-cyber-resilience",
-      "published": "Wed, 10 Dec 2025 12:00:00 GMT",
-      "seenAt": "2026-12-23T00:51:26.822Z"
-    },
-    {
-      "id": "6f02985cfa1d64d1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Scout24 is building the next generation of real-estate search with AI",
-      "url": "https://openai.com/index/scout24",
-      "published": "Tue, 09 Dec 2025 16:00:00 GMT",
-      "seenAt": "2026-12-23T00:51:26.822Z"
-    },
-    {
-      "id": "aeb6ccc70b9b6bc6",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "published": "Tue, 22 Dec 2026 19:00:00 GMT",
-      "seenAt": "2026-12-22T20:55:03.812Z"
-    },
-    {
-      "id": "c0efd3bb69fc754a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "published": "Tue, 22 Dec 2026 12:00:00 GMT",
-      "seenAt": "2026-12-22T20:55:03.812Z"
-    },
-    {
-      "id": "721cf9e2fe4ae04f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Deepening our collaboration with the U.S. Department of Energy",
-      "url": "https://openai.com/index/us-department-of-energy-collaboration",
-      "published": "Thu, 18 Dec 2025 11:00:00 GMT",
-      "seenAt": "2026-12-22T20:55:03.812Z"
-    },
-    {
-      "id": "f432645645e4166e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Updating our Model Spec with teen protections",
-      "url": "https://openai.com/index/updating-model-spec-with-teen-protections",
-      "published": "Thu, 18 Dec 2025 11:00:00 GMT",
-      "seenAt": "2026-12-22T20:55:03.812Z"
     }
   ]
 }
