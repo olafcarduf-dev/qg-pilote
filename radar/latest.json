@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-25T00:26:18.534Z",
+  "updatedAt": "2026-12-25T06:39:32.069Z",
   "count": 100,
   "items": [
+    {
+      "id": "b63194cca71d7dd8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Cyber Operation: Korean-language malware support",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-korean-language-malware-support",
+      "published": "Wed, 01 Oct 2025 00:00:00 GMT",
+      "seenAt": "2026-12-25T06:39:32.069Z"
+    },
+    {
+      "id": "9c6276c956e0246f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Cyber Operation: Russian-speaking malware tooling",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-russian-speaking-malware-tooling",
+      "published": "Wed, 01 Oct 2025 00:00:00 GMT",
+      "seenAt": "2026-12-25T06:39:32.069Z"
+    },
+    {
+      "id": "44b600d30fee10f4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Cyber Operation: Phishing and scripting support",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-phishing-and-scripting-support",
+      "published": "Wed, 01 Oct 2025 00:00:00 GMT",
+      "seenAt": "2026-12-25T06:39:32.069Z"
+    },
+    {
+      "id": "b144ef9f087e21be",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Operation “Stop News”: Recidivist influence activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2025",
+      "published": "Wed, 01 Oct 2025 00:00:00 GMT",
+      "seenAt": "2026-12-25T06:39:32.069Z"
+    },
+    {
+      "id": "9d1687ef7ccddd17",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Launching Sora responsibly",
+      "url": "https://openai.com/index/launching-sora-responsibly",
+      "published": "Tue, 30 Sep 2025 00:00:00 GMT",
+      "seenAt": "2026-12-25T06:39:32.069Z"
+    },
+    {
+      "id": "c8d63ee49a3a03a3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Sora 2 is here",
+      "url": "https://openai.com/index/sora-2",
+      "published": "Tue, 30 Sep 2025 00:00:00 GMT",
+      "seenAt": "2026-12-25T06:39:32.069Z"
+    },
+    {
+      "id": "d58061564c62fe15",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Sora 2 System Card",
+      "url": "https://openai.com/index/sora-2-system-card",
+      "published": "Tue, 30 Sep 2025 00:00:00 GMT",
+      "seenAt": "2026-12-25T06:39:32.069Z"
+    },
+    {
+      "id": "cc8c12188af83ba4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Driving sales productivity and customer success at OpenAI",
+      "url": "https://openai.com/index/openai-gtm-assistant",
+      "published": "Mon, 29 Sep 2025 13:30:00 GMT",
+      "seenAt": "2026-12-25T06:39:32.069Z"
+    },
+    {
+      "id": "c504932dbc29a362",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Turning contracts into searchable data at OpenAI",
+      "url": "https://openai.com/index/openai-contract-data-agent",
+      "published": "Mon, 29 Sep 2025 13:30:00 GMT",
+      "seenAt": "2026-12-25T06:39:32.069Z"
+    },
+    {
+      "id": "ad27f15fcf1ee9ee",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Empowering teams to unlock insights faster at OpenAI",
+      "url": "https://openai.com/index/openai-research-assistant",
+      "published": "Mon, 29 Sep 2025 13:30:00 GMT",
+      "seenAt": "2026-12-25T06:39:32.069Z"
+    },
+    {
+      "id": "0b6540ce52f43b31",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Converting inbound leads into customers at OpenAI",
+      "url": "https://openai.com/index/openai-inbound-sales-assistant",
+      "published": "Mon, 29 Sep 2025 13:30:00 GMT",
+      "seenAt": "2026-12-25T06:39:32.069Z"
+    },
+    {
+      "id": "cf61ac28a05fdddc",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Building OpenAI with OpenAI",
+      "url": "https://openai.com/index/building-openai-with-openai",
+      "published": "Mon, 29 Sep 2025 13:30:00 GMT",
+      "seenAt": "2026-12-25T06:39:32.069Z"
+    },
     {
       "id": "934fa4b0881483c3",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/deutsche-telekom-collaboration",
       "published": "Tue, 09 Dec 2025 00:00:00 GMT",
       "seenAt": "2026-12-23T06:42:40.352Z"
-    },
-    {
-      "id": "9983b0e62490135f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Commonwealth Bank of Australia builds AI fluency at scale",
-      "url": "https://openai.com/index/commonwealth-bank-of-australia",
-      "published": "Tue, 09 Dec 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T06:42:40.352Z"
-    },
-    {
-      "id": "2715c98ab4bda5a3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Instacart and OpenAI partner on AI shopping experiences",
-      "url": "https://openai.com/index/instacart-partnership",
-      "published": "Mon, 08 Dec 2025 06:00:00 GMT",
-      "seenAt": "2026-12-23T06:42:40.352Z"
-    },
-    {
-      "id": "1c26a12c7f0fd773",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The state of enterprise AI",
-      "url": "https://openai.com/index/the-state-of-enterprise-ai-2025-report",
-      "published": "Mon, 08 Dec 2025 04:00:00 GMT",
-      "seenAt": "2026-12-23T06:42:40.352Z"
-    },
-    {
-      "id": "bcd69a9e8a00aa64",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Virgin Atlantic uses AI to enhance every step of travel",
-      "url": "https://openai.com/index/virgin-atlantic-oliver-byers",
-      "published": "Mon, 08 Dec 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T06:42:40.352Z"
-    },
-    {
-      "id": "0bbc00badf858bb0",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing OpenAI for Australia",
-      "url": "https://openai.com/global-affairs/openai-for-australia",
-      "published": "Thu, 04 Dec 2025 19:00:00 GMT",
-      "seenAt": "2026-12-23T06:42:40.352Z"
-    },
-    {
-      "id": "b796c43e7637c8bb",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI to acquire Neptune",
-      "url": "https://openai.com/index/openai-to-acquire-neptune",
-      "published": "Wed, 03 Dec 2025 10:00:00 GMT",
-      "seenAt": "2026-12-23T06:42:40.352Z"
-    },
-    {
-      "id": "eef0a375a4236a70",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How confessions can keep language models honest",
-      "url": "https://openai.com/index/how-confessions-can-keep-language-models-honest",
-      "published": "Wed, 03 Dec 2025 10:00:00 GMT",
-      "seenAt": "2026-12-23T06:42:40.352Z"
-    },
-    {
-      "id": "08dcc7546106aebc",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Announcing the initial People-First AI Fund grantees",
-      "url": "https://openai.com/index/people-first-ai-fund-grantees",
-      "published": "Wed, 03 Dec 2025 08:00:00 GMT",
-      "seenAt": "2026-12-23T06:42:40.352Z"
-    },
-    {
-      "id": "4ee4e44c53add491",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Staying ahead in the age of AI",
-      "url": "https://openai.com/business/guides-and-resources/staying-ahead-in-the-age-of-ai",
-      "published": "Tue, 16 Dec 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T00:51:26.822Z"
-    },
-    {
-      "id": "f3eda620bd44336a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "BNY builds “AI for everyone, everywhere” with OpenAI",
-      "url": "https://openai.com/index/bny",
-      "published": "Fri, 12 Dec 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T00:51:26.822Z"
-    },
-    {
-      "id": "b0923f0323a034bd",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "BBVA and OpenAI collaborate to transform global banking",
-      "url": "https://openai.com/index/bbva-collaboration-expansion",
-      "published": "Fri, 12 Dec 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T00:51:26.822Z"
-    },
-    {
-      "id": "6009bfe89b232a65",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How We Used Codex to Ship Sora for Android in 28 Days",
-      "url": "https://openai.com/index/shipping-sora-for-android-with-codex",
-      "published": "Fri, 12 Dec 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T00:51:26.822Z"
     }
   ]
 }
