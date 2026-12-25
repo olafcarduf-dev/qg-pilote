@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-25T19:57:45.558Z",
+  "updatedAt": "2026-12-25T23:39:57.656Z",
   "count": 100,
   "items": [
+    {
+      "id": "00474c9a0aa5f9d1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "SafetyKit scales risk agents with OpenAI’s most capable models",
+      "url": "https://openai.com/index/safetykit",
+      "published": "Tue, 09 Sep 2025 10:00:00 GMT",
+      "seenAt": "2026-12-25T23:39:57.656Z"
+    },
+    {
+      "id": "a4096f68bad352b0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "A People-First AI Fund: $50M to support nonprofits",
+      "url": "https://openai.com/index/people-first-ai-fund",
+      "published": "Mon, 08 Sep 2025 14:00:00 GMT",
+      "seenAt": "2026-12-25T23:39:57.656Z"
+    },
+    {
+      "id": "c2b64d43b05a1bdc",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Why language models hallucinate",
+      "url": "https://openai.com/index/why-language-models-hallucinate",
+      "published": "Fri, 05 Sep 2025 10:00:00 GMT",
+      "seenAt": "2026-12-25T23:39:57.656Z"
+    },
+    {
+      "id": "2a2cd101885ec198",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and Greek Government launch ‘OpenAI for Greece’",
+      "url": "https://openai.com/global-affairs/openai-for-greece",
+      "published": "Fri, 05 Sep 2025 08:00:00 GMT",
+      "seenAt": "2026-12-25T23:39:57.656Z"
+    },
+    {
+      "id": "551c8dbfe7f61509",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Expanding economic opportunity with AI",
+      "url": "https://openai.com/index/expanding-economic-opportunity-with-ai",
+      "published": "Thu, 04 Sep 2025 11:30:00 GMT",
+      "seenAt": "2026-12-25T23:39:57.656Z"
+    },
+    {
+      "id": "bcd181f7199941e1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Vijaye Raji to become CTO of Applications with acquisition of Statsig",
+      "url": "https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig",
+      "published": "Tue, 02 Sep 2025 11:00:00 GMT",
+      "seenAt": "2026-12-25T23:39:57.656Z"
+    },
+    {
+      "id": "07d34a91448890de",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Building more helpful ChatGPT experiences for everyone",
+      "url": "https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone",
+      "published": "Tue, 02 Sep 2025 04:00:00 GMT",
+      "seenAt": "2026-12-25T23:39:57.656Z"
+    },
+    {
+      "id": "dd6e5d1b40b21eae",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing gpt-realtime and Realtime API updates",
+      "url": "https://openai.com/index/introducing-gpt-realtime",
+      "published": "Thu, 28 Aug 2025 10:00:00 GMT",
+      "seenAt": "2026-12-25T23:39:57.656Z"
+    },
+    {
+      "id": "876a61a8813fc7fc",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Supporting nonprofit and community innovation",
+      "url": "https://openai.com/index/supporting-nonprofit-and-community-innovation",
+      "published": "Thu, 28 Aug 2025 05:00:00 GMT",
+      "seenAt": "2026-12-25T23:39:57.656Z"
+    },
+    {
+      "id": "b62df9776d1d3510",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Collective alignment: public input on our Model Spec",
+      "url": "https://openai.com/index/collective-alignment-aug-2025-updates",
+      "published": "Wed, 27 Aug 2025 13:00:00 GMT",
+      "seenAt": "2026-12-25T23:39:57.656Z"
+    },
+    {
+      "id": "811b4103ccadc34f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and Anthropic share findings from a joint safety evaluation",
+      "url": "https://openai.com/index/openai-anthropic-safety-evaluation",
+      "published": "Wed, 27 Aug 2025 10:00:00 GMT",
+      "seenAt": "2026-12-25T23:39:57.656Z"
+    },
+    {
+      "id": "df242e3d3177ce69",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Helping people when they need it most",
+      "url": "https://openai.com/index/helping-people-when-they-need-it-most",
+      "published": "Tue, 26 Aug 2025 04:00:00 GMT",
+      "seenAt": "2026-12-25T23:39:57.656Z"
+    },
     {
       "id": "6fac7cba1c718f02",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/group-chats-in-chatgpt",
       "published": "Thu, 13 Nov 2025 00:00:00 GMT",
       "seenAt": "2026-12-24T00:32:58.956Z"
-    },
-    {
-      "id": "ab82e746093945a1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing GPT-5.1 for developers",
-      "url": "https://openai.com/index/gpt-5-1-for-developers",
-      "published": "Thu, 13 Nov 2025 00:00:00 GMT",
-      "seenAt": "2026-12-24T00:32:58.956Z"
-    },
-    {
-      "id": "eae8fc7429288466",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Philips is scaling AI literacy across 70,000 employees",
-      "url": "https://openai.com/index/philips",
-      "published": "Thu, 13 Nov 2025 00:00:00 GMT",
-      "seenAt": "2026-12-24T00:32:58.956Z"
-    },
-    {
-      "id": "b63d5450177786c6",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Neuro drives national retail wins with ChatGPT Business",
-      "url": "https://openai.com/index/neurogum",
-      "published": "Wed, 12 Nov 2025 11:00:00 GMT",
-      "seenAt": "2026-12-24T00:32:58.956Z"
-    },
-    {
-      "id": "1fd45a6403697e66",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Fighting the New York Times’ invasion of user privacy",
-      "url": "https://openai.com/index/fighting-nyt-user-privacy-invasion",
-      "published": "Wed, 12 Nov 2025 06:00:00 GMT",
-      "seenAt": "2026-12-24T00:32:58.956Z"
-    },
-    {
-      "id": "454c479882297cd1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-5.1 Instant and GPT-5.1 Thinking System Card Addendum",
-      "url": "https://openai.com/index/gpt-5-system-card-addendum-gpt-5-1",
-      "published": "Wed, 12 Nov 2025 00:00:00 GMT",
-      "seenAt": "2026-12-24T00:32:58.956Z"
-    },
-    {
-      "id": "bc8a3ff5ec4ffb85",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-5.1: A smarter, more conversational ChatGPT",
-      "url": "https://openai.com/index/gpt-5-1",
-      "published": "Wed, 12 Nov 2025 00:00:00 GMT",
-      "seenAt": "2026-12-24T00:32:58.956Z"
-    },
-    {
-      "id": "c44aac1cdbc8f276",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Free ChatGPT for transitioning U.S. servicemembers and veterans",
-      "url": "https://openai.com/index/chatgpt-for-veterans",
-      "published": "Mon, 10 Nov 2025 02:00:00 GMT",
-      "seenAt": "2026-12-24T00:32:58.956Z"
-    },
-    {
-      "id": "39f8d47cf4408f8b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Understanding prompt injections: a frontier security challenge",
-      "url": "https://openai.com/index/prompt-injections",
-      "published": "Fri, 07 Nov 2025 11:30:00 GMT",
-      "seenAt": "2026-12-24T00:32:58.956Z"
-    },
-    {
-      "id": "47c8b3394061b9a3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Animating worlds",
-      "url": "https://openai.com/index/animating-worlds",
-      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "seenAt": "2026-12-23T20:05:21.763Z"
-    },
-    {
-      "id": "c4b5927104698aa9",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Using Codex across the software development lifecycle",
-      "url": "https://openai.com/business/learn/using-codex-across-the-software-development-lifecycle",
-      "published": "Thu, 20 Nov 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T20:05:21.763Z"
-    },
-    {
-      "id": "fab147c72d8e978f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Early experiments in accelerating science with GPT-5",
-      "url": "https://openai.com/index/accelerating-science-gpt-5",
-      "published": "Thu, 20 Nov 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T20:05:21.763Z"
-    },
-    {
-      "id": "622e7b650fdd2137",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Strengthening our safety ecosystem with external testing",
-      "url": "https://openai.com/index/strengthening-safety-with-external-testing",
-      "published": "Wed, 19 Nov 2025 12:00:00 GMT",
-      "seenAt": "2026-12-23T20:05:21.763Z"
     }
   ]
 }
