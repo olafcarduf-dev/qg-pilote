@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-25T14:23:21.722Z",
+  "updatedAt": "2026-12-25T19:57:45.558Z",
   "count": 100,
   "items": [
+    {
+      "id": "6fac7cba1c718f02",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "SchoolAI builds an AI platform that empowers teachers",
+      "url": "https://openai.com/index/schoolai",
+      "published": "Mon, 22 Sep 2025 10:00:00 GMT",
+      "seenAt": "2026-12-25T19:57:45.558Z"
+    },
+    {
+      "id": "a1c373a2a1ee8e28",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and NVIDIA announce strategic partnership to deploy 10 gigawatts of NVIDIA systems",
+      "url": "https://openai.com/index/openai-nvidia-systems-partnership",
+      "published": "Mon, 22 Sep 2025 08:45:00 GMT",
+      "seenAt": "2026-12-25T19:57:45.558Z"
+    },
+    {
+      "id": "e177fee34cfb5d2d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Detecting and reducing scheming in AI models",
+      "url": "https://openai.com/index/detecting-and-reducing-scheming-in-ai-models",
+      "published": "Wed, 17 Sep 2025 00:00:00 GMT",
+      "seenAt": "2026-12-25T19:57:45.558Z"
+    },
+    {
+      "id": "312a656946d6aac3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing Stargate UK",
+      "url": "https://openai.com/index/introducing-stargate-uk",
+      "published": "Tue, 16 Sep 2025 14:30:00 GMT",
+      "seenAt": "2026-12-25T19:57:45.558Z"
+    },
+    {
+      "id": "4db07a829f8c4602",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Teen safety, freedom, and privacy",
+      "url": "https://openai.com/index/teen-safety-freedom-and-privacy",
+      "published": "Tue, 16 Sep 2025 06:00:00 GMT",
+      "seenAt": "2026-12-25T19:57:45.558Z"
+    },
+    {
+      "id": "b295661bec9202b1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Building towards age prediction",
+      "url": "https://openai.com/index/building-towards-age-prediction",
+      "published": "Tue, 16 Sep 2025 06:00:00 GMT",
+      "seenAt": "2026-12-25T19:57:45.558Z"
+    },
+    {
+      "id": "b9b66ec7cdb8de17",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing upgrades to Codex",
+      "url": "https://openai.com/index/introducing-upgrades-to-codex",
+      "published": "Mon, 15 Sep 2025 10:00:00 GMT",
+      "seenAt": "2026-12-25T19:57:45.558Z"
+    },
+    {
+      "id": "c161d286b7c19f29",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How people are using ChatGPT",
+      "url": "https://openai.com/index/how-people-are-using-chatgpt",
+      "published": "Mon, 15 Sep 2025 03:00:00 GMT",
+      "seenAt": "2026-12-25T19:57:45.558Z"
+    },
+    {
+      "id": "759103f0a9dbf837",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Addendum to GPT-5 system card: GPT-5-Codex",
+      "url": "https://openai.com/index/gpt-5-system-card-addendum-gpt-5-codex",
+      "published": "Mon, 15 Sep 2025 00:00:00 GMT",
+      "seenAt": "2026-12-25T19:57:45.558Z"
+    },
+    {
+      "id": "379d43668b44a888",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Working with US CAISI and UK AISI to build more secure AI systems",
+      "url": "https://openai.com/index/us-caisi-uk-aisi-ai-update",
+      "published": "Fri, 12 Sep 2025 12:00:00 GMT",
+      "seenAt": "2026-12-25T19:57:45.558Z"
+    },
+    {
+      "id": "20f5e2677ea34945",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Statement on OpenAI’s Nonprofit and PBC",
+      "url": "https://openai.com/index/statement-on-openai-nonprofit-and-pbc",
+      "published": "Thu, 11 Sep 2025 14:00:00 GMT",
+      "seenAt": "2026-12-25T19:57:45.558Z"
+    },
+    {
+      "id": "10637370a84f35d1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "A joint statement from OpenAI and Microsoft",
+      "url": "https://openai.com/index/joint-statement-from-openai-and-microsoft",
+      "published": "Thu, 11 Sep 2025 14:00:00 GMT",
+      "seenAt": "2026-12-25T19:57:45.558Z"
+    },
     {
       "id": "e3fe5d35b19aaa81",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/strengthening-safety-with-external-testing",
       "published": "Wed, 19 Nov 2025 12:00:00 GMT",
       "seenAt": "2026-12-23T20:05:21.763Z"
-    },
-    {
-      "id": "0e16cd3f8068fe2d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How evals drive the next chapter in AI for businesses",
-      "url": "https://openai.com/index/evals-drive-next-chapter-of-ai",
-      "published": "Wed, 19 Nov 2025 11:00:00 GMT",
-      "seenAt": "2026-12-23T20:05:21.763Z"
-    },
-    {
-      "id": "f0c0dfba45ade14d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and Target team up on new AI-powered experiences",
-      "url": "https://openai.com/index/target-partnership",
-      "published": "Wed, 19 Nov 2025 06:00:00 GMT",
-      "seenAt": "2026-12-23T20:05:21.763Z"
-    },
-    {
-      "id": "778f8db71ab28328",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-5.1-Codex-Max System Card",
-      "url": "https://openai.com/index/gpt-5-1-codex-max-system-card",
-      "published": "Wed, 19 Nov 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T20:05:21.763Z"
-    },
-    {
-      "id": "277fd3bcd8d7c7d0",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Building more with GPT-5.1-Codex-Max",
-      "url": "https://openai.com/index/gpt-5-1-codex-max",
-      "published": "Wed, 19 Nov 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T20:05:21.763Z"
-    },
-    {
-      "id": "2e20d64f2447ee06",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "A free version of ChatGPT built for teachers",
-      "url": "https://openai.com/index/chatgpt-for-teachers",
-      "published": "Wed, 19 Nov 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T20:05:21.763Z"
-    },
-    {
-      "id": "410aa22bdc35c06f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Scania accelerates work with AI across its global workforce",
-      "url": "https://openai.com/index/scania",
-      "published": "Wed, 19 Nov 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T20:05:21.763Z"
-    },
-    {
-      "id": "814d82eb231bd317",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Intuit and OpenAI join forces on new AI-powered experiences",
-      "url": "https://openai.com/index/intuit-partnership",
-      "published": "Tue, 18 Nov 2025 05:00:00 GMT",
-      "seenAt": "2026-12-23T20:05:21.763Z"
-    },
-    {
-      "id": "ed84f4b6a776c3ee",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How OpenAI uses ChatGPT Atlas at work",
-      "url": "https://openai.com/business/learn/how-openai-uses-chatgpt-atlas-at-work",
-      "published": "Tue, 18 Nov 2025 00:00:00 GMT",
-      "seenAt": "2026-12-23T20:05:21.763Z"
-    },
-    {
-      "id": "007df06b65ea8a7c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Inside Mirakl's agentic commerce vision",
-      "url": "https://openai.com/index/mirakl",
-      "published": "Mon, 01 Dec 2025 22:00:00 GMT",
-      "seenAt": "2026-12-23T14:29:33.811Z"
-    },
-    {
-      "id": "1e0105875961cdfe",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Funding grants for new research into AI and mental health",
-      "url": "https://openai.com/index/ai-mental-health-research-grants",
-      "published": "Mon, 01 Dec 2025 12:00:00 GMT",
-      "seenAt": "2026-12-23T14:29:33.811Z"
-    },
-    {
-      "id": "2e16efff67ee1326",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and NORAD team up to bring new magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-holiday-collaboration",
-      "published": "Mon, 01 Dec 2025 06:00:00 GMT",
-      "seenAt": "2026-12-23T14:29:33.811Z"
-    },
-    {
-      "id": "2ccaba4cac6c3c2a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Accenture and OpenAI accelerate enterprise AI success",
-      "url": "https://openai.com/index/accenture-partnership",
-      "published": "Mon, 01 Dec 2025 05:00:00 GMT",
-      "seenAt": "2026-12-23T14:29:33.811Z"
     }
   ]
 }
