@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-26T03:39:40.941Z",
+  "updatedAt": "2026-12-26T10:42:05.763Z",
   "count": 100,
   "items": [
+    {
+      "id": "55aca24799f4a301",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "From hard refusals to safe-completions: toward output-centric safety training",
+      "url": "https://openai.com/index/gpt-5-safe-completions",
+      "published": "Thu, 07 Aug 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T10:42:05.763Z"
+    },
+    {
+      "id": "e830b77678488661",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-5 System Card",
+      "url": "https://openai.com/index/gpt-5-system-card",
+      "published": "Thu, 07 Aug 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T10:42:05.763Z"
+    },
+    {
+      "id": "190945e74c30c5d8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing GPT-5",
+      "url": "https://openai.com/index/introducing-gpt-5",
+      "published": "Thu, 07 Aug 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T10:42:05.763Z"
+    },
+    {
+      "id": "566e629daef76a44",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Cursor uses GPT-5",
+      "url": "https://openai.com/index/gpt-5-cursor",
+      "published": "Thu, 07 Aug 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T10:42:05.763Z"
+    },
+    {
+      "id": "c3e0bb4191c3b0ad",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How Amgen uses GPT-5",
+      "url": "https://openai.com/index/gpt-5-amgen",
+      "published": "Thu, 07 Aug 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T10:42:05.763Z"
+    },
+    {
+      "id": "25b4cdfeb382c6d4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "First look at GPT-5",
+      "url": "https://openai.com/index/gpt-5-first-look",
+      "published": "Thu, 07 Aug 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T10:42:05.763Z"
+    },
+    {
+      "id": "7b431c4620f17592",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-5: Our best model for work",
+      "url": "https://openai.com/business/learn/gpt-5-our-best-model-for-work",
+      "published": "Thu, 07 Aug 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T10:42:05.763Z"
+    },
+    {
+      "id": "62a1b8ad0947fbe4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Providing ChatGPT to the Entire U.S. Federal Workforce",
+      "url": "https://openai.com/index/providing-chatgpt-to-the-entire-us-federal-workforce",
+      "published": "Wed, 06 Aug 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T10:42:05.763Z"
+    },
+    {
+      "id": "94c0ed69a0be1472",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Delegate work to ChatGPT agent",
+      "url": "https://openai.com/business/learn/delegate-work-to-chatgpt-agent",
+      "published": "Wed, 06 Aug 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T10:42:05.763Z"
+    },
+    {
+      "id": "f71aa26a168d1e6e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing gpt-oss",
+      "url": "https://openai.com/index/introducing-gpt-oss",
+      "published": "Tue, 05 Aug 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T10:42:05.763Z"
+    },
+    {
+      "id": "7021f30af85ddd32",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Estimating worst case frontier risks of open weight LLMs",
+      "url": "https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms",
+      "published": "Tue, 05 Aug 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T10:42:05.763Z"
+    },
+    {
+      "id": "b6151d8b4eef5c0f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Open Weights and AI for All",
+      "url": "https://openai.com/global-affairs/open-weights-and-ai-for-all",
+      "published": "Tue, 05 Aug 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T10:42:05.763Z"
+    },
     {
       "id": "a08c1851721b5d3a",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/built-to-benefit-everyone",
       "published": "Tue, 28 Oct 2025 06:00:00 GMT",
       "seenAt": "2026-12-24T14:29:46.176Z"
-    },
-    {
-      "id": "574e7f80ba9c4d46",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The next chapter of the Microsoft–OpenAI partnership",
-      "url": "https://openai.com/index/next-chapter-of-microsoft-openai-partnership",
-      "published": "Tue, 28 Oct 2025 06:00:00 GMT",
-      "seenAt": "2026-12-24T14:29:46.176Z"
-    },
-    {
-      "id": "e3c64905aace8cf0",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Seizing the AI opportunity",
-      "url": "https://openai.com/global-affairs/seizing-the-ai-opportunity",
-      "published": "Mon, 27 Oct 2025 12:00:00 GMT",
-      "seenAt": "2026-12-24T14:29:46.176Z"
-    },
-    {
-      "id": "20e407c370e6b8f5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Strengthening ChatGPT’s responses in sensitive conversations",
-      "url": "https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations",
-      "published": "Mon, 27 Oct 2025 10:00:00 GMT",
-      "seenAt": "2026-12-24T14:29:46.176Z"
-    },
-    {
-      "id": "04c08ebc91c93a12",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Addendum to GPT-5 System Card: Sensitive conversations",
-      "url": "https://openai.com/index/gpt-5-system-card-sensitive-conversations",
-      "published": "Mon, 27 Oct 2025 10:00:00 GMT",
-      "seenAt": "2026-12-24T14:29:46.176Z"
-    },
-    {
-      "id": "3330bf30a082c333",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Steuerrecht.com delivers client-ready legal analysis with ChatGPT",
-      "url": "https://openai.com/index/steuerrecht",
-      "published": "Mon, 27 Oct 2025 00:00:00 GMT",
-      "seenAt": "2026-12-24T14:29:46.176Z"
-    },
-    {
-      "id": "1968096b3fc18df4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI acquires Software Applications Incorporated, maker of Sky",
-      "url": "https://openai.com/index/openai-acquires-software-applications-incorporated",
-      "published": "Thu, 23 Oct 2025 10:00:00 GMT",
-      "seenAt": "2026-12-24T14:29:46.176Z"
-    },
-    {
-      "id": "a55a242b4910ba9c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Consensus accelerates research with GPT-5 and Responses API",
-      "url": "https://openai.com/index/consensus",
-      "published": "Thu, 23 Oct 2025 09:00:00 GMT",
-      "seenAt": "2026-12-24T14:29:46.176Z"
-    },
-    {
-      "id": "79fd6da8df02242b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Work smarter with your company knowledge in ChatGPT",
-      "url": "https://openai.com/index/introducing-company-knowledge",
-      "published": "Thu, 23 Oct 2025 00:00:00 GMT",
-      "seenAt": "2026-12-24T14:29:46.176Z"
-    },
-    {
-      "id": "11af01232ac10b2f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "A Sonnet for Another Machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "seenAt": "2026-12-24T06:53:21.341Z"
-    },
-    {
-      "id": "b6c65e17cd7d8661",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "AI progress and recommendations",
-      "url": "https://openai.com/index/ai-progress-and-recommendations",
-      "published": "Thu, 06 Nov 2025 00:00:00 GMT",
-      "seenAt": "2026-12-24T06:53:21.341Z"
-    },
-    {
-      "id": "50849b864b1b764e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing the Teen Safety Blueprint",
-      "url": "https://openai.com/index/introducing-the-teen-safety-blueprint",
-      "published": "Thu, 06 Nov 2025 00:00:00 GMT",
-      "seenAt": "2026-12-24T06:53:21.341Z"
-    },
-    {
-      "id": "3f392d240af10ea1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How CRED is tapping AI to deliver premium customer experiences",
-      "url": "https://openai.com/index/cred-swamy-seetharaman",
-      "published": "Wed, 05 Nov 2025 21:30:00 GMT",
-      "seenAt": "2026-12-24T06:53:21.341Z"
     }
   ]
 }
