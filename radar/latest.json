@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-25T23:39:57.656Z",
+  "updatedAt": "2026-12-26T03:39:40.941Z",
   "count": 100,
   "items": [
+    {
+      "id": "a08c1851721b5d3a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Announcing the OpenAI Learning Accelerator",
+      "url": "https://openai.com/global-affairs/learning-accelerator",
+      "published": "Mon, 25 Aug 2025 06:00:00 GMT",
+      "seenAt": "2026-12-26T03:39:40.941Z"
+    },
+    {
+      "id": "8e58b8c30174f3ff",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Accelerating life sciences research",
+      "url": "https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences",
+      "published": "Fri, 22 Aug 2025 08:30:00 GMT",
+      "seenAt": "2026-12-26T03:39:40.941Z"
+    },
+    {
+      "id": "38616a8c4d11b88c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Blue J’s approach for scaling fast in complex, regulated domains",
+      "url": "https://openai.com/business/customer-stories/blue-j",
+      "published": "Thu, 21 Aug 2025 10:00:00 GMT",
+      "seenAt": "2026-12-26T03:39:40.941Z"
+    },
+    {
+      "id": "dca5e1de215898de",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Mixi reimagines communication with ChatGPT",
+      "url": "https://openai.com/index/mixi",
+      "published": "Wed, 20 Aug 2025 17:00:00 GMT",
+      "seenAt": "2026-12-26T03:39:40.941Z"
+    },
+    {
+      "id": "d0a3ac936090d729",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Q&A with DoorDash’s CPO, Mariana Garavaglia",
+      "url": "https://openai.com/index/doordash-mariana-garavaglia",
+      "published": "Mon, 18 Aug 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T03:39:40.941Z"
+    },
+    {
+      "id": "63e32264deb3228e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI’s letter to Governor Newsom on harmonized regulation",
+      "url": "https://openai.com/global-affairs/letter-to-governor-newsom-on-harmonized-regulation",
+      "published": "Tue, 12 Aug 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T03:39:40.941Z"
+    },
+    {
+      "id": "fd78855f062f561c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Scaling accounting capacity with OpenAI",
+      "url": "https://openai.com/index/basis",
+      "published": "Tue, 12 Aug 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T03:39:40.941Z"
+    },
+    {
+      "id": "d7893b67b5b0b072",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-5 and the new era of work",
+      "url": "https://openai.com/index/gpt-5-new-era-of-work",
+      "published": "Thu, 07 Aug 2025 10:00:00 GMT",
+      "seenAt": "2026-12-26T03:39:40.941Z"
+    },
+    {
+      "id": "9db0abdca95b09e4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing GPT-5 for developers",
+      "url": "https://openai.com/index/introducing-gpt-5-for-developers",
+      "published": "Thu, 07 Aug 2025 10:00:00 GMT",
+      "seenAt": "2026-12-26T03:39:40.941Z"
+    },
+    {
+      "id": "0c5c0a6f1172afbc",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Coding and design with GPT-5",
+      "url": "https://openai.com/index/gpt-5-coding-design",
+      "published": "Thu, 07 Aug 2025 00:03:00 GMT",
+      "seenAt": "2026-12-26T03:39:40.941Z"
+    },
+    {
+      "id": "5fa81cf74ab3fd2f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Creative writing with GPT-5",
+      "url": "https://openai.com/index/gpt-5-creative-writing",
+      "published": "Thu, 07 Aug 2025 00:02:00 GMT",
+      "seenAt": "2026-12-26T03:39:40.941Z"
+    },
+    {
+      "id": "3b1b2102d12276c9",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Medical research with GPT-5",
+      "url": "https://openai.com/index/gpt-5-medical-research",
+      "published": "Thu, 07 Aug 2025 00:01:00 GMT",
+      "seenAt": "2026-12-26T03:39:40.941Z"
+    },
     {
       "id": "00474c9a0aa5f9d1",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/cred-swamy-seetharaman",
       "published": "Wed, 05 Nov 2025 21:30:00 GMT",
       "seenAt": "2026-12-24T06:53:21.341Z"
-    },
-    {
-      "id": "9e4244bc3b0f357a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Chime is redefining marketing through AI",
-      "url": "https://openai.com/index/chime-vineet-mehra",
-      "published": "Wed, 05 Nov 2025 15:00:00 GMT",
-      "seenAt": "2026-12-24T06:53:21.341Z"
-    },
-    {
-      "id": "6f9bafaa17ff11ac",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "1 million business customers putting AI to work",
-      "url": "https://openai.com/index/1-million-businesses-putting-ai-to-work",
-      "published": "Wed, 05 Nov 2025 05:00:00 GMT",
-      "seenAt": "2026-12-24T06:53:21.341Z"
-    },
-    {
-      "id": "639f15e3c81d5b7f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing IndQA",
-      "url": "https://openai.com/index/introducing-indqa",
-      "published": "Mon, 03 Nov 2025 22:30:00 GMT",
-      "seenAt": "2026-12-24T06:53:21.341Z"
-    },
-    {
-      "id": "a9f97454d62e09aa",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "AWS and OpenAI announce multi-year strategic partnership",
-      "url": "https://openai.com/index/aws-and-openai-partnership",
-      "published": "Mon, 03 Nov 2025 06:00:00 GMT",
-      "seenAt": "2026-12-24T06:53:21.341Z"
-    },
-    {
-      "id": "4dc8c1bc29aac821",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Expanding Stargate to Michigan",
-      "url": "https://openai.com/index/expanding-stargate-to-michigan",
-      "published": "Thu, 30 Oct 2025 13:30:00 GMT",
-      "seenAt": "2026-12-24T06:53:21.341Z"
-    },
-    {
-      "id": "aa20070d4f3c7951",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing Aardvark: OpenAI’s agentic security researcher",
-      "url": "https://openai.com/index/introducing-aardvark",
-      "published": "Thu, 30 Oct 2025 11:00:00 GMT",
-      "seenAt": "2026-12-24T06:53:21.341Z"
-    },
-    {
-      "id": "b5d0db5c03e72f8c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How we built OWL, the new architecture behind our ChatGPT-based browser, Atlas",
-      "url": "https://openai.com/index/building-chatgpt-atlas",
-      "published": "Thu, 30 Oct 2025 00:00:00 GMT",
-      "seenAt": "2026-12-24T06:53:21.341Z"
-    },
-    {
-      "id": "990af187793cbc71",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "gpt-oss-safeguard technical report",
-      "url": "https://openai.com/index/gpt-oss-safeguard-technical-report",
-      "published": "Wed, 29 Oct 2025 00:00:00 GMT",
-      "seenAt": "2026-12-24T06:53:21.341Z"
-    },
-    {
-      "id": "862429ef7fc559ed",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI named Emerging Leader in Generative AI",
-      "url": "https://openai.com/index/gartner-2025-emerging-leader",
-      "published": "Mon, 17 Nov 2025 10:00:00 GMT",
-      "seenAt": "2026-12-24T00:32:58.956Z"
-    },
-    {
-      "id": "451501fb6faa80c4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing OpenAI for Ireland",
-      "url": "https://openai.com/index/openai-for-ireland",
-      "published": "Fri, 14 Nov 2025 04:00:00 GMT",
-      "seenAt": "2026-12-24T00:32:58.956Z"
-    },
-    {
-      "id": "8dfbb146fdc5662c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Understanding neural networks through sparse circuits",
-      "url": "https://openai.com/index/understanding-neural-networks-through-sparse-circuits",
-      "published": "Thu, 13 Nov 2025 10:00:00 GMT",
-      "seenAt": "2026-12-24T00:32:58.956Z"
-    },
-    {
-      "id": "ea99386f70d1d6a2",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing group chats in ChatGPT",
-      "url": "https://openai.com/index/group-chats-in-chatgpt",
-      "published": "Thu, 13 Nov 2025 00:00:00 GMT",
-      "seenAt": "2026-12-24T00:32:58.956Z"
     }
   ]
 }

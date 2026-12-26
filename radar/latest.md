@@ -1,9 +1,21 @@
 # 📡 Radar veille IA
 
-Dernier scan : 2026-12-25T23:39:57.656Z (toutes les 30 min, sources officielles).
+Dernier scan : 2026-12-26T03:39:40.941Z (toutes les 30 min, sources officielles).
 
 Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner contre le journal avant d'écrire.
 
+- **OpenAI** — [Announcing the OpenAI Learning Accelerator](https://openai.com/global-affairs/learning-accelerator) (Mon, 25 Aug 2025 06:00:00 GMT) _détecté 2026-12-26 03:39 UTC_
+- **OpenAI** — [Accelerating life sciences research](https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences) (Fri, 22 Aug 2025 08:30:00 GMT) _détecté 2026-12-26 03:39 UTC_
+- **OpenAI** — [Blue J’s approach for scaling fast in complex, regulated domains](https://openai.com/business/customer-stories/blue-j) (Thu, 21 Aug 2025 10:00:00 GMT) _détecté 2026-12-26 03:39 UTC_
+- **OpenAI** — [Mixi reimagines communication with ChatGPT](https://openai.com/index/mixi) (Wed, 20 Aug 2025 17:00:00 GMT) _détecté 2026-12-26 03:39 UTC_
+- **OpenAI** — [Q&A with DoorDash’s CPO, Mariana Garavaglia](https://openai.com/index/doordash-mariana-garavaglia) (Mon, 18 Aug 2025 00:00:00 GMT) _détecté 2026-12-26 03:39 UTC_
+- **OpenAI** — [OpenAI’s letter to Governor Newsom on harmonized regulation](https://openai.com/global-affairs/letter-to-governor-newsom-on-harmonized-regulation) (Tue, 12 Aug 2025 00:00:00 GMT) _détecté 2026-12-26 03:39 UTC_
+- **OpenAI** — [Scaling accounting capacity with OpenAI](https://openai.com/index/basis) (Tue, 12 Aug 2025 00:00:00 GMT) _détecté 2026-12-26 03:39 UTC_
+- **OpenAI** — [GPT-5 and the new era of work](https://openai.com/index/gpt-5-new-era-of-work) (Thu, 07 Aug 2025 10:00:00 GMT) _détecté 2026-12-26 03:39 UTC_
+- **OpenAI** — [Introducing GPT-5 for developers](https://openai.com/index/introducing-gpt-5-for-developers) (Thu, 07 Aug 2025 10:00:00 GMT) _détecté 2026-12-26 03:39 UTC_
+- **OpenAI** — [Coding and design with GPT-5](https://openai.com/index/gpt-5-coding-design) (Thu, 07 Aug 2025 00:03:00 GMT) _détecté 2026-12-26 03:39 UTC_
+- **OpenAI** — [Creative writing with GPT-5](https://openai.com/index/gpt-5-creative-writing) (Thu, 07 Aug 2025 00:02:00 GMT) _détecté 2026-12-26 03:39 UTC_
+- **OpenAI** — [Medical research with GPT-5](https://openai.com/index/gpt-5-medical-research) (Thu, 07 Aug 2025 00:01:00 GMT) _détecté 2026-12-26 03:39 UTC_
 - **OpenAI** — [SafetyKit scales risk agents with OpenAI’s most capable models](https://openai.com/index/safetykit) (Tue, 09 Sep 2025 10:00:00 GMT) _détecté 2026-12-25 23:39 UTC_
 - **OpenAI** — [A People-First AI Fund: $50M to support nonprofits](https://openai.com/index/people-first-ai-fund) (Mon, 08 Sep 2025 14:00:00 GMT) _détecté 2026-12-25 23:39 UTC_
 - **OpenAI** — [Why language models hallucinate](https://openai.com/index/why-language-models-hallucinate) (Fri, 05 Sep 2025 10:00:00 GMT) _détecté 2026-12-25 23:39 UTC_
@@ -12,15 +24,3 @@ Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner
 - **OpenAI** — [Vijaye Raji to become CTO of Applications with acquisition of Statsig](https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig) (Tue, 02 Sep 2025 11:00:00 GMT) _détecté 2026-12-25 23:39 UTC_
 - **OpenAI** — [Building more helpful ChatGPT experiences for everyone](https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone) (Tue, 02 Sep 2025 04:00:00 GMT) _détecté 2026-12-25 23:39 UTC_
 - **OpenAI** — [Introducing gpt-realtime and Realtime API updates](https://openai.com/index/introducing-gpt-realtime) (Thu, 28 Aug 2025 10:00:00 GMT) _détecté 2026-12-25 23:39 UTC_
-- **OpenAI** — [Supporting nonprofit and community innovation](https://openai.com/index/supporting-nonprofit-and-community-innovation) (Thu, 28 Aug 2025 05:00:00 GMT) _détecté 2026-12-25 23:39 UTC_
-- **OpenAI** — [Collective alignment: public input on our Model Spec](https://openai.com/index/collective-alignment-aug-2025-updates) (Wed, 27 Aug 2025 13:00:00 GMT) _détecté 2026-12-25 23:39 UTC_
-- **OpenAI** — [OpenAI and Anthropic share findings from a joint safety evaluation](https://openai.com/index/openai-anthropic-safety-evaluation) (Wed, 27 Aug 2025 10:00:00 GMT) _détecté 2026-12-25 23:39 UTC_
-- **OpenAI** — [Helping people when they need it most](https://openai.com/index/helping-people-when-they-need-it-most) (Tue, 26 Aug 2025 04:00:00 GMT) _détecté 2026-12-25 23:39 UTC_
-- **OpenAI** — [SchoolAI builds an AI platform that empowers teachers](https://openai.com/index/schoolai) (Mon, 22 Sep 2025 10:00:00 GMT) _détecté 2026-12-25 19:57 UTC_
-- **OpenAI** — [OpenAI and NVIDIA announce strategic partnership to deploy 10 gigawatts of NVIDIA systems](https://openai.com/index/openai-nvidia-systems-partnership) (Mon, 22 Sep 2025 08:45:00 GMT) _détecté 2026-12-25 19:57 UTC_
-- **OpenAI** — [Detecting and reducing scheming in AI models](https://openai.com/index/detecting-and-reducing-scheming-in-ai-models) (Wed, 17 Sep 2025 00:00:00 GMT) _détecté 2026-12-25 19:57 UTC_
-- **OpenAI** — [Introducing Stargate UK](https://openai.com/index/introducing-stargate-uk) (Tue, 16 Sep 2025 14:30:00 GMT) _détecté 2026-12-25 19:57 UTC_
-- **OpenAI** — [Teen safety, freedom, and privacy](https://openai.com/index/teen-safety-freedom-and-privacy) (Tue, 16 Sep 2025 06:00:00 GMT) _détecté 2026-12-25 19:57 UTC_
-- **OpenAI** — [Building towards age prediction](https://openai.com/index/building-towards-age-prediction) (Tue, 16 Sep 2025 06:00:00 GMT) _détecté 2026-12-25 19:57 UTC_
-- **OpenAI** — [Introducing upgrades to Codex](https://openai.com/index/introducing-upgrades-to-codex) (Mon, 15 Sep 2025 10:00:00 GMT) _détecté 2026-12-25 19:57 UTC_
-- **OpenAI** — [How people are using ChatGPT](https://openai.com/index/how-people-are-using-chatgpt) (Mon, 15 Sep 2025 03:00:00 GMT) _détecté 2026-12-25 19:57 UTC_
