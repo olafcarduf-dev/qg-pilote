@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-26T16:42:13.567Z",
+  "updatedAt": "2026-12-26T20:32:57.997Z",
   "count": 100,
   "items": [
+    {
+      "id": "f9a9f0e1fd72dc80",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and UK Government announce strategic partnership to deliver AI-driven growth",
+      "url": "https://openai.com/global-affairs/openai-and-uk-government-partnership",
+      "published": "Mon, 21 Jul 2025 10:00:00 GMT",
+      "seenAt": "2026-12-26T20:32:57.997Z"
+    },
+    {
+      "id": "3409c3b08dd6a04d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "AI as the greatest source of empowerment for all",
+      "url": "https://openai.com/index/ai-as-the-greatest-source-of-empowerment-for-all",
+      "published": "Mon, 21 Jul 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T20:32:57.997Z"
+    },
+    {
+      "id": "bd042ee2aadf09d5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "A $50 million fund to build with communities",
+      "url": "https://openai.com/index/50-million-fund-to-build-with-communities",
+      "published": "Fri, 18 Jul 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T20:32:57.997Z"
+    },
+    {
+      "id": "b3fee526474fcf62",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "ChatGPT agent System Card",
+      "url": "https://openai.com/index/chatgpt-agent-system-card",
+      "published": "Thu, 17 Jul 2025 10:00:00 GMT",
+      "seenAt": "2026-12-26T20:32:57.997Z"
+    },
+    {
+      "id": "042d49d92b6e7079",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing ChatGPT agent",
+      "url": "https://openai.com/index/introducing-chatgpt-agent",
+      "published": "Thu, 17 Jul 2025 10:00:00 GMT",
+      "seenAt": "2026-12-26T20:32:57.997Z"
+    },
+    {
+      "id": "a8154f6c9506e759",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Statement from the OpenAI Board of Directors on the Nonprofit Commission Report",
+      "url": "https://openai.com/index/nonprofit-commission-report",
+      "published": "Thu, 17 Jul 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T20:32:57.997Z"
+    },
+    {
+      "id": "520af5b3f18d4f9e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI nonprofit jam",
+      "url": "https://openai.com/global-affairs/openai-nonprofit-jam",
+      "published": "Thu, 17 Jul 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T20:32:57.997Z"
+    },
+    {
+      "id": "c5d2f95d076bc978",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Invideo AI uses OpenAI models to create videos 10x faster",
+      "url": "https://openai.com/index/invideo-ai",
+      "published": "Thu, 17 Jul 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T20:32:57.997Z"
+    },
+    {
+      "id": "900ebdfcfb394ebd",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Intellectual freedom by design",
+      "url": "https://openai.com/global-affairs/intellectual-freedom-by-design",
+      "published": "Tue, 15 Jul 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T20:32:57.997Z"
+    },
+    {
+      "id": "8399d74a6541400f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The EU Code of Practice and future of AI in Europe",
+      "url": "https://openai.com/global-affairs/eu-code-of-practice",
+      "published": "Fri, 11 Jul 2025 09:30:00 GMT",
+      "seenAt": "2026-12-26T20:32:57.997Z"
+    },
+    {
+      "id": "e4d54c0adef75179",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Working with 400,000 teachers to shape the future of AI in schools",
+      "url": "https://openai.com/global-affairs/aft",
+      "published": "Tue, 08 Jul 2025 07:00:00 GMT",
+      "seenAt": "2026-12-26T20:32:57.997Z"
+    },
+    {
+      "id": "bfd4ad490a6492c8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "No-code personal agents, powered by GPT-4.1 and Realtime API",
+      "url": "https://openai.com/index/genspark",
+      "published": "Tue, 01 Jul 2025 10:00:00 GMT",
+      "seenAt": "2026-12-26T20:32:57.997Z"
+    },
     {
       "id": "d353aa2cab38fd2b",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/openai-amd-strategic-partnership",
       "published": "Mon, 06 Oct 2025 06:00:00 GMT",
       "seenAt": "2026-12-25T00:26:18.534Z"
-    },
-    {
-      "id": "3f4d97580c7b0091",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing AgentKit, new Evals, and RFT for agents",
-      "url": "https://openai.com/index/introducing-agentkit",
-      "published": "Mon, 06 Oct 2025 00:00:00 GMT",
-      "seenAt": "2026-12-25T00:26:18.534Z"
-    },
-    {
-      "id": "6510370f7f002df3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Accelerating AI adoption in Europe",
-      "url": "https://openai.com/global-affairs/accelerating-ai-uptake-in-europe",
-      "published": "Mon, 06 Oct 2025 00:00:00 GMT",
-      "seenAt": "2026-12-25T00:26:18.534Z"
-    },
-    {
-      "id": "a3e0671889992401",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "With GPT-5, Wrtn builds lifestyle AI for millions in Korea",
-      "url": "https://openai.com/index/wrtn",
-      "published": "Thu, 02 Oct 2025 10:00:00 GMT",
-      "seenAt": "2026-12-25T00:26:18.534Z"
-    },
-    {
-      "id": "e93a3b209d30b0b0",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI announces strategic collaboration with Japan’s Digital Agency",
-      "url": "https://openai.com/global-affairs/strategic-collaboration-with-japan-digital-agency",
-      "published": "Thu, 02 Oct 2025 00:00:00 GMT",
-      "seenAt": "2026-12-25T00:26:18.534Z"
-    },
-    {
-      "id": "f2bc43a6d7e74461",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Samsung and SK join OpenAI’s Stargate initiative to advance global AI infrastructure",
-      "url": "https://openai.com/index/samsung-and-sk-join-stargate",
-      "published": "Wed, 01 Oct 2025 03:00:00 GMT",
-      "seenAt": "2026-12-25T00:26:18.534Z"
-    },
-    {
-      "id": "ccc2e1335b03991e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Scam operations: Online fraud networks",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-scam-operations",
-      "published": "Wed, 01 Oct 2025 00:00:00 GMT",
-      "seenAt": "2026-12-25T00:26:18.534Z"
-    },
-    {
-      "id": "2723c023fed104de",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "PRC-linked abuse: Surveillance and influence activity",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-prc-linked-abuse",
-      "published": "Wed, 01 Oct 2025 00:00:00 GMT",
-      "seenAt": "2026-12-25T00:26:18.534Z"
-    },
-    {
-      "id": "6f47a8de778c4393",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Operation “Nine–emdash Line”: Regional influence activity",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-nine-emdash-line",
-      "published": "Wed, 01 Oct 2025 00:00:00 GMT",
-      "seenAt": "2026-12-25T00:26:18.534Z"
-    },
-    {
-      "id": "f6641cd7f3f81f0f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "AI in South Korea—OpenAI’s Economic Blueprint",
-      "url": "https://openai.com/index/south-korea-economic-blueprint",
-      "published": "Thu, 23 Oct 2025 00:00:00 GMT",
-      "seenAt": "2026-12-24T20:09:15.771Z"
-    },
-    {
-      "id": "b70266b486445c45",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The next chapter for UK sovereign AI",
-      "url": "https://openai.com/index/the-next-chapter-for-uk-sovereign-ai",
-      "published": "Wed, 22 Oct 2025 16:00:00 GMT",
-      "seenAt": "2026-12-24T20:09:15.771Z"
-    },
-    {
-      "id": "15f73ff5e1b54368",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "AI in Japan—OpenAI’s Japan Economic Blueprint",
-      "url": "https://openai.com/index/japan-economic-blueprint",
-      "published": "Wed, 22 Oct 2025 00:00:00 GMT",
-      "seenAt": "2026-12-24T20:09:15.771Z"
-    },
-    {
-      "id": "b2399c0f7e15cb68",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Continue your ChatGPT experience beyond WhatsApp",
-      "url": "https://openai.com/index/chatgpt-whatsapp-transition",
-      "published": "Tue, 21 Oct 2025 17:00:00 GMT",
-      "seenAt": "2026-12-24T20:09:15.771Z"
     }
   ]
 }
