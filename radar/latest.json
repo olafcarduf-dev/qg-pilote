@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-26T10:42:05.763Z",
+  "updatedAt": "2026-12-26T16:42:13.567Z",
   "count": 100,
   "items": [
+    {
+      "id": "d353aa2cab38fd2b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "gpt-oss-120b & gpt-oss-20b Model Card",
+      "url": "https://openai.com/index/gpt-oss-model-card",
+      "published": "Tue, 05 Aug 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T16:42:13.567Z"
+    },
+    {
+      "id": "3d92a323d89417bc",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "What we’re optimizing ChatGPT for",
+      "url": "https://openai.com/index/optimizing-chatgpt",
+      "published": "Mon, 04 Aug 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T16:42:13.567Z"
+    },
+    {
+      "id": "5150e505fc82fe33",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Figma uses AI to transform digital design",
+      "url": "https://openai.com/index/figma-david-kossnick",
+      "published": "Fri, 01 Aug 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T16:42:13.567Z"
+    },
+    {
+      "id": "7de88997de0e1c4c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing Stargate Norway",
+      "url": "https://openai.com/index/introducing-stargate-norway",
+      "published": "Thu, 31 Jul 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T16:42:13.567Z"
+    },
+    {
+      "id": "37d83405ef1db654",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Three lessons for creating a sustainable AI advantage",
+      "url": "https://openai.com/index/intercom",
+      "published": "Wed, 30 Jul 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T16:42:13.567Z"
+    },
+    {
+      "id": "133ed4f2ba22968e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing study mode in ChatGPT",
+      "url": "https://openai.com/index/chatgpt-study-mode",
+      "published": "Tue, 29 Jul 2025 10:00:00 GMT",
+      "seenAt": "2026-12-26T16:42:13.567Z"
+    },
+    {
+      "id": "b8bbbc5ed338cec7",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Resolving digital threats 100x faster with OpenAI",
+      "url": "https://openai.com/index/outtake",
+      "published": "Thu, 24 Jul 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T16:42:13.567Z"
+    },
+    {
+      "id": "c3b523229c46266a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Model ML is helping financial firms rebuild with AI from the ground up",
+      "url": "https://openai.com/index/model-ml-chaz-englander",
+      "published": "Wed, 23 Jul 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T16:42:13.567Z"
+    },
+    {
+      "id": "420cfdad49cb7a00",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Announcing OpenAI DevDay 2025",
+      "url": "https://openai.com/index/announcing-devday-2025",
+      "published": "Wed, 23 Jul 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T16:42:13.567Z"
+    },
+    {
+      "id": "aaa1cddeccd89b21",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Pioneering an AI clinical copilot with Penda Health",
+      "url": "https://openai.com/index/ai-clinical-copilot-penda-health",
+      "published": "Tue, 22 Jul 2025 10:00:00 GMT",
+      "seenAt": "2026-12-26T16:42:13.567Z"
+    },
+    {
+      "id": "1f499c60214af59e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Stargate advances with 4.5 GW partnership with Oracle",
+      "url": "https://openai.com/index/stargate-advances-with-partnership-with-oracle",
+      "published": "Tue, 22 Jul 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T16:42:13.567Z"
+    },
+    {
+      "id": "9debf0511dd04abb",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI’s new economic analysis",
+      "url": "https://openai.com/global-affairs/new-economic-analysis",
+      "published": "Tue, 22 Jul 2025 00:00:00 GMT",
+      "seenAt": "2026-12-26T16:42:13.567Z"
+    },
     {
       "id": "55aca24799f4a301",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/chatgpt-whatsapp-transition",
       "published": "Tue, 21 Oct 2025 17:00:00 GMT",
       "seenAt": "2026-12-24T20:09:15.771Z"
-    },
-    {
-      "id": "af40dc60f3bcdabb",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing ChatGPT Atlas, the browser with ChatGPT built in",
-      "url": "https://openai.com/index/introducing-chatgpt-atlas",
-      "published": "Tue, 21 Oct 2025 00:00:00 GMT",
-      "seenAt": "2026-12-24T20:09:15.771Z"
-    },
-    {
-      "id": "ad3a57dd3e76e267",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Plex Coffee delivers fast, personal service with ChatGPT",
-      "url": "https://openai.com/index/plex-coffee",
-      "published": "Wed, 15 Oct 2025 00:00:00 GMT",
-      "seenAt": "2026-12-24T20:09:15.771Z"
-    },
-    {
-      "id": "5b9bbae6d729a281",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Expert Council on Well-Being and AI",
-      "url": "https://openai.com/index/expert-council-on-well-being-and-ai",
-      "published": "Tue, 14 Oct 2025 10:00:00 GMT",
-      "seenAt": "2026-12-24T20:09:15.771Z"
-    },
-    {
-      "id": "0b71e1c57cdb0af8",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Argentina’s AI opportunity",
-      "url": "https://openai.com/global-affairs/argentinas-ai-opportunity",
-      "published": "Tue, 14 Oct 2025 06:00:00 GMT",
-      "seenAt": "2026-12-24T20:09:15.771Z"
-    },
-    {
-      "id": "96f43ed00389e366",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and Broadcom announce strategic collaboration to deploy 10 gigawatts of OpenAI-designed AI accelerators",
-      "url": "https://openai.com/index/openai-and-broadcom-announce-strategic-collaboration",
-      "published": "Mon, 13 Oct 2025 06:00:00 GMT",
-      "seenAt": "2026-12-24T20:09:15.771Z"
-    },
-    {
-      "id": "04dfaa97a0c16c1b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "HYGH speeds development and campaigns with ChatGPT Business",
-      "url": "https://openai.com/index/hygh",
-      "published": "Fri, 10 Oct 2025 00:00:00 GMT",
-      "seenAt": "2026-12-24T20:09:15.771Z"
-    },
-    {
-      "id": "2ca40ea42de9966b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Defining and evaluating political bias in LLMs",
-      "url": "https://openai.com/index/defining-and-evaluating-political-bias-in-llms",
-      "published": "Thu, 09 Oct 2025 13:00:00 GMT",
-      "seenAt": "2026-12-24T20:09:15.771Z"
-    },
-    {
-      "id": "236988a26963c7f4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "HiBob turns 2,500 GPTs into product and team growth",
-      "url": "https://openai.com/index/hibob",
-      "published": "Wed, 08 Oct 2025 08:00:00 GMT",
-      "seenAt": "2026-12-24T20:09:15.771Z"
-    },
-    {
-      "id": "18a7c3ac918155b0",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing gpt-oss-safeguard",
-      "url": "https://openai.com/index/introducing-gpt-oss-safeguard",
-      "published": "Wed, 29 Oct 2025 00:00:00 GMT",
-      "seenAt": "2026-12-24T14:29:46.176Z"
-    },
-    {
-      "id": "6b53b6f6f17ef9a4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Advancing organizational transformation for business innovation",
-      "url": "https://openai.com/index/dai-nippon-printing",
-      "published": "Tue, 28 Oct 2025 17:00:00 GMT",
-      "seenAt": "2026-12-24T14:29:46.176Z"
-    },
-    {
-      "id": "15a10a3d45a37a66",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Doppel’s AI defense system stops attacks before they spread",
-      "url": "https://openai.com/index/doppel",
-      "published": "Tue, 28 Oct 2025 10:00:00 GMT",
-      "seenAt": "2026-12-24T14:29:46.176Z"
-    },
-    {
-      "id": "4c569bc2a162829d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Built to benefit everyone",
-      "url": "https://openai.com/index/built-to-benefit-everyone",
-      "published": "Tue, 28 Oct 2025 06:00:00 GMT",
-      "seenAt": "2026-12-24T14:29:46.176Z"
     }
   ]
 }
