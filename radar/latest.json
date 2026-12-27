@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-27T18:37:51.641Z",
+  "updatedAt": "2026-12-27T22:42:27.321Z",
   "count": 100,
   "items": [
+    {
+      "id": "879524d306f7d8b6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The Washington Post partners with OpenAI on search content",
+      "url": "https://openai.com/global-affairs/the-washington-post-partners-with-openai",
+      "published": "Tue, 22 Apr 2025 06:00:00 GMT",
+      "seenAt": "2026-12-27T22:42:27.321Z"
+    },
+    {
+      "id": "3142953457b67db1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Thinking with images",
+      "url": "https://openai.com/index/thinking-with-images",
+      "published": "Wed, 16 Apr 2025 10:00:00 GMT",
+      "seenAt": "2026-12-27T22:42:27.321Z"
+    },
+    {
+      "id": "4ca3a7340a2c4795",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing OpenAI o3 and o4-mini",
+      "url": "https://openai.com/index/introducing-o3-and-o4-mini",
+      "published": "Wed, 16 Apr 2025 10:00:00 GMT",
+      "seenAt": "2026-12-27T22:42:27.321Z"
+    },
+    {
+      "id": "d2a0e963a651b838",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI o3 and o4-mini System Card",
+      "url": "https://openai.com/index/o3-o4-mini-system-card",
+      "published": "Wed, 16 Apr 2025 10:00:00 GMT",
+      "seenAt": "2026-12-27T22:42:27.321Z"
+    },
+    {
+      "id": "362fb2f82bf94b97",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI announces nonprofit commission advisors",
+      "url": "https://openai.com/index/nonprofit-commission-advisors",
+      "published": "Tue, 15 Apr 2025 13:00:00 GMT",
+      "seenAt": "2026-12-27T22:42:27.321Z"
+    },
+    {
+      "id": "ad208f26f505bbbc",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Our updated Preparedness Framework",
+      "url": "https://openai.com/index/updating-our-preparedness-framework",
+      "published": "Tue, 15 Apr 2025 00:00:00 GMT",
+      "seenAt": "2026-12-27T22:42:27.321Z"
+    },
+    {
+      "id": "1593d2829560c9fc",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing GPT-4.1 in the API",
+      "url": "https://openai.com/index/gpt-4-1",
+      "published": "Mon, 14 Apr 2025 10:00:00 GMT",
+      "seenAt": "2026-12-27T22:42:27.321Z"
+    },
+    {
+      "id": "ebd2f131cb3afdc3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Market research with ChatGPT",
+      "url": "https://openai.com/business/learn/market-research-with-chatgpt",
+      "published": "Sun, 13 Apr 2025 00:00:00 GMT",
+      "seenAt": "2026-12-27T22:42:27.321Z"
+    },
+    {
+      "id": "84bcc3b7e1d6aade",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Creating a contextual workspace in ChatGPT",
+      "url": "https://openai.com/business/learn/creating-a-contextual-workspace-in-chatgpt",
+      "published": "Sun, 13 Apr 2025 00:00:00 GMT",
+      "seenAt": "2026-12-27T22:42:27.321Z"
+    },
+    {
+      "id": "b87f8b52251dabca",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Prototyping with canvas in ChatGPT",
+      "url": "https://openai.com/business/learn/prototyping-with-canvas-in-chatgpt",
+      "published": "Sun, 13 Apr 2025 00:00:00 GMT",
+      "seenAt": "2026-12-27T22:42:27.321Z"
+    },
+    {
+      "id": "16b1986b7bbc77db",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "BrowseComp: a benchmark for browsing agents",
+      "url": "https://openai.com/index/browsecomp",
+      "published": "Thu, 10 Apr 2025 10:00:00 GMT",
+      "seenAt": "2026-12-27T22:42:27.321Z"
+    },
+    {
+      "id": "49e301a600aa86d1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI Pioneers Program",
+      "url": "https://openai.com/index/openai-pioneers-program",
+      "published": "Wed, 09 Apr 2025 10:00:00 GMT",
+      "seenAt": "2026-12-27T22:42:27.321Z"
+    },
     {
       "id": "f502b6eaec539ec3",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/mixi",
       "published": "Wed, 20 Aug 2025 17:00:00 GMT",
       "seenAt": "2026-12-26T03:39:40.941Z"
-    },
-    {
-      "id": "d0a3ac936090d729",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Q&A with DoorDash’s CPO, Mariana Garavaglia",
-      "url": "https://openai.com/index/doordash-mariana-garavaglia",
-      "published": "Mon, 18 Aug 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T03:39:40.941Z"
-    },
-    {
-      "id": "63e32264deb3228e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI’s letter to Governor Newsom on harmonized regulation",
-      "url": "https://openai.com/global-affairs/letter-to-governor-newsom-on-harmonized-regulation",
-      "published": "Tue, 12 Aug 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T03:39:40.941Z"
-    },
-    {
-      "id": "fd78855f062f561c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Scaling accounting capacity with OpenAI",
-      "url": "https://openai.com/index/basis",
-      "published": "Tue, 12 Aug 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T03:39:40.941Z"
-    },
-    {
-      "id": "d7893b67b5b0b072",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-5 and the new era of work",
-      "url": "https://openai.com/index/gpt-5-new-era-of-work",
-      "published": "Thu, 07 Aug 2025 10:00:00 GMT",
-      "seenAt": "2026-12-26T03:39:40.941Z"
-    },
-    {
-      "id": "9db0abdca95b09e4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing GPT-5 for developers",
-      "url": "https://openai.com/index/introducing-gpt-5-for-developers",
-      "published": "Thu, 07 Aug 2025 10:00:00 GMT",
-      "seenAt": "2026-12-26T03:39:40.941Z"
-    },
-    {
-      "id": "0c5c0a6f1172afbc",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Coding and design with GPT-5",
-      "url": "https://openai.com/index/gpt-5-coding-design",
-      "published": "Thu, 07 Aug 2025 00:03:00 GMT",
-      "seenAt": "2026-12-26T03:39:40.941Z"
-    },
-    {
-      "id": "5fa81cf74ab3fd2f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Creative writing with GPT-5",
-      "url": "https://openai.com/index/gpt-5-creative-writing",
-      "published": "Thu, 07 Aug 2025 00:02:00 GMT",
-      "seenAt": "2026-12-26T03:39:40.941Z"
-    },
-    {
-      "id": "3b1b2102d12276c9",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Medical research with GPT-5",
-      "url": "https://openai.com/index/gpt-5-medical-research",
-      "published": "Thu, 07 Aug 2025 00:01:00 GMT",
-      "seenAt": "2026-12-26T03:39:40.941Z"
-    },
-    {
-      "id": "00474c9a0aa5f9d1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "SafetyKit scales risk agents with OpenAI’s most capable models",
-      "url": "https://openai.com/index/safetykit",
-      "published": "Tue, 09 Sep 2025 10:00:00 GMT",
-      "seenAt": "2026-12-25T23:39:57.656Z"
-    },
-    {
-      "id": "a4096f68bad352b0",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "A People-First AI Fund: $50M to support nonprofits",
-      "url": "https://openai.com/index/people-first-ai-fund",
-      "published": "Mon, 08 Sep 2025 14:00:00 GMT",
-      "seenAt": "2026-12-25T23:39:57.656Z"
-    },
-    {
-      "id": "c2b64d43b05a1bdc",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Why language models hallucinate",
-      "url": "https://openai.com/index/why-language-models-hallucinate",
-      "published": "Fri, 05 Sep 2025 10:00:00 GMT",
-      "seenAt": "2026-12-25T23:39:57.656Z"
-    },
-    {
-      "id": "2a2cd101885ec198",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and Greek Government launch ‘OpenAI for Greece’",
-      "url": "https://openai.com/global-affairs/openai-for-greece",
-      "published": "Fri, 05 Sep 2025 08:00:00 GMT",
-      "seenAt": "2026-12-25T23:39:57.656Z"
     }
   ]
 }
