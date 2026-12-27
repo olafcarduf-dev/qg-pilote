@@ -1,9 +1,21 @@
 # 📡 Radar veille IA
 
-Dernier scan : 2026-12-27T00:12:38.620Z (toutes les 30 min, sources officielles).
+Dernier scan : 2026-12-27T06:09:42.308Z (toutes les 30 min, sources officielles).
 
 Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner contre le journal avant d'écrire.
 
+- **OpenAI** — [STORM-2035: Recidivist influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2025) (Sun, 01 Jun 2025 00:00:00 GMT) _détecté 2026-12-27 06:09 UTC_
+- **OpenAI** — [Operation “Wrong Number”: AI-assisted task scam](https://openai.com/index/disrupting-malicious-uses-of-ai-wrong-number) (Sun, 01 Jun 2025 00:00:00 GMT) _détecté 2026-12-27 06:09 UTC_
+- **OpenAI** — [Operation “ScopeCreep”: Russian-speaking malware development](https://openai.com/index/disrupting-malicious-uses-of-ai-scopecreep) (Sun, 01 Jun 2025 00:00:00 GMT) _détecté 2026-12-27 06:09 UTC_
+- **OpenAI** — [Operation “High Five”: Philippines political comments](https://openai.com/index/disrupting-malicious-uses-of-ai-high-five) (Sun, 01 Jun 2025 00:00:00 GMT) _détecté 2026-12-27 06:09 UTC_
+- **OpenAI** — [Vixen and Keyhole Panda: China-linked cyber operations](https://openai.com/index/disrupting-malicious-uses-of-ai-vixen-keyhole-panda) (Sun, 01 Jun 2025 00:00:00 GMT) _détecté 2026-12-27 06:09 UTC_
+- **OpenAI** — [Operation “VAGue Focus”: Social engineering and influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-vague-focus) (Sun, 01 Jun 2025 00:00:00 GMT) _détecté 2026-12-27 06:09 UTC_
+- **OpenAI** — [Operation “Helgoland Bite”: German-language influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-helgoland-bite) (Sun, 01 Jun 2025 00:00:00 GMT) _détecté 2026-12-27 06:09 UTC_
+- **OpenAI** — [Creating websites in minutes with AI Website Builder](https://openai.com/index/wix) (Thu, 29 May 2025 00:00:00 GMT) _détecté 2026-12-27 06:09 UTC_
+- **OpenAI** — [Addendum to OpenAI o3 and o4-mini system card: OpenAI o3 Operator](https://openai.com/index/o3-o4-mini-system-card-addendum-operator-o3) (Fri, 23 May 2025 00:00:00 GMT) _détecté 2026-12-27 06:09 UTC_
+- **OpenAI** — [OpenAI Deutschland](https://openai.com/index/openai-deutschland) (Thu, 22 May 2025 23:00:00 GMT) _détecté 2026-12-27 06:09 UTC_
+- **OpenAI** — [Shipping code faster with o3, o4-mini, and GPT-4.1](https://openai.com/index/coderabbit) (Thu, 22 May 2025 10:25:00 GMT) _détecté 2026-12-27 06:09 UTC_
+- **OpenAI** — [Introducing Stargate UAE](https://openai.com/index/introducing-stargate-uae) (Thu, 22 May 2025 00:00:00 GMT) _détecté 2026-12-27 06:09 UTC_
 - **OpenAI** — [AI in Australia—OpenAI’s Economic Blueprint](https://openai.com/global-affairs/openais-australia-economic-blueprint) (Mon, 30 Jun 2025 07:00:00 GMT) _détecté 2026-12-27 00:12 UTC_
 - **OpenAI** — [Driving scalable growth with OpenAI o3, GPT-4.1, and CUA](https://openai.com/index/unify) (Tue, 24 Jun 2025 00:00:00 GMT) _détecté 2026-12-27 00:12 UTC_
 - **OpenAI** — [Toward understanding and preventing misalignment generalization](https://openai.com/index/emergent-misalignment) (Wed, 18 Jun 2025 10:00:00 GMT) _détecté 2026-12-27 00:12 UTC_
@@ -12,15 +24,3 @@ Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner
 - **OpenAI** — [Bringing the magic of AI to Mattel’s iconic brands](https://openai.com/index/mattels-iconic-brands) (Thu, 12 Jun 2025 00:00:00 GMT) _détecté 2026-12-27 00:12 UTC_
 - **OpenAI** — [Scaling security with responsible disclosure](https://openai.com/index/scaling-coordinated-vulnerability-disclosure) (Mon, 09 Jun 2025 10:00:00 GMT) _détecté 2026-12-27 00:12 UTC_
 - **OpenAI** — [How we’re responding to The New York Times’ data demands in order to protect user privacy](https://openai.com/index/response-to-nyt-data-demands) (Thu, 05 Jun 2025 16:30:00 GMT) _détecté 2026-12-27 00:12 UTC_
-- **OpenAI** — [Disrupting malicious uses of AI: June 2025](https://openai.com/global-affairs/disrupting-malicious-uses-of-ai-june-2025) (Thu, 05 Jun 2025 02:00:00 GMT) _détecté 2026-12-27 00:12 UTC_
-- **OpenAI** — [Deceptive Employment Scheme: IT worker activity](https://openai.com/index/disrupting-malicious-uses-of-ai-it-workers) (Sun, 01 Jun 2025 00:00:00 GMT) _détecté 2026-12-27 00:12 UTC_
-- **OpenAI** — [Operation “Sneer Review”: China-origin influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-sneer-review) (Sun, 01 Jun 2025 00:00:00 GMT) _détecté 2026-12-27 00:12 UTC_
-- **OpenAI** — [Operation “Uncle Spam”: US polarization influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-uncle-spam) (Sun, 01 Jun 2025 00:00:00 GMT) _détecté 2026-12-27 00:12 UTC_
-- **OpenAI** — [OpenAI and UK Government announce strategic partnership to deliver AI-driven growth](https://openai.com/global-affairs/openai-and-uk-government-partnership) (Mon, 21 Jul 2025 10:00:00 GMT) _détecté 2026-12-26 20:32 UTC_
-- **OpenAI** — [AI as the greatest source of empowerment for all](https://openai.com/index/ai-as-the-greatest-source-of-empowerment-for-all) (Mon, 21 Jul 2025 00:00:00 GMT) _détecté 2026-12-26 20:32 UTC_
-- **OpenAI** — [A $50 million fund to build with communities](https://openai.com/index/50-million-fund-to-build-with-communities) (Fri, 18 Jul 2025 00:00:00 GMT) _détecté 2026-12-26 20:32 UTC_
-- **OpenAI** — [ChatGPT agent System Card](https://openai.com/index/chatgpt-agent-system-card) (Thu, 17 Jul 2025 10:00:00 GMT) _détecté 2026-12-26 20:32 UTC_
-- **OpenAI** — [Introducing ChatGPT agent](https://openai.com/index/introducing-chatgpt-agent) (Thu, 17 Jul 2025 10:00:00 GMT) _détecté 2026-12-26 20:32 UTC_
-- **OpenAI** — [Statement from the OpenAI Board of Directors on the Nonprofit Commission Report](https://openai.com/index/nonprofit-commission-report) (Thu, 17 Jul 2025 00:00:00 GMT) _détecté 2026-12-26 20:32 UTC_
-- **OpenAI** — [OpenAI nonprofit jam](https://openai.com/global-affairs/openai-nonprofit-jam) (Thu, 17 Jul 2025 00:00:00 GMT) _détecté 2026-12-26 20:32 UTC_
-- **OpenAI** — [Invideo AI uses OpenAI models to create videos 10x faster](https://openai.com/index/invideo-ai) (Thu, 17 Jul 2025 00:00:00 GMT) _détecté 2026-12-26 20:32 UTC_
