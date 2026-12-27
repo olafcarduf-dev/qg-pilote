@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-27T06:09:42.308Z",
+  "updatedAt": "2026-12-27T13:44:10.203Z",
   "count": 100,
   "items": [
+    {
+      "id": "c40dd41a773bf7a9",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "New tools and features in the Responses API",
+      "url": "https://openai.com/index/new-tools-and-features-in-the-responses-api",
+      "published": "Wed, 21 May 2025 08:00:00 GMT",
+      "seenAt": "2026-12-27T13:44:10.203Z"
+    },
+    {
+      "id": "a6111677f24f1fe5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing Codex",
+      "url": "https://openai.com/index/introducing-codex",
+      "published": "Fri, 16 May 2025 08:00:00 GMT",
+      "seenAt": "2026-12-27T13:44:10.203Z"
+    },
+    {
+      "id": "a79f54de5c0e3db1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Addendum to o3 and o4-mini system card: Codex",
+      "url": "https://openai.com/index/o3-o4-mini-codex-system-card-addendum",
+      "published": "Fri, 16 May 2025 08:00:00 GMT",
+      "seenAt": "2026-12-27T13:44:10.203Z"
+    },
+    {
+      "id": "2478e4b32441a98b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "AI powers Expedia’s marketing evolution",
+      "url": "https://openai.com/index/expedia-jochen-koedijk",
+      "published": "Wed, 14 May 2025 10:00:00 GMT",
+      "seenAt": "2026-12-27T13:44:10.203Z"
+    },
+    {
+      "id": "369ce4879d1487a8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing HealthBench",
+      "url": "https://openai.com/index/healthbench",
+      "published": "Mon, 12 May 2025 10:30:00 GMT",
+      "seenAt": "2026-12-27T13:44:10.203Z"
+    },
+    {
+      "id": "8de566fd077c6341",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Personalize ChatGPT with custom instructions",
+      "url": "https://openai.com/business/learn/personalize-chatgpt-with-custom-instructions",
+      "published": "Mon, 12 May 2025 00:00:00 GMT",
+      "seenAt": "2026-12-27T13:44:10.203Z"
+    },
+    {
+      "id": "6acc7b35957a68a0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Automate complex workflows with OpenAI o3",
+      "url": "https://openai.com/business/learn/automate-complex-workflows-with-openai-o3",
+      "published": "Thu, 08 May 2025 00:00:00 GMT",
+      "seenAt": "2026-12-27T13:44:10.203Z"
+    },
+    {
+      "id": "040145814426707b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Collaborate and write with GPT-4o",
+      "url": "https://openai.com/business/learn/collaborate-and-write-with-gpt-4o",
+      "published": "Thu, 08 May 2025 00:00:00 GMT",
+      "seenAt": "2026-12-27T13:44:10.203Z"
+    },
+    {
+      "id": "f34c5ee9a7e5b6bf",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Create on-brand visuals with image generation",
+      "url": "https://openai.com/business/learn/create-on-brand-visuals-with-image-generation",
+      "published": "Thu, 08 May 2025 00:00:00 GMT",
+      "seenAt": "2026-12-27T13:44:10.203Z"
+    },
+    {
+      "id": "833d355880d31c09",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Connect internal knowledge from Google Drive",
+      "url": "https://openai.com/business/learn/connect-internal-knowledge-from-google-drive",
+      "published": "Thu, 08 May 2025 00:00:00 GMT",
+      "seenAt": "2026-12-27T13:44:10.203Z"
+    },
+    {
+      "id": "223cbb76c9bbafde",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI Expands Leadership with Fidji Simo",
+      "url": "https://openai.com/index/leadership-expansion-with-fidji-simo",
+      "published": "Wed, 07 May 2025 21:00:00 GMT",
+      "seenAt": "2026-12-27T13:44:10.203Z"
+    },
+    {
+      "id": "0faa617b838403bd",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI’s response to the Department of Energy on AI infrastructure",
+      "url": "https://openai.com/global-affairs/response-to-department-of-energy",
+      "published": "Wed, 07 May 2025 18:30:00 GMT",
+      "seenAt": "2026-12-27T13:44:10.203Z"
+    },
     {
       "id": "7905ffba8fb14a24",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/introducing-stargate-uk",
       "published": "Tue, 16 Sep 2025 14:30:00 GMT",
       "seenAt": "2026-12-25T19:57:45.558Z"
-    },
-    {
-      "id": "4db07a829f8c4602",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Teen safety, freedom, and privacy",
-      "url": "https://openai.com/index/teen-safety-freedom-and-privacy",
-      "published": "Tue, 16 Sep 2025 06:00:00 GMT",
-      "seenAt": "2026-12-25T19:57:45.558Z"
-    },
-    {
-      "id": "b295661bec9202b1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Building towards age prediction",
-      "url": "https://openai.com/index/building-towards-age-prediction",
-      "published": "Tue, 16 Sep 2025 06:00:00 GMT",
-      "seenAt": "2026-12-25T19:57:45.558Z"
-    },
-    {
-      "id": "b9b66ec7cdb8de17",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing upgrades to Codex",
-      "url": "https://openai.com/index/introducing-upgrades-to-codex",
-      "published": "Mon, 15 Sep 2025 10:00:00 GMT",
-      "seenAt": "2026-12-25T19:57:45.558Z"
-    },
-    {
-      "id": "c161d286b7c19f29",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How people are using ChatGPT",
-      "url": "https://openai.com/index/how-people-are-using-chatgpt",
-      "published": "Mon, 15 Sep 2025 03:00:00 GMT",
-      "seenAt": "2026-12-25T19:57:45.558Z"
-    },
-    {
-      "id": "759103f0a9dbf837",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Addendum to GPT-5 system card: GPT-5-Codex",
-      "url": "https://openai.com/index/gpt-5-system-card-addendum-gpt-5-codex",
-      "published": "Mon, 15 Sep 2025 00:00:00 GMT",
-      "seenAt": "2026-12-25T19:57:45.558Z"
-    },
-    {
-      "id": "379d43668b44a888",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Working with US CAISI and UK AISI to build more secure AI systems",
-      "url": "https://openai.com/index/us-caisi-uk-aisi-ai-update",
-      "published": "Fri, 12 Sep 2025 12:00:00 GMT",
-      "seenAt": "2026-12-25T19:57:45.558Z"
-    },
-    {
-      "id": "20f5e2677ea34945",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Statement on OpenAI’s Nonprofit and PBC",
-      "url": "https://openai.com/index/statement-on-openai-nonprofit-and-pbc",
-      "published": "Thu, 11 Sep 2025 14:00:00 GMT",
-      "seenAt": "2026-12-25T19:57:45.558Z"
-    },
-    {
-      "id": "10637370a84f35d1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "A joint statement from OpenAI and Microsoft",
-      "url": "https://openai.com/index/joint-statement-from-openai-and-microsoft",
-      "published": "Thu, 11 Sep 2025 14:00:00 GMT",
-      "seenAt": "2026-12-25T19:57:45.558Z"
-    },
-    {
-      "id": "e3fe5d35b19aaa81",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Improving support with every interaction at OpenAI",
-      "url": "https://openai.com/index/openai-support-model",
-      "published": "Mon, 29 Sep 2025 13:30:00 GMT",
-      "seenAt": "2026-12-25T14:23:21.722Z"
-    },
-    {
-      "id": "547b61e7f3995152",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing parental controls",
-      "url": "https://openai.com/index/introducing-parental-controls",
-      "published": "Mon, 29 Sep 2025 03:00:00 GMT",
-      "seenAt": "2026-12-25T14:23:21.722Z"
-    },
-    {
-      "id": "01b4df8f20314117",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Combating online child sexual exploitation & abuse",
-      "url": "https://openai.com/index/combating-online-child-sexual-exploitation-abuse",
-      "published": "Mon, 29 Sep 2025 03:00:00 GMT",
-      "seenAt": "2026-12-25T14:23:21.722Z"
-    },
-    {
-      "id": "feac9f29d2c8661a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Buy it in ChatGPT: Instant Checkout and the Agentic Commerce Protocol",
-      "url": "https://openai.com/index/buy-it-in-chatgpt",
-      "published": "Mon, 29 Sep 2025 00:00:00 GMT",
-      "seenAt": "2026-12-25T14:23:21.722Z"
     }
   ]
 }
