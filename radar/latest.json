@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-27T13:44:10.203Z",
+  "updatedAt": "2026-12-27T18:37:51.641Z",
   "count": 100,
   "items": [
+    {
+      "id": "f502b6eaec539ec3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing data residency in Asia",
+      "url": "https://openai.com/index/introducing-data-residency-in-asia",
+      "published": "Wed, 07 May 2025 18:00:00 GMT",
+      "seenAt": "2026-12-27T18:37:51.641Z"
+    },
+    {
+      "id": "014b01550c52a4d5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The San Antonio Spurs use ChatGPT to scale impact on and off the court",
+      "url": "https://openai.com/index/san-antonio-spurs",
+      "published": "Wed, 07 May 2025 09:00:00 GMT",
+      "seenAt": "2026-12-27T18:37:51.641Z"
+    },
+    {
+      "id": "252aa12c0bc7655f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing OpenAI for Countries",
+      "url": "https://openai.com/global-affairs/openai-for-countries",
+      "published": "Wed, 07 May 2025 03:00:00 GMT",
+      "seenAt": "2026-12-27T18:37:51.641Z"
+    },
+    {
+      "id": "36ef70175e18546e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing AI stories: daily benefits shine a light on bigger opportunities",
+      "url": "https://openai.com/global-affairs/ai-stories-daily-benefits-bigger-opportunities",
+      "published": "Tue, 06 May 2025 10:30:00 GMT",
+      "seenAt": "2026-12-27T18:37:51.641Z"
+    },
+    {
+      "id": "47f1fd94c0709f4e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "AI helps John Deere transform agriculture",
+      "url": "https://openai.com/index/john-deere-justin-rose",
+      "published": "Tue, 06 May 2025 00:00:00 GMT",
+      "seenAt": "2026-12-27T18:37:51.641Z"
+    },
+    {
+      "id": "2b722a5f62b988df",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Evolving OpenAI’s structure",
+      "url": "https://openai.com/index/evolving-our-structure",
+      "published": "Mon, 05 May 2025 11:00:00 GMT",
+      "seenAt": "2026-12-27T18:37:51.641Z"
+    },
+    {
+      "id": "aff6b40789d3910d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Lowe’s leverages AI to power home improvement retail",
+      "url": "https://openai.com/index/lowes-chandhu-nair",
+      "published": "Mon, 05 May 2025 05:00:00 GMT",
+      "seenAt": "2026-12-27T18:37:51.641Z"
+    },
+    {
+      "id": "792619a9876a16fc",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Expanding on what we missed with sycophancy",
+      "url": "https://openai.com/index/expanding-on-sycophancy",
+      "published": "Fri, 02 May 2025 08:00:00 GMT",
+      "seenAt": "2026-12-27T18:37:51.641Z"
+    },
+    {
+      "id": "05469144099f605d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Sycophancy in GPT-4o: what happened and what we’re doing about it",
+      "url": "https://openai.com/index/sycophancy-in-gpt-4o",
+      "published": "Tue, 29 Apr 2025 18:00:00 GMT",
+      "seenAt": "2026-12-27T18:37:51.641Z"
+    },
+    {
+      "id": "f6958f5f3bf6653d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "New in ChatGPT for Business: April 2025",
+      "url": "https://openai.com/business/learn/new-in-chatgpt-for-business-april-updates-2025",
+      "published": "Thu, 24 Apr 2025 00:00:00 GMT",
+      "seenAt": "2026-12-27T18:37:51.641Z"
+    },
+    {
+      "id": "00b78818aa65b035",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing our latest image generation model in the API",
+      "url": "https://openai.com/index/image-generation-api",
+      "published": "Wed, 23 Apr 2025 10:00:00 GMT",
+      "seenAt": "2026-12-27T18:37:51.641Z"
+    },
+    {
+      "id": "3d4e9f5ad2ab9840",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Speak is personalizing language learning with AI",
+      "url": "https://openai.com/index/speak-connor-zwick",
+      "published": "Tue, 22 Apr 2025 10:00:00 GMT",
+      "seenAt": "2026-12-27T18:37:51.641Z"
+    },
     {
       "id": "c40dd41a773bf7a9",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/global-affairs/openai-for-greece",
       "published": "Fri, 05 Sep 2025 08:00:00 GMT",
       "seenAt": "2026-12-25T23:39:57.656Z"
-    },
-    {
-      "id": "551c8dbfe7f61509",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Expanding economic opportunity with AI",
-      "url": "https://openai.com/index/expanding-economic-opportunity-with-ai",
-      "published": "Thu, 04 Sep 2025 11:30:00 GMT",
-      "seenAt": "2026-12-25T23:39:57.656Z"
-    },
-    {
-      "id": "bcd181f7199941e1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Vijaye Raji to become CTO of Applications with acquisition of Statsig",
-      "url": "https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig",
-      "published": "Tue, 02 Sep 2025 11:00:00 GMT",
-      "seenAt": "2026-12-25T23:39:57.656Z"
-    },
-    {
-      "id": "07d34a91448890de",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Building more helpful ChatGPT experiences for everyone",
-      "url": "https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone",
-      "published": "Tue, 02 Sep 2025 04:00:00 GMT",
-      "seenAt": "2026-12-25T23:39:57.656Z"
-    },
-    {
-      "id": "dd6e5d1b40b21eae",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing gpt-realtime and Realtime API updates",
-      "url": "https://openai.com/index/introducing-gpt-realtime",
-      "published": "Thu, 28 Aug 2025 10:00:00 GMT",
-      "seenAt": "2026-12-25T23:39:57.656Z"
-    },
-    {
-      "id": "876a61a8813fc7fc",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Supporting nonprofit and community innovation",
-      "url": "https://openai.com/index/supporting-nonprofit-and-community-innovation",
-      "published": "Thu, 28 Aug 2025 05:00:00 GMT",
-      "seenAt": "2026-12-25T23:39:57.656Z"
-    },
-    {
-      "id": "b62df9776d1d3510",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Collective alignment: public input on our Model Spec",
-      "url": "https://openai.com/index/collective-alignment-aug-2025-updates",
-      "published": "Wed, 27 Aug 2025 13:00:00 GMT",
-      "seenAt": "2026-12-25T23:39:57.656Z"
-    },
-    {
-      "id": "811b4103ccadc34f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and Anthropic share findings from a joint safety evaluation",
-      "url": "https://openai.com/index/openai-anthropic-safety-evaluation",
-      "published": "Wed, 27 Aug 2025 10:00:00 GMT",
-      "seenAt": "2026-12-25T23:39:57.656Z"
-    },
-    {
-      "id": "df242e3d3177ce69",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Helping people when they need it most",
-      "url": "https://openai.com/index/helping-people-when-they-need-it-most",
-      "published": "Tue, 26 Aug 2025 04:00:00 GMT",
-      "seenAt": "2026-12-25T23:39:57.656Z"
-    },
-    {
-      "id": "6fac7cba1c718f02",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "SchoolAI builds an AI platform that empowers teachers",
-      "url": "https://openai.com/index/schoolai",
-      "published": "Mon, 22 Sep 2025 10:00:00 GMT",
-      "seenAt": "2026-12-25T19:57:45.558Z"
-    },
-    {
-      "id": "a1c373a2a1ee8e28",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and NVIDIA announce strategic partnership to deploy 10 gigawatts of NVIDIA systems",
-      "url": "https://openai.com/index/openai-nvidia-systems-partnership",
-      "published": "Mon, 22 Sep 2025 08:45:00 GMT",
-      "seenAt": "2026-12-25T19:57:45.558Z"
-    },
-    {
-      "id": "e177fee34cfb5d2d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Detecting and reducing scheming in AI models",
-      "url": "https://openai.com/index/detecting-and-reducing-scheming-in-ai-models",
-      "published": "Wed, 17 Sep 2025 00:00:00 GMT",
-      "seenAt": "2026-12-25T19:57:45.558Z"
-    },
-    {
-      "id": "312a656946d6aac3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing Stargate UK",
-      "url": "https://openai.com/index/introducing-stargate-uk",
-      "published": "Tue, 16 Sep 2025 14:30:00 GMT",
-      "seenAt": "2026-12-25T19:57:45.558Z"
     }
   ]
 }
