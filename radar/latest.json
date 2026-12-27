@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-26T20:32:57.997Z",
+  "updatedAt": "2026-12-27T00:12:38.620Z",
   "count": 100,
   "items": [
+    {
+      "id": "e0b6b080df7ab896",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "AI in Australia—OpenAI’s Economic Blueprint",
+      "url": "https://openai.com/global-affairs/openais-australia-economic-blueprint",
+      "published": "Mon, 30 Jun 2025 07:00:00 GMT",
+      "seenAt": "2026-12-27T00:12:38.620Z"
+    },
+    {
+      "id": "feaffe4451179806",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Driving scalable growth with OpenAI o3, GPT-4.1, and CUA",
+      "url": "https://openai.com/index/unify",
+      "published": "Tue, 24 Jun 2025 00:00:00 GMT",
+      "seenAt": "2026-12-27T00:12:38.620Z"
+    },
+    {
+      "id": "e0c68f21f48fb5da",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Toward understanding and preventing misalignment generalization",
+      "url": "https://openai.com/index/emergent-misalignment",
+      "published": "Wed, 18 Jun 2025 10:00:00 GMT",
+      "seenAt": "2026-12-27T00:12:38.620Z"
+    },
+    {
+      "id": "0962d4aa67a98c13",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Preparing for future AI risks in biology",
+      "url": "https://openai.com/index/preparing-for-future-ai-capabilities-in-biology",
+      "published": "Wed, 18 Jun 2025 10:00:00 GMT",
+      "seenAt": "2026-12-27T00:12:38.620Z"
+    },
+    {
+      "id": "0c778567339aa07e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing OpenAI for Government",
+      "url": "https://openai.com/global-affairs/introducing-openai-for-government",
+      "published": "Mon, 16 Jun 2025 00:00:00 GMT",
+      "seenAt": "2026-12-27T00:12:38.620Z"
+    },
+    {
+      "id": "c0a6c0b2e87568d0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Bringing the magic of AI to Mattel’s iconic brands",
+      "url": "https://openai.com/index/mattels-iconic-brands",
+      "published": "Thu, 12 Jun 2025 00:00:00 GMT",
+      "seenAt": "2026-12-27T00:12:38.620Z"
+    },
+    {
+      "id": "01654d4b5caeb532",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Scaling security with responsible disclosure",
+      "url": "https://openai.com/index/scaling-coordinated-vulnerability-disclosure",
+      "published": "Mon, 09 Jun 2025 10:00:00 GMT",
+      "seenAt": "2026-12-27T00:12:38.620Z"
+    },
+    {
+      "id": "cbcb201cb2d9a4b7",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How we’re responding to The New York Times’ data demands in order to protect user privacy",
+      "url": "https://openai.com/index/response-to-nyt-data-demands",
+      "published": "Thu, 05 Jun 2025 16:30:00 GMT",
+      "seenAt": "2026-12-27T00:12:38.620Z"
+    },
+    {
+      "id": "c0011b894af0318c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Disrupting malicious uses of AI: June 2025",
+      "url": "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai-june-2025",
+      "published": "Thu, 05 Jun 2025 02:00:00 GMT",
+      "seenAt": "2026-12-27T00:12:38.620Z"
+    },
+    {
+      "id": "14a128ef38bf5856",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Deceptive Employment Scheme: IT worker activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-it-workers",
+      "published": "Sun, 01 Jun 2025 00:00:00 GMT",
+      "seenAt": "2026-12-27T00:12:38.620Z"
+    },
+    {
+      "id": "8b71360e58637c94",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Operation “Sneer Review”: China-origin influence activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-sneer-review",
+      "published": "Sun, 01 Jun 2025 00:00:00 GMT",
+      "seenAt": "2026-12-27T00:12:38.620Z"
+    },
+    {
+      "id": "3a99acbf664254fa",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Operation “Uncle Spam”: US polarization influence activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-uncle-spam",
+      "published": "Sun, 01 Jun 2025 00:00:00 GMT",
+      "seenAt": "2026-12-27T00:12:38.620Z"
+    },
     {
       "id": "f9a9f0e1fd72dc80",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2025",
       "published": "Wed, 01 Oct 2025 00:00:00 GMT",
       "seenAt": "2026-12-25T06:39:32.069Z"
-    },
-    {
-      "id": "9d1687ef7ccddd17",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Launching Sora responsibly",
-      "url": "https://openai.com/index/launching-sora-responsibly",
-      "published": "Tue, 30 Sep 2025 00:00:00 GMT",
-      "seenAt": "2026-12-25T06:39:32.069Z"
-    },
-    {
-      "id": "c8d63ee49a3a03a3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Sora 2 is here",
-      "url": "https://openai.com/index/sora-2",
-      "published": "Tue, 30 Sep 2025 00:00:00 GMT",
-      "seenAt": "2026-12-25T06:39:32.069Z"
-    },
-    {
-      "id": "d58061564c62fe15",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Sora 2 System Card",
-      "url": "https://openai.com/index/sora-2-system-card",
-      "published": "Tue, 30 Sep 2025 00:00:00 GMT",
-      "seenAt": "2026-12-25T06:39:32.069Z"
-    },
-    {
-      "id": "cc8c12188af83ba4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Driving sales productivity and customer success at OpenAI",
-      "url": "https://openai.com/index/openai-gtm-assistant",
-      "published": "Mon, 29 Sep 2025 13:30:00 GMT",
-      "seenAt": "2026-12-25T06:39:32.069Z"
-    },
-    {
-      "id": "c504932dbc29a362",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Turning contracts into searchable data at OpenAI",
-      "url": "https://openai.com/index/openai-contract-data-agent",
-      "published": "Mon, 29 Sep 2025 13:30:00 GMT",
-      "seenAt": "2026-12-25T06:39:32.069Z"
-    },
-    {
-      "id": "ad27f15fcf1ee9ee",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Empowering teams to unlock insights faster at OpenAI",
-      "url": "https://openai.com/index/openai-research-assistant",
-      "published": "Mon, 29 Sep 2025 13:30:00 GMT",
-      "seenAt": "2026-12-25T06:39:32.069Z"
-    },
-    {
-      "id": "0b6540ce52f43b31",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Converting inbound leads into customers at OpenAI",
-      "url": "https://openai.com/index/openai-inbound-sales-assistant",
-      "published": "Mon, 29 Sep 2025 13:30:00 GMT",
-      "seenAt": "2026-12-25T06:39:32.069Z"
-    },
-    {
-      "id": "cf61ac28a05fdddc",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Building OpenAI with OpenAI",
-      "url": "https://openai.com/index/building-openai-with-openai",
-      "published": "Mon, 29 Sep 2025 13:30:00 GMT",
-      "seenAt": "2026-12-25T06:39:32.069Z"
-    },
-    {
-      "id": "934fa4b0881483c3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Disrupting malicious uses of AI: October 2025",
-      "url": "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai-october-2025",
-      "published": "Tue, 07 Oct 2025 03:00:00 GMT",
-      "seenAt": "2026-12-25T00:26:18.534Z"
-    },
-    {
-      "id": "fdc7cb0be231b60a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Codex is now generally available",
-      "url": "https://openai.com/index/codex-now-generally-available",
-      "published": "Mon, 06 Oct 2025 10:50:00 GMT",
-      "seenAt": "2026-12-25T00:26:18.534Z"
-    },
-    {
-      "id": "d42ac4b39a558513",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing apps in ChatGPT and the new Apps SDK",
-      "url": "https://openai.com/index/introducing-apps-in-chatgpt",
-      "published": "Mon, 06 Oct 2025 10:00:00 GMT",
-      "seenAt": "2026-12-25T00:26:18.534Z"
-    },
-    {
-      "id": "a90f41cc88c1aa5b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "AMD and OpenAI announce strategic partnership to deploy 6 gigawatts of AMD GPUs",
-      "url": "https://openai.com/index/openai-amd-strategic-partnership",
-      "published": "Mon, 06 Oct 2025 06:00:00 GMT",
-      "seenAt": "2026-12-25T00:26:18.534Z"
     }
   ]
 }

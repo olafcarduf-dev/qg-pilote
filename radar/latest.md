@@ -1,9 +1,21 @@
 # 📡 Radar veille IA
 
-Dernier scan : 2026-12-26T20:32:57.997Z (toutes les 30 min, sources officielles).
+Dernier scan : 2026-12-27T00:12:38.620Z (toutes les 30 min, sources officielles).
 
 Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner contre le journal avant d'écrire.
 
+- **OpenAI** — [AI in Australia—OpenAI’s Economic Blueprint](https://openai.com/global-affairs/openais-australia-economic-blueprint) (Mon, 30 Jun 2025 07:00:00 GMT) _détecté 2026-12-27 00:12 UTC_
+- **OpenAI** — [Driving scalable growth with OpenAI o3, GPT-4.1, and CUA](https://openai.com/index/unify) (Tue, 24 Jun 2025 00:00:00 GMT) _détecté 2026-12-27 00:12 UTC_
+- **OpenAI** — [Toward understanding and preventing misalignment generalization](https://openai.com/index/emergent-misalignment) (Wed, 18 Jun 2025 10:00:00 GMT) _détecté 2026-12-27 00:12 UTC_
+- **OpenAI** — [Preparing for future AI risks in biology](https://openai.com/index/preparing-for-future-ai-capabilities-in-biology) (Wed, 18 Jun 2025 10:00:00 GMT) _détecté 2026-12-27 00:12 UTC_
+- **OpenAI** — [Introducing OpenAI for Government](https://openai.com/global-affairs/introducing-openai-for-government) (Mon, 16 Jun 2025 00:00:00 GMT) _détecté 2026-12-27 00:12 UTC_
+- **OpenAI** — [Bringing the magic of AI to Mattel’s iconic brands](https://openai.com/index/mattels-iconic-brands) (Thu, 12 Jun 2025 00:00:00 GMT) _détecté 2026-12-27 00:12 UTC_
+- **OpenAI** — [Scaling security with responsible disclosure](https://openai.com/index/scaling-coordinated-vulnerability-disclosure) (Mon, 09 Jun 2025 10:00:00 GMT) _détecté 2026-12-27 00:12 UTC_
+- **OpenAI** — [How we’re responding to The New York Times’ data demands in order to protect user privacy](https://openai.com/index/response-to-nyt-data-demands) (Thu, 05 Jun 2025 16:30:00 GMT) _détecté 2026-12-27 00:12 UTC_
+- **OpenAI** — [Disrupting malicious uses of AI: June 2025](https://openai.com/global-affairs/disrupting-malicious-uses-of-ai-june-2025) (Thu, 05 Jun 2025 02:00:00 GMT) _détecté 2026-12-27 00:12 UTC_
+- **OpenAI** — [Deceptive Employment Scheme: IT worker activity](https://openai.com/index/disrupting-malicious-uses-of-ai-it-workers) (Sun, 01 Jun 2025 00:00:00 GMT) _détecté 2026-12-27 00:12 UTC_
+- **OpenAI** — [Operation “Sneer Review”: China-origin influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-sneer-review) (Sun, 01 Jun 2025 00:00:00 GMT) _détecté 2026-12-27 00:12 UTC_
+- **OpenAI** — [Operation “Uncle Spam”: US polarization influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-uncle-spam) (Sun, 01 Jun 2025 00:00:00 GMT) _détecté 2026-12-27 00:12 UTC_
 - **OpenAI** — [OpenAI and UK Government announce strategic partnership to deliver AI-driven growth](https://openai.com/global-affairs/openai-and-uk-government-partnership) (Mon, 21 Jul 2025 10:00:00 GMT) _détecté 2026-12-26 20:32 UTC_
 - **OpenAI** — [AI as the greatest source of empowerment for all](https://openai.com/index/ai-as-the-greatest-source-of-empowerment-for-all) (Mon, 21 Jul 2025 00:00:00 GMT) _détecté 2026-12-26 20:32 UTC_
 - **OpenAI** — [A $50 million fund to build with communities](https://openai.com/index/50-million-fund-to-build-with-communities) (Fri, 18 Jul 2025 00:00:00 GMT) _détecté 2026-12-26 20:32 UTC_
@@ -12,15 +24,3 @@ Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner
 - **OpenAI** — [Statement from the OpenAI Board of Directors on the Nonprofit Commission Report](https://openai.com/index/nonprofit-commission-report) (Thu, 17 Jul 2025 00:00:00 GMT) _détecté 2026-12-26 20:32 UTC_
 - **OpenAI** — [OpenAI nonprofit jam](https://openai.com/global-affairs/openai-nonprofit-jam) (Thu, 17 Jul 2025 00:00:00 GMT) _détecté 2026-12-26 20:32 UTC_
 - **OpenAI** — [Invideo AI uses OpenAI models to create videos 10x faster](https://openai.com/index/invideo-ai) (Thu, 17 Jul 2025 00:00:00 GMT) _détecté 2026-12-26 20:32 UTC_
-- **OpenAI** — [Intellectual freedom by design](https://openai.com/global-affairs/intellectual-freedom-by-design) (Tue, 15 Jul 2025 00:00:00 GMT) _détecté 2026-12-26 20:32 UTC_
-- **OpenAI** — [The EU Code of Practice and future of AI in Europe](https://openai.com/global-affairs/eu-code-of-practice) (Fri, 11 Jul 2025 09:30:00 GMT) _détecté 2026-12-26 20:32 UTC_
-- **OpenAI** — [Working with 400,000 teachers to shape the future of AI in schools](https://openai.com/global-affairs/aft) (Tue, 08 Jul 2025 07:00:00 GMT) _détecté 2026-12-26 20:32 UTC_
-- **OpenAI** — [No-code personal agents, powered by GPT-4.1 and Realtime API](https://openai.com/index/genspark) (Tue, 01 Jul 2025 10:00:00 GMT) _détecté 2026-12-26 20:32 UTC_
-- **OpenAI** — [gpt-oss-120b & gpt-oss-20b Model Card](https://openai.com/index/gpt-oss-model-card) (Tue, 05 Aug 2025 00:00:00 GMT) _détecté 2026-12-26 16:42 UTC_
-- **OpenAI** — [What we’re optimizing ChatGPT for](https://openai.com/index/optimizing-chatgpt) (Mon, 04 Aug 2025 00:00:00 GMT) _détecté 2026-12-26 16:42 UTC_
-- **OpenAI** — [Figma uses AI to transform digital design](https://openai.com/index/figma-david-kossnick) (Fri, 01 Aug 2025 00:00:00 GMT) _détecté 2026-12-26 16:42 UTC_
-- **OpenAI** — [Introducing Stargate Norway](https://openai.com/index/introducing-stargate-norway) (Thu, 31 Jul 2025 00:00:00 GMT) _détecté 2026-12-26 16:42 UTC_
-- **OpenAI** — [Three lessons for creating a sustainable AI advantage](https://openai.com/index/intercom) (Wed, 30 Jul 2025 00:00:00 GMT) _détecté 2026-12-26 16:42 UTC_
-- **OpenAI** — [Introducing study mode in ChatGPT](https://openai.com/index/chatgpt-study-mode) (Tue, 29 Jul 2025 10:00:00 GMT) _détecté 2026-12-26 16:42 UTC_
-- **OpenAI** — [Resolving digital threats 100x faster with OpenAI](https://openai.com/index/outtake) (Thu, 24 Jul 2025 00:00:00 GMT) _détecté 2026-12-26 16:42 UTC_
-- **OpenAI** — [Model ML is helping financial firms rebuild with AI from the ground up](https://openai.com/index/model-ml-chaz-englander) (Wed, 23 Jul 2025 00:00:00 GMT) _détecté 2026-12-26 16:42 UTC_
