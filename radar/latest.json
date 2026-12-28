@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-28T10:09:25.163Z",
+  "updatedAt": "2026-12-28T20:56:51.193Z",
   "count": 100,
   "items": [
+    {
+      "id": "9460450fee4d4a1b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Detecting misbehavior in frontier reasoning models",
+      "url": "https://openai.com/index/chain-of-thought-monitoring",
+      "published": "Mon, 10 Mar 2025 10:00:00 GMT",
+      "seenAt": "2026-12-28T20:56:51.193Z"
+    },
+    {
+      "id": "a02f59fcc6f5670a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Nubank elevates customer experiences with OpenAI",
+      "url": "https://openai.com/index/nubank",
+      "published": "Fri, 07 Mar 2025 08:00:00 GMT",
+      "seenAt": "2026-12-28T20:56:51.193Z"
+    },
+    {
+      "id": "974b565f4d1f15b7",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Accelerating engineering cycles 20% with OpenAI",
+      "url": "https://openai.com/index/factory",
+      "published": "Thu, 06 Mar 2025 09:00:00 GMT",
+      "seenAt": "2026-12-28T20:56:51.193Z"
+    },
+    {
+      "id": "c6f928dc2138b2a3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "LaunchDarkly's approach to AI-powered product management",
+      "url": "https://openai.com/index/launchdarkly-claire-vo",
+      "published": "Tue, 04 Mar 2025 10:00:00 GMT",
+      "seenAt": "2026-12-28T20:56:51.193Z"
+    },
+    {
+      "id": "876e271deeb27561",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing NextGenAI",
+      "url": "https://openai.com/index/introducing-nextgenai",
+      "published": "Tue, 04 Mar 2025 06:00:00 GMT",
+      "seenAt": "2026-12-28T20:56:51.193Z"
+    },
+    {
+      "id": "c78303eb1fdcfefb",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "1,000 Scientist AI Jam Session",
+      "url": "https://openai.com/global-affairs/1000-scientist-ai-jam-session",
+      "published": "Fri, 28 Feb 2025 08:00:00 GMT",
+      "seenAt": "2026-12-28T20:56:51.193Z"
+    },
+    {
+      "id": "2d46d96a3cffa420",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Supporting sellers with enhanced product listings",
+      "url": "https://openai.com/index/mercari",
+      "published": "Thu, 27 Feb 2025 14:00:00 GMT",
+      "seenAt": "2026-12-28T20:56:51.193Z"
+    },
+    {
+      "id": "be59a8fe02ac9460",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI GPT-4.5 System Card",
+      "url": "https://openai.com/index/gpt-4-5-system-card",
+      "published": "Thu, 27 Feb 2025 12:00:00 GMT",
+      "seenAt": "2026-12-28T20:56:51.193Z"
+    },
+    {
+      "id": "5a1983ba0060fda1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Building an autonomous financial analyst with o1 and o3-mini",
+      "url": "https://openai.com/index/endex",
+      "published": "Thu, 27 Feb 2025 09:30:00 GMT",
+      "seenAt": "2026-12-28T20:56:51.193Z"
+    },
+    {
+      "id": "e388114476e15d10",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Deep research System Card",
+      "url": "https://openai.com/index/deep-research-system-card",
+      "published": "Tue, 25 Feb 2025 10:00:00 GMT",
+      "seenAt": "2026-12-28T20:56:51.193Z"
+    },
+    {
+      "id": "0f5b77ae32d46dce",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Disrupting malicious uses of AI",
+      "url": "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai",
+      "published": "Fri, 21 Feb 2025 06:30:00 GMT",
+      "seenAt": "2026-12-28T20:56:51.193Z"
+    },
+    {
+      "id": "433eac4e7f1f6b64",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Uber enables outstanding on-demand experiences with AI",
+      "url": "https://openai.com/index/uber-enables-outstanding-experiences",
+      "published": "Thu, 20 Feb 2025 10:00:00 GMT",
+      "seenAt": "2026-12-28T20:56:51.193Z"
+    },
     {
       "id": "6f9184c1fa88e464",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/chatgpt-agent-system-card",
       "published": "Thu, 17 Jul 2025 10:00:00 GMT",
       "seenAt": "2026-12-26T20:32:57.997Z"
-    },
-    {
-      "id": "042d49d92b6e7079",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing ChatGPT agent",
-      "url": "https://openai.com/index/introducing-chatgpt-agent",
-      "published": "Thu, 17 Jul 2025 10:00:00 GMT",
-      "seenAt": "2026-12-26T20:32:57.997Z"
-    },
-    {
-      "id": "a8154f6c9506e759",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Statement from the OpenAI Board of Directors on the Nonprofit Commission Report",
-      "url": "https://openai.com/index/nonprofit-commission-report",
-      "published": "Thu, 17 Jul 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T20:32:57.997Z"
-    },
-    {
-      "id": "520af5b3f18d4f9e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI nonprofit jam",
-      "url": "https://openai.com/global-affairs/openai-nonprofit-jam",
-      "published": "Thu, 17 Jul 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T20:32:57.997Z"
-    },
-    {
-      "id": "c5d2f95d076bc978",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Invideo AI uses OpenAI models to create videos 10x faster",
-      "url": "https://openai.com/index/invideo-ai",
-      "published": "Thu, 17 Jul 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T20:32:57.997Z"
-    },
-    {
-      "id": "900ebdfcfb394ebd",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Intellectual freedom by design",
-      "url": "https://openai.com/global-affairs/intellectual-freedom-by-design",
-      "published": "Tue, 15 Jul 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T20:32:57.997Z"
-    },
-    {
-      "id": "8399d74a6541400f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The EU Code of Practice and future of AI in Europe",
-      "url": "https://openai.com/global-affairs/eu-code-of-practice",
-      "published": "Fri, 11 Jul 2025 09:30:00 GMT",
-      "seenAt": "2026-12-26T20:32:57.997Z"
-    },
-    {
-      "id": "e4d54c0adef75179",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Working with 400,000 teachers to shape the future of AI in schools",
-      "url": "https://openai.com/global-affairs/aft",
-      "published": "Tue, 08 Jul 2025 07:00:00 GMT",
-      "seenAt": "2026-12-26T20:32:57.997Z"
-    },
-    {
-      "id": "bfd4ad490a6492c8",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "No-code personal agents, powered by GPT-4.1 and Realtime API",
-      "url": "https://openai.com/index/genspark",
-      "published": "Tue, 01 Jul 2025 10:00:00 GMT",
-      "seenAt": "2026-12-26T20:32:57.997Z"
-    },
-    {
-      "id": "d353aa2cab38fd2b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "gpt-oss-120b & gpt-oss-20b Model Card",
-      "url": "https://openai.com/index/gpt-oss-model-card",
-      "published": "Tue, 05 Aug 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T16:42:13.567Z"
-    },
-    {
-      "id": "3d92a323d89417bc",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "What we’re optimizing ChatGPT for",
-      "url": "https://openai.com/index/optimizing-chatgpt",
-      "published": "Mon, 04 Aug 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T16:42:13.567Z"
-    },
-    {
-      "id": "5150e505fc82fe33",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Figma uses AI to transform digital design",
-      "url": "https://openai.com/index/figma-david-kossnick",
-      "published": "Fri, 01 Aug 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T16:42:13.567Z"
-    },
-    {
-      "id": "7de88997de0e1c4c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing Stargate Norway",
-      "url": "https://openai.com/index/introducing-stargate-norway",
-      "published": "Thu, 31 Jul 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T16:42:13.567Z"
     }
   ]
 }
