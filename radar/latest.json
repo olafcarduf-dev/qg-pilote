@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-28T02:29:46.775Z",
+  "updatedAt": "2026-12-28T10:09:25.163Z",
   "count": 100,
   "items": [
+    {
+      "id": "6f9184c1fa88e464",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing 4o Image Generation",
+      "url": "https://openai.com/index/introducing-4o-image-generation",
+      "published": "Tue, 25 Mar 2025 11:05:00 GMT",
+      "seenAt": "2026-12-28T10:09:25.163Z"
+    },
+    {
+      "id": "700d9823667cb51b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Addendum to GPT-4o System Card: 4o image generation",
+      "url": "https://openai.com/index/gpt-4o-image-generation-system-card-addendum",
+      "published": "Tue, 25 Mar 2025 11:00:00 GMT",
+      "seenAt": "2026-12-28T10:09:25.163Z"
+    },
+    {
+      "id": "3ba0084eaf4437f3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Automating 90% of finance and legal work with agents",
+      "url": "https://openai.com/index/hebbia",
+      "published": "Tue, 25 Mar 2025 10:00:00 GMT",
+      "seenAt": "2026-12-28T10:09:25.163Z"
+    },
+    {
+      "id": "7c6a8942986f8680",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Leadership updates",
+      "url": "https://openai.com/index/leadership-updates-march-2025",
+      "published": "Mon, 24 Mar 2025 10:00:00 GMT",
+      "seenAt": "2026-12-28T10:09:25.163Z"
+    },
+    {
+      "id": "ae6f9b081876c8b8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Early methods for studying affective use and emotional well-being on ChatGPT",
+      "url": "https://openai.com/index/affective-use-study",
+      "published": "Fri, 21 Mar 2025 10:00:00 GMT",
+      "seenAt": "2026-12-28T10:09:25.163Z"
+    },
+    {
+      "id": "6895bef8954708af",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Personalizing travel at scale with OpenAI",
+      "url": "https://openai.com/index/booking-com",
+      "published": "Thu, 20 Mar 2025 23:00:00 GMT",
+      "seenAt": "2026-12-28T10:09:25.163Z"
+    },
+    {
+      "id": "4fc436a4d689d1f4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing next-generation audio models in the API",
+      "url": "https://openai.com/index/introducing-our-next-generation-audio-models",
+      "published": "Thu, 20 Mar 2025 11:00:00 GMT",
+      "seenAt": "2026-12-28T10:09:25.163Z"
+    },
+    {
+      "id": "d3cb5d4d8166dd4b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "EliseAI improves housing and healthcare efficiency with AI",
+      "url": "https://openai.com/index/eliseai-minna-song",
+      "published": "Tue, 18 Mar 2025 10:00:00 GMT",
+      "seenAt": "2026-12-28T10:09:25.163Z"
+    },
+    {
+      "id": "2d7884f118d702e3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "New in ChatGPT for Business: March 2025",
+      "url": "https://openai.com/business/learn/new-in-chatgpt-for-work-march-updates-2025",
+      "published": "Tue, 18 Mar 2025 00:00:00 GMT",
+      "seenAt": "2026-12-28T10:09:25.163Z"
+    },
+    {
+      "id": "8946837d5a54dbde",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The court rejects Elon’s latest attempt to slow OpenAI down",
+      "url": "https://openai.com/index/court-rejects-elon",
+      "published": "Fri, 14 Mar 2025 09:00:00 GMT",
+      "seenAt": "2026-12-28T10:09:25.163Z"
+    },
+    {
+      "id": "511c451864369cce",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Driving growth and ‘WOW’ moments with OpenAI",
+      "url": "https://openai.com/index/ly-corporation",
+      "published": "Wed, 12 Mar 2025 18:00:00 GMT",
+      "seenAt": "2026-12-28T10:09:25.163Z"
+    },
+    {
+      "id": "042d99531630f2e7",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "New tools for building agents",
+      "url": "https://openai.com/index/new-tools-for-building-agents",
+      "published": "Tue, 11 Mar 2025 10:00:00 GMT",
+      "seenAt": "2026-12-28T10:09:25.163Z"
+    },
     {
       "id": "b2f23be4e4da8025",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/introducing-stargate-norway",
       "published": "Thu, 31 Jul 2025 00:00:00 GMT",
       "seenAt": "2026-12-26T16:42:13.567Z"
-    },
-    {
-      "id": "37d83405ef1db654",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Three lessons for creating a sustainable AI advantage",
-      "url": "https://openai.com/index/intercom",
-      "published": "Wed, 30 Jul 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T16:42:13.567Z"
-    },
-    {
-      "id": "133ed4f2ba22968e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing study mode in ChatGPT",
-      "url": "https://openai.com/index/chatgpt-study-mode",
-      "published": "Tue, 29 Jul 2025 10:00:00 GMT",
-      "seenAt": "2026-12-26T16:42:13.567Z"
-    },
-    {
-      "id": "b8bbbc5ed338cec7",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Resolving digital threats 100x faster with OpenAI",
-      "url": "https://openai.com/index/outtake",
-      "published": "Thu, 24 Jul 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T16:42:13.567Z"
-    },
-    {
-      "id": "c3b523229c46266a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Model ML is helping financial firms rebuild with AI from the ground up",
-      "url": "https://openai.com/index/model-ml-chaz-englander",
-      "published": "Wed, 23 Jul 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T16:42:13.567Z"
-    },
-    {
-      "id": "420cfdad49cb7a00",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Announcing OpenAI DevDay 2025",
-      "url": "https://openai.com/index/announcing-devday-2025",
-      "published": "Wed, 23 Jul 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T16:42:13.567Z"
-    },
-    {
-      "id": "aaa1cddeccd89b21",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Pioneering an AI clinical copilot with Penda Health",
-      "url": "https://openai.com/index/ai-clinical-copilot-penda-health",
-      "published": "Tue, 22 Jul 2025 10:00:00 GMT",
-      "seenAt": "2026-12-26T16:42:13.567Z"
-    },
-    {
-      "id": "1f499c60214af59e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Stargate advances with 4.5 GW partnership with Oracle",
-      "url": "https://openai.com/index/stargate-advances-with-partnership-with-oracle",
-      "published": "Tue, 22 Jul 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T16:42:13.567Z"
-    },
-    {
-      "id": "9debf0511dd04abb",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI’s new economic analysis",
-      "url": "https://openai.com/global-affairs/new-economic-analysis",
-      "published": "Tue, 22 Jul 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T16:42:13.567Z"
-    },
-    {
-      "id": "55aca24799f4a301",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "From hard refusals to safe-completions: toward output-centric safety training",
-      "url": "https://openai.com/index/gpt-5-safe-completions",
-      "published": "Thu, 07 Aug 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T10:42:05.763Z"
-    },
-    {
-      "id": "e830b77678488661",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-5 System Card",
-      "url": "https://openai.com/index/gpt-5-system-card",
-      "published": "Thu, 07 Aug 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T10:42:05.763Z"
-    },
-    {
-      "id": "190945e74c30c5d8",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing GPT-5",
-      "url": "https://openai.com/index/introducing-gpt-5",
-      "published": "Thu, 07 Aug 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T10:42:05.763Z"
-    },
-    {
-      "id": "566e629daef76a44",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Cursor uses GPT-5",
-      "url": "https://openai.com/index/gpt-5-cursor",
-      "published": "Thu, 07 Aug 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T10:42:05.763Z"
     }
   ]
 }
