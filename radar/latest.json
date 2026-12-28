@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-27T22:42:27.321Z",
+  "updatedAt": "2026-12-28T02:29:46.775Z",
   "count": 100,
   "items": [
+    {
+      "id": "b2f23be4e4da8025",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Vision and voice in ChatGPT",
+      "url": "https://openai.com/business/learn/vision-and-voice-in-chatgpt",
+      "published": "Tue, 08 Apr 2025 00:00:00 GMT",
+      "seenAt": "2026-12-28T02:29:46.775Z"
+    },
+    {
+      "id": "06af876095c68fdf",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Writing with canvas in ChatGPT",
+      "url": "https://openai.com/business/learn/writing-with-canvas-in-chatgpt",
+      "published": "Tue, 08 Apr 2025 00:00:00 GMT",
+      "seenAt": "2026-12-28T02:29:46.775Z"
+    },
+    {
+      "id": "574267a6595ec8a1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Strategic planning with ChatGPT",
+      "url": "https://openai.com/business/learn/strategic-planning-with-chatgpt",
+      "published": "Tue, 08 Apr 2025 00:00:00 GMT",
+      "seenAt": "2026-12-28T02:29:46.775Z"
+    },
+    {
+      "id": "52823765ea8bac9c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Shipping code to your IDE with ChatGPT",
+      "url": "https://openai.com/business/learn/shipping-code-to-your-ide-with-chatgpt",
+      "published": "Tue, 08 Apr 2025 00:00:00 GMT",
+      "seenAt": "2026-12-28T02:29:46.775Z"
+    },
+    {
+      "id": "a250cbf7d92bd330",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Canva enables creativity with AI",
+      "url": "https://openai.com/index/canva-cam-adams",
+      "published": "Mon, 07 Apr 2025 00:00:00 GMT",
+      "seenAt": "2026-12-28T02:29:46.775Z"
+    },
+    {
+      "id": "d563cf8d92446a14",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI’s EU Economic Blueprint",
+      "url": "https://openai.com/global-affairs/openais-eu-economic-blueprint",
+      "published": "Mon, 07 Apr 2025 00:00:00 GMT",
+      "seenAt": "2026-12-28T02:29:46.775Z"
+    },
+    {
+      "id": "768bf4109bafb7c5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "New commission to provide insight as OpenAI builds the world’s best-equipped nonprofit",
+      "url": "https://openai.com/index/nonprofit-commission-guidance",
+      "published": "Wed, 02 Apr 2025 12:00:00 GMT",
+      "seenAt": "2026-12-28T02:29:46.775Z"
+    },
+    {
+      "id": "7083cdff296f9b67",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "PaperBench: Evaluating AI’s Ability to Replicate AI Research",
+      "url": "https://openai.com/index/paperbench",
+      "published": "Wed, 02 Apr 2025 10:15:00 GMT",
+      "seenAt": "2026-12-28T02:29:46.775Z"
+    },
+    {
+      "id": "a2d15ea4558f6433",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Our response to the UK’s copyright consultation",
+      "url": "https://openai.com/global-affairs/response-to-uk-copyright-consultation",
+      "published": "Wed, 02 Apr 2025 07:00:00 GMT",
+      "seenAt": "2026-12-28T02:29:46.775Z"
+    },
+    {
+      "id": "9e186a738c0f5499",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "New funding to build towards AGI",
+      "url": "https://openai.com/index/march-funding-updates",
+      "published": "Mon, 31 Mar 2025 15:00:00 GMT",
+      "seenAt": "2026-12-28T02:29:46.775Z"
+    },
+    {
+      "id": "1546edff0e082a82",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Moving from intent-based bots to proactive AI agents",
+      "url": "https://openai.com/index/zendesk",
+      "published": "Thu, 27 Mar 2025 09:00:00 GMT",
+      "seenAt": "2026-12-28T02:29:46.775Z"
+    },
+    {
+      "id": "93ab52ac25cc47f2",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Security on the path to AGI",
+      "url": "https://openai.com/index/security-on-the-path-to-agi",
+      "published": "Wed, 26 Mar 2025 10:00:00 GMT",
+      "seenAt": "2026-12-28T02:29:46.775Z"
+    },
     {
       "id": "879524d306f7d8b6",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/gpt-5-cursor",
       "published": "Thu, 07 Aug 2025 00:00:00 GMT",
       "seenAt": "2026-12-26T10:42:05.763Z"
-    },
-    {
-      "id": "c3e0bb4191c3b0ad",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How Amgen uses GPT-5",
-      "url": "https://openai.com/index/gpt-5-amgen",
-      "published": "Thu, 07 Aug 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T10:42:05.763Z"
-    },
-    {
-      "id": "25b4cdfeb382c6d4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "First look at GPT-5",
-      "url": "https://openai.com/index/gpt-5-first-look",
-      "published": "Thu, 07 Aug 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T10:42:05.763Z"
-    },
-    {
-      "id": "7b431c4620f17592",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "GPT-5: Our best model for work",
-      "url": "https://openai.com/business/learn/gpt-5-our-best-model-for-work",
-      "published": "Thu, 07 Aug 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T10:42:05.763Z"
-    },
-    {
-      "id": "62a1b8ad0947fbe4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Providing ChatGPT to the Entire U.S. Federal Workforce",
-      "url": "https://openai.com/index/providing-chatgpt-to-the-entire-us-federal-workforce",
-      "published": "Wed, 06 Aug 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T10:42:05.763Z"
-    },
-    {
-      "id": "94c0ed69a0be1472",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Delegate work to ChatGPT agent",
-      "url": "https://openai.com/business/learn/delegate-work-to-chatgpt-agent",
-      "published": "Wed, 06 Aug 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T10:42:05.763Z"
-    },
-    {
-      "id": "f71aa26a168d1e6e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing gpt-oss",
-      "url": "https://openai.com/index/introducing-gpt-oss",
-      "published": "Tue, 05 Aug 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T10:42:05.763Z"
-    },
-    {
-      "id": "7021f30af85ddd32",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Estimating worst case frontier risks of open weight LLMs",
-      "url": "https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms",
-      "published": "Tue, 05 Aug 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T10:42:05.763Z"
-    },
-    {
-      "id": "b6151d8b4eef5c0f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Open Weights and AI for All",
-      "url": "https://openai.com/global-affairs/open-weights-and-ai-for-all",
-      "published": "Tue, 05 Aug 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T10:42:05.763Z"
-    },
-    {
-      "id": "a08c1851721b5d3a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Announcing the OpenAI Learning Accelerator",
-      "url": "https://openai.com/global-affairs/learning-accelerator",
-      "published": "Mon, 25 Aug 2025 06:00:00 GMT",
-      "seenAt": "2026-12-26T03:39:40.941Z"
-    },
-    {
-      "id": "8e58b8c30174f3ff",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Accelerating life sciences research",
-      "url": "https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences",
-      "published": "Fri, 22 Aug 2025 08:30:00 GMT",
-      "seenAt": "2026-12-26T03:39:40.941Z"
-    },
-    {
-      "id": "38616a8c4d11b88c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Blue J’s approach for scaling fast in complex, regulated domains",
-      "url": "https://openai.com/business/customer-stories/blue-j",
-      "published": "Thu, 21 Aug 2025 10:00:00 GMT",
-      "seenAt": "2026-12-26T03:39:40.941Z"
-    },
-    {
-      "id": "dca5e1de215898de",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Mixi reimagines communication with ChatGPT",
-      "url": "https://openai.com/index/mixi",
-      "published": "Wed, 20 Aug 2025 17:00:00 GMT",
-      "seenAt": "2026-12-26T03:39:40.941Z"
     }
   ]
 }

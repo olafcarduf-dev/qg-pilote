@@ -1,9 +1,21 @@
 # 📡 Radar veille IA
 
-Dernier scan : 2026-12-27T22:42:27.321Z (toutes les 30 min, sources officielles).
+Dernier scan : 2026-12-28T02:29:46.775Z (toutes les 30 min, sources officielles).
 
 Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner contre le journal avant d'écrire.
 
+- **OpenAI** — [Vision and voice in ChatGPT](https://openai.com/business/learn/vision-and-voice-in-chatgpt) (Tue, 08 Apr 2025 00:00:00 GMT) _détecté 2026-12-28 02:29 UTC_
+- **OpenAI** — [Writing with canvas in ChatGPT](https://openai.com/business/learn/writing-with-canvas-in-chatgpt) (Tue, 08 Apr 2025 00:00:00 GMT) _détecté 2026-12-28 02:29 UTC_
+- **OpenAI** — [Strategic planning with ChatGPT](https://openai.com/business/learn/strategic-planning-with-chatgpt) (Tue, 08 Apr 2025 00:00:00 GMT) _détecté 2026-12-28 02:29 UTC_
+- **OpenAI** — [Shipping code to your IDE with ChatGPT](https://openai.com/business/learn/shipping-code-to-your-ide-with-chatgpt) (Tue, 08 Apr 2025 00:00:00 GMT) _détecté 2026-12-28 02:29 UTC_
+- **OpenAI** — [Canva enables creativity with AI](https://openai.com/index/canva-cam-adams) (Mon, 07 Apr 2025 00:00:00 GMT) _détecté 2026-12-28 02:29 UTC_
+- **OpenAI** — [OpenAI’s EU Economic Blueprint](https://openai.com/global-affairs/openais-eu-economic-blueprint) (Mon, 07 Apr 2025 00:00:00 GMT) _détecté 2026-12-28 02:29 UTC_
+- **OpenAI** — [New commission to provide insight as OpenAI builds the world’s best-equipped nonprofit](https://openai.com/index/nonprofit-commission-guidance) (Wed, 02 Apr 2025 12:00:00 GMT) _détecté 2026-12-28 02:29 UTC_
+- **OpenAI** — [PaperBench: Evaluating AI’s Ability to Replicate AI Research](https://openai.com/index/paperbench) (Wed, 02 Apr 2025 10:15:00 GMT) _détecté 2026-12-28 02:29 UTC_
+- **OpenAI** — [Our response to the UK’s copyright consultation](https://openai.com/global-affairs/response-to-uk-copyright-consultation) (Wed, 02 Apr 2025 07:00:00 GMT) _détecté 2026-12-28 02:29 UTC_
+- **OpenAI** — [New funding to build towards AGI](https://openai.com/index/march-funding-updates) (Mon, 31 Mar 2025 15:00:00 GMT) _détecté 2026-12-28 02:29 UTC_
+- **OpenAI** — [Moving from intent-based bots to proactive AI agents](https://openai.com/index/zendesk) (Thu, 27 Mar 2025 09:00:00 GMT) _détecté 2026-12-28 02:29 UTC_
+- **OpenAI** — [Security on the path to AGI](https://openai.com/index/security-on-the-path-to-agi) (Wed, 26 Mar 2025 10:00:00 GMT) _détecté 2026-12-28 02:29 UTC_
 - **OpenAI** — [The Washington Post partners with OpenAI on search content](https://openai.com/global-affairs/the-washington-post-partners-with-openai) (Tue, 22 Apr 2025 06:00:00 GMT) _détecté 2026-12-27 22:42 UTC_
 - **OpenAI** — [Thinking with images](https://openai.com/index/thinking-with-images) (Wed, 16 Apr 2025 10:00:00 GMT) _détecté 2026-12-27 22:42 UTC_
 - **OpenAI** — [Introducing OpenAI o3 and o4-mini](https://openai.com/index/introducing-o3-and-o4-mini) (Wed, 16 Apr 2025 10:00:00 GMT) _détecté 2026-12-27 22:42 UTC_
@@ -12,15 +24,3 @@ Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner
 - **OpenAI** — [Our updated Preparedness Framework](https://openai.com/index/updating-our-preparedness-framework) (Tue, 15 Apr 2025 00:00:00 GMT) _détecté 2026-12-27 22:42 UTC_
 - **OpenAI** — [Introducing GPT-4.1 in the API](https://openai.com/index/gpt-4-1) (Mon, 14 Apr 2025 10:00:00 GMT) _détecté 2026-12-27 22:42 UTC_
 - **OpenAI** — [Market research with ChatGPT](https://openai.com/business/learn/market-research-with-chatgpt) (Sun, 13 Apr 2025 00:00:00 GMT) _détecté 2026-12-27 22:42 UTC_
-- **OpenAI** — [Creating a contextual workspace in ChatGPT](https://openai.com/business/learn/creating-a-contextual-workspace-in-chatgpt) (Sun, 13 Apr 2025 00:00:00 GMT) _détecté 2026-12-27 22:42 UTC_
-- **OpenAI** — [Prototyping with canvas in ChatGPT](https://openai.com/business/learn/prototyping-with-canvas-in-chatgpt) (Sun, 13 Apr 2025 00:00:00 GMT) _détecté 2026-12-27 22:42 UTC_
-- **OpenAI** — [BrowseComp: a benchmark for browsing agents](https://openai.com/index/browsecomp) (Thu, 10 Apr 2025 10:00:00 GMT) _détecté 2026-12-27 22:42 UTC_
-- **OpenAI** — [OpenAI Pioneers Program](https://openai.com/index/openai-pioneers-program) (Wed, 09 Apr 2025 10:00:00 GMT) _détecté 2026-12-27 22:42 UTC_
-- **OpenAI** — [Introducing data residency in Asia](https://openai.com/index/introducing-data-residency-in-asia) (Wed, 07 May 2025 18:00:00 GMT) _détecté 2026-12-27 18:37 UTC_
-- **OpenAI** — [The San Antonio Spurs use ChatGPT to scale impact on and off the court](https://openai.com/index/san-antonio-spurs) (Wed, 07 May 2025 09:00:00 GMT) _détecté 2026-12-27 18:37 UTC_
-- **OpenAI** — [Introducing OpenAI for Countries](https://openai.com/global-affairs/openai-for-countries) (Wed, 07 May 2025 03:00:00 GMT) _détecté 2026-12-27 18:37 UTC_
-- **OpenAI** — [Introducing AI stories: daily benefits shine a light on bigger opportunities](https://openai.com/global-affairs/ai-stories-daily-benefits-bigger-opportunities) (Tue, 06 May 2025 10:30:00 GMT) _détecté 2026-12-27 18:37 UTC_
-- **OpenAI** — [AI helps John Deere transform agriculture](https://openai.com/index/john-deere-justin-rose) (Tue, 06 May 2025 00:00:00 GMT) _détecté 2026-12-27 18:37 UTC_
-- **OpenAI** — [Evolving OpenAI’s structure](https://openai.com/index/evolving-our-structure) (Mon, 05 May 2025 11:00:00 GMT) _détecté 2026-12-27 18:37 UTC_
-- **OpenAI** — [Lowe’s leverages AI to power home improvement retail](https://openai.com/index/lowes-chandhu-nair) (Mon, 05 May 2025 05:00:00 GMT) _détecté 2026-12-27 18:37 UTC_
-- **OpenAI** — [Expanding on what we missed with sycophancy](https://openai.com/index/expanding-on-sycophancy) (Fri, 02 May 2025 08:00:00 GMT) _détecté 2026-12-27 18:37 UTC_
