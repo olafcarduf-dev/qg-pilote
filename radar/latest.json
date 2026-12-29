@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-29T11:24:14.342Z",
+  "updatedAt": "2026-12-29T18:58:01.847Z",
   "count": 100,
   "items": [
+    {
+      "id": "f30105165153783f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI o3-mini",
+      "url": "https://openai.com/index/openai-o3-mini",
+      "published": "Fri, 31 Jan 2025 11:00:00 GMT",
+      "seenAt": "2026-12-29T18:58:01.847Z"
+    },
+    {
+      "id": "b3798d3ee5e7f970",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Strengthening America’s AI leadership with the U.S. National Laboratories",
+      "url": "https://openai.com/index/strengthening-americas-ai-leadership-with-the-us-national-laboratories",
+      "published": "Thu, 30 Jan 2025 10:00:00 GMT",
+      "seenAt": "2026-12-29T18:58:01.847Z"
+    },
+    {
+      "id": "1242abc64bccf4fa",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Operator System Card",
+      "url": "https://openai.com/index/operator-system-card",
+      "published": "Thu, 23 Jan 2025 10:00:00 GMT",
+      "seenAt": "2026-12-29T18:58:01.847Z"
+    },
+    {
+      "id": "0e052780eb1188ca",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing Operator",
+      "url": "https://openai.com/index/introducing-operator",
+      "published": "Thu, 23 Jan 2025 10:00:00 GMT",
+      "seenAt": "2026-12-29T18:58:01.847Z"
+    },
+    {
+      "id": "aeaf6fe7b0a641f9",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Computer-Using Agent",
+      "url": "https://openai.com/index/computer-using-agent",
+      "published": "Thu, 23 Jan 2025 10:00:00 GMT",
+      "seenAt": "2026-12-29T18:58:01.847Z"
+    },
+    {
+      "id": "0ded8438ecb7cb3b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Bertelsmann powers creativity and productivity with OpenAI",
+      "url": "https://openai.com/index/bertelsmann-powers-creativity-and-productivity-with-openai",
+      "published": "Wed, 22 Jan 2025 17:00:00 GMT",
+      "seenAt": "2026-12-29T18:58:01.847Z"
+    },
+    {
+      "id": "f8e7b424c6852d6e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Trading inference-time compute for adversarial robustness",
+      "url": "https://openai.com/index/trading-inference-time-compute-for-adversarial-robustness",
+      "published": "Wed, 22 Jan 2025 10:00:00 GMT",
+      "seenAt": "2026-12-29T18:58:01.847Z"
+    },
+    {
+      "id": "a412d5e50ab78b51",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Stargate Infrastructure",
+      "url": "https://openai.com/form/stargate-infrastructure",
+      "published": "Tue, 21 Jan 2025 13:30:00 GMT",
+      "seenAt": "2026-12-29T18:58:01.847Z"
+    },
+    {
+      "id": "87d22916dcc49975",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Announcing The Stargate Project",
+      "url": "https://openai.com/index/announcing-the-stargate-project",
+      "published": "Tue, 21 Jan 2025 13:30:00 GMT",
+      "seenAt": "2026-12-29T18:58:01.847Z"
+    },
+    {
+      "id": "ba02d4c89f8349d4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Partnering with Axios expands OpenAI’s work with the news industry",
+      "url": "https://openai.com/index/partnering-with-axios-expands-openai-work-with-the-news-industry",
+      "published": "Wed, 15 Jan 2025 03:00:00 GMT",
+      "seenAt": "2026-12-29T18:58:01.847Z"
+    },
+    {
+      "id": "e28fa80cc148bc13",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Adebayo Ogunlesi joins OpenAI’s Board of Directors",
+      "url": "https://openai.com/index/adebayo-ogunlesi-joins-openais-board-of-directors",
+      "published": "Tue, 14 Jan 2025 09:00:00 GMT",
+      "seenAt": "2026-12-29T18:58:01.847Z"
+    },
+    {
+      "id": "6410aa33c8c8774b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Why OpenAI’s structure must evolve to advance our mission",
+      "url": "https://openai.com/index/why-our-structure-must-evolve-to-advance-our-mission",
+      "published": "Fri, 27 Dec 2024 00:00:00 GMT",
+      "seenAt": "2026-12-29T18:58:01.847Z"
+    },
     {
       "id": "d8f4408a6f288a41",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/expedia-jochen-koedijk",
       "published": "Wed, 14 May 2025 10:00:00 GMT",
       "seenAt": "2026-12-27T13:44:10.203Z"
-    },
-    {
-      "id": "369ce4879d1487a8",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing HealthBench",
-      "url": "https://openai.com/index/healthbench",
-      "published": "Mon, 12 May 2025 10:30:00 GMT",
-      "seenAt": "2026-12-27T13:44:10.203Z"
-    },
-    {
-      "id": "8de566fd077c6341",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Personalize ChatGPT with custom instructions",
-      "url": "https://openai.com/business/learn/personalize-chatgpt-with-custom-instructions",
-      "published": "Mon, 12 May 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T13:44:10.203Z"
-    },
-    {
-      "id": "6acc7b35957a68a0",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Automate complex workflows with OpenAI o3",
-      "url": "https://openai.com/business/learn/automate-complex-workflows-with-openai-o3",
-      "published": "Thu, 08 May 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T13:44:10.203Z"
-    },
-    {
-      "id": "040145814426707b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Collaborate and write with GPT-4o",
-      "url": "https://openai.com/business/learn/collaborate-and-write-with-gpt-4o",
-      "published": "Thu, 08 May 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T13:44:10.203Z"
-    },
-    {
-      "id": "f34c5ee9a7e5b6bf",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Create on-brand visuals with image generation",
-      "url": "https://openai.com/business/learn/create-on-brand-visuals-with-image-generation",
-      "published": "Thu, 08 May 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T13:44:10.203Z"
-    },
-    {
-      "id": "833d355880d31c09",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Connect internal knowledge from Google Drive",
-      "url": "https://openai.com/business/learn/connect-internal-knowledge-from-google-drive",
-      "published": "Thu, 08 May 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T13:44:10.203Z"
-    },
-    {
-      "id": "223cbb76c9bbafde",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI Expands Leadership with Fidji Simo",
-      "url": "https://openai.com/index/leadership-expansion-with-fidji-simo",
-      "published": "Wed, 07 May 2025 21:00:00 GMT",
-      "seenAt": "2026-12-27T13:44:10.203Z"
-    },
-    {
-      "id": "0faa617b838403bd",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI’s response to the Department of Energy on AI infrastructure",
-      "url": "https://openai.com/global-affairs/response-to-department-of-energy",
-      "published": "Wed, 07 May 2025 18:30:00 GMT",
-      "seenAt": "2026-12-27T13:44:10.203Z"
-    },
-    {
-      "id": "7905ffba8fb14a24",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "STORM-2035: Recidivist influence activity",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2025",
-      "published": "Sun, 01 Jun 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T06:09:42.308Z"
-    },
-    {
-      "id": "e8926a6e9f91a807",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Operation “Wrong Number”: AI-assisted task scam",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-wrong-number",
-      "published": "Sun, 01 Jun 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T06:09:42.308Z"
-    },
-    {
-      "id": "67ab36c524a6efd4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Operation “ScopeCreep”: Russian-speaking malware development",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-scopecreep",
-      "published": "Sun, 01 Jun 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T06:09:42.308Z"
-    },
-    {
-      "id": "880ce1f1931015c1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Operation “High Five”: Philippines political comments",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-high-five",
-      "published": "Sun, 01 Jun 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T06:09:42.308Z"
     }
   ]
 }
