@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-29T03:22:46.934Z",
+  "updatedAt": "2026-12-29T11:24:14.342Z",
   "count": 100,
   "items": [
+    {
+      "id": "d8f4408a6f288a41",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Catching halibut with ChatGPT",
+      "url": "https://openai.com/index/fishing-for-first-timers",
+      "published": "Tue, 04 Feb 2025 00:00:00 GMT",
+      "seenAt": "2026-12-29T11:24:14.342Z"
+    },
+    {
+      "id": "6adc4f11cdfd161e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing deep research",
+      "url": "https://openai.com/index/introducing-deep-research",
+      "published": "Sun, 02 Feb 2025 16:00:00 GMT",
+      "seenAt": "2026-12-29T11:24:14.342Z"
+    },
+    {
+      "id": "b32a92d3591e7c2f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Understanding complex trends with deep research",
+      "url": "https://openai.com/index/deep-research",
+      "published": "Sun, 02 Feb 2025 16:00:00 GMT",
+      "seenAt": "2026-12-29T11:24:14.342Z"
+    },
+    {
+      "id": "fb1f7a6f71ca01e7",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Romance-baiting scam: AI-assisted pig butchering workflows",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-romance-baiting-scam",
+      "published": "Sat, 01 Feb 2025 00:00:00 GMT",
+      "seenAt": "2026-12-29T11:24:14.342Z"
+    },
+    {
+      "id": "55c83a67b3b29684",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Task scam: AI-assisted fake review jobs",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-task-scam",
+      "published": "Sat, 01 Feb 2025 00:00:00 GMT",
+      "seenAt": "2026-12-29T11:24:14.342Z"
+    },
+    {
+      "id": "786479ee2f250617",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Covert influence operation: Ghana election activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-ghana-election",
+      "published": "Sat, 01 Feb 2025 00:00:00 GMT",
+      "seenAt": "2026-12-29T11:24:14.342Z"
+    },
+    {
+      "id": "941a4bcb57e81c4f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Cyber threat actors: AI-assisted intrusion research",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-threat-actors",
+      "published": "Sat, 01 Feb 2025 00:00:00 GMT",
+      "seenAt": "2026-12-29T11:24:14.342Z"
+    },
+    {
+      "id": "7d51e7b59c413b82",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Iranian influence nexus: Cross-platform activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-iranian-influence-nexus",
+      "published": "Sat, 01 Feb 2025 00:00:00 GMT",
+      "seenAt": "2026-12-29T11:24:14.342Z"
+    },
+    {
+      "id": "4663de50b3d4939d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Operation “Peer Review”: AI-assisted surveillance planning",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-peer-review",
+      "published": "Sat, 01 Feb 2025 00:00:00 GMT",
+      "seenAt": "2026-12-29T11:24:14.342Z"
+    },
+    {
+      "id": "3f2bf500c21e77ec",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Deceptive Employment Scheme: AI-assisted hiring deception",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-deceptive-employment-scheme",
+      "published": "Sat, 01 Feb 2025 00:00:00 GMT",
+      "seenAt": "2026-12-29T11:24:14.342Z"
+    },
+    {
+      "id": "c8a3b2b985a8d77c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Operation “Sponsored Discontent”: Influence activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-sponsored-discontent",
+      "published": "Sat, 01 Feb 2025 00:00:00 GMT",
+      "seenAt": "2026-12-29T11:24:14.342Z"
+    },
+    {
+      "id": "fa5d4ce564130a6d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI o3-mini System Card",
+      "url": "https://openai.com/index/o3-mini-system-card",
+      "published": "Fri, 31 Jan 2025 11:00:00 GMT",
+      "seenAt": "2026-12-29T11:24:14.342Z"
+    },
     {
       "id": "dbe2e8dc6cd990b6",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-high-five",
       "published": "Sun, 01 Jun 2025 00:00:00 GMT",
       "seenAt": "2026-12-27T06:09:42.308Z"
-    },
-    {
-      "id": "0b8561ecadcf7479",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Vixen and Keyhole Panda: China-linked cyber operations",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-vixen-keyhole-panda",
-      "published": "Sun, 01 Jun 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T06:09:42.308Z"
-    },
-    {
-      "id": "c0cd8ee75b958832",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Operation “VAGue Focus”: Social engineering and influence activity",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-vague-focus",
-      "published": "Sun, 01 Jun 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T06:09:42.308Z"
-    },
-    {
-      "id": "982b29288ceb8047",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Operation “Helgoland Bite”: German-language influence activity",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-helgoland-bite",
-      "published": "Sun, 01 Jun 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T06:09:42.308Z"
-    },
-    {
-      "id": "e9e9bdd19909c86f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Creating websites in minutes with AI Website Builder",
-      "url": "https://openai.com/index/wix",
-      "published": "Thu, 29 May 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T06:09:42.308Z"
-    },
-    {
-      "id": "98351ead9546d5bc",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Addendum to OpenAI o3 and o4-mini system card: OpenAI o3 Operator",
-      "url": "https://openai.com/index/o3-o4-mini-system-card-addendum-operator-o3",
-      "published": "Fri, 23 May 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T06:09:42.308Z"
-    },
-    {
-      "id": "c8ce04da54948718",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI Deutschland",
-      "url": "https://openai.com/index/openai-deutschland",
-      "published": "Thu, 22 May 2025 23:00:00 GMT",
-      "seenAt": "2026-12-27T06:09:42.308Z"
-    },
-    {
-      "id": "4de88fe3ca16def5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Shipping code faster with o3, o4-mini, and GPT-4.1",
-      "url": "https://openai.com/index/coderabbit",
-      "published": "Thu, 22 May 2025 10:25:00 GMT",
-      "seenAt": "2026-12-27T06:09:42.308Z"
-    },
-    {
-      "id": "6571595ba7eb4f9c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing Stargate UAE",
-      "url": "https://openai.com/index/introducing-stargate-uae",
-      "published": "Thu, 22 May 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T06:09:42.308Z"
-    },
-    {
-      "id": "e0b6b080df7ab896",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "AI in Australia—OpenAI’s Economic Blueprint",
-      "url": "https://openai.com/global-affairs/openais-australia-economic-blueprint",
-      "published": "Mon, 30 Jun 2025 07:00:00 GMT",
-      "seenAt": "2026-12-27T00:12:38.620Z"
-    },
-    {
-      "id": "feaffe4451179806",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Driving scalable growth with OpenAI o3, GPT-4.1, and CUA",
-      "url": "https://openai.com/index/unify",
-      "published": "Tue, 24 Jun 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T00:12:38.620Z"
-    },
-    {
-      "id": "e0c68f21f48fb5da",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Toward understanding and preventing misalignment generalization",
-      "url": "https://openai.com/index/emergent-misalignment",
-      "published": "Wed, 18 Jun 2025 10:00:00 GMT",
-      "seenAt": "2026-12-27T00:12:38.620Z"
-    },
-    {
-      "id": "0962d4aa67a98c13",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Preparing for future AI risks in biology",
-      "url": "https://openai.com/index/preparing-for-future-ai-capabilities-in-biology",
-      "published": "Wed, 18 Jun 2025 10:00:00 GMT",
-      "seenAt": "2026-12-27T00:12:38.620Z"
     }
   ]
 }
