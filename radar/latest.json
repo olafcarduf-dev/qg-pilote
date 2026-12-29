@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-28T20:56:51.193Z",
+  "updatedAt": "2026-12-29T03:22:46.934Z",
   "count": 100,
   "items": [
+    {
+      "id": "dbe2e8dc6cd990b6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing the SWE-Lancer benchmark",
+      "url": "https://openai.com/index/swe-lancer",
+      "published": "Tue, 18 Feb 2025 10:00:00 GMT",
+      "seenAt": "2026-12-29T03:22:46.934Z"
+    },
+    {
+      "id": "0f0a75108bb5d236",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and Guardian Media Group launch content partnership",
+      "url": "https://openai.com/index/openai-and-guardian-media-group-launch-content-partnership",
+      "published": "Fri, 14 Feb 2025 07:00:00 GMT",
+      "seenAt": "2026-12-29T03:22:46.934Z"
+    },
+    {
+      "id": "6cdda88f9f16304b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Fanatics Betting and Gaming uses AI to focus on the big picture",
+      "url": "https://openai.com/index/fanatics-betting-gaming-andrea-ellis",
+      "published": "Thu, 13 Feb 2025 10:01:00 GMT",
+      "seenAt": "2026-12-29T03:22:46.934Z"
+    },
+    {
+      "id": "0a07f65b04c0e059",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Wayfair is shaping the future of retail with AI",
+      "url": "https://openai.com/index/wayfair-fiona-tan",
+      "published": "Thu, 13 Feb 2025 10:00:00 GMT",
+      "seenAt": "2026-12-29T03:22:46.934Z"
+    },
+    {
+      "id": "a36a33e04a8fe56a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Using OpenAI o1 for financial analysis",
+      "url": "https://openai.com/index/rogo",
+      "published": "Thu, 13 Feb 2025 07:00:00 GMT",
+      "seenAt": "2026-12-29T03:22:46.934Z"
+    },
+    {
+      "id": "a03d9320e2091b45",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Sharing the latest Model Spec",
+      "url": "https://openai.com/index/sharing-the-latest-model-spec",
+      "published": "Wed, 12 Feb 2025 13:00:00 GMT",
+      "seenAt": "2026-12-29T03:22:46.934Z"
+    },
+    {
+      "id": "af2f961ec17436d2",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI partners with Schibsted Media Group",
+      "url": "https://openai.com/index/openai-partners-with-schibsted-media-group",
+      "published": "Mon, 10 Feb 2025 06:00:00 GMT",
+      "seenAt": "2026-12-29T03:22:46.934Z"
+    },
+    {
+      "id": "a815b19b8457f034",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing the Intelligence Age",
+      "url": "https://openai.com/global-affairs/introducing-the-intelligence-age",
+      "published": "Sun, 09 Feb 2025 22:00:00 GMT",
+      "seenAt": "2026-12-29T03:22:46.934Z"
+    },
+    {
+      "id": "b2040cf308150661",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing data residency in Europe",
+      "url": "https://openai.com/index/introducing-data-residency-in-europe",
+      "published": "Wed, 05 Feb 2025 22:00:00 GMT",
+      "seenAt": "2026-12-29T03:22:46.934Z"
+    },
+    {
+      "id": "261796568ea6bab5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and the CSU system bring AI to 500,000 students & faculty",
+      "url": "https://openai.com/index/openai-and-the-csu-system",
+      "published": "Tue, 04 Feb 2025 11:30:00 GMT",
+      "seenAt": "2026-12-29T03:22:46.934Z"
+    },
+    {
+      "id": "f9592b007e3f00ab",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Building a custom math tutor powered by ChatGPT",
+      "url": "https://openai.com/index/my-dog-the-math-tutor",
+      "published": "Tue, 04 Feb 2025 00:00:00 GMT",
+      "seenAt": "2026-12-29T03:22:46.934Z"
+    },
+    {
+      "id": "5c4c8bfd6560f3ba",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Creating nail art with ChatGPT",
+      "url": "https://openai.com/index/ten-tiny-canvases",
+      "published": "Tue, 04 Feb 2025 00:00:00 GMT",
+      "seenAt": "2026-12-29T03:22:46.934Z"
+    },
     {
       "id": "9460450fee4d4a1b",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/preparing-for-future-ai-capabilities-in-biology",
       "published": "Wed, 18 Jun 2025 10:00:00 GMT",
       "seenAt": "2026-12-27T00:12:38.620Z"
-    },
-    {
-      "id": "0c778567339aa07e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing OpenAI for Government",
-      "url": "https://openai.com/global-affairs/introducing-openai-for-government",
-      "published": "Mon, 16 Jun 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T00:12:38.620Z"
-    },
-    {
-      "id": "c0a6c0b2e87568d0",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Bringing the magic of AI to Mattel’s iconic brands",
-      "url": "https://openai.com/index/mattels-iconic-brands",
-      "published": "Thu, 12 Jun 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T00:12:38.620Z"
-    },
-    {
-      "id": "01654d4b5caeb532",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Scaling security with responsible disclosure",
-      "url": "https://openai.com/index/scaling-coordinated-vulnerability-disclosure",
-      "published": "Mon, 09 Jun 2025 10:00:00 GMT",
-      "seenAt": "2026-12-27T00:12:38.620Z"
-    },
-    {
-      "id": "cbcb201cb2d9a4b7",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "How we’re responding to The New York Times’ data demands in order to protect user privacy",
-      "url": "https://openai.com/index/response-to-nyt-data-demands",
-      "published": "Thu, 05 Jun 2025 16:30:00 GMT",
-      "seenAt": "2026-12-27T00:12:38.620Z"
-    },
-    {
-      "id": "c0011b894af0318c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Disrupting malicious uses of AI: June 2025",
-      "url": "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai-june-2025",
-      "published": "Thu, 05 Jun 2025 02:00:00 GMT",
-      "seenAt": "2026-12-27T00:12:38.620Z"
-    },
-    {
-      "id": "14a128ef38bf5856",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Deceptive Employment Scheme: IT worker activity",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-it-workers",
-      "published": "Sun, 01 Jun 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T00:12:38.620Z"
-    },
-    {
-      "id": "8b71360e58637c94",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Operation “Sneer Review”: China-origin influence activity",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-sneer-review",
-      "published": "Sun, 01 Jun 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T00:12:38.620Z"
-    },
-    {
-      "id": "3a99acbf664254fa",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Operation “Uncle Spam”: US polarization influence activity",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-uncle-spam",
-      "published": "Sun, 01 Jun 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T00:12:38.620Z"
-    },
-    {
-      "id": "f9a9f0e1fd72dc80",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and UK Government announce strategic partnership to deliver AI-driven growth",
-      "url": "https://openai.com/global-affairs/openai-and-uk-government-partnership",
-      "published": "Mon, 21 Jul 2025 10:00:00 GMT",
-      "seenAt": "2026-12-26T20:32:57.997Z"
-    },
-    {
-      "id": "3409c3b08dd6a04d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "AI as the greatest source of empowerment for all",
-      "url": "https://openai.com/index/ai-as-the-greatest-source-of-empowerment-for-all",
-      "published": "Mon, 21 Jul 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T20:32:57.997Z"
-    },
-    {
-      "id": "bd042ee2aadf09d5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "A $50 million fund to build with communities",
-      "url": "https://openai.com/index/50-million-fund-to-build-with-communities",
-      "published": "Fri, 18 Jul 2025 00:00:00 GMT",
-      "seenAt": "2026-12-26T20:32:57.997Z"
-    },
-    {
-      "id": "b3fee526474fcf62",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "ChatGPT agent System Card",
-      "url": "https://openai.com/index/chatgpt-agent-system-card",
-      "published": "Thu, 17 Jul 2025 10:00:00 GMT",
-      "seenAt": "2026-12-26T20:32:57.997Z"
     }
   ]
 }
