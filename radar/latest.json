@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-30T14:47:46.464Z",
+  "updatedAt": "2026-12-30T20:57:33.160Z",
   "count": 100,
   "items": [
+    {
+      "id": "3656dc555a044b87",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Creating agent and human collaboration with GPT 4o",
+      "url": "https://openai.com/index/altera",
+      "published": "Tue, 01 Oct 2024 09:59:00 GMT",
+      "seenAt": "2026-12-30T20:57:33.160Z"
+    },
+    {
+      "id": "d3230d5e7a6afe96",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Tort Report: Abusive reporting activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-tort-report",
+      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T20:57:33.160Z"
+    },
+    {
+      "id": "66a3ed8ca74cf332",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "SweetSpecter: China-linked cyber activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-sweetspecter",
+      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T20:57:33.160Z"
+    },
+    {
+      "id": "42848a69a51e4fd8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "STORM-0817: Iran-linked malware and scraping activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-0817",
+      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T20:57:33.160Z"
+    },
+    {
+      "id": "56d5b93c0d656b9c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Operation “A2Z”: Multilingual influence activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-a2z",
+      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T20:57:33.160Z"
+    },
+    {
+      "id": "8290eb142e507184",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "CyberAv3ngers: Iran-linked cyber research activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyberav3ngers",
+      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T20:57:33.160Z"
+    },
+    {
+      "id": "eb3231c265ab9c40",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Corrupt Comment: Anti-corruption foundation criticism",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-corrupt-comment",
+      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T20:57:33.160Z"
+    },
+    {
+      "id": "a25fae703e360d9d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Operation “Stop News”: Russia-origin influence activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2024",
+      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T20:57:33.160Z"
+    },
+    {
+      "id": "784ade2116534ba4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Operation “STORM-2035”: Iran-origin influence activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2024",
+      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T20:57:33.160Z"
+    },
+    {
+      "id": "ec24b4182804256f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Bet Bot: Gambling spam network",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-bet-bot",
+      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T20:57:33.160Z"
+    },
+    {
+      "id": "c7d3bce094f3664c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Rwandan election content: Political commenting network",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-rwandan-election-content",
+      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T20:57:33.160Z"
+    },
+    {
+      "id": "a2f1f6824da41440",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Hoax: Fake Russian “troll” error message",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-hoax-russian-troll",
+      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T20:57:33.160Z"
+    },
     {
       "id": "384d1a9d2035c7dc",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/leadership-updates-march-2025",
       "published": "Mon, 24 Mar 2025 10:00:00 GMT",
       "seenAt": "2026-12-28T10:09:25.163Z"
-    },
-    {
-      "id": "ae6f9b081876c8b8",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Early methods for studying affective use and emotional well-being on ChatGPT",
-      "url": "https://openai.com/index/affective-use-study",
-      "published": "Fri, 21 Mar 2025 10:00:00 GMT",
-      "seenAt": "2026-12-28T10:09:25.163Z"
-    },
-    {
-      "id": "6895bef8954708af",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Personalizing travel at scale with OpenAI",
-      "url": "https://openai.com/index/booking-com",
-      "published": "Thu, 20 Mar 2025 23:00:00 GMT",
-      "seenAt": "2026-12-28T10:09:25.163Z"
-    },
-    {
-      "id": "4fc436a4d689d1f4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing next-generation audio models in the API",
-      "url": "https://openai.com/index/introducing-our-next-generation-audio-models",
-      "published": "Thu, 20 Mar 2025 11:00:00 GMT",
-      "seenAt": "2026-12-28T10:09:25.163Z"
-    },
-    {
-      "id": "d3cb5d4d8166dd4b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "EliseAI improves housing and healthcare efficiency with AI",
-      "url": "https://openai.com/index/eliseai-minna-song",
-      "published": "Tue, 18 Mar 2025 10:00:00 GMT",
-      "seenAt": "2026-12-28T10:09:25.163Z"
-    },
-    {
-      "id": "2d7884f118d702e3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "New in ChatGPT for Business: March 2025",
-      "url": "https://openai.com/business/learn/new-in-chatgpt-for-work-march-updates-2025",
-      "published": "Tue, 18 Mar 2025 00:00:00 GMT",
-      "seenAt": "2026-12-28T10:09:25.163Z"
-    },
-    {
-      "id": "8946837d5a54dbde",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The court rejects Elon’s latest attempt to slow OpenAI down",
-      "url": "https://openai.com/index/court-rejects-elon",
-      "published": "Fri, 14 Mar 2025 09:00:00 GMT",
-      "seenAt": "2026-12-28T10:09:25.163Z"
-    },
-    {
-      "id": "511c451864369cce",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Driving growth and ‘WOW’ moments with OpenAI",
-      "url": "https://openai.com/index/ly-corporation",
-      "published": "Wed, 12 Mar 2025 18:00:00 GMT",
-      "seenAt": "2026-12-28T10:09:25.163Z"
-    },
-    {
-      "id": "042d99531630f2e7",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "New tools for building agents",
-      "url": "https://openai.com/index/new-tools-for-building-agents",
-      "published": "Tue, 11 Mar 2025 10:00:00 GMT",
-      "seenAt": "2026-12-28T10:09:25.163Z"
-    },
-    {
-      "id": "b2f23be4e4da8025",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Vision and voice in ChatGPT",
-      "url": "https://openai.com/business/learn/vision-and-voice-in-chatgpt",
-      "published": "Tue, 08 Apr 2025 00:00:00 GMT",
-      "seenAt": "2026-12-28T02:29:46.775Z"
-    },
-    {
-      "id": "06af876095c68fdf",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Writing with canvas in ChatGPT",
-      "url": "https://openai.com/business/learn/writing-with-canvas-in-chatgpt",
-      "published": "Tue, 08 Apr 2025 00:00:00 GMT",
-      "seenAt": "2026-12-28T02:29:46.775Z"
-    },
-    {
-      "id": "574267a6595ec8a1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Strategic planning with ChatGPT",
-      "url": "https://openai.com/business/learn/strategic-planning-with-chatgpt",
-      "published": "Tue, 08 Apr 2025 00:00:00 GMT",
-      "seenAt": "2026-12-28T02:29:46.775Z"
-    },
-    {
-      "id": "52823765ea8bac9c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Shipping code to your IDE with ChatGPT",
-      "url": "https://openai.com/business/learn/shipping-code-to-your-ide-with-chatgpt",
-      "published": "Tue, 08 Apr 2025 00:00:00 GMT",
-      "seenAt": "2026-12-28T02:29:46.775Z"
     }
   ]
 }
