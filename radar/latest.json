@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-30T06:55:34.990Z",
+  "updatedAt": "2026-12-30T14:47:46.464Z",
   "count": 100,
   "items": [
+    {
+      "id": "384d1a9d2035c7dc",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and the Lenfest Institute AI Collaborative and Fellowship program",
+      "url": "https://openai.com/index/lenfest-institute",
+      "published": "Tue, 22 Oct 2024 06:05:00 GMT",
+      "seenAt": "2026-12-30T14:47:46.464Z"
+    },
+    {
+      "id": "b3ad379499a5bee3",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Solving complex problems with OpenAI o1 models",
+      "url": "https://openai.com/business/solving-complex-problems-with-openai-o1-models",
+      "published": "Thu, 17 Oct 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T14:47:46.464Z"
+    },
+    {
+      "id": "3d70566d39d9ab2a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Evaluating fairness in ChatGPT",
+      "url": "https://openai.com/index/evaluating-fairness-in-chatgpt",
+      "published": "Tue, 15 Oct 2024 10:00:00 GMT",
+      "seenAt": "2026-12-30T14:47:46.464Z"
+    },
+    {
+      "id": "55ef171ae2b46857",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering",
+      "url": "https://openai.com/index/mle-bench",
+      "published": "Thu, 10 Oct 2024 10:00:00 GMT",
+      "seenAt": "2026-12-30T14:47:46.464Z"
+    },
+    {
+      "id": "fe03688a52ee119d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and Hearst Content Partnership",
+      "url": "https://openai.com/index/hearst",
+      "published": "Tue, 08 Oct 2024 10:00:00 GMT",
+      "seenAt": "2026-12-30T14:47:46.464Z"
+    },
+    {
+      "id": "4437308427a14435",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing canvas, a new way to write and code with ChatGPT.",
+      "url": "https://openai.com/index/introducing-canvas",
+      "published": "Thu, 03 Oct 2024 10:00:00 GMT",
+      "seenAt": "2026-12-30T14:47:46.464Z"
+    },
+    {
+      "id": "5ee5a182017e644a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "New Credit Facility Enhances Financial Flexibility",
+      "url": "https://openai.com/index/new-credit-facility-enhances-financial-flexibility",
+      "published": "Thu, 03 Oct 2024 07:00:00 GMT",
+      "seenAt": "2026-12-30T14:47:46.464Z"
+    },
+    {
+      "id": "38ff4e3667fc29b1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "New funding to scale the benefits of AI",
+      "url": "https://openai.com/index/scale-the-benefits-of-ai",
+      "published": "Wed, 02 Oct 2024 10:00:00 GMT",
+      "seenAt": "2026-12-30T14:47:46.464Z"
+    },
+    {
+      "id": "b59270abc8b4b9ef",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing the Realtime API",
+      "url": "https://openai.com/index/introducing-the-realtime-api",
+      "published": "Tue, 01 Oct 2024 10:05:00 GMT",
+      "seenAt": "2026-12-30T14:47:46.464Z"
+    },
+    {
+      "id": "15d65d26e3e0639b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing vision to the fine-tuning API",
+      "url": "https://openai.com/index/introducing-vision-to-the-fine-tuning-api",
+      "published": "Tue, 01 Oct 2024 10:04:00 GMT",
+      "seenAt": "2026-12-30T14:47:46.464Z"
+    },
+    {
+      "id": "a53e96d74158f0a7",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Prompt Caching in the API",
+      "url": "https://openai.com/index/api-prompt-caching",
+      "published": "Tue, 01 Oct 2024 10:03:00 GMT",
+      "seenAt": "2026-12-30T14:47:46.464Z"
+    },
+    {
+      "id": "65aa1d0a9a249d70",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Model Distillation in the API",
+      "url": "https://openai.com/index/api-model-distillation",
+      "published": "Tue, 01 Oct 2024 10:02:00 GMT",
+      "seenAt": "2026-12-30T14:47:46.464Z"
+    },
     {
       "id": "0cf5fccdfe1ca353",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/business/learn/shipping-code-to-your-ide-with-chatgpt",
       "published": "Tue, 08 Apr 2025 00:00:00 GMT",
       "seenAt": "2026-12-28T02:29:46.775Z"
-    },
-    {
-      "id": "a250cbf7d92bd330",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Canva enables creativity with AI",
-      "url": "https://openai.com/index/canva-cam-adams",
-      "published": "Mon, 07 Apr 2025 00:00:00 GMT",
-      "seenAt": "2026-12-28T02:29:46.775Z"
-    },
-    {
-      "id": "d563cf8d92446a14",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI’s EU Economic Blueprint",
-      "url": "https://openai.com/global-affairs/openais-eu-economic-blueprint",
-      "published": "Mon, 07 Apr 2025 00:00:00 GMT",
-      "seenAt": "2026-12-28T02:29:46.775Z"
-    },
-    {
-      "id": "768bf4109bafb7c5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "New commission to provide insight as OpenAI builds the world’s best-equipped nonprofit",
-      "url": "https://openai.com/index/nonprofit-commission-guidance",
-      "published": "Wed, 02 Apr 2025 12:00:00 GMT",
-      "seenAt": "2026-12-28T02:29:46.775Z"
-    },
-    {
-      "id": "7083cdff296f9b67",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "PaperBench: Evaluating AI’s Ability to Replicate AI Research",
-      "url": "https://openai.com/index/paperbench",
-      "published": "Wed, 02 Apr 2025 10:15:00 GMT",
-      "seenAt": "2026-12-28T02:29:46.775Z"
-    },
-    {
-      "id": "a2d15ea4558f6433",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Our response to the UK’s copyright consultation",
-      "url": "https://openai.com/global-affairs/response-to-uk-copyright-consultation",
-      "published": "Wed, 02 Apr 2025 07:00:00 GMT",
-      "seenAt": "2026-12-28T02:29:46.775Z"
-    },
-    {
-      "id": "9e186a738c0f5499",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "New funding to build towards AGI",
-      "url": "https://openai.com/index/march-funding-updates",
-      "published": "Mon, 31 Mar 2025 15:00:00 GMT",
-      "seenAt": "2026-12-28T02:29:46.775Z"
-    },
-    {
-      "id": "1546edff0e082a82",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Moving from intent-based bots to proactive AI agents",
-      "url": "https://openai.com/index/zendesk",
-      "published": "Thu, 27 Mar 2025 09:00:00 GMT",
-      "seenAt": "2026-12-28T02:29:46.775Z"
-    },
-    {
-      "id": "93ab52ac25cc47f2",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Security on the path to AGI",
-      "url": "https://openai.com/index/security-on-the-path-to-agi",
-      "published": "Wed, 26 Mar 2025 10:00:00 GMT",
-      "seenAt": "2026-12-28T02:29:46.775Z"
-    },
-    {
-      "id": "879524d306f7d8b6",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The Washington Post partners with OpenAI on search content",
-      "url": "https://openai.com/global-affairs/the-washington-post-partners-with-openai",
-      "published": "Tue, 22 Apr 2025 06:00:00 GMT",
-      "seenAt": "2026-12-27T22:42:27.321Z"
-    },
-    {
-      "id": "3142953457b67db1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Thinking with images",
-      "url": "https://openai.com/index/thinking-with-images",
-      "published": "Wed, 16 Apr 2025 10:00:00 GMT",
-      "seenAt": "2026-12-27T22:42:27.321Z"
-    },
-    {
-      "id": "4ca3a7340a2c4795",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing OpenAI o3 and o4-mini",
-      "url": "https://openai.com/index/introducing-o3-and-o4-mini",
-      "published": "Wed, 16 Apr 2025 10:00:00 GMT",
-      "seenAt": "2026-12-27T22:42:27.321Z"
-    },
-    {
-      "id": "d2a0e963a651b838",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI o3 and o4-mini System Card",
-      "url": "https://openai.com/index/o3-o4-mini-system-card",
-      "published": "Wed, 16 Apr 2025 10:00:00 GMT",
-      "seenAt": "2026-12-27T22:42:27.321Z"
     }
   ]
 }
