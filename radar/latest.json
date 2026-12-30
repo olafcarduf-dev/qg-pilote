@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-30T00:03:57.444Z",
+  "updatedAt": "2026-12-30T06:55:34.990Z",
   "count": 100,
   "items": [
+    {
+      "id": "0cf5fccdfe1ca353",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Morgan Stanley is shaping the future of financial services",
+      "url": "https://openai.com/index/morgan-stanley",
+      "published": "Wed, 04 Dec 2024 10:00:00 GMT",
+      "seenAt": "2026-12-30T06:55:34.990Z"
+    },
+    {
+      "id": "6413abe87063192d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Advancing red teaming with people and AI",
+      "url": "https://openai.com/index/advancing-red-teaming-with-people-and-ai",
+      "published": "Thu, 21 Nov 2024 10:30:00 GMT",
+      "seenAt": "2026-12-30T06:55:34.990Z"
+    },
+    {
+      "id": "17312c41fe4b74aa",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Building smarter maps with GPT-4o vision fine-tuning",
+      "url": "https://openai.com/index/grab",
+      "published": "Wed, 20 Nov 2024 17:00:00 GMT",
+      "seenAt": "2026-12-30T06:55:34.990Z"
+    },
+    {
+      "id": "6c8896366812d8b6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Rox goes “all in” on OpenAI",
+      "url": "https://openai.com/index/rox",
+      "published": "Tue, 19 Nov 2024 07:00:00 GMT",
+      "seenAt": "2026-12-30T06:55:34.990Z"
+    },
+    {
+      "id": "be681ac41f2f4ab0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI en France",
+      "url": "https://openai.com/index/openai-en-france",
+      "published": "Fri, 15 Nov 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T06:55:34.990Z"
+    },
+    {
+      "id": "5015204e780990ef",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Data-driven beauty and creativity with ChatGPT",
+      "url": "https://openai.com/index/estee-lauder",
+      "published": "Wed, 13 Nov 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T06:55:34.990Z"
+    },
+    {
+      "id": "97c38258aaf12a1e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing ChatGPT search",
+      "url": "https://openai.com/index/introducing-chatgpt-search",
+      "published": "Thu, 31 Oct 2024 10:00:00 GMT",
+      "seenAt": "2026-12-30T06:55:34.990Z"
+    },
+    {
+      "id": "ac069c8d3ad4e69f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Promega’s top-down adoption of ChatGPT accelerates manufacturing, sales, and marketing",
+      "url": "https://openai.com/index/promega",
+      "published": "Thu, 31 Oct 2024 08:00:00 GMT",
+      "seenAt": "2026-12-30T06:55:34.990Z"
+    },
+    {
+      "id": "11385929cf5b0c0b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Put AI to work for marketing teams",
+      "url": "https://openai.com/business/put-ai-to-work-for-marketing-teams",
+      "published": "Thu, 31 Oct 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T06:55:34.990Z"
+    },
+    {
+      "id": "080a790521a93ae8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing SimpleQA",
+      "url": "https://openai.com/index/introducing-simpleqa",
+      "published": "Wed, 30 Oct 2024 10:00:00 GMT",
+      "seenAt": "2026-12-30T06:55:34.990Z"
+    },
+    {
+      "id": "0d847de42ceb3085",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Delivering high-performance customer support",
+      "url": "https://openai.com/index/decagon",
+      "published": "Tue, 29 Oct 2024 10:00:00 GMT",
+      "seenAt": "2026-12-30T06:55:34.990Z"
+    },
+    {
+      "id": "757eb5c942d19055",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Simplifying, stabilizing, and scaling continuous-time consistency models",
+      "url": "https://openai.com/index/simplifying-stabilizing-and-scaling-continuous-time-consistency-models",
+      "published": "Wed, 23 Oct 2024 10:00:00 GMT",
+      "seenAt": "2026-12-30T06:55:34.990Z"
+    },
     {
       "id": "ae7c3b838807b773",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/o3-o4-mini-system-card",
       "published": "Wed, 16 Apr 2025 10:00:00 GMT",
       "seenAt": "2026-12-27T22:42:27.321Z"
-    },
-    {
-      "id": "362fb2f82bf94b97",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI announces nonprofit commission advisors",
-      "url": "https://openai.com/index/nonprofit-commission-advisors",
-      "published": "Tue, 15 Apr 2025 13:00:00 GMT",
-      "seenAt": "2026-12-27T22:42:27.321Z"
-    },
-    {
-      "id": "ad208f26f505bbbc",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Our updated Preparedness Framework",
-      "url": "https://openai.com/index/updating-our-preparedness-framework",
-      "published": "Tue, 15 Apr 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T22:42:27.321Z"
-    },
-    {
-      "id": "1593d2829560c9fc",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing GPT-4.1 in the API",
-      "url": "https://openai.com/index/gpt-4-1",
-      "published": "Mon, 14 Apr 2025 10:00:00 GMT",
-      "seenAt": "2026-12-27T22:42:27.321Z"
-    },
-    {
-      "id": "ebd2f131cb3afdc3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Market research with ChatGPT",
-      "url": "https://openai.com/business/learn/market-research-with-chatgpt",
-      "published": "Sun, 13 Apr 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T22:42:27.321Z"
-    },
-    {
-      "id": "84bcc3b7e1d6aade",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Creating a contextual workspace in ChatGPT",
-      "url": "https://openai.com/business/learn/creating-a-contextual-workspace-in-chatgpt",
-      "published": "Sun, 13 Apr 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T22:42:27.321Z"
-    },
-    {
-      "id": "b87f8b52251dabca",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Prototyping with canvas in ChatGPT",
-      "url": "https://openai.com/business/learn/prototyping-with-canvas-in-chatgpt",
-      "published": "Sun, 13 Apr 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T22:42:27.321Z"
-    },
-    {
-      "id": "16b1986b7bbc77db",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "BrowseComp: a benchmark for browsing agents",
-      "url": "https://openai.com/index/browsecomp",
-      "published": "Thu, 10 Apr 2025 10:00:00 GMT",
-      "seenAt": "2026-12-27T22:42:27.321Z"
-    },
-    {
-      "id": "49e301a600aa86d1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI Pioneers Program",
-      "url": "https://openai.com/index/openai-pioneers-program",
-      "published": "Wed, 09 Apr 2025 10:00:00 GMT",
-      "seenAt": "2026-12-27T22:42:27.321Z"
-    },
-    {
-      "id": "f502b6eaec539ec3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing data residency in Asia",
-      "url": "https://openai.com/index/introducing-data-residency-in-asia",
-      "published": "Wed, 07 May 2025 18:00:00 GMT",
-      "seenAt": "2026-12-27T18:37:51.641Z"
-    },
-    {
-      "id": "014b01550c52a4d5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "The San Antonio Spurs use ChatGPT to scale impact on and off the court",
-      "url": "https://openai.com/index/san-antonio-spurs",
-      "published": "Wed, 07 May 2025 09:00:00 GMT",
-      "seenAt": "2026-12-27T18:37:51.641Z"
-    },
-    {
-      "id": "252aa12c0bc7655f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing OpenAI for Countries",
-      "url": "https://openai.com/global-affairs/openai-for-countries",
-      "published": "Wed, 07 May 2025 03:00:00 GMT",
-      "seenAt": "2026-12-27T18:37:51.641Z"
-    },
-    {
-      "id": "36ef70175e18546e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing AI stories: daily benefits shine a light on bigger opportunities",
-      "url": "https://openai.com/global-affairs/ai-stories-daily-benefits-bigger-opportunities",
-      "published": "Tue, 06 May 2025 10:30:00 GMT",
-      "seenAt": "2026-12-27T18:37:51.641Z"
     }
   ]
 }
