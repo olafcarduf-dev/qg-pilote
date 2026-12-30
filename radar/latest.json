@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-29T18:58:01.847Z",
+  "updatedAt": "2026-12-30T00:03:57.444Z",
   "count": 100,
   "items": [
+    {
+      "id": "ae7c3b838807b773",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Deliberative alignment: reasoning enables safer language models",
+      "url": "https://openai.com/index/deliberative-alignment",
+      "published": "Fri, 20 Dec 2024 10:00:00 GMT",
+      "seenAt": "2026-12-30T00:03:57.444Z"
+    },
+    {
+      "id": "96be204cd0c38d6f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI o1 and new tools for developers",
+      "url": "https://openai.com/index/o1-and-new-tools-for-developers",
+      "published": "Tue, 17 Dec 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T00:03:57.444Z"
+    },
+    {
+      "id": "c29128dea28e476e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Elon Musk wanted an OpenAI for-profit",
+      "url": "https://openai.com/index/elon-musk-wanted-an-openai-for-profit",
+      "published": "Fri, 13 Dec 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T00:03:57.444Z"
+    },
+    {
+      "id": "026cbc5035b67c1a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Sora is here",
+      "url": "https://openai.com/index/sora-is-here",
+      "published": "Mon, 09 Dec 2024 10:00:00 GMT",
+      "seenAt": "2026-12-30T00:03:57.444Z"
+    },
+    {
+      "id": "104dd14a420609e2",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Minne Atairu & Sora",
+      "url": "https://openai.com/index/sora-minne-atairu",
+      "published": "Mon, 09 Dec 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T00:03:57.444Z"
+    },
+    {
+      "id": "4d8be5b9e1083231",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Vallée Duhamel & Sora",
+      "url": "https://openai.com/index/sora-vallee-duhamel",
+      "published": "Mon, 09 Dec 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T00:03:57.444Z"
+    },
+    {
+      "id": "5d33a0fa502d7579",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Animator Lyndon Barrois creates new worlds with Sora",
+      "url": "https://openai.com/index/sora-lyndon-barrois",
+      "published": "Mon, 09 Dec 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T00:03:57.444Z"
+    },
+    {
+      "id": "599d8f36d372078e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Sora System Card",
+      "url": "https://openai.com/index/sora-system-card",
+      "published": "Mon, 09 Dec 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T00:03:57.444Z"
+    },
+    {
+      "id": "09da17e16c5720e1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Put AI to work for your product team",
+      "url": "https://openai.com/index/put-ai-to-work-for-your-product-team",
+      "published": "Mon, 09 Dec 2024 00:00:00 GMT",
+      "seenAt": "2026-12-30T00:03:57.444Z"
+    },
+    {
+      "id": "6f2f11e9bd55044e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing ChatGPT Pro",
+      "url": "https://openai.com/index/introducing-chatgpt-pro",
+      "published": "Thu, 05 Dec 2024 10:30:00 GMT",
+      "seenAt": "2026-12-30T00:03:57.444Z"
+    },
+    {
+      "id": "29d81312abef09dc",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI o1 System Card",
+      "url": "https://openai.com/index/openai-o1-system-card",
+      "published": "Thu, 05 Dec 2024 10:00:00 GMT",
+      "seenAt": "2026-12-30T00:03:57.444Z"
+    },
+    {
+      "id": "64c03056d5d5650b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and Future partner on specialist content",
+      "url": "https://openai.com/index/openai-and-future-partner-on-specialist-content",
+      "published": "Wed, 04 Dec 2024 23:30:00 GMT",
+      "seenAt": "2026-12-30T00:03:57.444Z"
+    },
     {
       "id": "f30105165153783f",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/global-affairs/ai-stories-daily-benefits-bigger-opportunities",
       "published": "Tue, 06 May 2025 10:30:00 GMT",
       "seenAt": "2026-12-27T18:37:51.641Z"
-    },
-    {
-      "id": "47f1fd94c0709f4e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "AI helps John Deere transform agriculture",
-      "url": "https://openai.com/index/john-deere-justin-rose",
-      "published": "Tue, 06 May 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T18:37:51.641Z"
-    },
-    {
-      "id": "2b722a5f62b988df",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Evolving OpenAI’s structure",
-      "url": "https://openai.com/index/evolving-our-structure",
-      "published": "Mon, 05 May 2025 11:00:00 GMT",
-      "seenAt": "2026-12-27T18:37:51.641Z"
-    },
-    {
-      "id": "aff6b40789d3910d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Lowe’s leverages AI to power home improvement retail",
-      "url": "https://openai.com/index/lowes-chandhu-nair",
-      "published": "Mon, 05 May 2025 05:00:00 GMT",
-      "seenAt": "2026-12-27T18:37:51.641Z"
-    },
-    {
-      "id": "792619a9876a16fc",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Expanding on what we missed with sycophancy",
-      "url": "https://openai.com/index/expanding-on-sycophancy",
-      "published": "Fri, 02 May 2025 08:00:00 GMT",
-      "seenAt": "2026-12-27T18:37:51.641Z"
-    },
-    {
-      "id": "05469144099f605d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Sycophancy in GPT-4o: what happened and what we’re doing about it",
-      "url": "https://openai.com/index/sycophancy-in-gpt-4o",
-      "published": "Tue, 29 Apr 2025 18:00:00 GMT",
-      "seenAt": "2026-12-27T18:37:51.641Z"
-    },
-    {
-      "id": "f6958f5f3bf6653d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "New in ChatGPT for Business: April 2025",
-      "url": "https://openai.com/business/learn/new-in-chatgpt-for-business-april-updates-2025",
-      "published": "Thu, 24 Apr 2025 00:00:00 GMT",
-      "seenAt": "2026-12-27T18:37:51.641Z"
-    },
-    {
-      "id": "00b78818aa65b035",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing our latest image generation model in the API",
-      "url": "https://openai.com/index/image-generation-api",
-      "published": "Wed, 23 Apr 2025 10:00:00 GMT",
-      "seenAt": "2026-12-27T18:37:51.641Z"
-    },
-    {
-      "id": "3d4e9f5ad2ab9840",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Speak is personalizing language learning with AI",
-      "url": "https://openai.com/index/speak-connor-zwick",
-      "published": "Tue, 22 Apr 2025 10:00:00 GMT",
-      "seenAt": "2026-12-27T18:37:51.641Z"
-    },
-    {
-      "id": "c40dd41a773bf7a9",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "New tools and features in the Responses API",
-      "url": "https://openai.com/index/new-tools-and-features-in-the-responses-api",
-      "published": "Wed, 21 May 2025 08:00:00 GMT",
-      "seenAt": "2026-12-27T13:44:10.203Z"
-    },
-    {
-      "id": "a6111677f24f1fe5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing Codex",
-      "url": "https://openai.com/index/introducing-codex",
-      "published": "Fri, 16 May 2025 08:00:00 GMT",
-      "seenAt": "2026-12-27T13:44:10.203Z"
-    },
-    {
-      "id": "a79f54de5c0e3db1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Addendum to o3 and o4-mini system card: Codex",
-      "url": "https://openai.com/index/o3-o4-mini-codex-system-card-addendum",
-      "published": "Fri, 16 May 2025 08:00:00 GMT",
-      "seenAt": "2026-12-27T13:44:10.203Z"
-    },
-    {
-      "id": "2478e4b32441a98b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "AI powers Expedia’s marketing evolution",
-      "url": "https://openai.com/index/expedia-jochen-koedijk",
-      "published": "Wed, 14 May 2025 10:00:00 GMT",
-      "seenAt": "2026-12-27T13:44:10.203Z"
     }
   ]
 }
