@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-30T20:57:33.160Z",
+  "updatedAt": "2026-12-31T01:28:36.330Z",
   "count": 100,
   "items": [
+    {
+      "id": "bd87c27ebb0ff857",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Put AI to work: Automate and scale financial operations",
+      "url": "https://openai.com/business/put-ai-to-work-automate-and-scale-financial-operations",
+      "published": "Mon, 30 Sep 2024 00:00:00 GMT",
+      "seenAt": "2026-12-31T01:28:36.330Z"
+    },
+    {
+      "id": "abb8fd1e143df4cd",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Upgrading the Moderation API with our new multimodal moderation model",
+      "url": "https://openai.com/index/upgrading-the-moderation-api-with-our-new-multimodal-moderation-model",
+      "published": "Thu, 26 Sep 2024 10:00:00 GMT",
+      "seenAt": "2026-12-31T01:28:36.330Z"
+    },
+    {
+      "id": "03a79607f866e74a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Minnesota’s Enterprise Translation Office uses ChatGPT to bridge language gaps",
+      "url": "https://openai.com/index/state-of-minnesota",
+      "published": "Thu, 26 Sep 2024 07:00:00 GMT",
+      "seenAt": "2026-12-31T01:28:36.330Z"
+    },
+    {
+      "id": "b08c0fec7e05fecd",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and GEDI partner for Italian news content",
+      "url": "https://openai.com/index/gedi",
+      "published": "Thu, 26 Sep 2024 04:30:00 GMT",
+      "seenAt": "2026-12-31T01:28:36.330Z"
+    },
+    {
+      "id": "9502d89ca4e45c17",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing Verdi, an AI dev platform powered by GPT-4o",
+      "url": "https://openai.com/index/mercado-libre",
+      "published": "Tue, 24 Sep 2024 07:00:00 GMT",
+      "seenAt": "2026-12-31T01:28:36.330Z"
+    },
+    {
+      "id": "acc1f938acdefe3a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Genmab launches “AI Everywhere”",
+      "url": "https://openai.com/index/genmab",
+      "published": "Thu, 19 Sep 2024 04:00:00 GMT",
+      "seenAt": "2026-12-31T01:28:36.330Z"
+    },
+    {
+      "id": "decdc62c4c76b7ad",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Using GPT-4 to improve teaching and learning in Brazil",
+      "url": "https://openai.com/index/arco-education",
+      "published": "Tue, 17 Sep 2024 05:00:00 GMT",
+      "seenAt": "2026-12-31T01:28:36.330Z"
+    },
+    {
+      "id": "53383094fec4e242",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "An update on our safety & security practices",
+      "url": "https://openai.com/index/update-on-safety-and-security-practices",
+      "published": "Mon, 16 Sep 2024 13:00:00 GMT",
+      "seenAt": "2026-12-31T01:28:36.330Z"
+    },
+    {
+      "id": "59b986ed1ddef730",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing OpenAI o1",
+      "url": "https://openai.com/index/introducing-openai-o1-preview",
+      "published": "Thu, 12 Sep 2024 10:03:00 GMT",
+      "seenAt": "2026-12-31T01:28:36.330Z"
+    },
+    {
+      "id": "a6af93974c6099df",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Learning to reason with LLMs",
+      "url": "https://openai.com/index/learning-to-reason-with-llms",
+      "published": "Thu, 12 Sep 2024 10:02:00 GMT",
+      "seenAt": "2026-12-31T01:28:36.330Z"
+    },
+    {
+      "id": "2d30e5172a1ecf09",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI o1-mini",
+      "url": "https://openai.com/index/openai-o1-mini-advancing-cost-efficient-reasoning",
+      "published": "Thu, 12 Sep 2024 10:01:00 GMT",
+      "seenAt": "2026-12-31T01:28:36.330Z"
+    },
+    {
+      "id": "08a142e9e8325d5c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI o1 Contributions",
+      "url": "https://openai.com/openai-o1-contributions",
+      "published": "Thu, 12 Sep 2024 10:00:00 GMT",
+      "seenAt": "2026-12-31T01:28:36.330Z"
+    },
     {
       "id": "3656dc555a044b87",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/launchdarkly-claire-vo",
       "published": "Tue, 04 Mar 2025 10:00:00 GMT",
       "seenAt": "2026-12-28T20:56:51.193Z"
-    },
-    {
-      "id": "876e271deeb27561",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing NextGenAI",
-      "url": "https://openai.com/index/introducing-nextgenai",
-      "published": "Tue, 04 Mar 2025 06:00:00 GMT",
-      "seenAt": "2026-12-28T20:56:51.193Z"
-    },
-    {
-      "id": "c78303eb1fdcfefb",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "1,000 Scientist AI Jam Session",
-      "url": "https://openai.com/global-affairs/1000-scientist-ai-jam-session",
-      "published": "Fri, 28 Feb 2025 08:00:00 GMT",
-      "seenAt": "2026-12-28T20:56:51.193Z"
-    },
-    {
-      "id": "2d46d96a3cffa420",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Supporting sellers with enhanced product listings",
-      "url": "https://openai.com/index/mercari",
-      "published": "Thu, 27 Feb 2025 14:00:00 GMT",
-      "seenAt": "2026-12-28T20:56:51.193Z"
-    },
-    {
-      "id": "be59a8fe02ac9460",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI GPT-4.5 System Card",
-      "url": "https://openai.com/index/gpt-4-5-system-card",
-      "published": "Thu, 27 Feb 2025 12:00:00 GMT",
-      "seenAt": "2026-12-28T20:56:51.193Z"
-    },
-    {
-      "id": "5a1983ba0060fda1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Building an autonomous financial analyst with o1 and o3-mini",
-      "url": "https://openai.com/index/endex",
-      "published": "Thu, 27 Feb 2025 09:30:00 GMT",
-      "seenAt": "2026-12-28T20:56:51.193Z"
-    },
-    {
-      "id": "e388114476e15d10",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Deep research System Card",
-      "url": "https://openai.com/index/deep-research-system-card",
-      "published": "Tue, 25 Feb 2025 10:00:00 GMT",
-      "seenAt": "2026-12-28T20:56:51.193Z"
-    },
-    {
-      "id": "0f5b77ae32d46dce",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Disrupting malicious uses of AI",
-      "url": "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai",
-      "published": "Fri, 21 Feb 2025 06:30:00 GMT",
-      "seenAt": "2026-12-28T20:56:51.193Z"
-    },
-    {
-      "id": "433eac4e7f1f6b64",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Uber enables outstanding on-demand experiences with AI",
-      "url": "https://openai.com/index/uber-enables-outstanding-experiences",
-      "published": "Thu, 20 Feb 2025 10:00:00 GMT",
-      "seenAt": "2026-12-28T20:56:51.193Z"
-    },
-    {
-      "id": "6f9184c1fa88e464",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing 4o Image Generation",
-      "url": "https://openai.com/index/introducing-4o-image-generation",
-      "published": "Tue, 25 Mar 2025 11:05:00 GMT",
-      "seenAt": "2026-12-28T10:09:25.163Z"
-    },
-    {
-      "id": "700d9823667cb51b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Addendum to GPT-4o System Card: 4o image generation",
-      "url": "https://openai.com/index/gpt-4o-image-generation-system-card-addendum",
-      "published": "Tue, 25 Mar 2025 11:00:00 GMT",
-      "seenAt": "2026-12-28T10:09:25.163Z"
-    },
-    {
-      "id": "3ba0084eaf4437f3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Automating 90% of finance and legal work with agents",
-      "url": "https://openai.com/index/hebbia",
-      "published": "Tue, 25 Mar 2025 10:00:00 GMT",
-      "seenAt": "2026-12-28T10:09:25.163Z"
-    },
-    {
-      "id": "7c6a8942986f8680",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Leadership updates",
-      "url": "https://openai.com/index/leadership-updates-march-2025",
-      "published": "Mon, 24 Mar 2025 10:00:00 GMT",
-      "seenAt": "2026-12-28T10:09:25.163Z"
     }
   ]
 }
