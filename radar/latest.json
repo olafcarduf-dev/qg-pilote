@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-31T16:35:12.319Z",
+  "updatedAt": "2026-12-31T22:23:03.011Z",
   "count": 100,
   "items": [
+    {
+      "id": "01264bddb065a045",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Prover-Verifier Games improve legibility of language model outputs",
+      "url": "https://openai.com/index/prover-verifier-games-improve-legibility",
+      "published": "Wed, 17 Jul 2024 10:00:00 GMT",
+      "seenAt": "2026-12-31T22:23:03.011Z"
+    },
+    {
+      "id": "503c865ee1277553",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and Los Alamos National Laboratory announce research partnership",
+      "url": "https://openai.com/index/openai-and-los-alamos-national-laboratory-work-together",
+      "published": "Wed, 10 Jul 2024 06:30:00 GMT",
+      "seenAt": "2026-12-31T22:23:03.011Z"
+    },
+    {
+      "id": "586e2d1dc4a8ca93",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Finding GPT-4’s mistakes with GPT-4",
+      "url": "https://openai.com/index/finding-gpt4s-mistakes-with-gpt-4",
+      "published": "Thu, 27 Jun 2024 10:00:00 GMT",
+      "seenAt": "2026-12-31T22:23:03.011Z"
+    },
+    {
+      "id": "56cc18c8f724f28e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Strategic Content Partnership with TIME",
+      "url": "https://openai.com/index/strategic-content-partnership-with-time",
+      "published": "Thu, 27 Jun 2024 06:00:00 GMT",
+      "seenAt": "2026-12-31T22:23:03.011Z"
+    },
+    {
+      "id": "0d2f04bf1f1bb7c1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI acquires Rockset",
+      "url": "https://openai.com/index/openai-acquires-rockset",
+      "published": "Fri, 21 Jun 2024 08:00:00 GMT",
+      "seenAt": "2026-12-31T22:23:03.011Z"
+    },
+    {
+      "id": "d318dbcf77452cb2",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Empowering defenders through our Cybersecurity Grant Program",
+      "url": "https://openai.com/index/empowering-defenders-through-our-cybersecurity-grant-program",
+      "published": "Thu, 20 Jun 2024 10:00:00 GMT",
+      "seenAt": "2026-12-31T22:23:03.011Z"
+    },
+    {
+      "id": "19921ba6f541de0e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "A Holistic Approach to Undesired Content Detection in the Real World",
+      "url": "https://openai.com/index/a-holistic-approach-to-undesired-content-detection-in-the-real-world",
+      "published": "Thu, 20 Jun 2024 00:00:00 GMT",
+      "seenAt": "2026-12-31T22:23:03.011Z"
+    },
+    {
+      "id": "c7eeee4e02f32316",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Improved Techniques for Training Consistency Models",
+      "url": "https://openai.com/index/improved-techniques-for-training-consistency-models",
+      "published": "Thu, 20 Jun 2024 00:00:00 GMT",
+      "seenAt": "2026-12-31T22:23:03.011Z"
+    },
+    {
+      "id": "14b76faff25d4b41",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Consistency Models",
+      "url": "https://openai.com/index/consistency-models",
+      "published": "Thu, 20 Jun 2024 00:00:00 GMT",
+      "seenAt": "2026-12-31T22:23:03.011Z"
+    },
+    {
+      "id": "0b59ef730f52fbf6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Surging developer productivity with custom GPTs",
+      "url": "https://openai.com/index/paf",
+      "published": "Tue, 18 Jun 2024 08:45:00 GMT",
+      "seenAt": "2026-12-31T22:23:03.011Z"
+    },
+    {
+      "id": "99c118a374b5118b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Achieving 10x growth with agentic sales prospecting",
+      "url": "https://openai.com/index/clay",
+      "published": "Tue, 18 Jun 2024 07:00:00 GMT",
+      "seenAt": "2026-12-31T22:23:03.011Z"
+    },
+    {
+      "id": "313f2036a6cc70b1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Using GPT-4o reasoning to transform cancer care",
+      "url": "https://openai.com/index/color-health",
+      "published": "Mon, 17 Jun 2024 04:15:00 GMT",
+      "seenAt": "2026-12-31T22:23:03.011Z"
+    },
     {
       "id": "765715a20e5372a1",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/introducing-operator",
       "published": "Thu, 23 Jan 2025 10:00:00 GMT",
       "seenAt": "2026-12-29T18:58:01.847Z"
-    },
-    {
-      "id": "aeaf6fe7b0a641f9",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Computer-Using Agent",
-      "url": "https://openai.com/index/computer-using-agent",
-      "published": "Thu, 23 Jan 2025 10:00:00 GMT",
-      "seenAt": "2026-12-29T18:58:01.847Z"
-    },
-    {
-      "id": "0ded8438ecb7cb3b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Bertelsmann powers creativity and productivity with OpenAI",
-      "url": "https://openai.com/index/bertelsmann-powers-creativity-and-productivity-with-openai",
-      "published": "Wed, 22 Jan 2025 17:00:00 GMT",
-      "seenAt": "2026-12-29T18:58:01.847Z"
-    },
-    {
-      "id": "f8e7b424c6852d6e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Trading inference-time compute for adversarial robustness",
-      "url": "https://openai.com/index/trading-inference-time-compute-for-adversarial-robustness",
-      "published": "Wed, 22 Jan 2025 10:00:00 GMT",
-      "seenAt": "2026-12-29T18:58:01.847Z"
-    },
-    {
-      "id": "a412d5e50ab78b51",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Stargate Infrastructure",
-      "url": "https://openai.com/form/stargate-infrastructure",
-      "published": "Tue, 21 Jan 2025 13:30:00 GMT",
-      "seenAt": "2026-12-29T18:58:01.847Z"
-    },
-    {
-      "id": "87d22916dcc49975",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Announcing The Stargate Project",
-      "url": "https://openai.com/index/announcing-the-stargate-project",
-      "published": "Tue, 21 Jan 2025 13:30:00 GMT",
-      "seenAt": "2026-12-29T18:58:01.847Z"
-    },
-    {
-      "id": "ba02d4c89f8349d4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Partnering with Axios expands OpenAI’s work with the news industry",
-      "url": "https://openai.com/index/partnering-with-axios-expands-openai-work-with-the-news-industry",
-      "published": "Wed, 15 Jan 2025 03:00:00 GMT",
-      "seenAt": "2026-12-29T18:58:01.847Z"
-    },
-    {
-      "id": "e28fa80cc148bc13",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Adebayo Ogunlesi joins OpenAI’s Board of Directors",
-      "url": "https://openai.com/index/adebayo-ogunlesi-joins-openais-board-of-directors",
-      "published": "Tue, 14 Jan 2025 09:00:00 GMT",
-      "seenAt": "2026-12-29T18:58:01.847Z"
-    },
-    {
-      "id": "6410aa33c8c8774b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Why OpenAI’s structure must evolve to advance our mission",
-      "url": "https://openai.com/index/why-our-structure-must-evolve-to-advance-our-mission",
-      "published": "Fri, 27 Dec 2024 00:00:00 GMT",
-      "seenAt": "2026-12-29T18:58:01.847Z"
-    },
-    {
-      "id": "d8f4408a6f288a41",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Catching halibut with ChatGPT",
-      "url": "https://openai.com/index/fishing-for-first-timers",
-      "published": "Tue, 04 Feb 2025 00:00:00 GMT",
-      "seenAt": "2026-12-29T11:24:14.342Z"
-    },
-    {
-      "id": "6adc4f11cdfd161e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing deep research",
-      "url": "https://openai.com/index/introducing-deep-research",
-      "published": "Sun, 02 Feb 2025 16:00:00 GMT",
-      "seenAt": "2026-12-29T11:24:14.342Z"
-    },
-    {
-      "id": "b32a92d3591e7c2f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Understanding complex trends with deep research",
-      "url": "https://openai.com/index/deep-research",
-      "published": "Sun, 02 Feb 2025 16:00:00 GMT",
-      "seenAt": "2026-12-29T11:24:14.342Z"
-    },
-    {
-      "id": "fb1f7a6f71ca01e7",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Romance-baiting scam: AI-assisted pig butchering workflows",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-romance-baiting-scam",
-      "published": "Sat, 01 Feb 2025 00:00:00 GMT",
-      "seenAt": "2026-12-29T11:24:14.342Z"
     }
   ]
 }
