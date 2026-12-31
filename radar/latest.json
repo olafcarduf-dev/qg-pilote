@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-31T08:18:21.913Z",
+  "updatedAt": "2026-12-31T16:35:12.319Z",
   "count": 100,
   "items": [
+    {
+      "id": "765715a20e5372a1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Delivering contextual job matching for millions with OpenAI",
+      "url": "https://openai.com/index/indeed",
+      "published": "Thu, 15 Aug 2024 07:00:00 GMT",
+      "seenAt": "2026-12-31T16:35:12.319Z"
+    },
+    {
+      "id": "231a75fce4e748e8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Awakening Sleeping Beauties at The Met",
+      "url": "https://openai.com/index/the-met-museum",
+      "published": "Wed, 14 Aug 2024 10:00:00 GMT",
+      "seenAt": "2026-12-31T16:35:12.319Z"
+    },
+    {
+      "id": "78f0aa803a2f2aac",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing SWE-bench Verified",
+      "url": "https://openai.com/index/introducing-swe-bench-verified",
+      "published": "Tue, 13 Aug 2024 10:00:00 GMT",
+      "seenAt": "2026-12-31T16:35:12.319Z"
+    },
+    {
+      "id": "95021c2a00d941f4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Zico Kolter Joins OpenAI’s Board of Directors",
+      "url": "https://openai.com/index/zico-kolter-joins-openais-board-of-directors",
+      "published": "Thu, 08 Aug 2024 12:00:00 GMT",
+      "seenAt": "2026-12-31T16:35:12.319Z"
+    },
+    {
+      "id": "bef8e976cad6a4d6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Enabling a data-driven workforce",
+      "url": "https://openai.com/business/learn/enabling-a-data-driven-workforce-webinar",
+      "published": "Thu, 08 Aug 2024 00:00:00 GMT",
+      "seenAt": "2026-12-31T16:35:12.319Z"
+    },
+    {
+      "id": "a0ec48e0ce56c0ce",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-4o System Card",
+      "url": "https://openai.com/index/gpt-4o-system-card",
+      "published": "Thu, 08 Aug 2024 00:00:00 GMT",
+      "seenAt": "2026-12-31T16:35:12.319Z"
+    },
+    {
+      "id": "5c2ecde556bc6dc1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Pairing data with APIs to unlock customer value",
+      "url": "https://openai.com/index/rakuten-2024",
+      "published": "Wed, 07 Aug 2024 16:00:00 GMT",
+      "seenAt": "2026-12-31T16:35:12.319Z"
+    },
+    {
+      "id": "9bc150ba3bbc5bf1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing Structured Outputs in the API",
+      "url": "https://openai.com/index/introducing-structured-outputs-in-the-api",
+      "published": "Tue, 06 Aug 2024 10:00:00 GMT",
+      "seenAt": "2026-12-31T16:35:12.319Z"
+    },
+    {
+      "id": "a3f765197bcf57f4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "SearchGPT is a prototype of new AI search features",
+      "url": "https://openai.com/index/searchgpt-prototype",
+      "published": "Thu, 25 Jul 2024 00:00:00 GMT",
+      "seenAt": "2026-12-31T16:35:12.319Z"
+    },
+    {
+      "id": "33dcf0f1015cee80",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Improving Model Safety Behavior with Rule-Based Rewards",
+      "url": "https://openai.com/index/improving-model-safety-behavior-with-rule-based-rewards",
+      "published": "Wed, 24 Jul 2024 09:00:00 GMT",
+      "seenAt": "2026-12-31T16:35:12.319Z"
+    },
+    {
+      "id": "2987cc143046955b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-4o mini: advancing cost-efficient intelligence",
+      "url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence",
+      "published": "Thu, 18 Jul 2024 10:00:00 GMT",
+      "seenAt": "2026-12-31T16:35:12.319Z"
+    },
+    {
+      "id": "1c5891b46b52c3a2",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "New compliance and administrative tools for ChatGPT Enterprise",
+      "url": "https://openai.com/index/new-tools-for-chatgpt-enterprise",
+      "published": "Thu, 18 Jul 2024 00:00:00 GMT",
+      "seenAt": "2026-12-31T16:35:12.319Z"
+    },
     {
       "id": "ac1ddfae974e91b8",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-romance-baiting-scam",
       "published": "Sat, 01 Feb 2025 00:00:00 GMT",
       "seenAt": "2026-12-29T11:24:14.342Z"
-    },
-    {
-      "id": "55c83a67b3b29684",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Task scam: AI-assisted fake review jobs",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-task-scam",
-      "published": "Sat, 01 Feb 2025 00:00:00 GMT",
-      "seenAt": "2026-12-29T11:24:14.342Z"
-    },
-    {
-      "id": "786479ee2f250617",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Covert influence operation: Ghana election activity",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-ghana-election",
-      "published": "Sat, 01 Feb 2025 00:00:00 GMT",
-      "seenAt": "2026-12-29T11:24:14.342Z"
-    },
-    {
-      "id": "941a4bcb57e81c4f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Cyber threat actors: AI-assisted intrusion research",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-threat-actors",
-      "published": "Sat, 01 Feb 2025 00:00:00 GMT",
-      "seenAt": "2026-12-29T11:24:14.342Z"
-    },
-    {
-      "id": "7d51e7b59c413b82",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Iranian influence nexus: Cross-platform activity",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-iranian-influence-nexus",
-      "published": "Sat, 01 Feb 2025 00:00:00 GMT",
-      "seenAt": "2026-12-29T11:24:14.342Z"
-    },
-    {
-      "id": "4663de50b3d4939d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Operation “Peer Review”: AI-assisted surveillance planning",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-peer-review",
-      "published": "Sat, 01 Feb 2025 00:00:00 GMT",
-      "seenAt": "2026-12-29T11:24:14.342Z"
-    },
-    {
-      "id": "3f2bf500c21e77ec",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Deceptive Employment Scheme: AI-assisted hiring deception",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-deceptive-employment-scheme",
-      "published": "Sat, 01 Feb 2025 00:00:00 GMT",
-      "seenAt": "2026-12-29T11:24:14.342Z"
-    },
-    {
-      "id": "c8a3b2b985a8d77c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Operation “Sponsored Discontent”: Influence activity",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-sponsored-discontent",
-      "published": "Sat, 01 Feb 2025 00:00:00 GMT",
-      "seenAt": "2026-12-29T11:24:14.342Z"
-    },
-    {
-      "id": "fa5d4ce564130a6d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI o3-mini System Card",
-      "url": "https://openai.com/index/o3-mini-system-card",
-      "published": "Fri, 31 Jan 2025 11:00:00 GMT",
-      "seenAt": "2026-12-29T11:24:14.342Z"
-    },
-    {
-      "id": "dbe2e8dc6cd990b6",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing the SWE-Lancer benchmark",
-      "url": "https://openai.com/index/swe-lancer",
-      "published": "Tue, 18 Feb 2025 10:00:00 GMT",
-      "seenAt": "2026-12-29T03:22:46.934Z"
-    },
-    {
-      "id": "0f0a75108bb5d236",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and Guardian Media Group launch content partnership",
-      "url": "https://openai.com/index/openai-and-guardian-media-group-launch-content-partnership",
-      "published": "Fri, 14 Feb 2025 07:00:00 GMT",
-      "seenAt": "2026-12-29T03:22:46.934Z"
-    },
-    {
-      "id": "6cdda88f9f16304b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Fanatics Betting and Gaming uses AI to focus on the big picture",
-      "url": "https://openai.com/index/fanatics-betting-gaming-andrea-ellis",
-      "published": "Thu, 13 Feb 2025 10:01:00 GMT",
-      "seenAt": "2026-12-29T03:22:46.934Z"
-    },
-    {
-      "id": "0a07f65b04c0e059",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Wayfair is shaping the future of retail with AI",
-      "url": "https://openai.com/index/wayfair-fiona-tan",
-      "published": "Thu, 13 Feb 2025 10:00:00 GMT",
-      "seenAt": "2026-12-29T03:22:46.934Z"
     }
   ]
 }
