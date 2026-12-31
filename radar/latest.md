@@ -1,9 +1,21 @@
 # 📡 Radar veille IA
 
-Dernier scan : 2026-12-31T01:28:36.330Z (toutes les 30 min, sources officielles).
+Dernier scan : 2026-12-31T08:18:21.913Z (toutes les 30 min, sources officielles).
 
 Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner contre le journal avant d'écrire.
 
+- **OpenAI** — [Decoding genetics with OpenAI o1](https://openai.com/index/o1-genetics) (Thu, 12 Sep 2024 00:00:00 GMT) _détecté 2026-12-31 08:18 UTC_
+- **OpenAI** — [Answering quantum physics questions with OpenAI o1](https://openai.com/index/o1-quantum-physics) (Thu, 12 Sep 2024 00:00:00 GMT) _détecté 2026-12-31 08:18 UTC_
+- **OpenAI** — [Economics and reasoning with OpenAI o1](https://openai.com/index/o1-economics) (Thu, 12 Sep 2024 00:00:00 GMT) _détecté 2026-12-31 08:18 UTC_
+- **OpenAI** — [Coding with OpenAI o1](https://openai.com/index/o1-coding) (Thu, 12 Sep 2024 00:00:00 GMT) _détecté 2026-12-31 08:18 UTC_
+- **OpenAI** — [Put AI to work: Lessons from hundreds of successful deployments](https://openai.com/business/put-ai-to-work-lessons-from-hundreds-of-successful-deployments) (Tue, 10 Sep 2024 00:00:00 GMT) _détecté 2026-12-31 08:18 UTC_
+- **OpenAI** — [Using GPT-4 to deliver a new customer service standard](https://openai.com/business/customer-stories/ada) (Thu, 05 Sep 2024 08:00:00 GMT) _détecté 2026-12-31 08:18 UTC_
+- **OpenAI** — [Personalizing education with ChatGPT](https://openai.com/index/asu) (Mon, 26 Aug 2024 04:00:00 GMT) _détecté 2026-12-31 08:18 UTC_
+- **OpenAI** — [Fine-tuning GPT-4o webinar](https://openai.com/business/learn/fine-tuning-gpt-4o-webinar) (Mon, 26 Aug 2024 00:00:00 GMT) _détecté 2026-12-31 08:18 UTC_
+- **OpenAI** — [OpenAI partners with Condé Nast](https://openai.com/index/conde-nast) (Tue, 20 Aug 2024 11:00:00 GMT) _détecté 2026-12-31 08:18 UTC_
+- **OpenAI** — [Fine-tuning now available for GPT-4o](https://openai.com/index/gpt-4o-fine-tuning) (Tue, 20 Aug 2024 10:00:00 GMT) _détecté 2026-12-31 08:18 UTC_
+- **OpenAI** — [Putting AI to work at Upwork](https://openai.com/index/upwork) (Tue, 20 Aug 2024 10:00:00 GMT) _détecté 2026-12-31 08:18 UTC_
+- **OpenAI** — [Disrupting a covert Iranian influence operation](https://openai.com/index/disrupting-a-covert-iranian-influence-operation) (Fri, 16 Aug 2024 11:00:00 GMT) _détecté 2026-12-31 08:18 UTC_
 - **OpenAI** — [Put AI to work: Automate and scale financial operations](https://openai.com/business/put-ai-to-work-automate-and-scale-financial-operations) (Mon, 30 Sep 2024 00:00:00 GMT) _détecté 2026-12-31 01:28 UTC_
 - **OpenAI** — [Upgrading the Moderation API with our new multimodal moderation model](https://openai.com/index/upgrading-the-moderation-api-with-our-new-multimodal-moderation-model) (Thu, 26 Sep 2024 10:00:00 GMT) _détecté 2026-12-31 01:28 UTC_
 - **OpenAI** — [Minnesota’s Enterprise Translation Office uses ChatGPT to bridge language gaps](https://openai.com/index/state-of-minnesota) (Thu, 26 Sep 2024 07:00:00 GMT) _détecté 2026-12-31 01:28 UTC_
@@ -12,15 +24,3 @@ Flux machine : [latest.json](./latest.json). Agents : piocher ici, dédoublonner
 - **OpenAI** — [Genmab launches “AI Everywhere”](https://openai.com/index/genmab) (Thu, 19 Sep 2024 04:00:00 GMT) _détecté 2026-12-31 01:28 UTC_
 - **OpenAI** — [Using GPT-4 to improve teaching and learning in Brazil](https://openai.com/index/arco-education) (Tue, 17 Sep 2024 05:00:00 GMT) _détecté 2026-12-31 01:28 UTC_
 - **OpenAI** — [An update on our safety & security practices](https://openai.com/index/update-on-safety-and-security-practices) (Mon, 16 Sep 2024 13:00:00 GMT) _détecté 2026-12-31 01:28 UTC_
-- **OpenAI** — [Introducing OpenAI o1](https://openai.com/index/introducing-openai-o1-preview) (Thu, 12 Sep 2024 10:03:00 GMT) _détecté 2026-12-31 01:28 UTC_
-- **OpenAI** — [Learning to reason with LLMs](https://openai.com/index/learning-to-reason-with-llms) (Thu, 12 Sep 2024 10:02:00 GMT) _détecté 2026-12-31 01:28 UTC_
-- **OpenAI** — [OpenAI o1-mini](https://openai.com/index/openai-o1-mini-advancing-cost-efficient-reasoning) (Thu, 12 Sep 2024 10:01:00 GMT) _détecté 2026-12-31 01:28 UTC_
-- **OpenAI** — [OpenAI o1 Contributions](https://openai.com/openai-o1-contributions) (Thu, 12 Sep 2024 10:00:00 GMT) _détecté 2026-12-31 01:28 UTC_
-- **OpenAI** — [Creating agent and human collaboration with GPT 4o](https://openai.com/index/altera) (Tue, 01 Oct 2024 09:59:00 GMT) _détecté 2026-12-30 20:57 UTC_
-- **OpenAI** — [Tort Report: Abusive reporting activity](https://openai.com/index/disrupting-malicious-uses-of-ai-tort-report) (Tue, 01 Oct 2024 00:00:00 GMT) _détecté 2026-12-30 20:57 UTC_
-- **OpenAI** — [SweetSpecter: China-linked cyber activity](https://openai.com/index/disrupting-malicious-uses-of-ai-sweetspecter) (Tue, 01 Oct 2024 00:00:00 GMT) _détecté 2026-12-30 20:57 UTC_
-- **OpenAI** — [STORM-0817: Iran-linked malware and scraping activity](https://openai.com/index/disrupting-malicious-uses-of-ai-storm-0817) (Tue, 01 Oct 2024 00:00:00 GMT) _détecté 2026-12-30 20:57 UTC_
-- **OpenAI** — [Operation “A2Z”: Multilingual influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-a2z) (Tue, 01 Oct 2024 00:00:00 GMT) _détecté 2026-12-30 20:57 UTC_
-- **OpenAI** — [CyberAv3ngers: Iran-linked cyber research activity](https://openai.com/index/disrupting-malicious-uses-of-ai-cyberav3ngers) (Tue, 01 Oct 2024 00:00:00 GMT) _détecté 2026-12-30 20:57 UTC_
-- **OpenAI** — [Corrupt Comment: Anti-corruption foundation criticism](https://openai.com/index/disrupting-malicious-uses-of-ai-corrupt-comment) (Tue, 01 Oct 2024 00:00:00 GMT) _détecté 2026-12-30 20:57 UTC_
-- **OpenAI** — [Operation “Stop News”: Russia-origin influence activity](https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2024) (Tue, 01 Oct 2024 00:00:00 GMT) _détecté 2026-12-30 20:57 UTC_

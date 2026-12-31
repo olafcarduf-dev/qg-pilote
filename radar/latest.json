@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-31T01:28:36.330Z",
+  "updatedAt": "2026-12-31T08:18:21.913Z",
   "count": 100,
   "items": [
+    {
+      "id": "ac1ddfae974e91b8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Decoding genetics with OpenAI o1",
+      "url": "https://openai.com/index/o1-genetics",
+      "published": "Thu, 12 Sep 2024 00:00:00 GMT",
+      "seenAt": "2026-12-31T08:18:21.913Z"
+    },
+    {
+      "id": "43bf13985be463be",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Answering quantum physics questions with OpenAI o1",
+      "url": "https://openai.com/index/o1-quantum-physics",
+      "published": "Thu, 12 Sep 2024 00:00:00 GMT",
+      "seenAt": "2026-12-31T08:18:21.913Z"
+    },
+    {
+      "id": "06c69c6d5cd70c72",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Economics and reasoning with OpenAI o1",
+      "url": "https://openai.com/index/o1-economics",
+      "published": "Thu, 12 Sep 2024 00:00:00 GMT",
+      "seenAt": "2026-12-31T08:18:21.913Z"
+    },
+    {
+      "id": "86f7808979064e8e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Coding with OpenAI o1",
+      "url": "https://openai.com/index/o1-coding",
+      "published": "Thu, 12 Sep 2024 00:00:00 GMT",
+      "seenAt": "2026-12-31T08:18:21.913Z"
+    },
+    {
+      "id": "cea40bbbc6df6a77",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Put AI to work: Lessons from hundreds of successful deployments",
+      "url": "https://openai.com/business/put-ai-to-work-lessons-from-hundreds-of-successful-deployments",
+      "published": "Tue, 10 Sep 2024 00:00:00 GMT",
+      "seenAt": "2026-12-31T08:18:21.913Z"
+    },
+    {
+      "id": "0ecf91ee2a291d5f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Using GPT-4 to deliver a new customer service standard",
+      "url": "https://openai.com/business/customer-stories/ada",
+      "published": "Thu, 05 Sep 2024 08:00:00 GMT",
+      "seenAt": "2026-12-31T08:18:21.913Z"
+    },
+    {
+      "id": "da9d96d4dd5db39f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Personalizing education with ChatGPT",
+      "url": "https://openai.com/index/asu",
+      "published": "Mon, 26 Aug 2024 04:00:00 GMT",
+      "seenAt": "2026-12-31T08:18:21.913Z"
+    },
+    {
+      "id": "da2b1f66c8211b6e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Fine-tuning GPT-4o webinar",
+      "url": "https://openai.com/business/learn/fine-tuning-gpt-4o-webinar",
+      "published": "Mon, 26 Aug 2024 00:00:00 GMT",
+      "seenAt": "2026-12-31T08:18:21.913Z"
+    },
+    {
+      "id": "62323fc1a4d03753",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI partners with Condé Nast",
+      "url": "https://openai.com/index/conde-nast",
+      "published": "Tue, 20 Aug 2024 11:00:00 GMT",
+      "seenAt": "2026-12-31T08:18:21.913Z"
+    },
+    {
+      "id": "c466e22a3647514b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Fine-tuning now available for GPT-4o",
+      "url": "https://openai.com/index/gpt-4o-fine-tuning",
+      "published": "Tue, 20 Aug 2024 10:00:00 GMT",
+      "seenAt": "2026-12-31T08:18:21.913Z"
+    },
+    {
+      "id": "69b8a5bf75a05624",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Putting AI to work at Upwork",
+      "url": "https://openai.com/index/upwork",
+      "published": "Tue, 20 Aug 2024 10:00:00 GMT",
+      "seenAt": "2026-12-31T08:18:21.913Z"
+    },
+    {
+      "id": "749127e9449d0955",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Disrupting a covert Iranian influence operation",
+      "url": "https://openai.com/index/disrupting-a-covert-iranian-influence-operation",
+      "published": "Fri, 16 Aug 2024 11:00:00 GMT",
+      "seenAt": "2026-12-31T08:18:21.913Z"
+    },
     {
       "id": "bd87c27ebb0ff857",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/wayfair-fiona-tan",
       "published": "Thu, 13 Feb 2025 10:00:00 GMT",
       "seenAt": "2026-12-29T03:22:46.934Z"
-    },
-    {
-      "id": "a36a33e04a8fe56a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Using OpenAI o1 for financial analysis",
-      "url": "https://openai.com/index/rogo",
-      "published": "Thu, 13 Feb 2025 07:00:00 GMT",
-      "seenAt": "2026-12-29T03:22:46.934Z"
-    },
-    {
-      "id": "a03d9320e2091b45",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Sharing the latest Model Spec",
-      "url": "https://openai.com/index/sharing-the-latest-model-spec",
-      "published": "Wed, 12 Feb 2025 13:00:00 GMT",
-      "seenAt": "2026-12-29T03:22:46.934Z"
-    },
-    {
-      "id": "af2f961ec17436d2",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI partners with Schibsted Media Group",
-      "url": "https://openai.com/index/openai-partners-with-schibsted-media-group",
-      "published": "Mon, 10 Feb 2025 06:00:00 GMT",
-      "seenAt": "2026-12-29T03:22:46.934Z"
-    },
-    {
-      "id": "a815b19b8457f034",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing the Intelligence Age",
-      "url": "https://openai.com/global-affairs/introducing-the-intelligence-age",
-      "published": "Sun, 09 Feb 2025 22:00:00 GMT",
-      "seenAt": "2026-12-29T03:22:46.934Z"
-    },
-    {
-      "id": "b2040cf308150661",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing data residency in Europe",
-      "url": "https://openai.com/index/introducing-data-residency-in-europe",
-      "published": "Wed, 05 Feb 2025 22:00:00 GMT",
-      "seenAt": "2026-12-29T03:22:46.934Z"
-    },
-    {
-      "id": "261796568ea6bab5",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and the CSU system bring AI to 500,000 students & faculty",
-      "url": "https://openai.com/index/openai-and-the-csu-system",
-      "published": "Tue, 04 Feb 2025 11:30:00 GMT",
-      "seenAt": "2026-12-29T03:22:46.934Z"
-    },
-    {
-      "id": "f9592b007e3f00ab",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Building a custom math tutor powered by ChatGPT",
-      "url": "https://openai.com/index/my-dog-the-math-tutor",
-      "published": "Tue, 04 Feb 2025 00:00:00 GMT",
-      "seenAt": "2026-12-29T03:22:46.934Z"
-    },
-    {
-      "id": "5c4c8bfd6560f3ba",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Creating nail art with ChatGPT",
-      "url": "https://openai.com/index/ten-tiny-canvases",
-      "published": "Tue, 04 Feb 2025 00:00:00 GMT",
-      "seenAt": "2026-12-29T03:22:46.934Z"
-    },
-    {
-      "id": "9460450fee4d4a1b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Detecting misbehavior in frontier reasoning models",
-      "url": "https://openai.com/index/chain-of-thought-monitoring",
-      "published": "Mon, 10 Mar 2025 10:00:00 GMT",
-      "seenAt": "2026-12-28T20:56:51.193Z"
-    },
-    {
-      "id": "a02f59fcc6f5670a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Nubank elevates customer experiences with OpenAI",
-      "url": "https://openai.com/index/nubank",
-      "published": "Fri, 07 Mar 2025 08:00:00 GMT",
-      "seenAt": "2026-12-28T20:56:51.193Z"
-    },
-    {
-      "id": "974b565f4d1f15b7",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Accelerating engineering cycles 20% with OpenAI",
-      "url": "https://openai.com/index/factory",
-      "published": "Thu, 06 Mar 2025 09:00:00 GMT",
-      "seenAt": "2026-12-28T20:56:51.193Z"
-    },
-    {
-      "id": "c6f928dc2138b2a3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "LaunchDarkly's approach to AI-powered product management",
-      "url": "https://openai.com/index/launchdarkly-claire-vo",
-      "published": "Tue, 04 Mar 2025 10:00:00 GMT",
-      "seenAt": "2026-12-28T20:56:51.193Z"
     }
   ]
 }
