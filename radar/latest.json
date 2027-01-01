@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-31T22:23:03.011Z",
+  "updatedAt": "2027-01-01T02:57:30.390Z",
   "count": 100,
   "items": [
+    {
+      "id": "8b64c1062bcaa99b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI appoints Retired U.S. Army General Paul M. Nakasone to Board of Directors",
+      "url": "https://openai.com/index/openai-appoints-retired-us-army-general",
+      "published": "Thu, 13 Jun 2024 14:00:00 GMT",
+      "seenAt": "2027-01-01T02:57:30.390Z"
+    },
+    {
+      "id": "d58b2f8740dbc6b9",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and Apple announce partnership",
+      "url": "https://openai.com/index/openai-and-apple-announce-partnership",
+      "published": "Mon, 10 Jun 2024 11:55:00 GMT",
+      "seenAt": "2027-01-01T02:57:30.390Z"
+    },
+    {
+      "id": "22aff6059e899abb",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI welcomes Sarah Friar (CFO) and Kevin Weil (CPO)",
+      "url": "https://openai.com/index/openai-welcomes-cfo-cpo",
+      "published": "Mon, 10 Jun 2024 10:30:00 GMT",
+      "seenAt": "2027-01-01T02:57:30.390Z"
+    },
+    {
+      "id": "f390fff570dfee11",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Expanding on how Voice Engine works and our safety research",
+      "url": "https://openai.com/index/expanding-on-how-voice-engine-works-and-our-safety-research",
+      "published": "Fri, 07 Jun 2024 17:45:00 GMT",
+      "seenAt": "2027-01-01T02:57:30.390Z"
+    },
+    {
+      "id": "a5a24cc52f7be219",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Improving India’s critical care infrastructure",
+      "url": "https://openai.com/index/10bedicu",
+      "published": "Thu, 06 Jun 2024 10:00:00 GMT",
+      "seenAt": "2027-01-01T02:57:30.390Z"
+    },
+    {
+      "id": "37a3a556202dc504",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Extracting Concepts from GPT-4",
+      "url": "https://openai.com/index/extracting-concepts-from-gpt-4",
+      "published": "Thu, 06 Jun 2024 00:00:00 GMT",
+      "seenAt": "2027-01-01T02:57:30.390Z"
+    },
+    {
+      "id": "f829da8c2a903190",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Disrupting deceptive uses of AI by covert influence operations",
+      "url": "https://openai.com/index/disrupting-deceptive-uses-of-ai-by-covert-influence-operations",
+      "published": "Thu, 30 May 2024 10:00:00 GMT",
+      "seenAt": "2027-01-01T02:57:30.390Z"
+    },
+    {
+      "id": "4ae01def388daba0",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing OpenAI for Nonprofits",
+      "url": "https://openai.com/index/introducing-openai-for-nonprofits",
+      "published": "Thu, 30 May 2024 07:00:00 GMT",
+      "seenAt": "2027-01-01T02:57:30.390Z"
+    },
+    {
+      "id": "443619b39ff1aba4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI for Education",
+      "url": "https://openai.com/index/introducing-chatgpt-edu",
+      "published": "Thu, 30 May 2024 07:00:00 GMT",
+      "seenAt": "2027-01-01T02:57:30.390Z"
+    },
+    {
+      "id": "28fe747db59cd5fa",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Automating customer support agents",
+      "url": "https://openai.com/index/mavenagi",
+      "published": "Wed, 29 May 2024 09:00:00 GMT",
+      "seenAt": "2027-01-01T02:57:30.390Z"
+    },
+    {
+      "id": "53cbf5445754a475",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The Newsroom AI Catalyst: a global program with WAN-IFRA",
+      "url": "https://openai.com/index/newsroom-ai-catalyst-global-program-with-wan-ifra",
+      "published": "Wed, 29 May 2024 08:00:00 GMT",
+      "seenAt": "2027-01-01T02:57:30.390Z"
+    },
+    {
+      "id": "869f8b41da18ddf4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Enhancing news in ChatGPT with The Atlantic",
+      "url": "https://openai.com/index/enhancing-news-in-chatgpt-with-the-atlantic",
+      "published": "Wed, 29 May 2024 07:30:00 GMT",
+      "seenAt": "2027-01-01T02:57:30.390Z"
+    },
     {
       "id": "01264bddb065a045",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/sora-is-here",
       "published": "Mon, 09 Dec 2024 10:00:00 GMT",
       "seenAt": "2026-12-30T00:03:57.444Z"
-    },
-    {
-      "id": "104dd14a420609e2",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Minne Atairu & Sora",
-      "url": "https://openai.com/index/sora-minne-atairu",
-      "published": "Mon, 09 Dec 2024 00:00:00 GMT",
-      "seenAt": "2026-12-30T00:03:57.444Z"
-    },
-    {
-      "id": "4d8be5b9e1083231",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Vallée Duhamel & Sora",
-      "url": "https://openai.com/index/sora-vallee-duhamel",
-      "published": "Mon, 09 Dec 2024 00:00:00 GMT",
-      "seenAt": "2026-12-30T00:03:57.444Z"
-    },
-    {
-      "id": "5d33a0fa502d7579",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Animator Lyndon Barrois creates new worlds with Sora",
-      "url": "https://openai.com/index/sora-lyndon-barrois",
-      "published": "Mon, 09 Dec 2024 00:00:00 GMT",
-      "seenAt": "2026-12-30T00:03:57.444Z"
-    },
-    {
-      "id": "599d8f36d372078e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Sora System Card",
-      "url": "https://openai.com/index/sora-system-card",
-      "published": "Mon, 09 Dec 2024 00:00:00 GMT",
-      "seenAt": "2026-12-30T00:03:57.444Z"
-    },
-    {
-      "id": "09da17e16c5720e1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Put AI to work for your product team",
-      "url": "https://openai.com/index/put-ai-to-work-for-your-product-team",
-      "published": "Mon, 09 Dec 2024 00:00:00 GMT",
-      "seenAt": "2026-12-30T00:03:57.444Z"
-    },
-    {
-      "id": "6f2f11e9bd55044e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing ChatGPT Pro",
-      "url": "https://openai.com/index/introducing-chatgpt-pro",
-      "published": "Thu, 05 Dec 2024 10:30:00 GMT",
-      "seenAt": "2026-12-30T00:03:57.444Z"
-    },
-    {
-      "id": "29d81312abef09dc",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI o1 System Card",
-      "url": "https://openai.com/index/openai-o1-system-card",
-      "published": "Thu, 05 Dec 2024 10:00:00 GMT",
-      "seenAt": "2026-12-30T00:03:57.444Z"
-    },
-    {
-      "id": "64c03056d5d5650b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and Future partner on specialist content",
-      "url": "https://openai.com/index/openai-and-future-partner-on-specialist-content",
-      "published": "Wed, 04 Dec 2024 23:30:00 GMT",
-      "seenAt": "2026-12-30T00:03:57.444Z"
-    },
-    {
-      "id": "f30105165153783f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI o3-mini",
-      "url": "https://openai.com/index/openai-o3-mini",
-      "published": "Fri, 31 Jan 2025 11:00:00 GMT",
-      "seenAt": "2026-12-29T18:58:01.847Z"
-    },
-    {
-      "id": "b3798d3ee5e7f970",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Strengthening America’s AI leadership with the U.S. National Laboratories",
-      "url": "https://openai.com/index/strengthening-americas-ai-leadership-with-the-us-national-laboratories",
-      "published": "Thu, 30 Jan 2025 10:00:00 GMT",
-      "seenAt": "2026-12-29T18:58:01.847Z"
-    },
-    {
-      "id": "1242abc64bccf4fa",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Operator System Card",
-      "url": "https://openai.com/index/operator-system-card",
-      "published": "Thu, 23 Jan 2025 10:00:00 GMT",
-      "seenAt": "2026-12-29T18:58:01.847Z"
-    },
-    {
-      "id": "0e052780eb1188ca",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing Operator",
-      "url": "https://openai.com/index/introducing-operator",
-      "published": "Thu, 23 Jan 2025 10:00:00 GMT",
-      "seenAt": "2026-12-29T18:58:01.847Z"
     }
   ]
 }
