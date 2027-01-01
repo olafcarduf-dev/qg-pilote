@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2027-01-01T10:35:51.275Z",
+  "updatedAt": "2027-01-01T18:38:29.032Z",
   "count": 100,
   "items": [
+    {
+      "id": "9308ec0df89c94ec",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing the Model Spec",
+      "url": "https://openai.com/index/introducing-the-model-spec",
+      "published": "Wed, 08 May 2024 00:00:00 GMT",
+      "seenAt": "2027-01-01T18:38:29.032Z"
+    },
+    {
+      "id": "b892768070f1e674",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Understanding the source of what we see and hear online",
+      "url": "https://openai.com/index/understanding-the-source-of-what-we-see-and-hear-online",
+      "published": "Tue, 07 May 2024 00:00:00 GMT",
+      "seenAt": "2027-01-01T18:38:29.032Z"
+    },
+    {
+      "id": "6787fb9036759851",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Our approach to data and AI",
+      "url": "https://openai.com/index/approach-to-data-and-ai",
+      "published": "Tue, 07 May 2024 00:00:00 GMT",
+      "seenAt": "2027-01-01T18:38:29.032Z"
+    },
+    {
+      "id": "3e0f83d7ab49533d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "API Partnership with Stack Overflow",
+      "url": "https://openai.com/index/api-partnership-with-stack-overflow",
+      "published": "Mon, 06 May 2024 00:00:00 GMT",
+      "seenAt": "2027-01-01T18:38:29.032Z"
+    },
+    {
+      "id": "f62995dc1fd1417a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Operation \"Zero Zeno\": Israel-linked influence activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-zero-zeno",
+      "published": "Wed, 01 May 2024 00:00:00 GMT",
+      "seenAt": "2027-01-01T18:38:29.032Z"
+    },
+    {
+      "id": "d3a78a763a58f553",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Operation \"Spamouflage\": China-linked influence activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-spamouflage",
+      "published": "Wed, 01 May 2024 00:00:00 GMT",
+      "seenAt": "2027-01-01T18:38:29.032Z"
+    },
+    {
+      "id": "49b303d6c9525715",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Operation \"Doppelganger\": Russian influence activity targeting Ukraine",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-doppelganger",
+      "published": "Wed, 01 May 2024 00:00:00 GMT",
+      "seenAt": "2027-01-01T18:38:29.032Z"
+    },
+    {
+      "id": "c3cc9c82049b307a",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "\"Bad Grammar\": Russian-linked Telegram comment activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-bad-grammar",
+      "published": "Wed, 01 May 2024 00:00:00 GMT",
+      "seenAt": "2027-01-01T18:38:29.032Z"
+    },
+    {
+      "id": "5b14342a053863b4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "IUVM: Iran-linked influence content network",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-iuvm",
+      "published": "Wed, 01 May 2024 00:00:00 GMT",
+      "seenAt": "2027-01-01T18:38:29.032Z"
+    },
+    {
+      "id": "e181ae0bae56a561",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "We’re bringing the Financial Times’ world-class journalism to ChatGPT",
+      "url": "https://openai.com/index/content-partnership-with-financial-times",
+      "published": "Mon, 29 Apr 2024 00:00:00 GMT",
+      "seenAt": "2027-01-01T18:38:29.032Z"
+    },
+    {
+      "id": "d984b0f96032275c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Accelerating the development of life-saving treatments",
+      "url": "https://openai.com/index/moderna",
+      "published": "Wed, 24 Apr 2024 00:00:00 GMT",
+      "seenAt": "2027-01-01T18:38:29.032Z"
+    },
+    {
+      "id": "b0ff3df3795029e6",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "GPT-4 API general availability and deprecation of older models in the Completions API",
+      "url": "https://openai.com/index/gpt-4-api-general-availability",
+      "published": "Wed, 24 Apr 2024 00:00:00 GMT",
+      "seenAt": "2027-01-01T18:38:29.032Z"
+    },
     {
       "id": "30c415cac37b13b8",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/mle-bench",
       "published": "Thu, 10 Oct 2024 10:00:00 GMT",
       "seenAt": "2026-12-30T14:47:46.464Z"
-    },
-    {
-      "id": "fe03688a52ee119d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and Hearst Content Partnership",
-      "url": "https://openai.com/index/hearst",
-      "published": "Tue, 08 Oct 2024 10:00:00 GMT",
-      "seenAt": "2026-12-30T14:47:46.464Z"
-    },
-    {
-      "id": "4437308427a14435",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing canvas, a new way to write and code with ChatGPT.",
-      "url": "https://openai.com/index/introducing-canvas",
-      "published": "Thu, 03 Oct 2024 10:00:00 GMT",
-      "seenAt": "2026-12-30T14:47:46.464Z"
-    },
-    {
-      "id": "5ee5a182017e644a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "New Credit Facility Enhances Financial Flexibility",
-      "url": "https://openai.com/index/new-credit-facility-enhances-financial-flexibility",
-      "published": "Thu, 03 Oct 2024 07:00:00 GMT",
-      "seenAt": "2026-12-30T14:47:46.464Z"
-    },
-    {
-      "id": "38ff4e3667fc29b1",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "New funding to scale the benefits of AI",
-      "url": "https://openai.com/index/scale-the-benefits-of-ai",
-      "published": "Wed, 02 Oct 2024 10:00:00 GMT",
-      "seenAt": "2026-12-30T14:47:46.464Z"
-    },
-    {
-      "id": "b59270abc8b4b9ef",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing the Realtime API",
-      "url": "https://openai.com/index/introducing-the-realtime-api",
-      "published": "Tue, 01 Oct 2024 10:05:00 GMT",
-      "seenAt": "2026-12-30T14:47:46.464Z"
-    },
-    {
-      "id": "15d65d26e3e0639b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing vision to the fine-tuning API",
-      "url": "https://openai.com/index/introducing-vision-to-the-fine-tuning-api",
-      "published": "Tue, 01 Oct 2024 10:04:00 GMT",
-      "seenAt": "2026-12-30T14:47:46.464Z"
-    },
-    {
-      "id": "a53e96d74158f0a7",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Prompt Caching in the API",
-      "url": "https://openai.com/index/api-prompt-caching",
-      "published": "Tue, 01 Oct 2024 10:03:00 GMT",
-      "seenAt": "2026-12-30T14:47:46.464Z"
-    },
-    {
-      "id": "65aa1d0a9a249d70",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Model Distillation in the API",
-      "url": "https://openai.com/index/api-model-distillation",
-      "published": "Tue, 01 Oct 2024 10:02:00 GMT",
-      "seenAt": "2026-12-30T14:47:46.464Z"
-    },
-    {
-      "id": "0cf5fccdfe1ca353",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Morgan Stanley is shaping the future of financial services",
-      "url": "https://openai.com/index/morgan-stanley",
-      "published": "Wed, 04 Dec 2024 10:00:00 GMT",
-      "seenAt": "2026-12-30T06:55:34.990Z"
-    },
-    {
-      "id": "6413abe87063192d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Advancing red teaming with people and AI",
-      "url": "https://openai.com/index/advancing-red-teaming-with-people-and-ai",
-      "published": "Thu, 21 Nov 2024 10:30:00 GMT",
-      "seenAt": "2026-12-30T06:55:34.990Z"
-    },
-    {
-      "id": "17312c41fe4b74aa",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Building smarter maps with GPT-4o vision fine-tuning",
-      "url": "https://openai.com/index/grab",
-      "published": "Wed, 20 Nov 2024 17:00:00 GMT",
-      "seenAt": "2026-12-30T06:55:34.990Z"
-    },
-    {
-      "id": "6c8896366812d8b6",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Rox goes “all in” on OpenAI",
-      "url": "https://openai.com/index/rox",
-      "published": "Tue, 19 Nov 2024 07:00:00 GMT",
-      "seenAt": "2026-12-30T06:55:34.990Z"
     }
   ]
 }
