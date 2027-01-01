@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2027-01-01T02:57:30.390Z",
+  "updatedAt": "2027-01-01T10:35:51.275Z",
   "count": 100,
   "items": [
+    {
+      "id": "30c415cac37b13b8",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "A Content and Product Partnership with Vox Media",
+      "url": "https://openai.com/index/a-content-and-product-partnership-with-vox-media",
+      "published": "Wed, 29 May 2024 07:00:00 GMT",
+      "seenAt": "2027-01-01T10:35:51.275Z"
+    },
+    {
+      "id": "b390858fc4b3eca2",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI Board Forms Safety and Security Committee",
+      "url": "https://openai.com/index/openai-board-forms-safety-and-security-committee",
+      "published": "Tue, 28 May 2024 03:00:00 GMT",
+      "seenAt": "2027-01-01T10:35:51.275Z"
+    },
+    {
+      "id": "1def834b23074e09",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "A landmark multi-year global partnership with News Corp",
+      "url": "https://openai.com/index/news-corp-and-openai-sign-landmark-multi-year-global-partnership",
+      "published": "Wed, 22 May 2024 13:15:00 GMT",
+      "seenAt": "2027-01-01T10:35:51.275Z"
+    },
+    {
+      "id": "cbc851fe0ee27acc",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI safety practices",
+      "url": "https://openai.com/index/openai-safety-update",
+      "published": "Tue, 21 May 2024 06:00:00 GMT",
+      "seenAt": "2027-01-01T10:35:51.275Z"
+    },
+    {
+      "id": "4434e0d66fa801c9",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "How the voices for ChatGPT were chosen",
+      "url": "https://openai.com/index/how-the-voices-for-chatgpt-were-chosen",
+      "published": "Sun, 19 May 2024 23:30:00 GMT",
+      "seenAt": "2027-01-01T10:35:51.275Z"
+    },
+    {
+      "id": "349c468c534ac9b1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Improvements to data analysis in ChatGPT",
+      "url": "https://openai.com/index/improvements-to-data-analysis-in-chatgpt",
+      "published": "Thu, 16 May 2024 15:00:00 GMT",
+      "seenAt": "2027-01-01T10:35:51.275Z"
+    },
+    {
+      "id": "2ca431ac25c19d36",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI and Reddit Partnership",
+      "url": "https://openai.com/index/openai-and-reddit-partnership",
+      "published": "Thu, 16 May 2024 13:30:00 GMT",
+      "seenAt": "2027-01-01T10:35:51.275Z"
+    },
+    {
+      "id": "107576c2b5190733",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Creating an AI-powered Magic Studio",
+      "url": "https://openai.com/index/canva",
+      "published": "Thu, 16 May 2024 00:00:00 GMT",
+      "seenAt": "2027-01-01T10:35:51.275Z"
+    },
+    {
+      "id": "ab01dc4f64c9179e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Ilya Sutskever to leave OpenAI, Jakub Pachocki announced as Chief Scientist",
+      "url": "https://openai.com/index/jakub-pachocki-announced-as-chief-scientist",
+      "published": "Tue, 14 May 2024 18:00:00 GMT",
+      "seenAt": "2027-01-01T10:35:51.275Z"
+    },
+    {
+      "id": "48d7bf77c4ddbe37",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Hello GPT-4o",
+      "url": "https://openai.com/index/hello-gpt-4o",
+      "published": "Mon, 13 May 2024 10:05:00 GMT",
+      "seenAt": "2027-01-01T10:35:51.275Z"
+    },
+    {
+      "id": "54078f23a1d81cd4",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing GPT-4o and more tools to ChatGPT free users",
+      "url": "https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free",
+      "published": "Mon, 13 May 2024 10:00:00 GMT",
+      "seenAt": "2027-01-01T10:35:51.275Z"
+    },
+    {
+      "id": "aa2d58515fae6a7e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Spring Update",
+      "url": "https://openai.com/index/spring-update",
+      "published": "Mon, 13 May 2024 10:00:00 GMT",
+      "seenAt": "2027-01-01T10:35:51.275Z"
+    },
     {
       "id": "8b64c1062bcaa99b",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/rox",
       "published": "Tue, 19 Nov 2024 07:00:00 GMT",
       "seenAt": "2026-12-30T06:55:34.990Z"
-    },
-    {
-      "id": "be681ac41f2f4ab0",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI en France",
-      "url": "https://openai.com/index/openai-en-france",
-      "published": "Fri, 15 Nov 2024 00:00:00 GMT",
-      "seenAt": "2026-12-30T06:55:34.990Z"
-    },
-    {
-      "id": "5015204e780990ef",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Data-driven beauty and creativity with ChatGPT",
-      "url": "https://openai.com/index/estee-lauder",
-      "published": "Wed, 13 Nov 2024 00:00:00 GMT",
-      "seenAt": "2026-12-30T06:55:34.990Z"
-    },
-    {
-      "id": "97c38258aaf12a1e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing ChatGPT search",
-      "url": "https://openai.com/index/introducing-chatgpt-search",
-      "published": "Thu, 31 Oct 2024 10:00:00 GMT",
-      "seenAt": "2026-12-30T06:55:34.990Z"
-    },
-    {
-      "id": "ac069c8d3ad4e69f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Promega’s top-down adoption of ChatGPT accelerates manufacturing, sales, and marketing",
-      "url": "https://openai.com/index/promega",
-      "published": "Thu, 31 Oct 2024 08:00:00 GMT",
-      "seenAt": "2026-12-30T06:55:34.990Z"
-    },
-    {
-      "id": "11385929cf5b0c0b",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Put AI to work for marketing teams",
-      "url": "https://openai.com/business/put-ai-to-work-for-marketing-teams",
-      "published": "Thu, 31 Oct 2024 00:00:00 GMT",
-      "seenAt": "2026-12-30T06:55:34.990Z"
-    },
-    {
-      "id": "080a790521a93ae8",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Introducing SimpleQA",
-      "url": "https://openai.com/index/introducing-simpleqa",
-      "published": "Wed, 30 Oct 2024 10:00:00 GMT",
-      "seenAt": "2026-12-30T06:55:34.990Z"
-    },
-    {
-      "id": "0d847de42ceb3085",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Delivering high-performance customer support",
-      "url": "https://openai.com/index/decagon",
-      "published": "Tue, 29 Oct 2024 10:00:00 GMT",
-      "seenAt": "2026-12-30T06:55:34.990Z"
-    },
-    {
-      "id": "757eb5c942d19055",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Simplifying, stabilizing, and scaling continuous-time consistency models",
-      "url": "https://openai.com/index/simplifying-stabilizing-and-scaling-continuous-time-consistency-models",
-      "published": "Wed, 23 Oct 2024 10:00:00 GMT",
-      "seenAt": "2026-12-30T06:55:34.990Z"
-    },
-    {
-      "id": "ae7c3b838807b773",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Deliberative alignment: reasoning enables safer language models",
-      "url": "https://openai.com/index/deliberative-alignment",
-      "published": "Fri, 20 Dec 2024 10:00:00 GMT",
-      "seenAt": "2026-12-30T00:03:57.444Z"
-    },
-    {
-      "id": "96be204cd0c38d6f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI o1 and new tools for developers",
-      "url": "https://openai.com/index/o1-and-new-tools-for-developers",
-      "published": "Tue, 17 Dec 2024 00:00:00 GMT",
-      "seenAt": "2026-12-30T00:03:57.444Z"
-    },
-    {
-      "id": "c29128dea28e476e",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Elon Musk wanted an OpenAI for-profit",
-      "url": "https://openai.com/index/elon-musk-wanted-an-openai-for-profit",
-      "published": "Fri, 13 Dec 2024 00:00:00 GMT",
-      "seenAt": "2026-12-30T00:03:57.444Z"
-    },
-    {
-      "id": "026cbc5035b67c1a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Sora is here",
-      "url": "https://openai.com/index/sora-is-here",
-      "published": "Mon, 09 Dec 2024 10:00:00 GMT",
-      "seenAt": "2026-12-30T00:03:57.444Z"
     }
   ]
 }
