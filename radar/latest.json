@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2027-01-01T18:38:29.032Z",
+  "updatedAt": "2027-01-02T00:21:58.723Z",
   "count": 100,
   "items": [
+    {
+      "id": "42d334bcb04a1b48",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing ChatGPT and Whisper APIs",
+      "url": "https://openai.com/index/introducing-chatgpt-and-whisper-apis",
+      "published": "Wed, 24 Apr 2024 00:00:00 GMT",
+      "seenAt": "2027-01-02T00:21:58.723Z"
+    },
+    {
+      "id": "aeb06c4d81f1984f",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing more enterprise-grade features for API customers",
+      "url": "https://openai.com/index/more-enterprise-grade-features-for-api-customers",
+      "published": "Tue, 23 Apr 2024 00:00:00 GMT",
+      "seenAt": "2027-01-02T00:21:58.723Z"
+    },
+    {
+      "id": "940f53cf38ca533b",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "OpenAI’s commitment to child safety: adopting safety by design principles",
+      "url": "https://openai.com/index/child-safety-adopting-sbd-principles",
+      "published": "Tue, 23 Apr 2024 00:00:00 GMT",
+      "seenAt": "2027-01-02T00:21:58.723Z"
+    },
+    {
+      "id": "b0446f52c29b7865",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions",
+      "url": "https://openai.com/index/the-instruction-hierarchy",
+      "published": "Fri, 19 Apr 2024 19:00:00 GMT",
+      "seenAt": "2027-01-02T00:21:58.723Z"
+    },
+    {
+      "id": "ec95b0815a6a2b51",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing OpenAI Japan",
+      "url": "https://openai.com/index/introducing-openai-japan",
+      "published": "Sun, 14 Apr 2024 00:00:00 GMT",
+      "seenAt": "2027-01-02T00:21:58.723Z"
+    },
+    {
+      "id": "bb4debdd6901ebac",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Klarna's AI assistant does the work of 700 full-time agents",
+      "url": "https://openai.com/index/klarna",
+      "published": "Fri, 05 Apr 2024 00:00:00 GMT",
+      "seenAt": "2027-01-02T00:21:58.723Z"
+    },
+    {
+      "id": "bb1c5beb9530e2dd",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Introducing improvements to the fine-tuning API and expanding our custom models program",
+      "url": "https://openai.com/index/introducing-improvements-to-the-fine-tuning-api-and-expanding-our-custom-models-program",
+      "published": "Thu, 04 Apr 2024 00:00:00 GMT",
+      "seenAt": "2027-01-02T00:21:58.723Z"
+    },
+    {
+      "id": "ab1106d2a8780e4c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Customizing models for legal professionals",
+      "url": "https://openai.com/index/harvey",
+      "published": "Tue, 02 Apr 2024 00:00:00 GMT",
+      "seenAt": "2027-01-02T00:21:58.723Z"
+    },
+    {
+      "id": "a433a59c63d08fca",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Start using ChatGPT instantly",
+      "url": "https://openai.com/index/start-using-chatgpt-instantly",
+      "published": "Mon, 01 Apr 2024 00:00:00 GMT",
+      "seenAt": "2027-01-02T00:21:58.723Z"
+    },
+    {
+      "id": "9975de5e185b555c",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Reducing health insurance costs and improving care",
+      "url": "https://openai.com/index/oscar",
+      "published": "Mon, 01 Apr 2024 00:00:00 GMT",
+      "seenAt": "2027-01-02T00:21:58.723Z"
+    },
+    {
+      "id": "4f5ff55c8b4400d5",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Navigating the challenges and opportunities of synthetic voices",
+      "url": "https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices",
+      "published": "Fri, 29 Mar 2024 00:00:00 GMT",
+      "seenAt": "2027-01-02T00:21:58.723Z"
+    },
+    {
+      "id": "ddd95c940544c10e",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "title": "Making education data accessible",
+      "url": "https://openai.com/index/zelma",
+      "published": "Thu, 28 Mar 2024 00:00:00 GMT",
+      "seenAt": "2027-01-02T00:21:58.723Z"
+    },
     {
       "id": "9308ec0df89c94ec",
       "source": "OpenAI",
@@ -793,114 +901,6 @@
       "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-0817",
       "published": "Tue, 01 Oct 2024 00:00:00 GMT",
       "seenAt": "2026-12-30T20:57:33.160Z"
-    },
-    {
-      "id": "56d5b93c0d656b9c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Operation “A2Z”: Multilingual influence activity",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-a2z",
-      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
-      "seenAt": "2026-12-30T20:57:33.160Z"
-    },
-    {
-      "id": "8290eb142e507184",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "CyberAv3ngers: Iran-linked cyber research activity",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyberav3ngers",
-      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
-      "seenAt": "2026-12-30T20:57:33.160Z"
-    },
-    {
-      "id": "eb3231c265ab9c40",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Corrupt Comment: Anti-corruption foundation criticism",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-corrupt-comment",
-      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
-      "seenAt": "2026-12-30T20:57:33.160Z"
-    },
-    {
-      "id": "a25fae703e360d9d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Operation “Stop News”: Russia-origin influence activity",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2024",
-      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
-      "seenAt": "2026-12-30T20:57:33.160Z"
-    },
-    {
-      "id": "784ade2116534ba4",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Operation “STORM-2035”: Iran-origin influence activity",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2024",
-      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
-      "seenAt": "2026-12-30T20:57:33.160Z"
-    },
-    {
-      "id": "ec24b4182804256f",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Bet Bot: Gambling spam network",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-bet-bot",
-      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
-      "seenAt": "2026-12-30T20:57:33.160Z"
-    },
-    {
-      "id": "c7d3bce094f3664c",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Rwandan election content: Political commenting network",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-rwandan-election-content",
-      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
-      "seenAt": "2026-12-30T20:57:33.160Z"
-    },
-    {
-      "id": "a2f1f6824da41440",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Hoax: Fake Russian “troll” error message",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-hoax-russian-troll",
-      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
-      "seenAt": "2026-12-30T20:57:33.160Z"
-    },
-    {
-      "id": "384d1a9d2035c7dc",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "OpenAI and the Lenfest Institute AI Collaborative and Fellowship program",
-      "url": "https://openai.com/index/lenfest-institute",
-      "published": "Tue, 22 Oct 2024 06:05:00 GMT",
-      "seenAt": "2026-12-30T14:47:46.464Z"
-    },
-    {
-      "id": "b3ad379499a5bee3",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Solving complex problems with OpenAI o1 models",
-      "url": "https://openai.com/business/solving-complex-problems-with-openai-o1-models",
-      "published": "Thu, 17 Oct 2024 00:00:00 GMT",
-      "seenAt": "2026-12-30T14:47:46.464Z"
-    },
-    {
-      "id": "3d70566d39d9ab2a",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "Evaluating fairness in ChatGPT",
-      "url": "https://openai.com/index/evaluating-fairness-in-chatgpt",
-      "published": "Tue, 15 Oct 2024 10:00:00 GMT",
-      "seenAt": "2026-12-30T14:47:46.464Z"
-    },
-    {
-      "id": "55ef171ae2b46857",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "title": "MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering",
-      "url": "https://openai.com/index/mle-bench",
-      "published": "Thu, 10 Oct 2024 10:00:00 GMT",
-      "seenAt": "2026-12-30T14:47:46.464Z"
     }
   ]
 }
